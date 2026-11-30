@@ -1,9 +1,9 @@
 # 六年級英語特訓網頁 — 詳細設計架構、目標與設計原因 (web_architecture_and_design.log)
 
 ⚡ 0. 當下狀態快照 (TL;DR Current Snapshot)
-- **最後更新**：2026-11-28
-- **架構版本**：Zero-Build Vanilla SPA (`v2.6.0-week14-4d` — **Phase 13 Week 14 四科衝刺、W14/W13/W12 三週膠囊切換 (`eng_sprint_week_v2`) 與 `ODG3_U16×U17` 跨單元辨析 ＋ 既有 `ai_export_core.js` 與 4D 視覺圖解**)
-- **前端核心檔案**：`index.html` (`?v=20261128_p13`), `style.css`, `app.js`, `ai_export_core.js`, `english_data.js`, `midterm_data.js`, `build_exam_bank.js`, `data/units/*.js`, `data/exams/tea_w12.js`
+- **最後更新**：2026-11-30
+- **架構版本**：Zero-Build Vanilla SPA (`v2.6.0-week14-4d` — **Phase 13 Week 14 四科衝刺 ＋ `PrintQRCore v1.0.0` A4 保序真實 QR／`#print-type-seg` 題型級聯／`checkDeepLinkOnLoad()` 保序開考 ＋ `ai_export_core.js` 與 4D 視覺圖解**)
+- **前端核心檔案**：`index.html` (`?v=20261130_1`), `style.css`, `app.js`, `ai_export_core.js`, `print_qr_core.js`, `english_data.js`, `midterm_data.js`, `build_exam_bank.js`, `data/units/*.js`, `data/exams/tea_w12.js`
 - **設計鐵律提醒**：保留雙速 TTS 防抖 cancel、顯式三態自評計分（翻牌與選選項皆不自動計分，僅點擊 `[data-rate]` 寫入）、零鍵盤打字 Mistake Buster、純淨英文例句 TTS 清洗 (`extractCleanEnglishForSpeech`)、聽寫（含 6 個 `look` 片語動詞完整 `________` 遮罩）與 `passage_dictation` 翻牌前雙層零洩漏防護、Topbar 與 `@media print` 嚴格鎖定 `--text-scale: 1`、Firebase + LocalStorage 雙向同步。
 
 ---
@@ -21,6 +21,7 @@
 - [#SPEC-6] Phase 12 `SPRINT_WEEKS` 週次切換膠囊、D4 英文科視覺圖解 (`visualBlock`) 與 `passage_dictation` 段落逐句盲聽架構：將衝刺橫幅改為資料驅動切換並持久化於 `eng_sprint_week_v1`，實作 4 種視覺圖解渲染器與零洩漏段落盲聽／A4 多行橫線列印。
 - [#SPEC-AI-EXPORT] 統一「匯出給 AI（Gemini Canvas 4D 互動網頁）」與做法 B+ `*_logs` 時間紀錄規格：透過共用核心 `ai_export_core.js` 支援時間區間篩選、逐題勾選、自動分卷/整份切換與雲端 `$key` 按需拉取。
 - [#SPEC-7] Phase 13 Week 14 四科衝刺、三週切換 (`eng_sprint_week_v2`) 與 `gra3_*` 識別對齊架構：`SPRINT_WEEKS` 首位預設 `'w14'` 並支援 `week14_all`（145 題），確立 `Oxford Discover Grammar 3` 全站統一 `book_id: 'gra3'`／`unit_id: 'gra3_17'`，並以 `is_week12/13/14` 三旗標嚴格隔離各週題數。
+- [#SPEC-PRINT-QR] A4 列印 `PrintQRCore v1.0.0` 保序真實 QR、`#print-type-seg` 題型級聯與 `checkDeepLinkOnLoad()` 規格：由 `renderDynamicExamSections()` 回傳 `printedIds` 產出壓縮保序 QR（本機 fallback 至公開網址），並支援 `printSelectionIds` 鎖定與換一批重抽（`?v=20261130_1`）。
 
 ---
 
@@ -439,3 +440,15 @@
 ### 15.2 三週膠囊切換 (`eng_sprint_week_v2`) 與 `look` 片語動詞防洩漏
 - `GLOBAL_KEYS.sprintWeek` 升版為 `'eng_sprint_week_v2'`（預設 `'w14'`），讓曾保存舊版 `'eng_sprint_week_v1'` 的平板裝置自動對齊最新 **Week 14 (`12/02`)**，同時支援切換 **W13 (`11/25`)** 與 **W12 (`11/18`)** 並連動 `#btn-launch-sprint-print` 一鍵出卷。
 - `OD3_U17` 之 6 個 `look` 片語動詞 (`look after / around / for / out / through / up`) 在 `spelling_listen` 題型之 `question` / `masked_example` / `target_chi` / `target_pos` 全程以完整 `________` 遮罩整組片語（不殘留 `look` 或介系詞），並由 `verify_phase_13.js` 逐題斷言把關；靜態資源全面更新至 `index.html?v=20261128_p13`。
+
+---
+
+================================================================================
+### [#SPEC-PRINT-QR] 十六、A4 列印 `PrintQRCore v1.0.0` 保序真實 QR、題型級聯與 Deep Link 規格 (2026-11-30 新增)
+================================================================================
+- **共用核心與防快取**：導入 `print_qr_core.js`（`PrintQRCore v1.0.0`），並於 `index.html` 將核心靜態資源（`style.css`、`english_data.js`、`midterm_data.js`、`ai_export_core.js`、`print_qr_core.js`、`app.js`）推進至 `?v=20261130_1`。
+- **實印保序與真實 QR 取代假 QR**：
+  - `renderDynamicExamSections(quizzes, opts)` 依實際分區排版順序收集並回傳 `printedIds`。
+  - 揚棄原本直接編碼 `window.location.href` 的假 QR，改由 `PrintQRCore.buildPrintQrUrl()` 依 `printedIds` 組裝含 `q_idx` 壓縮索引之 URL；於本機（`file:` / `localhost` / `127.0.0.1`）環境自動 fallback 至 `https://ddd8836203.github.io/tiger_english_6_v2/`。
+- **Deep Link 保序開考**：頁面載入主流程呼叫 `checkDeepLinkOnLoad()`，透過 `PrintQRCore.resolveOrderedItemsFromParams(window.location.search, allBank)` 還原掃碼題單並依紙本實印順序直接啟動核對測驗。
+- **側欄 `#print-type-seg` 級聯與 `printSelectionIds` 鎖定**：A4 出卷側欄新增 `#print-type-seg` 題型級聯切換（由 `PrintQRCore.computeCascadeCounts()` 即時計算題數上限）、支援「換一批題目」重抽，並以 `state.printSelectionIds` 鎖定同批出題集合與順序，切換檢視模式不重洗。

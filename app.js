@@ -77,8 +77,10 @@
       bookId: 'tea_midterm',
       unitId: 'tea_all',
       count: 20,
-      answerMode: 'student'        // 'student' | 'teacher' | 'contrast'
-    }
+      answerMode: 'student',       // 'student' | 'teacher' | 'contrast'
+      typeFilter: 'ALL'            // 'ALL' | 'vocab' | 'passage' | 'handwrite' | 'choice'
+    },
+    printSelectionIds: null
   };
 
   const STORAGE_KEYS = {
@@ -3102,9 +3104,9 @@
   }
 
   // ==========================================================================
-  // 10. 雙軌測驗核心引擎 (Dual Quiz Engine - 支援題型過濾)
+  // 10. 雙軌測驗核心引擎 (Dual Quiz Engine - 支援題型過濾與 QR 保序直開)
   // ==========================================================================
-  function startQuizSession(mode, bookId = null, unitId = null, tier = 'all', filterType = 'all') {
+  function startQuizSession(mode, bookId = null, unitId = null, tier = 'all', filterType = 'all', explicitQuestions = null) {
     state.quizMode = mode;
     state.quizIndex = 0;
     state.sessionAnswers = [];
@@ -3113,7 +3115,9 @@
 
     const isErr = (qid) => state.errorBook.some(e => getErrorId(e) === qid);
 
-    if (mode === 'braingym') {
+    if (Array.isArray(explicitQuestions) && explicitQuestions.length > 0) {
+      state.quizQuestions = explicitQuestions.slice();
+    } else if (mode === 'braingym') {
       state.quizQuestions = getBrainGymQuestions(tier);
     } else if (mode === 'unit_error') {
       const qList = getQuizzesForUnit(bookId, unitId);
@@ -3923,8 +3927,37 @@
   // ==========================================================================
   // 12. A4 出卷中心 (Print Center View)
   // ==========================================================================
+  const PRINT_TYPE_FILTER_DEFS = [
+    { id: 'ALL', label: '全部題型' },
+    { id: 'vocab', label: '🔤 單字聽寫', match: q => matchQuizType(q, 'vocab') && q.type !== 'passage_dictation' },
+    { id: 'passage', label: '🎧 段落盲聽', match: q => q.type === 'passage_dictation' },
+    { id: 'handwrite', label: '✍️ 手寫造句', match: q => matchQuizType(q, 'handwrite') && q.type !== 'passage_dictation' },
+    { id: 'choice', label: '⭕ 觀念選擇', match: q => !matchQuizType(q, 'vocab') && !matchQuizType(q, 'handwrite') && q.type !== 'passage_dictation' }
+  ];
+
+  function renderPrintTypeFilterSeg(cascade) {
+    const segEl = document.getElementById('print-type-seg');
+    if (!segEl || !cascade) return;
+    segEl.innerHTML = PRINT_TYPE_FILTER_DEFS.map(def => {
+      const cnt = (cascade.batchCounts && cascade.batchCounts[def.id]) || 0;
+      const isActive = cascade.activeBatch === def.id;
+      const isDisabled = def.id !== 'ALL' && cnt === 0;
+      return `<button type="button" class="chip ${isActive ? 'on' : ''}" data-type-filter="${def.id}" ${isDisabled ? 'disabled' : ''}>${escapeHtml(def.label)} <small>(${cnt})</small></button>`;
+    }).join('');
+    segEl.querySelectorAll('[data-type-filter]').forEach(btn => {
+      btn.onclick = () => {
+        if (btn.disabled) return;
+        const nextFilter = btn.getAttribute('data-type-filter') || 'ALL';
+        if (state.printConfig.typeFilter === nextFilter) return;
+        state.printConfig.typeFilter = nextFilter;
+        state.printSelectionIds = null;
+        renderA4PaperContent(document.getElementById('print-sheet-paper'));
+      };
+    });
+  }
+
   function renderPrintView(container) {
-    const curUser = getCurrentUserObj();
+    state.printSelectionIds = null;
 
     container.innerHTML = `
       <div class="view print-view">
@@ -3951,6 +3984,11 @@
             </div>
 
             <div class="field">
+              <label>題型級聯篩選：</label>
+              <div class="seg" id="print-type-seg"></div>
+            </div>
+
+            <div class="field">
               <label>出卷題數：</label>
               <select id="select-print-count" class="custom-select" style="width:100%; padding:9px; border-radius:10px; border:1.5px solid var(--line); font-weight:700;">
                 <option value="15" ${Number(state.printConfig.count) === 15 ? 'selected' : ''}>15 題 (精簡卷)</option>
@@ -3969,6 +4007,7 @@
 
             <div style="display:grid; gap:10px; margin-top:20px;">
               <button class="btn btn-primary" id="btn-trigger-print">🖨️ 立即列印 A4 考卷</button>
+              <button class="btn btn-ghost" id="btn-shuffle-print">🎲 換一批題目</button>
               <button class="btn btn-ghost" id="btn-re-render-preview">🔄 重新排版預覽</button>
             </div>
           </div>
@@ -3989,19 +4028,27 @@
     };
 
     const paperEl = document.getElementById('print-sheet-paper');
-    const syncAndRenderPaper = () => {
+    const syncAndRenderPaper = (resetSelection = false, shuffleRequested = false) => {
       state.printConfig.printType = document.getElementById('select-print-type').value;
       state.printConfig.count = parseInt(document.getElementById('select-print-count').value, 10) || 20;
       state.printConfig.answerMode = document.getElementById('select-print-mode').value;
-      renderA4PaperContent(paperEl);
+      if (resetSelection) {
+        state.printSelectionIds = null;
+      }
+      renderA4PaperContent(paperEl, shuffleRequested);
     };
-    renderA4PaperContent(paperEl);
+    renderA4PaperContent(paperEl, false);
 
-    ['select-print-type', 'select-print-count', 'select-print-mode'].forEach(selId => {
-      const selEl = document.getElementById(selId);
-      if (selEl) selEl.onchange = syncAndRenderPaper;
-    });
-    document.getElementById('btn-re-render-preview').onclick = syncAndRenderPaper;
+    const selTypeEl = document.getElementById('select-print-type');
+    if (selTypeEl) selTypeEl.onchange = () => syncAndRenderPaper(true, false);
+    const selCountEl = document.getElementById('select-print-count');
+    if (selCountEl) selCountEl.onchange = () => syncAndRenderPaper(true, false);
+    const selModeEl = document.getElementById('select-print-mode');
+    if (selModeEl) selModeEl.onchange = () => syncAndRenderPaper(false, false);
+
+    const shuffleBtn = document.getElementById('btn-shuffle-print');
+    if (shuffleBtn) shuffleBtn.onclick = () => syncAndRenderPaper(true, true);
+    document.getElementById('btn-re-render-preview').onclick = () => syncAndRenderPaper(false, false);
 
     document.getElementById('btn-trigger-print').onclick = () => {
       window.print();
@@ -4041,12 +4088,13 @@
     const maxPass = opts.maxPass ?? 3;
     const maxHand = opts.maxHand ?? 12;
     const maxChoice = opts.maxChoice ?? 12;
+    const typeFilter = opts.typeFilter || 'ALL';
     const extraVocabs = Array.isArray(opts.extraVocabs) ? opts.extraVocabs : [];
 
-    const pListen = quizzes.filter(q => matchQuizType(q, 'vocab'));
+    const pListen = quizzes.filter(q => matchQuizType(q, 'vocab') && q.type !== 'passage_dictation');
     const pPassageDict = quizzes.filter(q => q.type === 'passage_dictation');
     const pHand = quizzes.filter(q => matchQuizType(q, 'handwrite') && q.type !== 'passage_dictation');
-    const pChoice = quizzes.filter(q => !matchQuizType(q, 'vocab') && !matchQuizType(q, 'handwrite'));
+    const pChoice = quizzes.filter(q => !matchQuizType(q, 'vocab') && !matchQuizType(q, 'handwrite') && q.type !== 'passage_dictation');
 
     const dictItems = [];
     const seenDict = new Set();
@@ -4056,6 +4104,7 @@
       if (!ans || seenDict.has(key)) return;
       seenDict.add(key);
       dictItems.push({
+        id: q.id ? String(q.id).trim() : '',
         zh: maskAnswerFallback(q.target_chi || (q.vocab_card && q.vocab_card.chi) || q.question, ans),
         ans,
         trap: getTrapHintText(q)
@@ -4067,16 +4116,31 @@
         const key = ans.toLowerCase();
         if (!ans || seenDict.has(key)) return;
         seenDict.add(key);
-        dictItems.push({ zh: v.chi || v.meaning || '', ans, trap: v.trick || '' });
+        dictItems.push({ id: '', zh: v.chi || v.meaning || '', ans, trap: v.trick || '' });
       });
     }
 
-    const shownDict = dictItems.slice(0, maxDict);
-    const shownPass = pPassageDict.slice(0, maxPass);
-    const shownHand = pHand.slice(0, maxHand);
-    const shownChoice = pChoice.slice(0, maxChoice);
+    const shownDict = (typeFilter === 'ALL' || typeFilter === 'vocab') ? dictItems.slice(0, maxDict) : [];
+    const shownPass = (typeFilter === 'ALL' || typeFilter === 'passage') ? pPassageDict.slice(0, maxPass) : [];
+    const shownHand = (typeFilter === 'ALL' || typeFilter === 'handwrite') ? pHand.slice(0, maxHand) : [];
+    const shownChoice = (typeFilter === 'ALL' || typeFilter === 'choice') ? pChoice.slice(0, maxChoice) : [];
 
-    return `
+    const printedIds = [];
+    const seenPrinted = new Set();
+    const pushPrintedId = (id) => {
+      if (!id) return;
+      const sid = String(id).trim();
+      if (sid && !seenPrinted.has(sid)) {
+        seenPrinted.add(sid);
+        printedIds.push(sid);
+      }
+    };
+    shownDict.forEach(item => { if (item && item.id) pushPrintedId(item.id); });
+    shownPass.forEach(q => { if (q && q.id) pushPrintedId(q.id); });
+    shownHand.forEach(q => { if (q && q.id) pushPrintedId(q.id); });
+    shownChoice.forEach(q => { if (q && q.id) pushPrintedId(q.id); });
+
+    const html = `
       ${shownDict.length > 0 ? `
         <div style="font-weight:900; margin:6mm 0 3mm; border-bottom:1.5px solid #000; padding-bottom:1mm;">
           Part I. Listen and Write 單字聽寫 (${shownDict.length} 題)
@@ -4155,9 +4219,84 @@
         </div>
       ` : ''}
     `;
+
+    if (opts.returnMeta) {
+      return { html, printedIds };
+    }
+    return html;
   }
 
-  function renderA4PaperContent(sheetEl) {
+  function buildPrintPaperContext(type, maxCount, curUser, today, qMap) {
+    const activeWeek = getActiveSprintWeek();
+    let title = '國小六年級 岱崙美語 3C 歷史真題實戰卷';
+    let subtitle = `命題範圍：岱崙 3C 真題庫 ｜ 命題日期：${today} ${state.printConfig.answerMode === 'teacher' ? '【教師解答版】' : '【學生紙筆作答版】'}`;
+    let basePool = [];
+    let extraVocabs = [];
+    let fillWithExtraVocabs = false;
+    let emptyNotice = '';
+    const isTeacher = (state.printConfig.answerMode === 'teacher');
+    const isContrast = (type === 'contrast');
+
+    if (type === 'unit_custom') {
+      const bMeta = BOOK_META[state.printConfig.bookId] || BOOK_META['tea_midterm'];
+      const uList = getUnitsForBook(bMeta.id);
+      const uMeta = uList.find(u => u.id === state.printConfig.unitId) || uList[0];
+      basePool = uMeta ? getQuizzesForUnit(bMeta.id, uMeta.id) : [];
+      extraVocabs = uMeta ? getVocabsForUnit(bMeta.id, uMeta.id) : [];
+      title = `${bMeta.shortName} — ${uMeta ? uMeta.title : '單元實戰卷'}`;
+      subtitle = `命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'} ｜ 仿 3C 實戰手寫架構`;
+    } else if (type === 'errorbook') {
+      const errIds = normalizeErrorBookList(state.errorBook);
+      basePool = errIds.map(id => qMap.get(id)).filter(Boolean);
+      title = `國小六年級英語 ｜ 【${curUser.name}】個人專屬弱點錯題消滅卷`;
+      if (basePool.length === 0) {
+        emptyNotice = '目前【終身錯題本】沒有待消滅題目，請先於單元練習標記 ❌ / ⏳ 或在錯題本頁點擊「匯入岱崙真卷實戰錯題」。';
+      }
+    } else if (type === 'spelling') {
+      const sprintQuizzes = getQuizzesForUnit('tea_midterm', activeWeek.mockUnitId);
+      const sprintSpell = sprintQuizzes.filter(q => matchQuizType(q, 'vocab') && q.type !== 'passage_dictation');
+      const allSpell = [...qMap.values()].filter(q => matchQuizType(q, 'vocab') && q.type !== 'passage_dictation');
+      basePool = sprintSpell.length >= maxCount ? sprintSpell : [...sprintSpell, ...allSpell.filter(q => !sprintSpell.some(s => s.id === q.id))];
+      extraVocabs = getVocabsForUnit('tea_midterm', activeWeek.mockUnitId);
+      fillWithExtraVocabs = true;
+      title = `國小六年級英語 ｜ Spelling Bee 單字聽寫專用卷 (${activeWeek.id.toUpperCase()})`;
+    } else if (type === 'quiz_variant') {
+      const sprintQuizzes = getQuizzesForUnit('tea_midterm', activeWeek.mockUnitId);
+      const pool4D = [...qMap.values()].filter(q => q.explanation && typeof q.explanation === 'object' && (q.explanation.visualBlock || q.explanation.examPurpose));
+      const baseList = sprintQuizzes.length > 0 ? sprintQuizzes : pool4D;
+      basePool = [...baseList, ...pool4D.filter(q => !baseList.some(b => b.id === q.id))];
+      title = `國小六年級英語 ｜ ${activeWeek.id.toUpperCase()} 4D 變式狙擊模擬卷`;
+    } else {
+      const teaReview = getQuizzesForUnit('tea_midterm', 'tea_all');
+      const w12 = getQuizzesForUnit('tea_midterm', 'week12_all');
+      const w13 = getQuizzesForUnit('tea_midterm', 'week13_all');
+      const w14 = getQuizzesForUnit('tea_midterm', 'week14_all');
+      const seen = new Set();
+      [...teaReview, ...w12, ...w13, ...w14].forEach(q => {
+        if (q && (!q.id || !seen.has(q.id))) {
+          if (q.id) seen.add(q.id);
+          basePool.push(q);
+        }
+      });
+      title = isContrast
+        ? '國小六年級英語 ｜ 岱崙 3C 考券批改與錯因對照卷'
+        : '國小六年級 岱崙美語 3C 歷史真題實戰抽題卷';
+    }
+
+    return {
+      title,
+      subtitle,
+      basePool,
+      extraVocabs,
+      fillWithExtraVocabs,
+      emptyNotice,
+      activeWeek,
+      isTeacher,
+      isContrast
+    };
+  }
+
+  function renderA4PaperContent(sheetEl, shuffleRequested = false) {
     if (!sheetEl) return;
     const type = state.printConfig.printType;
     const isTeacher = (state.printConfig.answerMode === 'teacher');
@@ -4165,111 +4304,132 @@
     const maxCount = Math.max(1, parseInt(state.printConfig.count, 10) || 20);
     const curUser = getCurrentUserObj();
     const today = new Date().toLocaleDateString('zh-TW');
+    const qMap = buildAllQuizzesMap();
+    const allBank = [...qMap.values()];
+
+    const ctx = buildPrintPaperContext(type, maxCount, curUser, today, qMap);
+    const cascade = (window.PrintQRCore && typeof window.PrintQRCore.computeCascadeCounts === 'function')
+      ? window.PrintQRCore.computeCascadeCounts({
+          basePool: ctx.basePool,
+          batchDefs: PRINT_TYPE_FILTER_DEFS,
+          activeBatch: state.printConfig.typeFilter || 'ALL'
+        })
+      : {
+          basePool: ctx.basePool,
+          pool: ctx.basePool,
+          batchCounts: { ALL: ctx.basePool.length },
+          activeBatch: 'ALL'
+        };
+
+    if (cascade.activeBatch !== state.printConfig.typeFilter) {
+      state.printConfig.typeFilter = cascade.activeBatch;
+      state.printSelectionIds = null;
+    }
+    renderPrintTypeFilterSeg(cascade);
+
+    const activePool = cascade.pool || [];
+    const poolById = new Map();
+    activePool.forEach(q => {
+      if (q && q.id && !poolById.has(q.id)) poolById.set(q.id, q);
+    });
+
+    let selectedQuizzes = [];
+    if (!shuffleRequested && Array.isArray(state.printSelectionIds) && state.printSelectionIds.length > 0) {
+      selectedQuizzes = state.printSelectionIds.map(id => poolById.get(id)).filter(Boolean);
+    }
+
+    if (selectedQuizzes.length === 0 && activePool.length > 0) {
+      if (type === 'unit_custom') {
+        selectedQuizzes = shuffleRequested ? shuffleArrayCopy(activePool) : activePool.slice();
+      } else if (type === 'errorbook') {
+        selectedQuizzes = (shuffleRequested ? shuffleArrayCopy(activePool) : activePool.slice()).slice(0, maxCount);
+      } else {
+        selectedQuizzes = shuffleArrayCopy(activePool).slice(0, maxCount);
+      }
+      state.printSelectionIds = selectedQuizzes.map(q => q && q.id).filter(Boolean);
+    } else if (activePool.length === 0) {
+      state.printSelectionIds = [];
+    }
+
+    let extraVocabs = ctx.extraVocabs;
+    if (type === 'spelling' && extraVocabs.length > 0 && (shuffleRequested || !Array.isArray(state._printSpellingVocabs) || state._printSpellingVocabs.length === 0)) {
+      state._printSpellingVocabs = shuffleArrayCopy(extraVocabs);
+    }
+    if (type === 'spelling' && Array.isArray(state._printSpellingVocabs)) {
+      extraVocabs = state._printSpellingVocabs;
+    }
+
+    let subtitle = ctx.subtitle;
+    if (type === 'errorbook') {
+      subtitle = `從終身錯題本抽取 ${selectedQuizzes.length} 題（上限 ${maxCount} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
+    } else if (type === 'spelling') {
+      subtitle = `命題範圍：${ctx.activeWeek.title} 核心單字庫（${maxCount} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
+    } else if (type === 'quiz_variant') {
+      subtitle = `命題範圍：${ctx.activeWeek.title} 動態抽換（${selectedQuizzes.length} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
+    } else if (type !== 'unit_custom') {
+      subtitle = `動態抽選 ${selectedQuizzes.length} 題（設定 ${maxCount} 題） ｜ 命題日期：${today} ${(isTeacher || isContrast) ? '【解答與錯因對照版】' : '【學生紙筆作答版】'}`;
+    }
+
+    const sectionMeta = ctx.emptyNotice
+      ? {
+          html: `<div style="margin:12mm 0; padding:8mm; border:1.5px dashed #94a3b8; border-radius:8px; text-align:center; color:#475569; font-weight:700;">${escapeHtml(ctx.emptyNotice)}</div>`,
+          printedIds: []
+        }
+      : renderDynamicExamSections(selectedQuizzes, {
+          isTeacher,
+          isContrast,
+          showTraps: isContrast,
+          typeFilter: cascade.activeBatch,
+          returnMeta: true,
+          maxDict: type === 'unit_custom' ? 20 : maxCount,
+          maxPass: type === 'unit_custom' ? 3 : Math.min(4, maxCount),
+          maxHand: type === 'unit_custom' ? 12 : maxCount,
+          maxChoice: type === 'unit_custom' ? 12 : maxCount,
+          extraVocabs,
+          fillWithExtraVocabs: ctx.fillWithExtraVocabs
+        });
+
+    const printedIds = Array.isArray(sectionMeta.printedIds) ? sectionMeta.printedIds : [];
+    const qrUrl = (window.PrintQRCore && typeof window.PrintQRCore.buildPrintQrUrl === 'function')
+      ? window.PrintQRCore.buildPrintQrUrl({
+          defaultPublicUrl: 'https://ddd8836203.github.io/tiger_english_6_v2/',
+          user: state.currentUser,
+          mode: type === 'errorbook' ? 'error_book' : '',
+          selected: printedIds.map(id => ({ id })),
+          bank: allBank
+        })
+      : window.location.href;
 
     let qrSvg = '';
     try {
       if (typeof qrcode !== 'undefined') {
         const qr = qrcode(0, 'M');
-        qr.addData(window.location.href);
+        qr.addData(qrUrl);
         qr.make();
         qrSvg = qr.createSvgTag({ scalable: true });
       }
     } catch (e) {}
 
-    if (type === 'unit_custom') {
-      const bMeta = BOOK_META[state.printConfig.bookId] || BOOK_META['tea_midterm'];
-      const uList = getUnitsForBook(bMeta.id);
-      const uMeta = uList.find(u => u.id === state.printConfig.unitId) || uList[0];
-      const uQuizzes = uMeta ? getQuizzesForUnit(bMeta.id, uMeta.id) : [];
-      const uVocabs = uMeta ? getVocabsForUnit(bMeta.id, uMeta.id) : [];
-
-      sheetEl.innerHTML = `
-        <div class="paper-head">
-          <div>
-            <h2>${escapeHtml(bMeta.shortName)} — ${escapeHtml(uMeta ? uMeta.title : '單元實戰卷')}</h2>
-            <div class="sub">命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'} ｜ 仿 3C 實戰手寫架構</div>
-            <div class="paper-fields">
-              <span>班級：____________</span>
-              <span>學員姓名：<b>${escapeHtml(curUser.name)}</b></span>
-              <span>得分：______ / 100</span>
-            </div>
-          </div>
-          <div class="paper-qr">
-            ${qrSvg}
-            <div>掃碼對答案</div>
-          </div>
-        </div>
-        ${renderDynamicExamSections(uQuizzes, {
-          isTeacher,
-          isContrast: false,
-          maxDict: 20,
-          maxPass: 3,
-          maxHand: 12,
-          maxChoice: 12,
-          extraVocabs: uVocabs
-        })}
+    const fieldsHtml = type === 'unit_custom'
+      ? `
+        <span>班級：____________</span>
+        <span>學員姓名：<b>${escapeHtml(curUser.name)}</b></span>
+        <span>得分：______ / 100</span>
+      `
+      : `
+        <span>學校/班級：____________</span>
+        <span>學員姓名：<b>${escapeHtml(curUser.name)}</b></span>
+        <span>座號：______</span>
+        <span>得分：______ / 100</span>
       `;
-      return;
-    }
-
-    const activeWeek = getActiveSprintWeek();
-    const qMap = buildAllQuizzesMap();
-    let title = '國小六年級 岱崙美語 3C 歷史真題實戰卷';
-    let subtitle = `命題範圍：岱崙 3C 真題庫 ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
-    let selectedQuizzes = [];
-    let extraVocabs = [];
-    let fillWithExtraVocabs = false;
-    let emptyNotice = '';
-
-    if (type === 'errorbook') {
-      const errIds = normalizeErrorBookList(state.errorBook);
-      selectedQuizzes = errIds.map(id => qMap.get(id)).filter(Boolean).slice(0, maxCount);
-      title = `國小六年級英語 ｜ 【${curUser.name}】個人專屬弱點錯題消滅卷`;
-      subtitle = `從終身錯題本抽取 ${selectedQuizzes.length} 題（上限 ${maxCount} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
-      if (selectedQuizzes.length === 0) {
-        emptyNotice = '目前【終身錯題本】沒有待消滅題目，請先於單元練習標記 ❌ / ⏳ 或在錯題本頁點擊「匯入岱崙真卷實戰錯題」。';
-      }
-    } else if (type === 'spelling') {
-      const sprintQuizzes = getQuizzesForUnit('tea_midterm', activeWeek.mockUnitId);
-      const sprintSpell = sprintQuizzes.filter(q => matchQuizType(q, 'vocab'));
-      const allSpell = [...qMap.values()].filter(q => matchQuizType(q, 'vocab'));
-      const pool = sprintSpell.length >= maxCount ? sprintSpell : [...sprintSpell, ...allSpell.filter(q => !sprintSpell.some(s => s.id === q.id))];
-      selectedQuizzes = shuffleArrayCopy(pool).slice(0, maxCount);
-      extraVocabs = shuffleArrayCopy(getVocabsForUnit('tea_midterm', activeWeek.mockUnitId));
-      fillWithExtraVocabs = true;
-      title = `國小六年級英語 ｜ Spelling Bee 單字聽寫專用卷 (${activeWeek.id.toUpperCase()})`;
-      subtitle = `命題範圍：${activeWeek.title} 核心單字庫（${maxCount} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
-    } else if (type === 'quiz_variant') {
-      const sprintQuizzes = getQuizzesForUnit('tea_midterm', activeWeek.mockUnitId);
-      const pool4D = [...qMap.values()].filter(q => q.explanation && typeof q.explanation === 'object' && (q.explanation.visualBlock || q.explanation.examPurpose));
-      const basePool = sprintQuizzes.length > 0 ? sprintQuizzes : pool4D;
-      const merged = [...basePool, ...pool4D.filter(q => !basePool.some(b => b.id === q.id))];
-      selectedQuizzes = shuffleArrayCopy(merged).slice(0, maxCount);
-      title = `國小六年級英語 ｜ ${activeWeek.id.toUpperCase()} 4D 變式狙擊模擬卷`;
-      subtitle = `命題範圍：${activeWeek.title} 動態抽換（${selectedQuizzes.length} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
-    } else {
-      const teaReview = getQuizzesForUnit('tea_midterm', 'tea_all');
-      const w12 = getQuizzesForUnit('tea_midterm', 'week12_all');
-      const w13 = getQuizzesForUnit('tea_midterm', 'week13_all');
-      const w14 = getQuizzesForUnit('tea_midterm', 'week14_all');
-      const pool = [...teaReview, ...w12, ...w13, ...w14];
-      selectedQuizzes = shuffleArrayCopy(pool).slice(0, maxCount);
-      title = isContrast
-        ? '國小六年級英語 ｜ 岱崙 3C 考券批改與錯因對照卷'
-        : '國小六年級 岱崙美語 3C 歷史真題實戰抽題卷';
-      subtitle = `動態抽選 ${selectedQuizzes.length} 題（設定 ${maxCount} 題） ｜ 命題日期：${today} ${(isTeacher || isContrast) ? '【解答與錯因對照版】' : '【學生紙筆作答版】'}`;
-    }
 
     sheetEl.innerHTML = `
       <div class="paper-head">
         <div>
-          <h2>${escapeHtml(title)}</h2>
+          <h2>${escapeHtml(ctx.title)}</h2>
           <div class="sub">${escapeHtml(subtitle)}</div>
           <div class="paper-fields">
-            <span>學校/班級：____________</span>
-            <span>學員姓名：<b>${escapeHtml(curUser.name)}</b></span>
-            <span>座號：______</span>
-            <span>得分：______ / 100</span>
+            ${fieldsHtml}
           </div>
         </div>
         <div class="paper-qr">
@@ -4277,19 +4437,7 @@
           <div>掃碼對答案</div>
         </div>
       </div>
-      ${emptyNotice
-        ? `<div style="margin:12mm 0; padding:8mm; border:1.5px dashed #94a3b8; border-radius:8px; text-align:center; color:#475569; font-weight:700;">${escapeHtml(emptyNotice)}</div>`
-        : renderDynamicExamSections(selectedQuizzes, {
-            isTeacher,
-            isContrast,
-            showTraps: isContrast,
-            maxDict: maxCount,
-            maxPass: Math.min(4, maxCount),
-            maxHand: maxCount,
-            maxChoice: maxCount,
-            extraVocabs,
-            fillWithExtraVocabs
-          })}
+      ${sectionMeta.html}
     `;
   }
 
@@ -4581,8 +4729,32 @@
   }
 
   // ==========================================================================
-  // 14. 應用程式進入點 (Initialization)
+  // 14. 應用程式進入點 (Initialization) & QR 深層連結保序開考
   // ==========================================================================
+  function checkDeepLinkOnLoad() {
+    if (!window.location || !window.location.search) return false;
+    if (!window.PrintQRCore || typeof window.PrintQRCore.resolveOrderedItemsFromParams !== 'function') return false;
+    const allBank = [...buildAllQuizzesMap().values()];
+    const resolved = window.PrintQRCore.resolveOrderedItemsFromParams(window.location.search, allBank);
+    if (resolved.userParam && USERS.some(u => u.id === resolved.userParam)) {
+      try {
+        localStorage.setItem(GLOBAL_KEYS.currentUser, resolved.userParam);
+      } catch (e) {}
+      loadState(resolved.userParam);
+      updateNavBadges();
+    }
+    if (Array.isArray(resolved.items) && resolved.items.length > 0) {
+      try {
+        window.history.replaceState({}, document.title, window.location.pathname);
+      } catch (e) {}
+      const targetMode = (resolved.modeParam === 'error_book') ? 'error_book' : 'qr_sheet';
+      startQuizSession(targetMode, null, null, 'all', 'all', resolved.items);
+      showToast(`📲 已載入 QR 考卷共 ${resolved.items.length} 題，開始線上對答！`);
+      return true;
+    }
+    return false;
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     loadState();
 
@@ -4646,7 +4818,9 @@
 
     initDisplayPreferences();
     initAiPromptModal();
-    render();
+    if (!checkDeepLinkOnLoad()) {
+      render();
+    }
     // 開啟網頁自動背景與雲端 Firebase 同步最新進度
     syncFromCloud(state.currentUser, false).catch(() => {});
   });

@@ -1,8 +1,8 @@
 # 六年級上學期英語高效特訓系統 — 專案目標與路線圖 (goals_and_roadmap.log)
 
 ⚡ 0. 當下狀態快照 (TL;DR Current Snapshot)
-- **最後更新**：2026-11-28
-- **目前版本狀態**：**Phase 13（Week 14 12/02 小考四科全範圍衝刺：`OD3 U17` 20 字精準對齊 Spelling Bee + 零洩漏 `look` 片語、`ODG3 U17` 祈使句與 10 動態介系詞、`ODG3 U16` 跨單元辨析升級、`WR3 U7` 慰問卡寫作與改錯，及首頁 W14/W13/W12 三週膠囊切換）已完成並通過 `verify_phase_1/2/3/13.js`（0 Failures）與 `1080×680` 實機瀏覽器驗收（分支 `feat/w14-4d-sprint`）**
+- **最後更新**：2026-11-30
+- **目前版本狀態**：**Phase 13（Week 14 12/02 小考四科全範圍衝刺：`OD3 U17`、`ODG3 U17`、`ODG3 U16`、`WR3 U7`，及首頁 W14/W13/W12 三週膠囊切換）＋ A4 列印 `PrintQRCore v1.0.0` 升級（`renderDynamicExamSections()` 保序 `printedIds` 真實 QR、`q_idx` 壓縮與本機 fallback、`checkDeepLinkOnLoad()` 保序開考、`#print-type-seg` 題型級聯、換一批與 `printSelectionIds` 鎖定，`?v=20261130_1`）已完成（分支 `feat/w14-4d-sprint`）**
 - **遠端與部署**：GitHub Repo `ddd8836203/tiger_english_6_v2`（Zero-Build 靜態 SPA；當前位於本機 `feat/w14-4d-sprint`，基準 tag `pre-w14-4d-sprint`，待使用者確認後合併推送）
 - **本週核心考試範圍**：**Week 14 Quiz（12/02 三，\*EL-3C）** — Oxford Discover 3 (Unit 17 Spelling 20 字, `36` 題)、Oxford Discover Grammar 3 (Unit 17 `34` 題 & Unit 16 `39` 題)、Write Right 3 (Unit 7 `36` 題)（共 4 單元、**145 題**；同時可透過首頁膠囊切換回 **Week 13** `109/110` 題與 **Week 12** `177` 題 + `tea_w12` 真卷複習）
 - **下一步待辦 (Next Actions)**：
