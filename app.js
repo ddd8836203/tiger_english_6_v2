@@ -4343,6 +4343,17 @@
         selectedQuizzes = shuffleRequested ? shuffleArrayCopy(activePool) : activePool.slice();
       } else if (type === 'errorbook') {
         selectedQuizzes = (shuffleRequested ? shuffleArrayCopy(activePool) : activePool.slice()).slice(0, maxCount);
+      } else if (type === 'spelling' || cascade.activeBatch === 'vocab') {
+        const uniqVocab = [];
+        const seenAns = new Set();
+        for (const q of shuffleArrayCopy(activePool)) {
+          const key = String((q && q.answer) || '').trim().toLowerCase();
+          if (key && seenAns.has(key)) continue;
+          if (key) seenAns.add(key);
+          uniqVocab.push(q);
+          if (uniqVocab.length >= maxCount) break;
+        }
+        selectedQuizzes = uniqVocab;
       } else {
         selectedQuizzes = shuffleArrayCopy(activePool).slice(0, maxCount);
       }
@@ -4357,17 +4368,6 @@
     }
     if (type === 'spelling' && Array.isArray(state._printSpellingVocabs)) {
       extraVocabs = state._printSpellingVocabs;
-    }
-
-    let subtitle = ctx.subtitle;
-    if (type === 'errorbook') {
-      subtitle = `從終身錯題本抽取 ${selectedQuizzes.length} 題（上限 ${maxCount} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
-    } else if (type === 'spelling') {
-      subtitle = `命題範圍：${ctx.activeWeek.title} 核心單字庫（${maxCount} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
-    } else if (type === 'quiz_variant') {
-      subtitle = `命題範圍：${ctx.activeWeek.title} 動態抽換（${selectedQuizzes.length} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
-    } else if (type !== 'unit_custom') {
-      subtitle = `動態抽選 ${selectedQuizzes.length} 題（設定 ${maxCount} 題） ｜ 命題日期：${today} ${(isTeacher || isContrast) ? '【解答與錯因對照版】' : '【學生紙筆作答版】'}`;
     }
 
     const sectionMeta = ctx.emptyNotice
@@ -4389,7 +4389,18 @@
           fillWithExtraVocabs: ctx.fillWithExtraVocabs
         });
 
+    let subtitle = ctx.subtitle;
     const printedIds = Array.isArray(sectionMeta.printedIds) ? sectionMeta.printedIds : [];
+    const actualCount = printedIds.length > 0 ? printedIds.length : selectedQuizzes.length;
+    if (type === 'errorbook') {
+      subtitle = `從終身錯題本抽取 ${actualCount} 題（上限 ${maxCount} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
+    } else if (type === 'spelling') {
+      subtitle = `命題範圍：${ctx.activeWeek.title} 核心單字庫（${actualCount} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
+    } else if (type === 'quiz_variant') {
+      subtitle = `命題範圍：${ctx.activeWeek.title} 動態抽換（${actualCount} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
+    } else if (type !== 'unit_custom') {
+      subtitle = `動態抽選 ${actualCount} 題（設定 ${maxCount} 題） ｜ 命題日期：${today} ${(isTeacher || isContrast) ? '【解答與錯因對照版】' : '【學生紙筆作答版】'}`;
+    }
     const qrUrl = (window.PrintQRCore && typeof window.PrintQRCore.buildPrintQrUrl === 'function')
       ? window.PrintQRCore.buildPrintQrUrl({
           defaultPublicUrl: 'https://ddd8836203.github.io/tiger_english_6_v2/',
