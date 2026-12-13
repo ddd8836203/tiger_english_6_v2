@@ -14,6 +14,7 @@ module.exports = {
   "is_week12": true,
   "is_week13": true,
   "is_week14": true,
+  "is_week16": true,
   "page_images": [
     "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p070.png",
     "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p071.png",
@@ -1069,6 +1070,82 @@ module.exports = {
       "correct_word": "score",
       "fixed_sentence": "He is disappointed with the quiz because he got a bad score on the test.",
       "reason": "【Rex W12 真錯】不定冠詞 a 只能搭配單數可數名詞（a bad score 或 a bad grade），不可直接接複數名詞 points！"
+    },
+    {
+      "trap_id": "ODG16_ERR_14",
+      "sentence": "My little sister were excited about her present, so she played happily the whole day.",
+      "tokens": [
+        "My",
+        "little",
+        "sister",
+        "were",
+        "excited",
+        "about",
+        "her",
+        "present,",
+        "so",
+        "she",
+        "played",
+        "happily",
+        "the",
+        "whole",
+        "day."
+      ],
+      "wrong_index": 3,
+      "wrong_word": "were",
+      "correct_word": "was",
+      "fixed_sentence": "My little sister was excited about her present, so she played happily the whole day.",
+      "reason": "【Rex W14 真錯】主詞 My little sister 為第三人稱單數，過去式 be 動詞必須用單數 was，不可誤用複數 were！"
+    },
+    {
+      "trap_id": "ODG16_ERR_15",
+      "sentence": "The cat was curious of my brother's food, so it jumped onto the table.",
+      "tokens": [
+        "The",
+        "cat",
+        "was",
+        "curious",
+        "of",
+        "my",
+        "brother's",
+        "food,",
+        "so",
+        "it",
+        "jumped",
+        "onto",
+        "the",
+        "table."
+      ],
+      "wrong_index": 4,
+      "wrong_word": "of",
+      "correct_word": "about",
+      "fixed_sentence": "The cat was curious about my brother's food, so it jumped onto the table.",
+      "reason": "【Rex W14 真錯】表達「對某事物感到好奇」的固定搭配是 curious about（不是 curious of）！"
+    },
+    {
+      "trap_id": "ODG16_ERR_16",
+      "sentence": "The cat is curious about my brother's food, so it always walk behind him.",
+      "tokens": [
+        "The",
+        "cat",
+        "is",
+        "curious",
+        "about",
+        "my",
+        "brother's",
+        "food,",
+        "so",
+        "it",
+        "always",
+        "walk",
+        "behind",
+        "him."
+      ],
+      "wrong_index": 11,
+      "wrong_word": "walk",
+      "correct_word": "walks",
+      "fixed_sentence": "The cat is curious about my brother's food, so it always walks behind him.",
+      "reason": "【Rex W14 真錯】so 結果子句中的主詞 it 為第三人稱單數（搭配現在式頻率副詞 always），一般動詞必須加 -s 變成 walks，不可保留原形 walk！"
     }
   ],
   "quizzes": [
@@ -3706,6 +3783,618 @@ module.exports = {
         ],
         "grammarCompare": "U16 的介系詞（interested in / afraid of / good at / famous for / different from）緊接在形容詞後並要求名詞或 V-ing；U17 的動態介系詞（into / through / over / around）緊接在動作動詞後表示移動路線。",
         "examVariations": "常見於 Week 14 期末綜合造句、安全指示海報改寫及看圖合併句子題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u16_40",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W14 Part C 實戰補強：單數 was + curious about + so 結果子句",
+      "part_title": "Part C: Write a sentence using Adjective + Preposition + so...",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must state the result of this feeling:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + so ...",
+      "tense_hint": "Check 3 things: singular 'was' (NOT were), curious ABOUT (NOT of), and a complete past-tense result clause after 'so'!",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 4,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W16_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_PREP_COLLOCATION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "Choose a preposition from the box and write a complete sentence using [the cat / curious]. Your sentence must state the result starting with \"so ...\":",
+      "answer": "The cat was curious about the box in the living room, so it jumped inside to look.",
+      "options": [],
+      "self_check": [
+        "單數主詞 The cat 後方過去式 be 動詞是否寫成 was（絕不可誤寫成 *The cat were）",
+        "是否選用正確介系詞 about 與 curious 搭配（curious about，不可寫成 *curious of）",
+        "逗號＋so 後方結果子句是否包含完整「主詞 it＋過去式動詞（如 jumped）」且沒有漏掉主詞或忘記變化動詞"
+      ],
+      "explanation": {
+        "point": "W14 Part C 公式造句：單數主詞 The cat + was curious about + 受詞 + , so + 過去式結果子句",
+        "examPurpose": "針對 Week 14 真卷 Part C 第 3 題暴露的三重失分點（單數誤用 were、curious of 錯配、so 子句漏主詞與動詞變化）進行精準單點補強。",
+        "correctReason": "主詞 The cat 為第三人稱單數，過去情境必須搭配 was；形容「對某物好奇」固定使用 curious about；結果子句承接前面過去時態，補上代名詞主詞 it 並將動作改為過去式 jumped。",
+        "note": "Part C 與 W12 Part A 最大的差別在連接詞：Part A 用 because 寫「原因」，Part C 用 , so 寫「結果」，且逗號通常放在 so 前方。",
+        "trap": "W14 真卷實考高頻三連錯：把 The cat was 寫成 *The cat were；受中文「的」干擾寫成 *curious of；擦改後在 so 後漏掉主詞 it 或把動詞寫成原形 *jump。",
+        "commonTraps": [
+          "單數主詞誤用 were（ENG_UNCOUNTABLE_SVA）：只要主詞不是複數（如 the cat / my sister），過去式一律用 was，看到 were 先停手檢查。",
+          "介系詞與結果子句動詞雙雷（ENG_PREP_COLLOCATION / ENG_TENSE_MISMATCH）：curious 固定配 about（不可配 of），且 so 後必須有「主詞＋對齊時態的動詞」。"
+        ],
+        "steps": [
+          "① 判定主詞單複數：The cat 是單數 ➔ 過去式 be 動詞用 was（不寫 were）",
+          "② 鎖定詞庫介系詞：curious 固定搭 about ➔ was curious about the box in the living room",
+          "③ 加上結果連接詞 , so：補齊主詞 it 與過去式動詞 jumped ➔ , so it jumped inside to look."
+        ],
+        "insight": "💡 動筆前先喊口訣：「單數 was、複數 were；好奇 curious 配 ABOUT；so 後主詞＋動詞不能漏！」",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 W14 Part C 五格結果句構槽（單數過去式＋curious about）",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 單數主詞",
+                "text": "The cat",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 單數 be 動詞",
+                "text": "was",
+                "accent": "ok"
+              },
+              {
+                "role": "3. 形容詞＋介系詞",
+                "text": "curious about",
+                "accent": "warn"
+              },
+              {
+                "role": "4. 受詞",
+                "text": "the box in the living room,",
+                "accent": "pri"
+              },
+              {
+                "role": "5. so 結果子句",
+                "text": "so it jumped inside to look.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 第 2 格鎖死單數 was、第 3 格鎖死 about、第 5 格檢查 it jumped 時態對齊！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "interested in ... , so ...",
+          "eager to know about ... , so ..."
+        ],
+        "grammarCompare": "curious about（對...感到好奇，接名詞或 V-ing）vs curious to know/see（好奇想知道／想看，接不定詞 to V）；不可寫 *curious of。",
+        "examVariations": "常出現在 Week 14/16 句型改寫 Part C、錯題改錯（修正 *were 與 *curious of）及克漏字介系詞選填。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u16_41",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W14 Part C 實戰補強：複數 were + surprised by + so 結果子句",
+      "part_title": "Part C: Write a sentence using Adjective + Preposition + so...",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must state the result of this feeling:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + so ...",
+      "tense_hint": "Check 3 things: plural 'were' for 'The students', surprised BY (or AT), and past-tense verb in the 'so' clause!",
+      "difficulty": "★★☆☆☆",
+      "difficulty_level": 2,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W16_T2",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "trapCode": "ENG_PREP_COLLOCATION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "Choose a preposition from the box and write a complete sentence using [the students / surprised]. Your sentence must state the result starting with \"so ...\":",
+      "answer": "The students were surprised by the sudden snow, so they ran outside to watch.",
+      "options": [],
+      "self_check": [
+        "複數主詞 The students 後方過去式 be 動詞是否正確寫成 were（不可寫成 *was）",
+        "surprised 後方是否搭配課本標準介系詞 by（或 at），而非誤寫成 *surprised of / *surprised with",
+        "so 後方結果子句代名詞是否用複數 they 且動詞 ran 與前面 were 維持過去式一致"
+      ],
+      "explanation": {
+        "point": "W14 Part C 公式造句：複數主詞 The students + were surprised by + 受詞 + , so + 過去式結果子句",
+        "examPurpose": "建立單複數主謂一致的對比直覺（複數主詞配 were，單數配 was），同時鞏固課本高頻搭配 surprised by 與過去式結果句書寫。",
+        "correctReason": "The students 結尾有 -s 為複數主詞，過去式必須用 were；對突發事件或消息感到驚訝時，課本固定使用 surprised by（亦可用 at）；結果子句以複數代名詞 they 指代學生並使用過去式動詞 ran。",
+        "note": "注意 surprised 是過去分詞當形容詞（人感到驚訝），surprising 才用來修飾令人驚訝的事物。",
+        "trap": "易錯陷阱：複數主詞誤寫成 *The students was，或把 surprised 搭配成 *surprised about / *surprised of，以及 so 子句忘記把 run 改成過去式 ran。",
+        "commonTraps": [
+          "介系詞誤搭陷阱（ENG_PREP_COLLOCATION）：受 excited about / proud of 干擾，常把 surprised 寫成 *surprised about 或 *surprised of，課本標準搭配為 surprised by。",
+          "前後時態與代名詞不合（ENG_TENSE_MISMATCH）：主句用 were 時，so 後面不可寫成 *so they run outside（漏轉過去式 ran）。"
+        ],
+        "steps": [
+          "① 判定主詞單複數：The students 有複數 -s ➔ 過去式用 were",
+          "② 選用詞庫介系詞：surprised 搭 by ➔ were surprised by the sudden snow",
+          "③ 寫出 , so 結果句：用複數代名詞 they 接過去式動詞 ran ➔ , so they ran outside to watch."
+        ],
+        "insight": "💡 複數主詞（parents / students）才配 WERE；對突發事件「被嚇到／驚訝」用 surprised BY！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 W14 Part C 五格結果句構槽（複數過去式＋surprised by）",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 複數主詞",
+                "text": "The students",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 複數 be 動詞",
+                "text": "were",
+                "accent": "ok"
+              },
+              {
+                "role": "3. 形容詞＋介系詞",
+                "text": "surprised by",
+                "accent": "warn"
+              },
+              {
+                "role": "4. 受詞",
+                "text": "the sudden snow,",
+                "accent": "pri"
+              },
+              {
+                "role": "5. so 結果子句",
+                "text": "so they ran outside to watch.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 主詞有 -s（The students）用 were，結果子句動詞 ran 同步過去式！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "amazed by ... , so ...",
+          "shocked at ... , so ..."
+        ],
+        "grammarCompare": "surprised by＋名詞（被某事驚訝，強調觸發驚訝的原因/事物）vs surprised at＋人或事（對...感到意外，兩者在部分語境可互換，但本單元課文主推 surprised by）。",
+        "examVariations": "常考單複數主詞混出（The student vs The students）與不規則過去式動詞（ran / bought / saw）在 so 子句的應用。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u16_42",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W14 Part C 實戰補強：單數 was + disappointed with + so 結果子句",
+      "part_title": "Part C: Write a sentence using Adjective + Preposition + so...",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must state the result of this feeling:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + so ...",
+      "tense_hint": "Check 3 things: singular 'was' for 'My best friend', disappointed WITH a score (NOT by/of), and past-tense verb after 'so'!",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 6,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W16_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_PREP_COLLOCATION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "Choose a preposition from the box and write a complete sentence using [my best friend / disappointed]. Your sentence must state the result starting with \"so ...\":",
+      "answer": "My best friend was disappointed with his quiz score, so he studied harder for the next test.",
+      "options": [],
+      "self_check": [
+        "單數主詞 My best friend 後是否使用 was 而非誤寫成 *were",
+        "對成績或結果感到失望是否使用 disappointed with（不可寫成 *disappointed by 或 *disappointed of）",
+        "disappointed 拼寫是否正確（一個 s、兩個 p：d-i-s-a-p-p-o-i-n-t-e-d）且 so 子句動詞 studied 使用過去式"
+      ],
+      "explanation": {
+        "point": "W14 Part C 公式造句：單數主詞 My best friend + was disappointed with + 具體事物 + , so + 過去式結果子句",
+        "examPurpose": "精準復刻 Week 14 真卷 Part C 第 4 題雙失分點，訓練區分 disappointed with（對事物／成績）與 surprised by 的介系詞界線，並根除單數主詞誤用 were 的慣性錯誤。",
+        "correctReason": "My best friend 是單數主詞（一位好朋友），過去式 be 動詞必須用 was；對測驗分數或具體結果感到失望固定用 disappointed with（對某人的表現才用 in）；後半句承接過去時態，用 he studied harder 表達結果。",
+        "note": "注意拼寫細節：disappointed 是 dis + appointed，只有一個 s 和兩個 p，且 study 過去式要去 y 加 ied 變成 studied。",
+        "trap": "W14 真卷實考真實扣分：學生寫成 *My best friend were disappointed by his score，一口氣踩中「單數誤用 were」與「對分數失望誤用 by」兩項紅筆扣分！",
+        "commonTraps": [
+          "與 surprised by 混淆誤寫 *disappointed by（ENG_PREP_COLLOCATION）：雖然中文都有「被...弄得失望／驚訝」的感覺，但 3C 考卷規定對成績／事物失望用 disappointed with（或 in 人）。",
+          "單數主詞誤用 were（ENG_UNCOUNTABLE_SVA）：friend 沒有加 -s，絕對不能寫 *My best friend were。"
+        ],
+        "steps": [
+          "① 檢查主詞單複數：My best friend 無 -s ➔ 單數用 was",
+          "② 對照失望物件：his quiz score 是具體成績事物 ➔ 搭配介系詞 with（disappointed with）",
+          "③ 寫出 , so 結果句：主詞 he + 過去式動詞 studied ➔ , so he studied harder for the next test."
+        ],
+        "insight": "💡 成績不好「對分數失望」用 disappointed WITH（不用 by）；只有一個朋友用 WAS！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ W14 真卷紅筆批改對照：disappointed with vs 錯寫拆解",
+          "data": {
+            "headers": [
+              "句子片段",
+              "W14 真卷扣分錯寫 ❌",
+              "滿分修正寫法 ✅"
+            ],
+            "rows": [
+              [
+                "單數主詞＋be 動詞",
+                "My best friend were",
+                "My best friend was"
+              ],
+              [
+                "對分數失望介系詞",
+                "disappointed by his score",
+                "disappointed with his quiz score"
+              ],
+              [
+                "so 結果子句動詞",
+                "so he study harder",
+                "so he studied harder"
+              ]
+            ]
+          },
+          "caption": "📊 把紅筆圈錯的三個位置變成反射檢查點，Part C 直接拿滿分！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "unhappy with ... , so ...",
+          "upset about ... , so ..."
+        ],
+        "grammarCompare": "disappointed with＋事物/結果（對某件東西或分數失望）vs disappointed in＋人（對某人的品行或表現感到失望，如 disappointed in him）。",
+        "examVariations": "Week 14/16 期末考極高頻考出 [my best friend / disappointed] 或 [the coach / disappointed] 測試單數 was 與 with/in 的區別。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u16_43",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W14 Part C 實戰補強：複數現在式 are + worried about + so 結果子句",
+      "part_title": "Part C: Write a sentence using Adjective + Preposition + so...",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must state the result of this feeling:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + so ...",
+      "tense_hint": "Try present tense here: plural 'are' for 'My parents', worried ABOUT, and present-tense 'check' in the 'so' clause!",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W16_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_PREP_COLLOCATION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_TENSE_MISMATCH",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "Choose a preposition from the box and write a complete present-tense sentence using [my parents / worried]. Your sentence must state the result starting with \"so ...\":",
+      "answer": "My parents are worried about the heavy rain, so they check the weather report every hour.",
+      "options": [],
+      "self_check": [
+        "複數主詞 My parents 在現在式下是否使用 are（不可寫成 *is，若改過去式則須與後句同步）",
+        "worried 後方是否搭配正確介系詞 about（worried about，不可誤寫成 *worried for / *worried with）",
+        "逗號＋so 結果子句中主詞 they 與現在式動詞 check 是否保留且前後時態一致"
+      ],
+      "explanation": {
+        "point": "W14 Part C 公式造句：複數主詞 My parents + are worried about + 受詞 + , so + 現在式結果子句",
+        "examPurpose": "切換為現在式常態情境，測驗學生對複數主詞現在式 be 動詞（are）與 worried about 搭配，以及前後時態一致性（are ... so they check）的掌握。",
+        "correctReason": "題目指定現在式，複數主詞 My parents 必配 are；對天氣或特定狀況感到憂慮固定使用 worried about；結果子句以 they check 表達經常性動作，與前面現在式 are 時態完全呼應。",
+        "note": "若將主句改為過去式 My parents were worried about...，後方結果子句也必須跟著改成過去式 , so they checked...。",
+        "trap": "常見失誤：把 worried about 錯寫成 *worried for 或 *worried of；或者寫了現在式 are worried 後，後面卻突然跳成過去式 *checked。",
+        "commonTraps": [
+          "介系詞誤選 for / of（ENG_PREP_COLLOCATION）：雖然中文常說「為...擔心」，英文表達對某狀況感到焦慮憂心一律用 worried about。",
+          "前後子句時態錯亂（ENG_TENSE_MISMATCH）：主句用現在式 are，結果子句就要用現在式 check（不可突然混入過去式動詞）。"
+        ],
+        "steps": [
+          "① 確認複數與現在式：My parents（複數）＋ 現在式 ➔ are",
+          "② 搭配正確介系詞：worried 固定配 about ➔ are worried about the heavy rain",
+          "③ 串接結果子句：, so they check the weather report every hour.（檢查前後都是現在式）"
+        ],
+        "insight": "💡 「擔心某件事」固定用 worried ABOUT；主句現在式 are，so 後面就用現在式動詞！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 W14 Part C 五格結果句構槽（複數現在式＋worried about）",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 複數主詞",
+                "text": "My parents",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 現在式複數 be",
+                "text": "are",
+                "accent": "ok"
+              },
+              {
+                "role": "3. 形容詞＋介系詞",
+                "text": "worried about",
+                "accent": "warn"
+              },
+              {
+                "role": "4. 受詞",
+                "text": "the heavy rain,",
+                "accent": "pri"
+              },
+              {
+                "role": "5. 現在式結果子句",
+                "text": "so they check the weather report every hour.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 第 2 格與第 5 格時態鎖定「現在式＋複數」，完全對齊不跳針！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "nervous about ... , so ...",
+          "anxious about ... , so ..."
+        ],
+        "grammarCompare": "worried about（形容詞狀態：感到擔憂，前配 be 動詞）vs worry about（一般動詞動作：為...擔憂，如 Don't worry about the rain，不可寫 *are worry about）。",
+        "examVariations": "常與 be + worry（漏寫 -ed 變成 *are worry about）或時態切換（are vs were）一起考在改錯與造句大題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u16_44",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W14 Part C 實戰補強：單數現在式 is + afraid of + so 第三人稱單數動詞",
+      "part_title": "Part C: Write a sentence using Adjective + Preposition + so...",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must state the result of this feeling:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + so ...",
+      "tense_hint": "Present tense + singular subject 'My little sister': use 'is', afraid OF, and add '-s' to the verb in the 'so' clause (she always sleeps)!",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 6,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W16_T3",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_TENSE_MISMATCH",
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_PREP_COLLOCATION",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Choose a preposition from the box and write a complete present-tense sentence using [my little sister / afraid]. Your sentence must state the result starting with \"so ...\":",
+      "answer": "My little sister is afraid of the dark, so she always sleeps with a night light on.",
+      "options": [],
+      "self_check": [
+        "單數主詞 My little sister 在現在式下是否使用 is（不可誤寫成 *are）",
+        "是否正確搭配 afraid of（不可受 worried about 影響寫成 *afraid about）",
+        "so 後方現在式第三人稱單數主詞 she（搭配 always）的動詞是否加上 -s 寫成 sleeps（不可漏寫 -s 寫成 *always sleep）"
+      ],
+      "explanation": {
+        "point": "W14 Part C 公式造句：單數主詞 My little sister + is afraid of + 名詞 + , so + 第三人稱單數動詞 (-s)",
+        "examPurpose": "同時堵住兩大真卷失分缺口：afraid of 介系詞搭配，以及現在式結果子句遇到第三人稱單數（she / he / it）＋ always 時必須將動詞加 -s。",
+        "correctReason": "表達對某人或某事物感到害怕，課本固定搭配為 afraid of；主詞 My little sister 在現在式中配單數 is；結果子句的主詞 she 是第三人稱單數，配合頻率副詞 always，動詞 sleep 必須加 -s 成為 sleeps。",
+        "note": "若受詞是動作（例如怕黑睡不著、害怕走過暗巷），afraid of 後方動詞也要記得加 -ing（afraid of walking in the dark）。",
+        "trap": "W14 真卷第 3 題型態同源陷阱：寫到 so she always ... 時忘了第三人稱單數變化，直接抄出原形 *always sleep（如同真卷錯寫 *always walk）；或受 worried about 干擾誤寫 *afraid about。",
+        "commonTraps": [
+          "so 子句漏第三人稱單數 -s（ENG_TENSE_MISMATCH）：主詞是 he / she / it 且全句為現在式習慣（always），動詞一定要加 -s（sleeps / walks），絕不可留原形！",
+          "害怕介系詞錯配（ENG_PREP_COLLOCATION）：害怕某物固定是 afraid of（與 scared of 相同），不可誤寫成 *afraid about 或 *afraid to the dark。"
+        ],
+        "steps": [
+          "① 鎖定單數現在式：My little sister（單數）＋ 現在式 ➔ is",
+          "② 配對害怕介系詞：afraid 固定配 of ➔ is afraid of the dark",
+          "③ 檢查結果子句三單：, so she always sleeps...（圈出 she 確認動詞有加 -s！）"
+        ],
+        "insight": "💡 現在式「he / she / it ＋ always」後面動詞必加 -s！怕什麼東西固定用 afraid OF！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 現在式結果子句第三人稱單數 & afraid 介系詞雙檢核表",
+          "data": {
+            "headers": [
+              "檢查項目",
+              "常見失分錯寫 ❌",
+              "滿分正確寫法 ✅"
+            ],
+            "rows": [
+              [
+                "單數主詞現在式 be",
+                "My little sister are",
+                "My little sister is"
+              ],
+              [
+                "害怕搭配介系詞",
+                "afraid about / for the dark",
+                "afraid of the dark"
+              ],
+              [
+                "so 子句三單習慣動詞",
+                "so she always sleep",
+                "so she always sleeps"
+              ]
+            ]
+          },
+          "caption": "📊 寫完對照三行紅綠燈：is、of、sleeps(-s) 全數對勾就穩拿滿分！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "scared of ... , so ...",
+          "frightened of ... , so ..."
+        ],
+        "grammarCompare": "afraid of＋名詞/V-ing（害怕某事物或某動作發生）vs afraid to＋原形動詞（不敢做某個動作，如 afraid to go out alone）。",
+        "examVariations": "常與 afraid of V-ing、第三人稱單數動詞變化（always walks / sleeps）合併測驗於改錯與句子造寫。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u16_45",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W14 Part C 實戰補強：複數過去式 were + proud of + 不規則過去式結果子句",
+      "part_title": "Part C: Write a sentence using Adjective + Preposition + so...",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must state the result of this feeling:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + so ...",
+      "tense_hint": "Plural past tense 'were' + proud OF + irregular past verb in the 'so' clause (check spelling of 'bought', NOT 'bough')!",
+      "difficulty": "★★★★★",
+      "difficulty_level": 8,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W16_T3",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCode": "ENG_SPELLING_PHONICS",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_SPELLING_PHONICS",
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "Choose a preposition from the box and write a complete past-tense sentence using [our teachers / proud]. Your sentence must state the result starting with \"so ...\":",
+      "answer": "Our teachers were proud of our team's hard work, so they bought us ice cream after the game.",
+      "options": [],
+      "self_check": [
+        "複數主詞 Our teachers 是否搭配複數過去式 were（不可錯寫成 *was）",
+        "是否使用課本固定搭配 proud of（不可受中文影響寫成 *proud about / *proud for）",
+        "結果子句不規則過去式動詞是否拼寫完整（例如 bought 結尾必有 t，不可漏寫成 *bough）"
+      ],
+      "explanation": {
+        "point": "W14 Part C 壓軸綜合題：複數主詞 Our teachers + were proud of + 受詞 + , so + 不規則過去式 bought",
+        "examPurpose": "統整檢核複數過去式 were、高頻搭配 proud of，並刻意重現 Week 14 真卷 Part C 第 1 題「bought 漏尾字母 t 寫成 bough」的不規則動詞拼寫地雷。",
+        "correctReason": "主詞 Our teachers 為複數，過去式搭配 were；表示「以...為榮、感到驕傲」固定用 proud of；逗號接 so 引導結果子句，動詞 buy 的過去式必須完整拼寫為 b-o-u-g-h-t（含結尾 /t/ 音字母 t）。",
+        "note": "同屬 -ought 家族的不規則過去式還有 bring → brought、think → thought、fight → fought，結尾通通都有字母 t。",
+        "trap": "雙重隱藏扣分：將 proud of 誤寫為 *proud about / *proud for；以及寫出 *so they bough us ice cream（與 W14 真卷第 1 題 bough me a dog 同款拼字漏字錯誤）。",
+        "commonTraps": [
+          "不規則過去式拼字漏字母（ENG_SPELLING_PHONICS）：buy 的過去式 bought 結尾必有 t，寫成 *bough 會直接變成「樹枝」而被紅筆圈錯扣分！",
+          "驕傲搭配介系詞錯誤（ENG_PREP_COLLOCATION）：「為某人或某事感到驕傲」只能用 proud of，不可混用 about 或 for。"
+        ],
+        "steps": [
+          "① 確認複數過去式：Our teachers（有 -s）➔ were",
+          "② 鎖定固定搭配：proud 必搭 of ➔ were proud of our team's hard work",
+          "③ 串接過去式結果子句：, so they bought us ice cream after the game.（逐字母檢查 b-o-u-g-h-t 結尾 t！）"
+        ],
+        "insight": "💡 以你為榮 proud OF；買了東西是 bough「T」— 沒有 t 的 bough 就少了一分！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ W14 Part C 過去成就與獎勵結果時間軸",
+          "data": {
+            "events": [
+              {
+                "time": "比賽結束當下 (Past)",
+                "label": "Our teachers were proud of our team's hard work",
+                "highlight": true
+              },
+              {
+                "time": "隨後的獎勵結果 (Past)",
+                "label": "so they bought us ice cream after the game",
+                "highlight": true
+              }
+            ],
+            "rule": "複數主詞配 were、proud 固定配 of，且兩端同為過去事件時，so 後面不規則過去式 bought 務必拼對結尾 t"
+          },
+          "caption": "📊 先對齊兩段過去式（were ... so they bought），再檢查 proud OF 與 bought 尾字母 t！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "pleased with ... , so ...",
+          "happy with ... , so ..."
+        ],
+        "grammarCompare": "be proud of＋名詞/代名詞/V-ing（形容詞片語：對...感到驕傲）vs take pride in＋名詞/V-ing（名詞片語：以...自豪），兩者介系詞不同（of vs in）。",
+        "examVariations": "常見於 Week 14/16 Part C 結果句造寫，常同時測驗 proud of 搭配與 bought / brought / gave 等不規則過去式拼寫。"
       }
     }
   ]

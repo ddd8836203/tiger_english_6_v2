@@ -75,11 +75,21 @@ const WEEK14_EXTRA_SPECS = [
   },
 ];
 
-const MODULAR_UNIT_SPECS = [...WEEK12_SPECS, ...WEEK13_EXTRA_SPECS, ...WEEK14_EXTRA_SPECS];
+const WEEK16_EXTRA_SPECS = [
+  {
+    mdRel: '六年級上/課本/02_Oxford_Discover_Grammar_3/Unit_18_Exciting_Expeditions.md',
+    jsRel: 'data/units/odg3_u18.js',
+    expected: { id: 'ODG3_U18', unit_id: 'gra3_18', book_id: 'gra3', is_week13: false },
+    requireWeek12: false,
+  },
+];
+
+const MODULAR_UNIT_SPECS = [...WEEK12_SPECS, ...WEEK13_EXTRA_SPECS, ...WEEK14_EXTRA_SPECS, ...WEEK16_EXTRA_SPECS];
 
 const FULL_BOOK_NAME_BY_UNIT_ID = {
   ODG3_U16: 'Oxford Discover Grammar 3 • Unit 16',
   ODG3_U17: 'Oxford Discover Grammar 3 • Unit 17',
+  ODG3_U18: 'Oxford Discover Grammar 3 • Unit 18',
   OD3_U16: 'Oxford Discover 3 • Unit 16',
   OD3_U17: 'Oxford Discover 3 • Unit 17',
   RWW6_U09: 'Reading with Writing 6 • Unit 9',
@@ -286,8 +296,23 @@ function normalizeUnit(raw, globalVocabMap) {
   const isW12 = u.is_week12 === true;
   const isW13 = u.is_week13 === true;
   const isW14 = u.is_week14 === true;
-  const tagPrefix = isW14 && !isW12 && !isW13 ? 'w14' : (isW13 && !isW12 ? 'w13' : 'w12');
-  const defaultKsTag = isW14 && !isW12 && !isW13 ? '⭐ Week 14 核心考點' : (isW13 && !isW12 ? '⭐ Week 13 核心考點' : '⭐ Week 12 核心考點');
+  const isW16 = u.is_week16 === true;
+  const tagPrefix =
+    isW16 && !isW12 && !isW13 && !isW14
+      ? 'w16'
+      : isW14 && !isW12 && !isW13
+        ? 'w14'
+        : isW13 && !isW12
+          ? 'w13'
+          : 'w12';
+  const defaultKsTag =
+    isW16 && !isW12 && !isW13 && !isW14
+      ? '⭐ Week 16 核心考點'
+      : isW14 && !isW12 && !isW13
+        ? '⭐ Week 14 核心考點'
+        : isW13 && !isW12
+          ? '⭐ Week 13 核心考點'
+          : '⭐ Week 12 核心考點';
 
   u.passages = (u.passages || []).map((p, idx) => ({
     ...p,
@@ -311,6 +336,7 @@ function normalizeUnit(raw, globalVocabMap) {
     is_week12: isW12,
     is_week13: isW13,
     is_week14: isW14,
+    is_week16: isW16,
     ipa: v.ipa || v.phonetic || '',
     phonetic: v.phonetic || v.ipa || '',
     chi: v.chi || v.meaning || '',
@@ -327,6 +353,7 @@ function normalizeUnit(raw, globalVocabMap) {
     is_week12: isW12,
     is_week13: isW13,
     is_week14: isW14,
+    is_week16: isW16,
   }));
 
   u.mistake_buster = (u.mistake_buster || []).map((m) => ({
@@ -360,6 +387,7 @@ function normalizeUnit(raw, globalVocabMap) {
       is_week12: isW12,
       is_week13: isW13,
       is_week14: isW14,
+      is_week16: isW16,
     };
   });
 
@@ -459,6 +487,39 @@ function buildCompositeWeek14(units) {
   };
 }
 
+function buildCompositeWeek16(units) {
+  const totalQ = units.reduce((acc, u) => acc + u.quizzes.length, 0);
+  return {
+    id: 'WEEK16_ALL',
+    unit_id: 'week16_all',
+    book_id: 'tea_midterm',
+    book: 'Week 16 Quiz (*EL-3C) Grammar 3 三單元大模考',
+    display_title: `🚨 Week 16 (12/16 三) *EL-3C Grammar 3 三單元 ${totalQ} 題大模考 (U18+U17+U16)`,
+    unit_title: `🚨 Week 16 Quiz (12/16 三) *EL-3C Grammar 3 總複習 (${totalQ} 題)`,
+    big_question: '涵蓋 Oxford Discover Grammar 3 (Unit 18 四大時態與 want/need/have to + Unit 17 動態介系詞與祈使句 + Unit 16 情緒介系詞 so/because) 全部 4D 實戰題',
+    category: 'Week 16 必考衝刺',
+    category_icon: '🚨',
+    cefr: 'A2+ ~ B1',
+    pages: 'Oxford Discover Grammar 3 p.80–83 · p.85–88 · p.89–93',
+    is_midterm: true,
+    is_week12: false,
+    is_week13: false,
+    is_week14: false,
+    is_week16: true,
+    page_images: units.flatMap((u) => u.page_images || []),
+    passages: units.flatMap((u) =>
+      u.passages.map((p) => ({
+        ...p,
+        section_title: `【${FULL_BOOK_NAME_BY_UNIT_ID[u.id] || u.book}】${p.section_title}`,
+      }))
+    ),
+    vocab: units.flatMap((u) => u.vocab),
+    grammar: units.flatMap((u) => u.grammar),
+    mistake_buster: units.flatMap((u) => u.mistake_buster),
+    quizzes: units.flatMap((u) => u.quizzes),
+  };
+}
+
 function mergeTeaW12IntoReview(teaReview, teaW12) {
   if (!teaReview || !teaW12) return teaReview;
   const next = clone(teaReview);
@@ -491,18 +552,55 @@ function mergeTeaW12IntoReview(teaReview, teaW12) {
   return next;
 }
 
+function mergeTeaW14IntoReview(teaReview, teaW14) {
+  if (!teaReview || !teaW14) return teaReview;
+  const next = clone(teaReview);
+  next.quizzes = [
+    ...(next.quizzes || []).filter((q) => q.week !== 'W14' && !String(q.id || '').startsWith('TEA_W14_')),
+    ...(teaW14.quizzes || []).map((q) => ({ ...clone(q), week: q.week || 'W14' })),
+  ];
+  next.mistake_buster = [
+    ...(next.mistake_buster || []).filter((m) => m.week !== 'W14' && !String(m.id || '').startsWith('MB_TEA_W14_')),
+    ...(teaW14.mistake_buster || []).map((m) => ({
+      ...clone(m),
+      week: m.week || 'W14',
+      wrong_index: m.wrong_index !== undefined ? m.wrong_index : m.error_token_index,
+      error_token_index: m.error_token_index !== undefined ? m.error_token_index : m.wrong_index,
+      fixed_sentence: m.fixed_sentence || m.correct_text || '',
+      correct_text: m.correct_text || m.fixed_sentence || '',
+      reason: m.reason || m.explanation || '',
+      explanation: m.explanation || m.reason || '',
+    })),
+  ];
+  next.passages = [
+    ...(next.passages || []).filter((p) => !String(p.section_title || '').includes('Week 14 真卷')),
+    ...(teaW14.passages || []).map((p) => ({
+      ...clone(p),
+      section_title: String(p.section_title || '').includes('Week 14 真卷')
+        ? p.section_title
+        : `【Week 14 真卷】${p.section_title}`,
+    })),
+  ];
+  return next;
+}
+
 function main() {
-  console.log('=== Step 1: Validating all 9 modular unit modules + tea_w12 ===');
+  console.log('=== Step 1: Validating all 10 modular unit modules + tea_w12 + tea_w14 ===');
   let errCount = 0;
   for (const spec of WEEK12_SPECS) {
     errCount += validateUnit(spec);
   }
-  for (const spec of [...WEEK13_EXTRA_SPECS, ...WEEK14_EXTRA_SPECS]) {
+  for (const spec of [...WEEK13_EXTRA_SPECS, ...WEEK14_EXTRA_SPECS, ...WEEK16_EXTRA_SPECS]) {
     errCount += validateModularUnit(spec);
   }
   const teaW12Path = path.join(ROOT, 'data/exams/tea_w12.js');
   if (!fs.existsSync(teaW12Path)) {
     console.error('Missing data/exams/tea_w12.js');
+    errCount++;
+  }
+  const teaW14Path = path.join(ROOT, 'data/exams/tea_w14.js');
+  if (!fs.existsSync(teaW14Path)) {
+    console.error('Missing data/exams/tea_w14.js');
     errCount++;
   }
   if (errCount > 0) {
@@ -528,6 +626,8 @@ function main() {
   });
   delete require.cache[require.resolve(teaW12Path)];
   const teaW12Data = require(teaW12Path);
+  delete require.cache[require.resolve(teaW14Path)];
+  const teaW14Data = require(teaW14Path);
 
   const globalVocabMap = new Map();
   const addVocabToMap = (v) => {
@@ -548,19 +648,22 @@ function main() {
   const week12Units = normalizedUnits.filter((u) => u.is_week12 === true);
   const week13Units = normalizedUnits.filter((u) => u.is_week13 === true);
   const week14Units = normalizedUnits.filter((u) => u.is_week14 === true);
+  const week16Units = normalizedUnits.filter((u) => u.is_week16 === true);
   const week12All = buildCompositeWeek12(week12Units);
   const week13All = buildCompositeWeek13(week13Units);
   const week14All = buildCompositeWeek14(week14Units);
+  const week16All = buildCompositeWeek16(week16Units);
 
   // --- Update midterm_data.js ---
   console.log('\n=== Step 2: Updating midterm_data.js ===');
-  const targetIds = new Set([...normalizedUnits.map((u) => u.id), 'WEEK12_ALL', 'WEEK13_ALL', 'WEEK14_ALL']);
+  const targetIds = new Set([...normalizedUnits.map((u) => u.id), 'WEEK12_ALL', 'WEEK13_ALL', 'WEEK14_ALL', 'WEEK16_ALL']);
   const preservedMidterm = existingMidterm
     .filter((u) => !targetIds.has(u.id))
     .map((u) => {
       let nextU = clone(u);
       if (nextU.id === 'TEA_QUIZ_REVIEW') {
         nextU = mergeTeaW12IntoReview(nextU, teaW12Data);
+        nextU = mergeTeaW14IntoReview(nextU, teaW14Data);
       }
       const unitVocabMap = new Map();
       (nextU.vocab || []).forEach((v) => {
@@ -586,6 +689,7 @@ function main() {
       is_week12: u.is_week12 === true,
       is_week13: u.is_week13 === true,
       is_week14: u.is_week14 === true,
+      is_week16: u.is_week16 === true,
       page_images: u.page_images,
       passages: u.passages,
       vocab: u.vocab,
@@ -596,6 +700,7 @@ function main() {
     week12All,
     week13All,
     week14All,
+    week16All,
   ];
 
   const midtermOut =
@@ -606,7 +711,7 @@ function main() {
   fs.writeFileSync(midtermPath, midtermOut, 'utf8');
   const teaRevOut = nextMidterm.find((u) => u.id === 'TEA_QUIZ_REVIEW');
   console.log(
-    `Updated midterm_data.js: ${nextMidterm.length} units (WEEK12_ALL=${week12All.quizzes.length}, WEEK13_ALL=${week13All.quizzes.length}, WEEK14_ALL=${week14All.quizzes.length}, TEA_QUIZ_REVIEW=${teaRevOut?.quizzes?.length}/${teaRevOut?.mistake_buster?.length})`
+    `Updated midterm_data.js: ${nextMidterm.length} units (WEEK12_ALL=${week12All.quizzes.length}, WEEK13_ALL=${week13All.quizzes.length}, WEEK14_ALL=${week14All.quizzes.length}, WEEK16_ALL=${week16All.quizzes.length}, TEA_QUIZ_REVIEW=${teaRevOut?.quizzes?.length}/${teaRevOut?.mistake_buster?.length})`
   );
 
   // --- Update english_data.js ---
@@ -615,7 +720,7 @@ function main() {
 
   // Update book titles & is_midterm status cleanly (no abbreviations)
   const bookTitleUpdates = {
-    gra3: { book_name: '📘 Oxford Discover Grammar 3 (含 Week 14 U17 · Week 12–14 U16 & U13~U15)', is_midterm: true },
+    gra3: { book_name: '📘 Oxford Discover Grammar 3 (含 Week 16 U18 · U17 · U16 & U13~U15)', is_midterm: true },
     wr3: { book_name: '📝 Write Right Level 3 (含 Week 14 U7 · Week 12–13 U6 & U4~U5)', is_midterm: true },
     rw6: { book_name: '📖 Reading with Writing Level 6 (含 Week 13 U6 · Week 12 U9 & U5~U8)', is_midterm: true },
     rd6: { book_name: '🚀 Read and Discover 6: Space (含 Week 12 Ch6 & Ch4~Ch5)', is_midterm: true },
@@ -635,6 +740,7 @@ function main() {
       is_week12: u.is_week12 === true,
       is_week13: u.is_week13 === true,
       is_week14: u.is_week14 === true,
+      is_week16: u.is_week16 === true,
       midterm_unit_id: u.id,
       page_images: u.page_images,
     });
@@ -657,6 +763,7 @@ function main() {
         is_week12: u.is_week12 === true,
         is_week13: u.is_week13 === true,
         is_week14: u.is_week14 === true,
+        is_week16: u.is_week16 === true,
       });
     });
   }
@@ -685,6 +792,7 @@ function main() {
         is_week12: u.is_week12 === true,
         is_week13: u.is_week13 === true,
         is_week14: u.is_week14 === true,
+        is_week16: u.is_week16 === true,
       });
     }
   }
@@ -708,6 +816,7 @@ function main() {
         is_week12: u.is_week12 === true,
         is_week13: u.is_week13 === true,
         is_week14: u.is_week14 === true,
+        is_week16: u.is_week16 === true,
       });
     }
   }
@@ -723,6 +832,7 @@ function main() {
     rw6_8: 'RWW6_U08',
     od3_17: 'OD3_U17',
     gra3_17: 'ODG3_U17',
+    gra3_18: 'ODG3_U18',
     wr3_7: 'WR3_U07',
   };
   ed.quizzes = (ed.quizzes || [])
@@ -736,7 +846,7 @@ function main() {
 
   ed.metadata = {
     ...(ed.metadata || {}),
-    version: '2.6.0-week14-4d',
+    version: '2.7.0-week16-4d',
     generated_at: new Date().toISOString().slice(0, 10),
     total_books: ed.books.length,
     total_units: ed.units.length,
@@ -748,11 +858,13 @@ function main() {
     week13_quizzes: week13Units.reduce((acc, u) => acc + u.quizzes.length, 0),
     week14_modules: ['od3_17', 'gra3_17', 'gra3_16', 'wr3_7'],
     week14_quizzes: week14Units.reduce((acc, u) => acc + u.quizzes.length, 0),
+    week16_modules: ['gra3_18', 'gra3_17', 'gra3_16'],
+    week16_quizzes: week16Units.reduce((acc, u) => acc + u.quizzes.length, 0),
   };
 
   const englishBanner =
     `/**\n` +
-    ` * 六年級英語特訓系統 — 全域資料層 (v2.6.0 Week 14 KET-4D 整合版)\n` +
+    ` * 六年級英語特訓系統 — 全域資料層 (v2.7.0 Week 16 Grammar 3 KET-4D 整合版)\n` +
     ` * 包含：7大記憶錨點單字卡、100% 課本完整原文、KET-4D 四維詳解、D4 視覺圖解與段落盲聽\n` +
     ` */\n`;
   const englishOut =
@@ -763,7 +875,7 @@ function main() {
     `  module.exports = ENGLISH_DATA;\n` +
     `}\n`;
   fs.writeFileSync(englishPath, englishOut, 'utf8');
-  console.log(`Updated english_data.js: units=${ed.units.length}, vocab=${ed.vocabulary.length}, grammar=${ed.grammar.length}, reading=${ed.reading_content.length}, quizzes=${ed.quizzes.length} (Week 12=${ed.metadata.week12_quizzes}, Week 13=${ed.metadata.week13_quizzes}, Week 14=${ed.metadata.week14_quizzes})`);
+  console.log(`Updated english_data.js: units=${ed.units.length}, vocab=${ed.vocabulary.length}, grammar=${ed.grammar.length}, reading=${ed.reading_content.length}, quizzes=${ed.quizzes.length} (Week 12=${ed.metadata.week12_quizzes}, Week 13=${ed.metadata.week13_quizzes}, Week 14=${ed.metadata.week14_quizzes}, Week 16=${ed.metadata.week16_quizzes})`);
 }
 
 if (require.main === module) {

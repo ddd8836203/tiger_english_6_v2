@@ -1,31 +1,37 @@
 /**
- * 六年級英語特訓系統 — 全域資料層 (v2.6.0 Week 14 KET-4D 整合版)
+ * 六年級英語特訓系統 — 全域資料層 (v2.7.0 Week 16 Grammar 3 KET-4D 整合版)
  * 包含：7大記憶錨點單字卡、100% 課本完整原文、KET-4D 四維詳解、D4 視覺圖解與段落盲聽
  */
 const ENGLISH_DATA = {
   "metadata": {
-    "version": "2.6.0-week14-4d",
-    "generated_at": "2026-11-28",
+    "version": "2.7.0-week16-4d",
+    "generated_at": "2026-12-13",
     "total_books": 7,
     "total_units": 46,
-    "total_vocab": 745,
-    "total_grammar": 107,
-    "total_reading": 179,
-    "total_quizzes": 1899,
-    "week12_quizzes": 177,
-    "week13_quizzes": 109,
+    "total_vocab": 737,
+    "total_grammar": 109,
+    "total_reading": 177,
+    "total_quizzes": 1887,
+    "week12_quizzes": 183,
+    "week13_quizzes": 115,
     "week14_modules": [
       "od3_17",
       "gra3_17",
       "gra3_16",
       "wr3_7"
     ],
-    "week14_quizzes": 145
+    "week14_quizzes": 157,
+    "week16_modules": [
+      "gra3_18",
+      "gra3_17",
+      "gra3_16"
+    ],
+    "week16_quizzes": 121
   },
   "books": [
     {
       "book_id": "gra3",
-      "book_name": "📘 Oxford Discover Grammar 3 (含 Week 14 U17 · Week 12–14 U16 & U13~U15)",
+      "book_name": "📘 Oxford Discover Grammar 3 (含 Week 16 U18 · U17 · U16 & U13~U15)",
       "is_midterm": true
     },
     {
@@ -268,13 +274,6 @@ const ENGLISH_DATA = {
       "is_midterm": false
     },
     {
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "unit_title": "Unit 18 \"Exciting Expeditions\"（時態複習與助動詞 Want To / Need To / Have To）",
-      "big_question": "",
-      "is_midterm": false
-    },
-    {
       "book_id": "rw6",
       "unit_id": "rw6_1",
       "unit_title": "Unit 1 (What's in the Water?)",
@@ -339,6 +338,7 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
+      "is_week16": true,
       "midterm_unit_id": "ODG3_U16",
       "page_images": [
         "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p070.png",
@@ -356,6 +356,7 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
+      "is_week16": false,
       "midterm_unit_id": "OD3_U16",
       "page_images": [
         "六年級上/課本/01_Oxford_Discover_3/images/od3_p156.jpg",
@@ -377,6 +378,7 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
+      "is_week16": false,
       "midterm_unit_id": "RWW6_U09",
       "page_images": [
         "六年級上/課本/03_Reading_with_Writing_6/images/rww6_u710_pdf_p15.png",
@@ -396,6 +398,7 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
+      "is_week16": false,
       "midterm_unit_id": "SPACE_CH06",
       "page_images": [
         "六年級上/課本/05_Read_and_Discover_6_Space/images/space_pdf_p24.png",
@@ -415,6 +418,7 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
+      "is_week16": false,
       "midterm_unit_id": "WR3_U06",
       "page_images": [
         "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p09.png",
@@ -436,6 +440,7 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
+      "is_week16": false,
       "midterm_unit_id": "RWW6_U06",
       "page_images": [
         "六年級上/課本/03_Reading_with_Writing_6/images/rww6_u36_pdf_p21.png",
@@ -453,6 +458,7 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
+      "is_week16": false,
       "midterm_unit_id": "OD3_U17",
       "page_images": [
         "六年級上/課本/01_Oxford_Discover_3/images/od3_p168.jpg",
@@ -474,6 +480,7 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
+      "is_week16": true,
       "midterm_unit_id": "ODG3_U17",
       "page_images": [
         "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p075.png",
@@ -491,6 +498,7 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
+      "is_week16": false,
       "midterm_unit_id": "WR3_U07",
       "page_images": [
         "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p17.png",
@@ -501,6 +509,25 @@ const ENGLISH_DATA = {
         "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p22.png",
         "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p23.png",
         "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p24.png"
+      ]
+    },
+    {
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "unit_title": "🏔️ Week 16 · Unit 18: Exciting Expeditions (Present/Past Tenses & Want/Need/Have To)",
+      "big_question": "How can we use Present/Past Tenses and want to / need to / have to to talk about exciting expeditions?",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "midterm_unit_id": "ODG3_U18",
+      "page_images": [
+        "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p079.png",
+        "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p080.png",
+        "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p081.png",
+        "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p082.png",
+        "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p083.png"
       ]
     }
   ],
@@ -1416,51 +1443,6 @@ const ENGLISH_DATA = {
     },
     {
       "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "sequence": 158,
-      "eng": "Jordan Romero wanted to climb Mount Everest when he was a young boy. Before climbing Everest, he needed to get in shape and build his strength. Climbing a high mountain is an exciting expedition, but it requires careful preparation.",
-      "chi": "約旦·羅梅羅（Jordan Romero）在小時候就想攀登聖母峰。在攀登聖母峰之前，他需要健身並鍛鍊體能。攀登高山是一次令人興奮的探險，但它需要仔細的準備。",
-      "exp_eng": "",
-      "exp_chi": ""
-    },
-    {
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "sequence": 159,
-      "eng": "Climbing a mountain is not easy. Your mind has to be ready to face cold weather and challenges. You need to have the right climbing equipment, such as strong ropes, boots, and warm clothes. You also have to have a good team to support you.",
-      "chi": "攀登高山並不容易。你的心智必須準備好面對寒冷的天氣和挑戰。你需要有正確的登山裝備，例如堅固的繩索、靴子和保暖的衣服。你也必須有一個優秀的團隊來支持你。",
-      "exp_eng": "",
-      "exp_chi": ""
-    },
-    {
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "sequence": 160,
-      "eng": "Jae and Ji-Min are talking about their upcoming school trip to the zoo. Ji-Min is excited and wants to know if they need to take sandwiches. Jae tells her that they don't need to bring food because there is a cafeteria at the zoo, but they have to bring some money.",
-      "chi": "Jae 和 Ji-Min 正在討論即將到來的動物園學校郊遊。Ji-Min 很興奮，並詢問她們是否需要帶三明治。Jae 告訴她她們不需要帶食物，因為動物園裡有自助餐廳，但她們必須帶一些錢。",
-      "exp_eng": "",
-      "exp_chi": ""
-    },
-    {
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "sequence": 161,
-      "eng": "Ji-Min wants to bring her camera to take photos of the animals. Jae recalls his trip to the zoo two months ago during winter. It was very cold, so he had to wear his dad's heavy jacket. He wanted to stay inside the cafeteria all day to keep warm!",
-      "chi": "Ji-Min 想帶相機去拍動物的照片。Jae 回想起他兩個月前在冬天去動物園的情景。那時天氣非常冷，所以他必須穿上他爸爸的大夾克。他當時甚至想整天待在餐廳裡保暖！",
-      "exp_eng": "",
-      "exp_chi": ""
-    },
-    {
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "sequence": 162,
-      "eng": "Visiting the zoo is a fun expedition for students. You need to spend all day there because there are lots of animals to see. However, you have to be quiet at the zoo because the animals don't like noisy people, and you have to keep your food away from them.",
-      "chi": "參觀動物園對學生來說是一次有趣的探險。你需要在那裡待上一整天，因為有許多動物可以看。然而，你在動物園裡必須保持安靜，因為動物不喜歡吵鬧的人，而且你必須讓食物遠離動物。",
-      "exp_eng": "",
-      "exp_chi": ""
-    },
-    {
-      "book_id": "gra3",
       "unit_id": "gra3_13",
       "sequence": 1,
       "section_title": "📖 課本主課文 (p.67)：The History of the Telephone (電話發明史與專利之爭)",
@@ -2357,7 +2339,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "book_id": "gra3",
@@ -2428,7 +2411,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "book_id": "gra3",
@@ -2525,7 +2509,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "book_id": "od3",
@@ -2632,7 +2617,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "od3",
@@ -2747,7 +2733,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "od3",
@@ -2816,7 +2803,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "rw6",
@@ -2865,7 +2853,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "rw6",
@@ -2964,7 +2953,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "rw6",
@@ -3029,7 +3019,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "rd6",
@@ -3100,7 +3091,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "rd6",
@@ -3167,7 +3159,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "rd6",
@@ -3242,7 +3235,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "rd6",
@@ -3305,7 +3299,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "wr3",
@@ -3380,7 +3375,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "wr3",
@@ -3445,7 +3441,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "wr3",
@@ -3510,7 +3507,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "wr3",
@@ -3575,7 +3573,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "rw6",
@@ -3628,7 +3627,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "rw6",
@@ -3673,7 +3673,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "rw6",
@@ -3718,7 +3719,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "rw6",
@@ -3759,7 +3761,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "rw6",
@@ -3808,7 +3811,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "book_id": "od3",
@@ -3865,7 +3869,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "book_id": "od3",
@@ -3918,7 +3923,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "book_id": "od3",
@@ -3967,7 +3973,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "book_id": "gra3",
@@ -4044,7 +4051,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "book_id": "gra3",
@@ -4111,7 +4119,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "book_id": "gra3",
@@ -4164,7 +4173,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "book_id": "wr3",
@@ -4245,7 +4255,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "book_id": "wr3",
@@ -4306,7 +4317,8 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "book_id": "wr3",
@@ -4359,7 +4371,206 @@ const ENGLISH_DATA = {
       "exp_chi": "",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
+    },
+    {
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "sequence": 1,
+      "section_title": "Climbing Blog: Jordan Romero 登頂七大洲最高峰",
+      "eng": "Jordan Romero wanted to be a mountain climber when he was a little boy. When he was fifteen, he became the youngest person to climb the seven highest mountains in the world, including Mount Everest. Mountain climbers need to work hard to get fit. Jordan trains a lot. He also runs and rides his bike. Before he climbed Mount Everest, Jordan wanted to be very fit and very strong. When you climb a mountain, you have to climb for long hours in the cold, with a heavy backpack. Your body has to be ready for that, and your mind has to be ready, too. You need to have the right equipment, and you have to have a good team.",
+      "chi": "Jordan Romero 在小時候就想要成為一名登山者。十五歲時，他成為攀登世界七大洲最高峰（包含聖母峰）最年輕的人。登山者需要努力鍛鍊來讓體能保持在最佳狀態。Jordan 訓練得非常勤奮，他也會跑步與騎自行車。在攀登聖母峰之前，Jordan 希望自己既健康又強壯。當你攀登高山時，你必須揹著沉重的背包在寒冷中攀爬好幾個小時。你的身體必須為此做好準備，你的心智也必須準備好。你需要擁有正確的裝備，而且你也必須擁有一支優秀的團隊。",
+      "sentences": [
+        {
+          "en": "Jordan Romero wanted to be a mountain climber when he was a little boy.",
+          "zh": "Jordan Romero 在小時候就想要成為一名登山者。"
+        },
+        {
+          "en": "When he was fifteen, he became the youngest person to climb the seven highest mountains in the world, including Mount Everest.",
+          "zh": "十五歲時，他成為攀登世界七大洲最高峰（包含聖母峰）最年輕的人。"
+        },
+        {
+          "en": "Mountain climbers need to work hard to get fit.",
+          "zh": "登山者需要努力鍛鍊來讓體能保持在最佳狀態。"
+        },
+        {
+          "en": "Jordan trains a lot. He also runs and rides his bike.",
+          "zh": "Jordan 訓練得非常勤奮，他也會跑步與騎自行車。"
+        },
+        {
+          "en": "Before he climbed Mount Everest, Jordan wanted to be very fit and very strong.",
+          "zh": "在攀登聖母峰之前，Jordan 希望自己既健康又強壯。"
+        },
+        {
+          "en": "When you climb a mountain, you have to climb for long hours in the cold, with a heavy backpack.",
+          "zh": "當你攀登高山時，你必須揹著沉重的背包在寒冷中攀爬好幾個小時。"
+        },
+        {
+          "en": "Your body has to be ready for that, and your mind has to be ready, too.",
+          "zh": "你的身體必須為此做好準備，你的心智也必須準備好。"
+        },
+        {
+          "en": "You need to have the right equipment, and you have to have a good team.",
+          "zh": "你需要擁有正確的裝備，而且你也必須擁有一支優秀的團隊。"
+        }
+      ],
+      "key_sentences": [
+        {
+          "sentence": "Jordan Romero wanted to be a mountain climber when he was a little boy.",
+          "tag": "⭐ Week 16 核心考點",
+          "note": "wanted to + 原形動詞 be，用過去式表達小時候的個人夢想與意願。",
+          "point": "wanted to + 原形動詞 be，用過去式表達小時候的個人夢想與意願。"
+        },
+        {
+          "sentence": "Mountain climbers need to work hard to get fit.",
+          "tag": "⭐ Week 16 核心考點",
+          "note": "need to + 原形動詞 work 表客觀必要性；第二個 to get fit 表目的「為了鍛鍊體能」。",
+          "point": "need to + 原形動詞 work 表客觀必要性；第二個 to get fit 表目的「為了鍛鍊體能」。"
+        },
+        {
+          "sentence": "Your body has to be ready for that, and your mind has to be ready, too.",
+          "tag": "⭐ Week 16 核心考點",
+          "note": "主詞 Your body 與 your mind 均為第三人稱單數，have to 須改為 has to + 原形 be。",
+          "point": "主詞 Your body 與 your mind 均為第三人稱單數，have to 須改為 has to + 原形 be。"
+        },
+        {
+          "sentence": "You need to have the right equipment, and you have to have a good team.",
+          "tag": "⭐ Week 16 核心考點",
+          "note": "equipment 為不可數名詞，不加 -s；need to / have to 後方接原形動詞 have 表「擁有」。",
+          "point": "equipment 為不可數名詞，不加 -s；need to / have to 後方接原形動詞 have 表「擁有」。"
+        }
+      ],
+      "exp_eng": "",
+      "exp_chi": "",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "sequence": 2,
+      "section_title": "Jae & Ji-Min 動物園校外教學行前對話",
+      "eng": "Jae: Do you want to go on the school trip to the zoo tomorrow, Ji-Min? Ji-Min: Yes, I do! I can't wait! Do we need to take sandwiches with us? Jae: No, we don't. We're going to have lunch in a cafeteria. We have to take some money with us. Ji-Min: OK. I want to take my camera, too. I want to take lots of photos of the animals. Jae: You don't need to take your camera. You can buy postcards with pictures of all the animals. Ji-Min: That's true. But I like taking photos. Do we need to bring warm clothes on the trip? Jae: No, we don't. It's going to be sunny tomorrow. When I went to the zoo two months ago, it was very cold! I had to wear my dad's jacket! I wanted to stay in the cafeteria all day to keep warm! I'm glad we're going to the zoo in the summer this time!",
+      "chi": "Jae：Ji-Min，你明天想參加去動物園的校外教學嗎？Ji-Min：想啊！我等不及了！我們需要自己帶三明治嗎？Jae：不用。我們會在自助餐廳吃午餐，不過我們必須帶一些錢。Ji-Min：好喔。我也想帶我的相機，我想拍很多動物的照片。Jae：你不需要帶相機，你可以買印有所有動物照片的明信片。Ji-Min：說得沒錯，但我喜歡拍照。那我們去校外教學需要帶保暖衣物嗎？Jae：不用，明天會是大晴天。我兩個月前去動物園時天氣超級冷！我當時必須穿我爸爸的外套！我那時候好想整天都待在自助餐廳裡取暖！真高興我們這次是在夏天去動物園！",
+      "sentences": [
+        {
+          "en": "Jae: Do you want to go on the school trip to the zoo tomorrow, Ji-Min?",
+          "zh": "Jae：Ji-Min，你明天想參加去動物園的校外教學嗎？"
+        },
+        {
+          "en": "Ji-Min: Yes, I do! I can't wait! Do we need to take sandwiches with us?",
+          "zh": "Ji-Min：想啊！我等不及了！我們需要自己帶三明治嗎？"
+        },
+        {
+          "en": "Jae: No, we don't. We're going to have lunch in a cafeteria. We have to take some money with us.",
+          "zh": "Jae：不用。我們會在自助餐廳吃午餐，不過我們必須帶一些錢。"
+        },
+        {
+          "en": "Ji-Min: OK. I want to take my camera, too. I want to take lots of photos of the animals.",
+          "zh": "Ji-Min：好喔。我也想帶我的相機，我想拍很多動物的照片。"
+        },
+        {
+          "en": "Jae: You don't need to take your camera. You can buy postcards with pictures of all the animals.",
+          "zh": "Jae：你不需要帶相機，你可以買印有所有動物照片的明信片。"
+        },
+        {
+          "en": "Ji-Min: That's true. But I like taking photos. Do we need to bring warm clothes on the trip?",
+          "zh": "Ji-Min：說得沒錯，但我喜歡拍照。那我們去校外教學需要帶保暖衣物嗎？"
+        },
+        {
+          "en": "Jae: No, we don't. It's going to be sunny tomorrow.",
+          "zh": "Jae：不用，明天會是大晴天。"
+        },
+        {
+          "en": "When I went to the zoo two months ago, it was very cold! I had to wear my dad's jacket! I wanted to stay in the cafeteria all day to keep warm!",
+          "zh": "我兩個月前去動物園時天氣超級冷！我當時必須穿我爸爸的外套！我那時候好想整天都待在自助餐廳裡取暖！"
+        }
+      ],
+      "key_sentences": [
+        {
+          "sentence": "You don't need to take your camera. You can buy postcards with pictures of all the animals.",
+          "tag": "⭐ Week 16 核心考點",
+          "note": "區分 don't need to（不需要／非必要）與 don't want to（不想）；此處是告訴對方沒有必要帶。",
+          "point": "區分 don't need to（不需要／非必要）與 don't want to（不想）；此處是告訴對方沒有必要帶。"
+        },
+        {
+          "sentence": "When I went to the zoo two months ago, it was very cold! I had to wear my dad's jacket!",
+          "tag": "⭐ Week 16 核心考點",
+          "note": "two months ago 為過去時間訊號，have to 必須轉成過去式 had to + 原形動詞 wear。",
+          "point": "two months ago 為過去時間訊號，have to 必須轉成過去式 had to + 原形動詞 wear。"
+        },
+        {
+          "sentence": "Do we need to bring warm clothes on the trip? No, we don't.",
+          "tag": "⭐ Week 16 核心考點",
+          "note": "Do we need to...? 的簡答用 Yes, we do. / No, we don't.，絕對不可回答 *No, we need not。",
+          "point": "Do we need to...? 的簡答用 Yes, we do. / No, we don't.，絕對不可回答 *No, we need not。"
+        }
+      ],
+      "exp_eng": "",
+      "exp_chi": "",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "sequence": 3,
+      "section_title": "帆船與露營探險準備及 Module 9 總複習",
+      "eng": "When you go on a sailing trip, you have to wear a life vest, be able to swim, bring a compass, make sure the boat is safe, and listen to instructions. You don't have to bring a camera or be able to surf. When you go camping, you have to wear warm clothes, have a tent, take a first-aid kit, and take a flashlight because it gets cold and dark at night. Last year, my family and I went to the beach on our vacation. We wanted to relax in the sun. We had to wear sun lotion every day. We didn't need to take warm clothes because the weather was very hot. This year, my dad doesn't want to relax in the sun. He wants to ski in the snow, so we have to take lots of warm clothes and we need to have some skiing lessons before we go. Also remember storm safety: if you are outside when a storm starts, you need to find a strong building or get into a car, and move away from tall trees.",
+      "chi": "當你參加帆船航行時，你必須穿上救生衣、會游泳、攜帶指南針、確認船隻安全並聽從指示；你不需要帶相機或會衝浪。當你去露營時，必須穿保暖衣物、準備帳篷、帶急救箱並帶手電筒，因為夜晚會又冷又暗。去年，我和家人去海邊度假，我們想在陽光下放鬆，每天都必須擦防曬乳，而且不需要帶保暖衣物，因為天氣非常炎熱。今年，我爸爸不想在太陽下放鬆，他想在雪地裡滑雪，因此我們必須帶很多保暖衣物，而且出發前需要上幾堂滑雪課。也要記得暴風雨安全守則：如果在戶外遇到暴風雨，你需要找一棟堅固的建築或進到車內，並遠離高大的樹木。",
+      "sentences": [
+        {
+          "en": "When you go on a sailing trip, you have to wear a life vest, be able to swim, bring a compass, make sure the boat is safe, and listen to instructions.",
+          "zh": "當你參加帆船航行時，你必須穿上救生衣、會游泳、攜帶指南針、確認船隻安全並聽從指示。"
+        },
+        {
+          "en": "When you go camping, you have to wear warm clothes, have a tent, take a first-aid kit, and take a flashlight because it gets cold and dark at night.",
+          "zh": "當你去露營時，必須穿保暖衣物、準備帳篷、帶急救箱並帶手電筒，因為夜晚會又冷又暗。"
+        },
+        {
+          "en": "Last year, we wanted to relax in the sun, so we had to wear sun lotion every day, and we didn't need to take warm clothes.",
+          "zh": "去年我們想在陽光下放鬆，所以每天都必須擦防曬乳，而且不需要帶保暖衣物。"
+        },
+        {
+          "en": "This year, my dad doesn't want to relax in the sun. He wants to ski in the snow, so we have to take lots of warm clothes.",
+          "zh": "今年我爸爸不想在陽光下放鬆，他想在雪地裡滑雪，所以我們必須帶很多保暖衣物。"
+        },
+        {
+          "en": "If you are outside when a storm starts, you need to find a strong building or get into a car, and move away from tall trees.",
+          "zh": "如果在戶外遇到暴風雨，你需要找一棟堅固的建築或進到車內，並遠離高大的樹木。"
+        }
+      ],
+      "key_sentences": [
+        {
+          "sentence": "We didn't need to take warm clothes because the weather was very hot.",
+          "tag": "⭐ Week 16 核心考點",
+          "note": "過去式否定：didn't need to + 原形動詞 take，切勿寫成 *didn't needed to。",
+          "point": "過去式否定：didn't need to + 原形動詞 take，切勿寫成 *didn't needed to。"
+        },
+        {
+          "sentence": "My dad doesn't want to relax in the sun. He wants to ski in the snow.",
+          "tag": "⭐ Week 16 核心考點",
+          "note": "第三人稱單數現在式：否定用 doesn't want to + 原形，肯定用 wants to + 原形。",
+          "point": "第三人稱單數現在式：否定用 doesn't want to + 原形，肯定用 wants to + 原形。"
+        },
+        {
+          "sentence": "You need to find a strong building or get into a car, and move away from tall trees.",
+          "tag": "⭐ Week 16 核心考點",
+          "note": "整合 Unit 18 need to 必要行動與 Unit 17 動態介系詞 get into / move away from。",
+          "point": "整合 Unit 18 need to 必要行動與 Unit 17 動態介系詞 get into / move away from。"
+        }
+      ],
+      "exp_eng": "",
+      "exp_chi": "",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
     }
   ],
   "vocabulary": [
@@ -13204,346 +13415,6 @@ const ENGLISH_DATA = {
       "compare": "Piece (片/塊) vs. Peace (和平)。發音完全一樣（同音異義詞）。口訣：Give me a piece of cake in peace. (在和平中給我一塊蛋糕)。"
     },
     {
-      "id": "voc_561",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Expedition",
-      "pos": "名詞 (Noun)",
-      "chi": "探險 / 遠征 / 考察",
-      "breakdown": "ex- (out 向外) + ped (foot 腳/行走) + -ition (名詞字尾) -> 踏出雙腳向外遠行探險。",
-      "trick": "諧音「愛死派地動」。聯想：探險家「愛死」去新的「派地」進行驚險「動」魄的「探險」！",
-      "scene": "探險隊員背著背包、拿著地圖，在大雪紛飛的高山雪地上艱難地向前邁進。",
-      "collocation": "climbing expedition (登山探險), go on an expedition (去探險), scientific expedition (科學考察)",
-      "img": "🏔️",
-      "context_eng": "Climbing Mount Everest is an exciting expedition.",
-      "context_chi": "攀登聖母峰是一次令人興奮的探險。",
-      "chant": "踏出雙腳向前衝，冒險 探險 (Expedition) 英雄夢！",
-      "compare": "Expedition (有特定目的的探險遠征) vs. Exploration (探索未知區域) vs. Trip (普通旅行)。"
-    },
-    {
-      "id": "voc_562",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Everest",
-      "pos": "名詞 (Noun)",
-      "chi": "聖母峰 / 珠穆朗瑪峰",
-      "breakdown": "以 19 世紀英國測量局局長 George Everest 的姓氏命名，為世界第一高峰。",
-      "trick": "諧音「愛愛瑞斯特」。聯想：全世界最「愛」攀登的高山，就是這座最「瑞斯特 (Rest / 頂峰休息)」的「聖母峰」！",
-      "scene": "聳立在雲霄之上的白色巨峰，峰頂覆蓋著萬年不化的積雪，直插藍天。",
-      "collocation": "Mount Everest (聖母峰), climb Everest (攀登聖母峰), summit of Everest (聖母峰頂)",
-      "img": "🏔️",
-      "context_eng": "Jordan Romero climbed Mount Everest when he was young.",
-      "context_chi": "Jordan Romero 在很年輕時就攀登了聖母峰。",
-      "chant": "世界最高聖母峰，Everest 聳立在雲中！",
-      "compare": "Everest (聖母峰 - 世界第一高峰) vs. Mountain (高山總稱)。"
-    },
-    {
-      "id": "voc_563",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Equipment",
-      "pos": "名詞 (Noun, 不可數名詞)",
-      "chi": "裝備 / 器材",
-      "breakdown": "equip (裝備動詞，源自古法文 esquiper 配備船隻) + -ment (名詞字尾) -> 齊全的裝備器材。",
-      "trick": "諧音「愛快撲麵」。聯想：穿齊防護「裝備」的運動員，在比賽中「愛快撲」向「麵」包！",
-      "scene": "地上擺滿了登山繩、安全帽、冰斧、防風鏡和高山靴，準備進行整裝。",
-      "collocation": "climbing equipment (登山裝備), sports equipment (運動器材), safety equipment (安全裝備)",
-      "img": "🎒",
-      "context_eng": "You need to have the right equipment to climb a mountain.",
-      "context_chi": "你需要有正確的裝備才能攀登高山。",
-      "chant": "繩索靴子頭盔齊，登山 裝備 (Equipment) 護身體！",
-      "compare": "Equipment (裝備 - 不可數名詞，不可加 s) vs. Tool (工具 - 可數名詞)。"
-    },
-    {
-      "id": "voc_564",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Mountain",
-      "pos": "名詞 (Noun)",
-      "chi": "高山 / 山脈",
-      "breakdown": "mount (山/高升，源自拉丁文 mons) + -ain (名詞字尾) -> 拔地而起的高山。",
-      "trick": "諧音「貓騰」。聯想：這座「高山」太高了，連小「貓」都要「騰」空飛躍才能上去！",
-      "scene": "綠意盎然的高山陡峭直立，山頂飄著白雲，山腳下有清澈的溪流。",
-      "collocation": "climb a mountain (爬山), mountain peak (山頂), mountain range (山脈)",
-      "img": "⛰️",
-      "context_eng": "They are going to climb a high mountain tomorrow.",
-      "context_chi": "他們明天打算去攀登一座高山。",
-      "chant": "高山 (Mountain) 拔地起，爬上山頂看風景！",
-      "compare": "Mountain (高山) vs. Hill (丘陵/小山 - 較低平)。"
-    },
-    {
-      "id": "voc_565",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Strength",
-      "pos": "名詞 (Noun)",
-      "chi": "力量 / 體能 / 力氣",
-      "breakdown": "strong (強壯的形容詞) + -th (抽象名詞字尾) -> 強壯所擁有的力量。",
-      "trick": "諧音「死特練死」。聯想：舉重選手「死特」努力訓練，簡直要「練死」自己來增加「力量」！",
-      "scene": "大力士雙手舉起沉重的槓鈴，手臂上肌肉隆起，展現出驚人的體能與力量。",
-      "collocation": "build strength (增強體能), physical strength (體力), full strength (全力)",
-      "img": "💪",
-      "context_eng": "You need to build your strength before a long hike.",
-      "context_chi": "長途健行前你需要增強你的體能。",
-      "chant": "舉起槓鈴展肌肉，力量 (Strength) 滿滿衝第一！",
-      "compare": "Strength (力量/名詞) vs. Strong (強壯的/形容詞) vs. Strengthen (加強/動詞)。"
-    },
-    {
-      "id": "voc_566",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Shape",
-      "pos": "名詞 / 動詞 (Noun/Verb: shape, shaped, shaped)",
-      "chi": "體能狀態 / 形狀 / 塑造",
-      "breakdown": "源自古英文 gesceap (創造/形態)。衍生為健康良好的身體線條與狀態。",
-      "trick": "諧音「雪普」。聯想：為了保持良好「體能狀態」，運動員每天都吃「雪普」(特製營養餐)！",
-      "scene": "健身房裡，運動員在跑道上揮汗如雨地奔跑，努力保持最好的健康身材狀態。",
-      "collocation": "get in shape (鍛鍊體能/健身), in good shape (狀態良好), in bad shape (狀態佳)",
-      "img": "🏃",
-      "context_eng": "Jordan needed to get in shape before climbing Everest.",
-      "context_chi": "Jordan 在攀登聖母峰前需要鍛鍊好體能狀態。",
-      "chant": "跑步健身勤鍛鍊，體能狀態 (Shape) 頂峰見！",
-      "compare": "Get in shape (健身/保持體能) vs. Form (形狀/表格)。"
-    },
-    {
-      "id": "voc_567",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Cafeteria",
-      "pos": "名詞 (Noun)",
-      "chi": "自助餐廳 / 食堂",
-      "breakdown": "café (咖啡館，美洲西班牙語) + -teria (場所字尾) -> 自行拿取食物的餐廳。",
-      "trick": "諧音「咖啡特瑞亞」。聯想：「咖啡」館里的「特瑞亞」阿姨，在「自助餐廳」幫大家盛湯！",
-      "scene": "學校食堂裡，學生們拿著餐盤排隊，挑選玻璃櫃裡熱氣騰騰的三明治、湯和水果。",
-      "collocation": "school cafeteria (學校餐廳), eat in the cafeteria (在自助餐廳用餐)",
-      "img": "🍱",
-      "context_eng": "We don't need to bring sandwiches because there is a cafeteria.",
-      "context_chi": "我們不需要帶三明治，因為那裡有自助餐廳。",
-      "chant": "拿著餐盤排好隊，自助餐廳 (Cafeteria) 菜美味！",
-      "compare": "Cafeteria (學生/員工自助餐廳) vs. Restaurant (一般高級餐廳)。"
-    },
-    {
-      "id": "voc_568",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Camera",
-      "pos": "名詞 (Noun)",
-      "chi": "相機 / 照相機",
-      "breakdown": "來自拉丁文 camera obscura (暗箱)，camera 本意為暗室/房間。",
-      "trick": "諧音「開麥拉」。聯想：導演大喊「開麥拉」！攝影師立刻按下「相機」快門！",
-      "scene": "小女孩高高舉起黑色的數位相機，對準小狗，「咔嚓」一聲閃光燈亮起。",
-      "collocation": "take photos with a camera (用相機拍照), digital camera (數位相機)",
-      "img": "📷",
-      "context_eng": "Ji-Min wants to bring her camera to take photos of animals.",
-      "context_chi": "Ji-Min 想帶她的相機去拍動物的照片。",
-      "chant": "咔嚓一聲照相機 (Camera)，記錄美麗風景照！",
-      "compare": "Camera (相機) vs. Video camera (攝影機/錄影機)。"
-    },
-    {
-      "id": "voc_569",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Jacket",
-      "pos": "名詞 (Noun)",
-      "chi": "夾克 / 短外套",
-      "breakdown": "jack (法文短外套套衫) + -et (指小字尾) -> 保暖的短外套。",
-      "trick": "諧音「傑克特」。聯想：「傑克」穿上「特」別厚實的防風「夾克」去雪地滑雪！",
-      "scene": "冬天刮大風時，拉上夾克的拉鍊，把帽子戴起來，全身立刻變得溫暖。",
-      "collocation": "heavy jacket (厚夾克), wear a jacket (穿夾克), leather jacket (皮夾克)",
-      "img": "🧥",
-      "context_eng": "It was cold, so he had to wear his dad's heavy jacket.",
-      "context_chi": "天氣很冷，所以他必須穿上他爸爸的大夾克。",
-      "chant": "拉上拉鍊保暖好，防風 夾克 (Jacket) 穿得牢！",
-      "compare": "Jacket (短外套/夾克) vs. Coat (長大衣)。"
-    },
-    {
-      "id": "voc_570",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Compass",
-      "pos": "名詞 (Noun)",
-      "chi": "指南針 / 羅盤",
-      "breakdown": "com- (together 一起) + pass (pace/step 踏步/步履) -> 步步指引方向的器具。",
-      "trick": "諧音「康帕斯」。聯想：探險家「康帕斯」在森林裡迷路，掏出「指南針」找到北方！",
-      "scene": "掌心中的圓形金屬羅盤上，紅色的磁針在盤面飄移，最後穩穩指著北方。",
-      "collocation": "bring a compass (帶指南針), magnetic compass (磁力指南針), follow a compass (跟隨指南針)",
-      "img": "🧭",
-      "context_eng": "Always bring a compass when you go hiking in the forest.",
-      "context_chi": "去森林健行時一定要帶指南針。",
-      "chant": "指針旋轉指北方，指南針 (Compass) 帶路不迷航！",
-      "compare": "Compass (指南針/圓規) vs. Map (地圖)。"
-    },
-    {
-      "id": "voc_571",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Life vest",
-      "pos": "名詞 (Noun)",
-      "chi": "救生衣",
-      "breakdown": "life (生命) + vest (背心，源自拉丁文 vestis 衣服) -> 保障生命的浮力背心。",
-      "trick": "諧音「來芙威力特」。聯想：「來」！穿上這件「威」力強大的救生「衣」，生命安全有保障！",
-      "scene": "登上小船前，把橘色充氣救生衣套在身上，扣緊胸前的卡扣與繩帶。",
-      "collocation": "wear a life vest (穿救生衣), orange life vest (橘色救生衣)",
-      "img": "🦺",
-      "context_eng": "You have to wear a life vest on a sailing trip.",
-      "context_chi": "在航海航行中你必須穿救生衣。",
-      "chant": "橘色背心套身上，救生衣 (Life vest) 護航漂海洋！",
-      "compare": "Life vest / Life jacket (救生衣) vs. Lifebuoy (救生圈)。"
-    },
-    {
-      "id": "voc_572",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Sail",
-      "pos": "動詞 / 名詞 (Verb/Noun: sail, sailed, sailed)",
-      "chi": "航行 / 帆",
-      "breakdown": "源自古英文 segl (帆/航行)。靠風力推動帆船前進。",
-      "trick": "諧音「塞歐」。聯想：大船「航行」出海時，把「塞」滿的「歐」洲貨物運往遠方！",
-      "scene": "藍天大海中，白色大帆船揚起高高的帆，乘風破浪勇往直前。",
-      "collocation": "sailing trip (航海之旅), sail a boat (駕駛帆船), sail across the ocean (航行過大海)",
-      "img": "⛵",
-      "context_eng": "They are going on a sailing trip this weekend.",
-      "context_chi": "他們這個週末打算去進行一次航海之旅。",
-      "chant": "揚帆起航乘風浪，出海 航行 (Sail) 追陽光！",
-      "compare": "Sail (帆船航行) vs. Cruise (郵輪觀光巡航)。"
-    },
-    {
-      "id": "voc_573",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Camp",
-      "pos": "動詞 / 名詞 (Verb/Noun: camp, camped, camped)",
-      "chi": "露營 / 營地",
-      "breakdown": "源自拉丁文 campus (開闊的場地/戰場)。在野外搭帳篷紮營。",
-      "trick": "諧音「看普」。聯想：今晚去野外「露營」，坐在帳篷前「看」星空「普」照！",
-      "scene": "森林裡的空地上，搭好了兩頂圓形帳篷，中間燃燒著溫暖的營火。",
-      "collocation": "go camping (去露營), camping trip (露營之旅), set up camp (搭營/紮營)",
-      "img": "⛺",
-      "context_eng": "We are going to camp in the mountains this summer.",
-      "context_chi": "我們這個夏天打算去高山裡露營。",
-      "chant": "野外搭起小帳篷，快樂 露營 (Camp) 歡笑多！",
-      "compare": "Camp (露營/營地) vs. Hotel (飯店)。"
-    },
-    {
-      "id": "voc_574",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Flashlight",
-      "pos": "名詞 (Noun)",
-      "chi": "手電筒",
-      "breakdown": "flash (突然發出的閃光) + light (光線) -> 可隨手按亮發光的便攜手電筒。",
-      "trick": "諧音「佛拉許萊特」。聯想：夜裡黑暗中，點亮手電筒「佛」光「拉許」照亮「萊特 (Light)」！",
-      "scene": "黑漆漆的帳篷裡，按下按鈕，手電筒射出一道強烈的白光照亮四周。",
-      "collocation": "take a flashlight (帶手電筒), turn on a flashlight (打開手電筒)",
-      "img": "🔦",
-      "context_eng": "Take a flashlight when you go camping at night.",
-      "context_chi": "晚上去露營時要帶手電筒。",
-      "chant": "黑夜漫漫不用怕，手電筒 (Flashlight) 照亮大光芒！",
-      "compare": "Flashlight (手電筒 - 美式) vs. Torch (手電筒/火把 - 英式)。"
-    },
-    {
-      "id": "voc_575",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Quiet",
-      "pos": "形容詞 (Adj)",
-      "chi": "安靜的 / 寂靜的",
-      "breakdown": "源自拉丁文 quietus (平靜的/安寧的)。沒有嘈雜噪音的狀態。",
-      "trick": "諧音「快艾特」。聯想：圖書館裡要保持「安靜」，「快」點「艾特」(Mention) 他們不要說話！",
-      "scene": "圖書館裡，大家都在安靜地看書，連針掉在地上的聲音都能聽得清清楚楚。",
-      "collocation": "be quiet (保持安靜), quiet place (安靜的地方), quiet voice (輕聲細語)",
-      "img": "🤫",
-      "context_eng": "You have to be quiet at the zoo because animals don't like noise.",
-      "context_chi": "你在動物園裡必須保持安靜，因為動物不喜歡噪音。",
-      "chant": "噓！手貼嘴唇安靜 (Quiet) 聽，動物喜歡悄悄行！",
-      "compare": "Quiet (安靜的) vs. Quite (相當/十分 - 拼寫最後字母位置不同)。"
-    },
-    {
-      "id": "voc_576",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Feed",
-      "pos": "動詞 (Verb: feed, fed, fed)",
-      "chi": "餵食 / 餵養",
-      "breakdown": "源自古英文 fēdan (給予食物/養育)。與 food (食物) 同字源。",
-      "trick": "諧音「富德」。聯想：這隻大貓咪很有「富德」，每天都有主人來「餵食」美味罐頭！",
-      "scene": "小女孩手裡拿著高粱胡蘿蔔，溫柔地伸過去餵給小白兔吃。",
-      "collocation": "feed the animals (餵動物), feed the baby (餵寶寶), don't feed (禁止餵食)",
-      "img": "🥕",
-      "context_eng": "It isn't good to feed the animals at the zoo.",
-      "context_chi": "在動物園餵食動物是不好的。",
-      "chant": "胡蘿蔔條餵小兔，小心 餵食 (Feed) 愛護牠！",
-      "compare": "Feed (餵食/動詞) vs. Food (食物/名詞)。"
-    },
-    {
-      "id": "voc_577",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Fun",
-      "pos": "形容詞 / 名詞 (Adj/Noun)",
-      "chi": "有趣的 / 樂趣",
-      "breakdown": "源自中古英文 fonne (愚弄/開玩笑)，演變為令人愉快的活動或樂趣。",
-      "trick": "諧音「放」。聯想：放假「放」學去遊樂園玩，真是有趣極了！",
-      "scene": "孩子們在雲霄飛車上揮手歡呼，臉上洋溢著無比燦爛開心的笑容。",
-      "collocation": "have fun (玩得開心), lots of fun (非常有樂趣), fun activity (有趣的活動)",
-      "img": "🎉",
-      "context_eng": "Visiting the zoo is a fun expedition for children.",
-      "context_chi": "參觀動物園對兒童來說是一次有趣的探險。",
-      "chant": "歡聲笑語樂無窮，有趣 (Fun) 冒險最開心！",
-      "compare": "Fun (有趣的/樂趣) vs. Funny (滑稽搞笑的)。"
-    },
-    {
-      "id": "voc_578",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Prepare",
-      "pos": "動詞 (Verb: prepare, prepared, prepared)",
-      "chi": "準備 / 預備",
-      "breakdown": "pre- (before 事先) + pare (make ready 整理) -> 在事情發生前事先整理預備好。",
-      "trick": "諧音「普利配爾」。聯想：探險前「普利」輪胎「配」好了「爾(耳)」機，做好了充足的「準備」！",
-      "scene": "出發前一天晚上，小男孩把水壺、地圖和手電筒一項項放進背包裡做準備。",
-      "collocation": "prepare for a trip (為旅行做準備), preparation (名詞: 準備)",
-      "img": "🎒",
-      "context_eng": "An expedition requires careful preparation.",
-      "context_chi": "一次探險需要仔細的準備。",
-      "chant": "收拾背包整理齊，事先 準備 (Prepare) 萬無一失！",
-      "compare": "Prepare (準備/動詞) vs. Preparation (準備/名詞)。"
-    },
-    {
-      "id": "voc_579",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Mind",
-      "pos": "名詞 (Noun)",
-      "chi": "心智 / 心靈 / 頭腦",
-      "breakdown": "源自古英文 gemynd (記憶/思考/頭腦)。引申為個人身心的心智與意志力。",
-      "trick": "諧音「買的」。聯想：這顆強大的「心智」與意志力，是用再多錢也「買」不到「的」！",
-      "scene": "登山者站在風雪中，眼神堅定，心中充滿克服困難的頑強意志。",
-      "collocation": "your mind has to be ready (你的心智必須準備好), open mind (開明的心態), change one's mind (改變主意)",
-      "img": "🧠",
-      "context_eng": "Your mind has to be ready to climb a high mountain.",
-      "context_chi": "攀登高山時你的心智必須準備好。",
-      "chant": "意志堅定不退縮，強大 心智 (Mind) 戰勝風雪！",
-      "compare": "Mind (心智/頭腦名詞 或 在意動詞) vs. Brain (大腦實體器官)。"
-    },
-    {
-      "id": "voc_580",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "word": "Team",
-      "pos": "名詞 (Noun)",
-      "chi": "團隊 / 隊伍",
-      "breakdown": "源自古英文 tēam (拉車的一組牲口/家族/團隊)。互相合作共同努力的一群人。",
-      "trick": "諧音「踢姆」。聯想：「踢」足球的「姆」巴佩和他的「團隊」隊友們一起贏得了冠軍！",
-      "scene": "登山隊員們手牽手互相拉一把，團隊合作克服險峻的山崖。",
-      "collocation": "good team (優秀團隊), team work (團隊合作), climbing team (登山隊)",
-      "img": "🤝",
-      "context_eng": "You have to have a good team to support you on the climb.",
-      "context_chi": "攀登時你必須有一個優秀的團隊來支持你。",
-      "chant": "手牽手來互幫忙，團結 團隊 (Team) 力量大！",
-      "compare": "Team (團隊) vs. Group (群組/團體)。"
-    },
-    {
       "id": "voc_581",
       "book_id": "rd6",
       "unit_id": "rd6_5",
@@ -14821,7 +14692,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w12_gra3_16_2",
@@ -14843,7 +14715,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w12_gra3_16_3",
@@ -14865,7 +14738,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w12_gra3_16_4",
@@ -14887,7 +14761,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w12_gra3_16_5",
@@ -14909,7 +14784,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w12_gra3_16_6",
@@ -14931,7 +14807,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w12_gra3_16_7",
@@ -14953,7 +14830,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w12_gra3_16_8",
@@ -14975,7 +14853,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w12_gra3_16_9",
@@ -14997,7 +14876,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w12_gra3_16_10",
@@ -15019,7 +14899,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w12_gra3_16_11",
@@ -15041,7 +14922,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w12_gra3_16_12",
@@ -15063,7 +14945,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w12_od3_16_1",
@@ -15085,7 +14968,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_2",
@@ -15107,7 +14991,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_3",
@@ -15129,7 +15014,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_4",
@@ -15151,7 +15037,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_5",
@@ -15173,7 +15060,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_6",
@@ -15195,7 +15083,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_7",
@@ -15217,7 +15106,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_8",
@@ -15239,7 +15129,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_9",
@@ -15261,7 +15152,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_10",
@@ -15283,7 +15175,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_11",
@@ -15305,7 +15198,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_12",
@@ -15327,7 +15221,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_13",
@@ -15349,7 +15244,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_14",
@@ -15371,7 +15267,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_15",
@@ -15393,7 +15290,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_16",
@@ -15415,7 +15313,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_od3_16_17",
@@ -15437,7 +15336,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_1",
@@ -15459,7 +15359,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_2",
@@ -15481,7 +15382,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_3",
@@ -15503,7 +15405,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_4",
@@ -15525,7 +15428,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_5",
@@ -15547,7 +15451,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_6",
@@ -15569,7 +15474,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_7",
@@ -15591,7 +15497,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_8",
@@ -15613,7 +15520,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_9",
@@ -15635,7 +15543,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_10",
@@ -15657,7 +15566,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_11",
@@ -15679,7 +15589,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_12",
@@ -15701,7 +15612,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_13",
@@ -15723,7 +15635,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rw6_9_14",
@@ -15745,7 +15658,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_1",
@@ -15767,7 +15681,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_2",
@@ -15789,7 +15704,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_3",
@@ -15811,7 +15727,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_4",
@@ -15833,7 +15750,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_5",
@@ -15855,7 +15773,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_6",
@@ -15877,7 +15796,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_7",
@@ -15899,7 +15819,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_8",
@@ -15921,7 +15842,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_9",
@@ -15943,7 +15865,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_10",
@@ -15965,7 +15888,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_11",
@@ -15987,7 +15911,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_12",
@@ -16009,7 +15934,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_13",
@@ -16031,7 +15957,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_rd6_6_14",
@@ -16053,7 +15980,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_1",
@@ -16075,7 +16003,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_2",
@@ -16097,7 +16026,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_3",
@@ -16119,7 +16049,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_4",
@@ -16141,7 +16072,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_5",
@@ -16163,7 +16095,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_6",
@@ -16185,7 +16118,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_7",
@@ -16207,7 +16141,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_8",
@@ -16229,7 +16164,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_9",
@@ -16251,7 +16187,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_10",
@@ -16273,7 +16210,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_11",
@@ -16295,7 +16233,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_12",
@@ -16317,7 +16256,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_13",
@@ -16339,7 +16279,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w12_wr3_6_14",
@@ -16361,7 +16302,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_1",
@@ -16383,7 +16325,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_2",
@@ -16405,7 +16348,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_3",
@@ -16427,7 +16371,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_4",
@@ -16449,7 +16394,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_5",
@@ -16471,7 +16417,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_6",
@@ -16493,7 +16440,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_7",
@@ -16515,7 +16463,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_8",
@@ -16537,7 +16486,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_9",
@@ -16559,7 +16509,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_10",
@@ -16581,7 +16532,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_11",
@@ -16603,7 +16555,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_12",
@@ -16625,7 +16578,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_13",
@@ -16647,7 +16601,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w13_rw6_6_14",
@@ -16669,7 +16624,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_1",
@@ -16691,7 +16647,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_2",
@@ -16713,7 +16670,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_3",
@@ -16735,7 +16693,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_4",
@@ -16757,7 +16716,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_5",
@@ -16779,7 +16739,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_6",
@@ -16801,7 +16762,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_7",
@@ -16823,7 +16785,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_8",
@@ -16845,7 +16808,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_9",
@@ -16867,7 +16831,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_10",
@@ -16889,7 +16854,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_11",
@@ -16911,7 +16877,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_12",
@@ -16933,7 +16900,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_13",
@@ -16955,7 +16923,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_14",
@@ -16977,7 +16946,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_15",
@@ -16999,7 +16969,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_16",
@@ -17021,7 +16992,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_17",
@@ -17043,7 +17015,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_18",
@@ -17065,7 +17038,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_19",
@@ -17087,7 +17061,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_od3_17_20",
@@ -17109,7 +17084,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_gra3_17_1",
@@ -17131,7 +17107,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w14_gra3_17_2",
@@ -17153,7 +17130,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w14_gra3_17_3",
@@ -17175,7 +17153,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w14_gra3_17_4",
@@ -17197,7 +17176,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w14_gra3_17_5",
@@ -17219,7 +17199,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w14_gra3_17_6",
@@ -17241,7 +17222,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w14_gra3_17_7",
@@ -17263,7 +17245,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w14_gra3_17_8",
@@ -17285,7 +17268,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w14_gra3_17_9",
@@ -17307,7 +17291,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w14_gra3_17_10",
@@ -17329,7 +17314,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w14_gra3_17_11",
@@ -17351,7 +17337,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w14_gra3_17_12",
@@ -17373,7 +17360,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "voc_w14_wr3_7_1",
@@ -17395,7 +17383,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_2",
@@ -17417,7 +17406,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_3",
@@ -17439,7 +17429,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_4",
@@ -17461,7 +17452,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_5",
@@ -17483,7 +17475,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_6",
@@ -17505,7 +17498,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_7",
@@ -17527,7 +17521,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_8",
@@ -17549,7 +17544,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_9",
@@ -17571,7 +17567,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_10",
@@ -17593,7 +17590,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_11",
@@ -17615,7 +17613,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_12",
@@ -17637,7 +17636,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_13",
@@ -17659,7 +17659,8 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "voc_w14_wr3_7_14",
@@ -17681,7 +17682,284 @@ const ENGLISH_DATA = {
       "is_midterm": true,
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
+    },
+    {
+      "id": "voc_w16_gra3_18_1",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "word": "expedition",
+      "ipa": "/ˌekspəˈdɪʃən/",
+      "pos": "名詞 (Noun)",
+      "chi": "遠征；探險隊；考察旅行",
+      "breakdown": "ex-(向外) + ped(腳步) + -ition(名詞字尾) -> 邁開腳步走出去探險",
+      "trick": "拆字：ex（出去）+ ped（腳，聯想 pedal 踏板）+ -ition -> 邁出雙腳去遠征探險！",
+      "scene": "登山隊揹著重裝向世界七大洲最高峰推進，準備展開刺激的遠征計畫",
+      "collocation": "exciting expeditions, plan an expedition, go on an expedition",
+      "img": "🧭",
+      "context_eng": "Jordan prepared carefully for his expedition to Mount Everest.",
+      "context_chi": "Jordan 為他前往聖母峰的探險旅程做了周全準備。",
+      "chant": "Expedition, expedition, pack your gear! Climb the highest mountain without any fear!",
+      "compare": "expedition (有明確目標與裝備的探險/遠征) vs trip / vacation (一般旅遊或度假)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "voc_w16_gra3_18_2",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "word": "equipment",
+      "ipa": "/ɪˈkwɪpmənt/",
+      "pos": "不可數名詞 (Uncountable Noun)",
+      "chi": "裝備；器材；設備",
+      "breakdown": "equip(配備) + -ment(名詞字尾) -> 配備好的所有器材",
+      "trick": "字尾 -ment 表名詞集合概念；把所有用具「一塊配齊 (e-quip-ment)」就是裝備！",
+      "scene": "登山前把繩索、安全帽、冰爪、防寒衣一字排開做最後檢查",
+      "collocation": "climbing equipment, the right equipment, buy new equipment",
+      "img": "🧗",
+      "context_eng": "Did he buy this climbing equipment yesterday?",
+      "context_chi": "他昨天買了這套登山裝備嗎？",
+      "chant": "Equipment is uncountable, never add an S! Right equipment keeps you safe on Mount Everest!",
+      "compare": "equipment (不可數集合名詞，不可寫 *equipments) vs tool / gear (tool 可數；gear 亦多作不可數)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "voc_w16_gra3_18_3",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "word": "get fit",
+      "ipa": "/ɡet fɪt/",
+      "pos": "動詞片語 (Verb Phrase)",
+      "chi": "鍛鍊身體；使體能變健康強壯",
+      "breakdown": "get(變得) + fit(健康的／體格強健的) -> 變得健康結實",
+      "trick": "衣服很合身叫 fit，身材結實健康也叫 fit，讓自己變強壯就是 get fit！",
+      "scene": "登山者每天跑步、騎單車並上健身房，只為讓體能達到登頂標準",
+      "collocation": "work hard to get fit, exercise to get fit, want to get fit",
+      "img": "🏃",
+      "context_eng": "Mountain climbers need to work hard to get fit.",
+      "context_chi": "登山者需要努力鍛鍊來讓體能保持健康強壯。",
+      "chant": "Run and bike to get fit fast! Climb the mountain and reach the top at last!",
+      "compare": "get fit (動詞片語：讓體能變強壯，偏重動態過程) vs be fit (狀態：身體健康強壯)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "voc_w16_gra3_18_4",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "word": "get in shape",
+      "ipa": "/ɡet ɪn ʃeɪp/",
+      "pos": "動詞片語 (Verb Phrase)",
+      "chi": "塑身；鍛鍊出良好體態與體能",
+      "breakdown": "get(進入) + in shape(良好體態中) -> 練出好體能狀態",
+      "trick": "shape 是形狀，進入良好的身體形狀 (in shape) 就是「鍛鍊好體格」！",
+      "scene": "為了爬聖母峰，Jordan 在出發前數個月進行嚴格的心肺與肌力訓練",
+      "collocation": "need to get in shape, work hard to get in shape, stay in shape",
+      "img": "💪",
+      "context_eng": "I wanted to climb a mountain, so I needed to get in shape.",
+      "context_chi": "我當時想爬一座山，所以我需要好好鍛鍊體能。",
+      "chant": "Get in shape, work hard each day! Strong body and mind lead the way!",
+      "compare": "get in shape (開始鍛鍊以進入佳境) vs out of shape (缺乏運動、體能走樣)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "voc_w16_gra3_18_5",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "word": "backpack",
+      "ipa": "/ˈbækˌpæk/",
+      "pos": "名詞 (Noun)",
+      "chi": "雙肩背包；登山包",
+      "breakdown": "back(背部) + pack(包裹／行囊) -> 揹在背上的包裹",
+      "trick": "複合字超好記：back（背部）+ pack（打包）= 揹在背上的背包！",
+      "scene": "登山者揹著裝滿水、食物與保暖裝備的沉重登山包在寒風中前行",
+      "collocation": "a heavy backpack, carry a backpack, pack your backpack",
+      "img": "🎒",
+      "context_eng": "When you climb a mountain, you have to climb for long hours with a heavy backpack.",
+      "context_chi": "當你爬山時，你必須揹著沉重的背包攀爬好幾個小時。",
+      "chant": "Heavy backpack on my back! Check my gear before we pack!",
+      "compare": "backpack (雙肩背包) vs suitcase (手提/拉桿行李箱) vs jacket (外套)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "voc_w16_gra3_18_6",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "word": "cave",
+      "ipa": "/keɪv/",
+      "pos": "名詞 (Noun)",
+      "chi": "山洞；洞穴",
+      "breakdown": "cav-(中空) + 不發音 e -> 長母音 /eɪ/ 的山洞",
+      "trick": "跟 save（拯救）、wave（揮手）同家族！探險隊發現山洞 (cave) 並拍下照片 save 下來！",
+      "scene": "探險隊員正沿著岩壁向上攀登時，意外發現了一個神祕的天然山洞",
+      "collocation": "find a cave, explore a cave, dark cave",
+      "img": "🕳️",
+      "context_eng": "Were they climbing a mountain when they found the cave?",
+      "context_chi": "他們發現那個山洞的時候正在爬山嗎？",
+      "chant": "Climbing up high, brave and true, found a deep cave right in view!",
+      "compare": "cave (天然岩洞／山洞) vs tent (人工搭設的露營帳篷)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "voc_w16_gra3_18_7",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "word": "pack",
+      "ipa": "/pæk/",
+      "pos": "動詞 / 名詞 (Verb / Noun)",
+      "chi": "打包；收拾行李",
+      "breakdown": "單音節短母音 /æ/ 核心動詞，現在分詞 packing",
+      "trick": "出國或露營前把東西「拍拍整齊放進去 (pack)」！注意進行式加 -ing 變成 packing！",
+      "scene": "出發去探險前，全家正忙著把帳篷、手電筒和保暖衣物收進背包",
+      "collocation": "pack for a trip, pack a bag, be packing at the moment",
+      "img": "🧳",
+      "context_eng": "Are they packing for their trip at the moment?",
+      "context_chi": "他們此刻正在為旅行打包行李嗎？",
+      "chant": "Pack your bag, pack your gear! Trip time is almost here!",
+      "compare": "pack (整理打包裝箱) vs unpack (把打包好的行李拿出來)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "voc_w16_gra3_18_8",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "word": "cafeteria",
+      "ipa": "/ˌkæfəˈtɪriə/",
+      "pos": "名詞 (Noun)",
+      "chi": "自助餐廳；學校餐廳",
+      "breakdown": "cafe-(咖啡／餐飲) + -teria(場所) -> 自助取餐的餐廳",
+      "trick": "拆字：cafe（咖啡館）+ te + ria -> 像咖啡廳一樣自己拿餐盤取餐的自助餐廳！",
+      "scene": "Jae 告訴同學不用帶三明治，因為動物園裡有可以買熱食午餐與躲冷風的自助餐廳",
+      "collocation": "have lunch in a cafeteria, stay in the cafeteria, school cafeteria",
+      "img": "🍽️",
+      "context_eng": "We don't need to take sandwiches because we're going to have lunch in a cafeteria.",
+      "context_chi": "我們不需要帶三明治，因為我們要在自助餐廳吃午餐。",
+      "chant": "Warm and cozy cafeteria! Eat good lunch inside the area!",
+      "compare": "cafeteria (自助取餐食堂) vs restaurant (由服務生桌邊點餐送餐的一般餐廳)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "voc_w16_gra3_18_9",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "word": "postcard",
+      "ipa": "/ˈpoʊstˌkɑːrd/",
+      "pos": "名詞 (Noun)",
+      "chi": "明信片",
+      "breakdown": "post(郵寄) + card(卡片) -> 可以直接郵寄的卡片",
+      "trick": "複合字：post（郵政）+ card（卡片）= 不需要信封就能寄的明信片！",
+      "scene": "動物園紀念品商店架上擺滿了各種野生動物照片的彩色明信片",
+      "collocation": "buy postcards, send a postcard, picture postcard",
+      "img": "🖼️",
+      "context_eng": "You don't need to take your camera because you can buy postcards at the zoo.",
+      "context_chi": "你不需要帶相機，因為你可以在動物園買明信片。",
+      "chant": "Pick a postcard, write a note! Send a picture of the goat!",
+      "compare": "postcard (單張無信封的明信片) vs letter (裝在信封裡的信件)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "voc_w16_gra3_18_10",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "word": "life vest",
+      "ipa": "/ˈlaɪf vest/",
+      "pos": "名詞片語 (Noun Phrase)",
+      "chi": "救生衣",
+      "breakdown": "life(生命) + vest(背心) -> 保護生命的背心",
+      "trick": "life（生命）+ vest（背心）= 保命用的背心就是救生衣！",
+      "scene": "三位孩子在深藍色湖面上駕駛白色小帆船時，全都穿著亮橘色的救生衣",
+      "collocation": "wear a life vest, put on a life vest, life jacket",
+      "img": "🦺",
+      "context_eng": "Do you have to wear a life vest when you go on a sailing trip?",
+      "context_chi": "當你參加帆船旅行時，你必須穿救生衣嗎？",
+      "chant": "Wear a life vest on the boat! Safe and bright so you can float!",
+      "compare": "life vest (救生背心，美式常見) vs life jacket (救生衣，兩者同義)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "voc_w16_gra3_18_11",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "word": "compass",
+      "ipa": "/ˈkʌmpəs/",
+      "pos": "名詞 (Noun)",
+      "chi": "指南針；羅盤",
+      "breakdown": "com-(共同) + pass(步調／圓周) -> 畫出方位圓盤的導航針",
+      "trick": "口訣記憶：com-pass 雙寫 s！探險時帶著它才能順利「通過 (pass)」迷霧找到方向！",
+      "scene": "在海上航行或森林健行時，探險家低頭確認手上的指南針以辨別北方",
+      "collocation": "bring a compass, use a compass, read a compass",
+      "img": "🧭",
+      "context_eng": "Do you need to bring a compass when you go on a sailing trip?",
+      "context_chi": "當你去帆船航行時，你需要帶指南針嗎？",
+      "chant": "North, South, East, and West! Bring a compass, it's the best!",
+      "compare": "compass (辨別方向的指南針) vs map (標示地形與道路的地圖)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "voc_w16_gra3_18_12",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "word": "flashlight",
+      "ipa": "/ˈflæʃˌlaɪt/",
+      "pos": "名詞 (Noun)",
+      "chi": "手電筒",
+      "breakdown": "flash(閃光) + light(光線) -> 一按就會發出亮光的小燈",
+      "trick": "複合字：flash（閃光）+ light（燈光）= 露營夜晚照亮帳篷與山路的手電筒！",
+      "scene": "露營夜裡四周一片漆黑，小朋友打開手電筒照亮通往帳篷的小徑",
+      "collocation": "take a flashlight, turn on the flashlight, bring a flashlight",
+      "img": "🔦",
+      "context_eng": "You have to take a flashlight when you go camping at night.",
+      "context_chi": "當你去露營過夜時，你必須帶一支手電筒。",
+      "chant": "Flashlight shining bright at night! Camping safely with warm light!",
+      "compare": "flashlight (美式：手電筒) vs torch (英式：手電筒；美式常指火把)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
     }
   ],
   "grammar": [
@@ -18610,36 +18888,6 @@ const ENGLISH_DATA = {
       ]
     },
     {
-      "id": "gra_69",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "rule_title": "Present and Past Tenses Review (現在式與過去式時態複習) ⏰",
-      "eng_exp": "Use present tenses (simple present, present continuous) to talk about habits, general facts, and actions happening now. Use past tenses (simple past, past continuous) to talk about finished actions or actions in progress at a specific time in the past.",
-      "chi_exp": "老師傳授「時態時光機」！1. 現在時態：表達「平常習慣」(Simple Present: I run every day) 或「此時此刻正在做」(Present Continuous: I am running now)。2. 過去時態：表達「過去完成的事」(Simple Past: I ran yesterday) 或「過去某個特定時間正在進行的事」(Past Continuous: I was running at 3 o'clock yesterday)。",
-      "examples": [
-        "I go to the gym every Monday. (我每個星期一都去健身房。- 現在簡單式表習慣)",
-        "She joined a climbing group last year. (她去年加入了一個登山社團。- 過去簡單式表完成)",
-        "I was doing my homework at five o'clock yesterday. (我昨天五點正在做功課。- 過去進行式)",
-        "They were climbing a mountain when they found the cave. (當他們發現洞穴時，他們正在爬山。)",
-        "It started to snow when we were skiing down the mountain. (當我們滑雪下山時，開始下雪了。)"
-      ]
-    },
-    {
-      "id": "gra_70",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "rule_title": "Want To / Need To / Have To (意願、需要與必須的助動詞) 🎯",
-      "eng_exp": "Use want to + verb to talk about actions that are not necessary, but that you desire or wish to do.2. Use need to + verb or have to + verb to talk about actions that are necessary or essential (important to do).3. You can use want to, need to, and have to in the present tense (want to / need to / have to) or the past tense (wanted to / needed to / had to). Negative forms: don't/doesn't/didn't want to, need to, have to.",
-      "chi_exp": "老師的「意願與必要性三部曲」！1. want to (想要)：主觀願望！不一定要做，但心裡想做。（例如：I want to climb a mountain.）2. need to (需要) / have to (必須)：客觀必要！很重要、非做不可。（例如：You need to have equipment. You have to have a team.）3. 時態雙鐵軌：現在式用 want/need/have to (否定句用 don't/doesn't)；過去式用 wanted/needed/had to (否定句用 didn't need/have to)。",
-      "examples": [
-        "I want to climb a mountain this summer. (我這個夏天想要去爬山。- 主觀意願)",
-        "You need to have the right equipment to climb Everest. (你需要有正確的裝備才能爬聖母峰。- 客觀需要)",
-        "You have to have a good team to stay safe. (你必須有一個優秀的團隊來保持安全。- 客觀必須)",
-        "When I went to the zoo, I had to wear my dad's jacket. (當我去動物園時，我必須穿我爸爸的夾克。- 過去必須)",
-        "We don't need to bring sandwiches because there is a cafeteria. (我們不需要帶三明治，因為有餐廳。- 現在不需要)"
-      ]
-    },
-    {
       "id": "gra_71",
       "book_id": "rd6",
       "unit_id": "rd6_5",
@@ -18867,7 +19115,8 @@ const ENGLISH_DATA = {
       "trap": "受中文直譯「關於...感到驚訝」影響，常誤寫成 surprised about 或 surprised of。課本標準用法必為 surprised by / at！",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "odg3_u16_g02",
@@ -18953,7 +19202,8 @@ const ENGLISH_DATA = {
       "trap": "最致命的大考陷阱！學生常看見 It is easy for me，就誤以為所有 It is adj 都要接 for。記住：形容事物性質難易用 for；評價人的性格智慧用 of！",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "odg3_u16_g03",
@@ -19058,7 +19308,8 @@ const ENGLISH_DATA = {
       "trap": "中文「在...方面很棒」常誤寫成 good in；「關於...很有名」常誤寫成 famous about。切記：能力用 at，名氣用 for，充滿用 of！",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "odg3_u16_g04",
@@ -19134,7 +19385,8 @@ const ENGLISH_DATA = {
       "trap": "兩大段考扣分黑洞：(1) 介系詞後忘記動詞加 -ing；(2) 看到動名詞後面接複數著名詞（如 food labels / chemicals），就誤用複數動詞 are，記住主詞是動名詞本身，動詞必用單數！",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "OD3_U16_G1",
@@ -19216,7 +19468,8 @@ const ENGLISH_DATA = {
       "trap": "受中文直譯「對...感到好奇/滿意」影響，學生最常把所有介系詞通通誤寫為 to 或 at。務必牢記：curious about, surprised at/by, happy with, proud of, full of！",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "OD3_U16_G2",
@@ -19294,7 +19547,8 @@ const ENGLISH_DATA = {
       "trap": "段考同義字大題最容易誤選反義字（Antonyms，如把 empty 選成 crowded，或把 unafraid 選成 fearful）。作答時務必看清題目是要求「同義字 (Synonym)」還是「反義字 (Antonym)」！",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "OD3_U16_G3",
@@ -19367,7 +19621,8 @@ const ENGLISH_DATA = {
       "trap": "中文常說「長在地上」，學生常不假思索寫 on the ground。地瓜與胡蘿蔔是地下根，在土壤「內部」，英文絕對必須使用 in the ground！",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "RWW6_U09_G1",
@@ -19450,7 +19705,8 @@ const ENGLISH_DATA = {
       "trap": "切勿只看單一表面舉止就武斷下結論。例如 Rayyan 說 Nora 是「害羞的 (shy)」，但堂姊 Irdina 卻指出她是「安靜但有自信 (quiet, but confident)」；讀者必須綜合全篇線索進行交叉比對。",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "RWW6_U09_G2",
@@ -19524,7 +19780,8 @@ const ENGLISH_DATA = {
       "trap": "三大高頻盲點：1. prefer 誤接 than（受中文「比起…」干擾）；2. mean to be 後面誤接副詞 rudely（be 動詞後應接形容詞 rude）；3. prefer 在第三人稱單數時忘記加 s（He prefers...）。",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "RWW6_U09_G3",
@@ -19603,7 +19860,8 @@ const ENGLISH_DATA = {
       "trap": "be being + Adj. 只能用於人類「可以自主意志控制的言行」（如 friendly, rude, polite, silly），絕不能用於無法控制的客觀狀態（如不可說 He is being tall 或 She is being young）。虛主詞 It is rude/polite 後方必須接 to + 原形動詞。",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "space_ch06_g01",
@@ -19673,7 +19931,8 @@ const ENGLISH_DATA = {
       "trap": "台灣學生最容易在 could / might 後方誤加 to（如 could to have）或誤用動名詞 being；此外常混淆副詞 Maybe 與動詞片語 may be。",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "space_ch06_g02",
@@ -19744,7 +20003,8 @@ const ENGLISH_DATA = {
       "trap": "學生常在 too... to... 句型中誤加 not 形成雙重否定語病（如 too cold not to have），或在 to 後方誤填動名詞；需牢記 too... to... 本身即代表否定意涵。",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "space_ch06_g03",
@@ -19815,7 +20075,8 @@ const ENGLISH_DATA = {
       "trap": "分詞修飾時最忌諱加上 be 動詞變成雙動詞（chemicals are called hydrocarbons）；此外受中文直譯影響，常將 be covered in 誤寫成 covered at 或 covered by。",
       "is_week12": true,
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "WR3_U06_G01",
@@ -19896,7 +20157,8 @@ const ENGLISH_DATA = {
       "trap": "中文常說「他 1847 年出生」，學生容易把 born 誤當成動詞而寫出 \"He born in 1847\"；或將年份介系詞誤寫為 on (was born on 1847)。務必牢記 was born in + 年份！",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "WR3_U06_G02",
@@ -19978,7 +20240,8 @@ const ENGLISH_DATA = {
       "trap": "學生極常受日常口語「Thank you for your help」影響而誤寫出 \"Thanks for Edison\"；或在 Because 子句後重複寫出 so。記住：歸功於某人必用 Thanks to + 名詞！",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "WR3_U06_G03",
@@ -20059,7 +20322,8 @@ const ENGLISH_DATA = {
       "trap": "大考最常見致命陷阱：在 \"one of the greatest...\" 後面漏寫名詞複數 s (誤寫 one of the greatest inventor)；以及在 His most famous invention 後方誤填 are！",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "WR3_U06_G04",
@@ -20143,7 +20407,8 @@ const ENGLISH_DATA = {
       "trap": "學生最常在 because 子句中忘記轉過去式動詞 (寫成 never give up 或 never complain)；以及將 For these reasons 的 reasons 漏寫複數 s！",
       "is_week12": true,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "RWW6_U06_G1",
@@ -20221,7 +20486,8 @@ const ENGLISH_DATA = {
       "trap": "考試必考詞性陷阱：`need to cross the street`（to 後接動詞 cross）vs. `be across the street`（be 後接介系詞 across）。另外注意 `along`（沿著）勿誤拼為 `alone`（獨自）。",
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "RWW6_U06_G2",
@@ -20294,7 +20560,8 @@ const ENGLISH_DATA = {
       "trap": "兩大高頻文法盲點：(1) 逗號後面誤填 `that`（規定必填 `which`）；(2) 只看到 `might cross the finish line first` 就誤以為跑最快就贏，忽略了條件句與 `with a full card` 的必要贏球條件。",
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "RWW6_U06_G3",
@@ -20368,7 +20635,8 @@ const ENGLISH_DATA = {
       "trap": "段落聽寫最常扣分處：(1) 聽到 `see Figure 1` 卻漏掉左右括號，或將 `Figure` 小寫；(2) `directions` 誤加 `e` 拼成 `directiones`，`compass` 誤加 `e` 拼成 `comepass`；(3) 忘記為轉述路人的話加上雙引號。",
       "is_week12": false,
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "OD3_U17_G1",
@@ -20446,7 +20714,8 @@ const ENGLISH_DATA = {
       "trap": "段考最愛把「穿過森林/公園/海峽 (through)」與「繞過池塘/柱子/世界 (around)」混在一起考；只要空間兩側有包夾物且從中間通過，一律選 through！",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "OD3_U17_G2",
@@ -20512,7 +20781,8 @@ const ENGLISH_DATA = {
       "trap": "當 Before 或 After 擺在「句首」時（例如 Before I went to bed, I brushed my teeth.），兩個子句中間務必加上逗號；放在句中時則不需逗號！",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "OD3_U17_G3",
@@ -20580,7 +20850,8 @@ const ENGLISH_DATA = {
       "trap": "單字聽寫與填空考題中，受詞常決定答案：看到字典／生字選 look up，看到遺失物品選 look for，看到年幼弟妹寵物選 look after，看到筆記相簿選 look through！",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "OD3_U17_G4",
@@ -20632,7 +20903,8 @@ const ENGLISH_DATA = {
       "trap": "手寫造句最常漏掉 Congratulations 字尾的 s，以及忘記把介系詞 on 後方的動詞 win 改寫為動名詞 winning！",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "odg3_u17_g01",
@@ -20717,7 +20989,8 @@ const ENGLISH_DATA = {
       "trap": "考試最愛將 Not + V、Don't + V-ing、Doesn't + V 與漏逗號的句尾 please 混在選項裡誘答。記住：祈使句永遠是「原形動詞」配「don't」！",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "odg3_u17_g02",
@@ -20803,7 +21076,8 @@ const ENGLISH_DATA = {
       "trap": "考試最愛將 around（繞行）vs through（貫穿）、over（上方）vs under（下方）放在同一個雙人對比題裡考查空間邏輯。",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "odg3_u17_g03",
@@ -20867,7 +21141,8 @@ const ENGLISH_DATA = {
       "trap": "地圖反走題是高頻陷阱！從警察局去公園是 go up the steps，但從藥局穿過公園回警察局時方向顛倒，一定要改成 go down the steps！",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "WR3_U07_G01",
@@ -20941,7 +21216,8 @@ const ENGLISH_DATA = {
       "trap": "實戰寫作常忘記寫問候句 `How are you feeling?`，或直接把範文的 Penny 與 Danny 照抄進新題目裡，導致收寄件人名字張冠李戴！",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "WR3_U07_G02",
@@ -21022,7 +21298,8 @@ const ENGLISH_DATA = {
       "trap": "考卷常將規則與不規則混出：學生背熟 `sprained / burned` 後容易順手寫成 `breaked / catched / cutted / hurted`，或在 `an x-ray` 與 `an allergic reaction` 漏寫 `n`！",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "WR3_U07_G03",
@@ -21098,7 +21375,8 @@ const ENGLISH_DATA = {
       "trap": "四大經典失分點：(1) `want you come back` 漏寫 `to`；(2) `Everyone miss` 漏寫 `-es`；(3) `must be boring / exciting` 誤用 `-ing`；(4) `I can brought` 助動詞後誤用過去式！",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
     },
     {
       "id": "WR3_U07_G04",
@@ -21169,7 +21447,309 @@ const ENGLISH_DATA = {
       "trap": "考試極愛把 `at Christmas` 和 `on Mother's Day / on New Year's Day` 放在同一句做對比考題！口訣：沒 Day 用 at，有 Day 用 on！",
       "is_week12": false,
       "is_week13": false,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": false
+    },
+    {
+      "id": "odg3_u18_g01",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "rule_title": "四大現在與過去時態總整理：訊號詞與問句骨架",
+      "eng_exp": "Choose between Simple Present (routines/facts), Present Continuous (happening right now), Simple Past (finished past actions), and Past Continuous (ongoing at a specific past time) by checking time signal words and auxiliary verbs.",
+      "chi_exp": "Unit 18 最核心的考點是「依時間訊號詞精準切換四大時態」！看到 every morning / every winter 選現在簡單式；看到 now / at the moment 選現在進行式；看到 yesterday / last Friday / last year 選過去簡單式；看到 at three o'clock yesterday 等「過去特定時刻」選過去進行式！",
+      "formula": "Simple Present: Do/Does + S + V? | Present Cont.: Am/Is/Are + S + V-ing? | Simple Past: Did + S + V? | Past Cont.: Was/Were + S + V-ing?",
+      "intro": "",
+      "categories": [
+        {
+          "label": "1. 現在簡單式 (Simple Present)",
+          "items": [
+            "I go to the gym every Monday.",
+            "Does she run every morning?",
+            "Do you ski in the mountains every winter?"
+          ],
+          "note": "用法：習慣、重複動作、一般事實；訊號詞：every morning, every Monday, every winter, always。"
+        },
+        {
+          "label": "2. 現在進行式 (Present Continuous)",
+          "items": [
+            "We're training at the moment.",
+            "Are they packing for their trip at the moment?"
+          ],
+          "note": "用法：此刻正在進行的動作；訊號詞：now, at the moment, right now。"
+        },
+        {
+          "label": "3. 過去簡單式 (Simple Past)",
+          "items": [
+            "She joined a climbing group last year.",
+            "Did he go to the gym last Friday?",
+            "Did he buy this climbing equipment yesterday?"
+          ],
+          "note": "用法：過去開始且已結束的動作；訊號詞：yesterday, last Friday, last year, two months ago。"
+        },
+        {
+          "label": "4. 過去進行式 (Past Continuous)",
+          "items": [
+            "I was doing my homework at five o'clock.",
+            "Were you riding your bike at three o'clock yesterday?"
+          ],
+          "note": "用法：過去某個特定時間點「正在進行」的動作；訊號詞：at three o'clock yesterday, at five o'clock。"
+        }
+      ],
+      "pitfalls": [
+        {
+          "wrong": "Are they packing for their trip every winter?",
+          "right": "Do they pack for their trip every winter? / Are they packing at the moment?",
+          "tip": "every winter 是習慣重複動作，必須配現在簡單式，不能用現在進行式！"
+        },
+        {
+          "wrong": "Did you riding your bike at three o'clock yesterday?",
+          "right": "Were you riding your bike at three o'clock yesterday?",
+          "tip": "V-ing 進行式問句一定要搭配 be 動詞 (Am/Is/Are/Was/Were)，絕對不能配 Did！"
+        },
+        {
+          "wrong": "I was doing my homework every Monday.",
+          "right": "I do my homework every Monday.",
+          "tip": "先圈時間詞！看到 every Monday 立刻鎖定現在簡單式。"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Does she run every morning?",
+          "zh": "她每天早上都跑步嗎？",
+          "highlight": "Does ... run / every morning"
+        },
+        {
+          "en": "Are they packing for their trip at the moment?",
+          "zh": "他們此刻正在為旅行打包嗎？",
+          "highlight": "Are ... packing / at the moment"
+        },
+        {
+          "en": "Did he go to the gym last Friday?",
+          "zh": "他上週五有去健身房嗎？",
+          "highlight": "Did ... go / last Friday"
+        },
+        {
+          "en": "Were you riding your bike at three o'clock yesterday?",
+          "zh": "你昨天下午三點正在騎腳踏車嗎？",
+          "highlight": "Were ... riding / at three o'clock yesterday"
+        }
+      ],
+      "trap": "考試最愛把 `every winter` 配 `Are ... V-ing` 或把 `at the moment` 配過去式！解題第一步永遠先圈出句尾時間訊號詞，再決定用 Do/Does、Am/Is/Are、Did 還是 Was/Were。",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "odg3_u18_g02",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "rule_title": "過去雙時態黃金搭配：Past Continuous + when + Simple Past（長短動作打斷）",
+      "eng_exp": "Use the past continuous for the longer background action that was already in progress, and use the simple past for the shorter action that interrupted it (often introduced by 'when').",
+      "chi_exp": "當句子同時出現「兩個過去動作」且用 when 連接時，先判斷誰是「一直在進行的背景長動作」，誰是「突然發生的瞬間短動作」：持續中的長動作永遠用過去進行式（was/were + V-ing），突然打斷或發生的一瞬間永遠用過去簡單式（V-ed / 不規則過去式）！",
+      "formula": "持續背景長動作 (Was/Were + S + V-ing) + when + 瞬間打斷短動作 (Simple Past) | Did + S + 短動作 + when + S + was/were + V-ing?",
+      "intro": "",
+      "categories": [
+        {
+          "label": "主句為長動作（過去進行式）+ when + 短動作（過去簡單式）",
+          "items": [
+            "Was he running when you saw him?",
+            "Were they climbing a mountain when they found the cave?"
+          ],
+          "note": "「正在跑步 / 正在爬山」是持續背景，用 Was/Were + V-ing；「看見他 / 發現山洞」是瞬間打斷，用 saw / found。"
+        },
+        {
+          "label": "主句為短動作（過去簡單式）+ when + 長動作（過去進行式）",
+          "items": [
+            "Did it start to snow when you were skiing down the mountain?",
+            "It started to snow when we were skiing down the mountain."
+          ],
+          "note": "「正在滑雪下山」是背景長動作（were skiing），「突然開始下雪」是瞬間事件，故問句用 Did it start!"
+        }
+      ],
+      "pitfalls": [
+        {
+          "wrong": "Did they climb a mountain when they were finding the cave?",
+          "right": "Were they climbing a mountain when they found the cave?",
+          "tip": "爬山需要好幾小時（長動作），發現山洞是一瞬間（短動作），切勿把兩個時態顛倒！"
+        },
+        {
+          "wrong": "Was it starting to snow when you were skiing down the mountain?",
+          "right": "Did it start to snow when you were skiing down the mountain?",
+          "tip": "start（開始）屬於瞬間發生的變化動作，被打斷背景 when you were skiing 襯托時用過去簡單式 Did it start。"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Was he running when you saw him?",
+          "zh": "當你看見他的時候，他正在跑步嗎？",
+          "highlight": "Was he running / when you saw him"
+        },
+        {
+          "en": "Were they climbing a mountain when they found the cave?",
+          "zh": "他們發現那個山洞時，正在爬山嗎？",
+          "highlight": "Were they climbing / when they found"
+        },
+        {
+          "en": "Did it start to snow when you were skiing down the mountain?",
+          "zh": "當你們正在滑雪下山時，開始下雪了嗎？",
+          "highlight": "Did it start / when you were skiing"
+        }
+      ],
+      "trap": "不要死背「when 後面一定接過去簡單式」！關鍵是看動作本身是長還是短：如果 when 後面接的是 `when you were skiing`，那前面空格就得改填 `Did it start`！",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "odg3_u18_g03",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "rule_title": "半情態動詞語意與時態：want to（想要）vs need to / have to（必要・必須）",
+      "eng_exp": "Use 'want to + verb' for things that are not necessary, just personal desires. Use 'need to + verb' or 'have to + verb' for things that are necessary or required. All three can be used in present (wants/needs/has to) and past (wanted/needed/had to).",
+      "chi_exp": "want to 表示「個人想做，但不一定要做（非必要）」；need to 表示「客觀需要做」；have to 表示「規定或環境逼得必須做」。三者都可以用在現在式與過去式：特別注意第三人稱單數現在式要用 has to，過去式不論誰當主詞一律用 had to！",
+      "formula": "want to / need to / have to + 原形動詞 (Base Verb) | 三單現在: wants / needs / has to | 過去式: wanted / needed / had to",
+      "intro": "",
+      "categories": [
+        {
+          "label": "語意大不同：個人意願 vs 客觀必要",
+          "items": [
+            "I want to take my camera. (我想帶相機 — 非必須，只是我想)",
+            "You don't need to take your camera. (你不需要帶相機 — 現場買得到明信片)",
+            "We have to take some money for lunch. (我們必須帶錢 — 不帶錢不能在自助餐廳吃飯)"
+          ],
+          "note": "否定句最易混淆：don't want to 是「不想」，don't need to / don't have to 才是「不需要／不必」！"
+        },
+        {
+          "label": "現在式 vs 過去式變形總表",
+          "items": [
+            "Your body has to be ready. (三單現在式 has to)",
+            "When I went to the zoo two months ago, I had to wear my dad's jacket. (過去式 had to)",
+            "I wanted to climb a mountain, so I needed to get in shape. (過去式 wanted to / needed to)"
+          ],
+          "note": "過去時間詞（two months ago, last year, before he climbed）一出現，必須切換為 wanted to / needed to / had to。"
+        }
+      ],
+      "pitfalls": [
+        {
+          "wrong": "You don't want to take your camera. (when telling someone it isn't necessary)",
+          "right": "You don't need to take your camera.",
+          "tip": "提醒別人「不用帶某物（非必要）」時必須說 don't need to / don't have to，說成 don't want to 變成「你不想帶」！"
+        },
+        {
+          "wrong": "Your body have to be ready for climbing.",
+          "right": "Your body has to be ready for climbing.",
+          "tip": "Your body 是第三人稱單數，現在式肯定句要用 has to，不可用 have to。"
+        },
+        {
+          "wrong": "Two months ago, I have to wear my dad's jacket.",
+          "right": "Two months ago, I had to wear my dad's jacket.",
+          "tip": "two months ago 是過去時間，have to 必須改成過去式 had to！"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I want to take lots of photos of the animals.",
+          "zh": "我想拍很多動物的照片。（個人意願）",
+          "highlight": "want to take"
+        },
+        {
+          "en": "You don't need to take your camera.",
+          "zh": "你不需要帶你的相機。（沒有必要）",
+          "highlight": "don't need to take"
+        },
+        {
+          "en": "Your body has to be ready, and your mind has to be ready, too.",
+          "zh": "你的身體必須準備好，你的心智也必須準備好。",
+          "highlight": "has to be"
+        },
+        {
+          "en": "I had to work hard to get in shape last year.",
+          "zh": "我去年必須努力鍛鍊才能練出好體能。",
+          "highlight": "had to work"
+        }
+      ],
+      "trap": "考試特別愛考 `don't want to`（不想）和 `don't need to / don't have to`（不必）的對話情境分辨，以及單數主詞 `Your body / My dad` 搭配 `has to`！",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
+    },
+    {
+      "id": "odg3_u18_g04",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "rule_title": "Rex 必殺防錯鐵律：助動詞後原形還原與不定詞 to 絕不漏寫",
+      "eng_exp": "Always use 'to + base verb' after want, need, and have. In negatives and questions, use do/does/did and revert the verb back to its base form (never *didn't had to, *doesn't needs to, or *Did he went).",
+      "chi_exp": "Rex 考卷與平時練習最常扣分的三大地雷：(1) want/need/have 後面漏掉 to 直接接動詞（如 *needs go）；(2) to 後面把動詞變成 V-ing 或過去式（如 *had to wore）；(3) 出現 do/does/did 或 don't/doesn't/didn't 助動詞後，忘記把後面的動詞還原成原形（如 *didn't had to / *doesn't needs to / *Did he went）！",
+      "formula": "doesn't / didn't + want / need / have (還原原形!) + to + Base Verb (還原原形!) | 絕對禁用 *haven't to / *didn't had to",
+      "intro": "",
+      "categories": [
+        {
+          "label": "鐵律 A：絕不漏掉不定詞 to（want/need/have + to + V）",
+          "items": [
+            "Correct: Mountain climbers need to work hard.",
+            "Wrong: *Mountain climbers need work hard.",
+            "Correct: I want you to get better. / I want to get fit."
+          ],
+          "note": "have/need/want 當一般動詞表達「想要／需要／必須做某事」時，後方必加 to 再接原形動詞！"
+        },
+        {
+          "label": "鐵律 B：助動詞照妖鏡（do/does/did 吸走所有變化，後面通通打回原形）",
+          "items": [
+            "didn't need to take (絕不寫 *didn't needed to)",
+            "didn't have to wear (絕不寫 *didn't had to)",
+            "doesn't want to relax (絕不寫 *doesn't wants to / *haven't to)",
+            "Did he go to the gym? (絕不寫 *Did he went)"
+          ],
+          "note": "只要看到 does / doesn't / did / didn't，就想像它是磁鐵，已經把 -s 和過去式吸走了，後面動詞一定要光溜溜還原成原型！"
+        }
+      ],
+      "pitfalls": [
+        {
+          "wrong": "We didn't had to take warm clothes last summer.",
+          "right": "We didn't have to take warm clothes last summer.",
+          "tip": "didn't 已經表示過去否定，後面絕對不能再用 had，必須還原成 have！"
+        },
+        {
+          "wrong": "My dad doesn't wants to relax in the sun.",
+          "right": "My dad doesn't want to relax in the sun.",
+          "tip": "doesn't 已經帶走三單 -s，後面的 want 必須還原成原形 want！"
+        },
+        {
+          "wrong": "My dad haven't to wear a jacket.",
+          "right": "My dad doesn't have to wear a jacket.",
+          "tip": "have to 在這裡不是完成式助動詞，不能寫成 *haven't to / *hasn't to，必須借用助動詞 doesn't have to！"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We didn't need to take warm clothes because the weather was very hot.",
+          "zh": "我們不需要帶保暖衣物，因為天氣非常炎熱。",
+          "highlight": "didn't need to take"
+        },
+        {
+          "en": "My dad doesn't want to relax in the sun this year.",
+          "zh": "我爸爸今年不想在陽光下放鬆。",
+          "highlight": "doesn't want to relax"
+        },
+        {
+          "en": "Did he go to the gym last Friday?",
+          "zh": "他上週五有去健身房嗎？",
+          "highlight": "Did he go"
+        },
+        {
+          "en": "You have to wear a life vest when you go sailing.",
+          "zh": "你去帆船航行時必須穿上救生衣。",
+          "highlight": "have to wear"
+        }
+      ],
+      "trap": "寫完句子一定要做「兩秒雙重掃描」：① 看到 `did/didn't/does/doesn't` 檢查後面是否還原為 `have/need/want/go`；② 看到 `to` 檢查前面沒漏 `to`、後面動詞沒加 `-ing/-s/-ed`！",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true
     }
   ],
   "quizzes": [
@@ -28532,326 +29112,6 @@ const ENGLISH_DATA = {
       "explanation": "正確答案：Dough, olive oil, flour, honey。原因：這四個詞皆為不可數名詞，只有單數形且無法直接用數字計算。錯誤選項原因：其他選項中包含複數可數名詞 (tomatoes, apples, bottles, jars等)。"
     },
     {
-      "id": "q_0501",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "What did Jordan Romero want to do when he was a young boy?",
-      "options": [
-        "To build a ship",
-        "To climb Mount Everest",
-        "To fly an airplane",
-        "To buy a camera"
-      ],
-      "answer": "To climb Mount Everest",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：To climb Mount Everest。原因：第一段明確指出「Jordan Romero wanted to climb Mount Everest when he was a young boy.」。錯誤選項原因：造船、開飛機與買相機皆非 Jordan 小時候想做的事。"
-    },
-    {
-      "id": "q_0502",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "What did Jordan need to do before climbing Mount Everest?",
-      "options": [
-        "Buy a car",
-        "Get in shape and build strength",
-        "Learn to swim",
-        "Fly to London"
-      ],
-      "answer": "Get in shape and build strength",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Get in shape and build strength。原因：第一段提及「Before climbing Everest, he needed to get in shape and build his strength.」。錯誤選項原因：買車、學游泳或飛往倫敦皆非課文說明的攀登準備。"
-    },
-    {
-      "id": "q_0503",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "What has to be ready when you climb a high mountain?",
-      "options": [
-        "Your bicycle",
-        "Your mind",
-        "Your computer",
-        "Your television"
-      ],
-      "answer": "Your mind",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Your mind。原因：第二段指出「Your mind has to be ready to face cold weather and challenges.」。錯誤選項原因：腳踏車、電腦與電視皆非攀登高山所需心智準備。"
-    },
-    {
-      "id": "q_0504",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "Which equipment is mentioned as necessary for mountain climbing?",
-      "options": [
-        "Ropes, boots, and warm clothes",
-        "Skateboards and helmets",
-        "Microwaves and ovens",
-        "Pianos and guitars"
-      ],
-      "answer": "Ropes, boots, and warm clothes",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Ropes, boots, and warm clothes。原因：第二段列舉裝備包含「strong ropes, boots, and warm clothes」。錯誤選項原因：滑板、微波爐與樂器皆非登山專業裝備。"
-    },
-    {
-      "id": "q_0505",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "What do you have to have besides equipment to climb a mountain successfully?",
-      "options": [
-        "A fast car",
-        "A good team",
-        "A giant television",
-        "A dog"
-      ],
-      "answer": "A good team",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：A good team。原因：第二段結尾提到「You also have to have a good team to support you.」。錯誤選項原因：跑車、大電視或狗非登山團隊的核心要素。"
-    },
-    {
-      "id": "q_0506",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "Where are Jae and Ji-Min going on their school trip?",
-      "options": [
-        "To the beach",
-        "To the museum",
-        "To the zoo",
-        "To a mountain peak"
-      ],
-      "answer": "To the zoo",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：To the zoo。原因：第三段明確說明她們討論「school trip to the zoo」。錯誤選項原因：海灘、博物館或山頂非本次學校郊遊地點。"
-    },
-    {
-      "id": "q_0507",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "Do Jae and Ji-Min need to bring sandwiches to the zoo?",
-      "options": [
-        "Yes, they must bring 10 sandwiches",
-        "No, because there is a cafeteria at the zoo",
-        "Yes, because the cafeteria is closed",
-        "No, because they cannot eat at the zoo"
-      ],
-      "answer": "No, because there is a cafeteria at the zoo",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：No, because there is a cafeteria at the zoo。原因：第三段指出「they don't need to bring food because there is a cafeteria at the zoo」。錯誤選項原因：她們不需要帶三明治，因為動物園內有自助餐廳。"
-    },
-    {
-      "id": "q_0508",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "What do Jae and Ji-Min HAVE to bring with them to the zoo?",
-      "options": [
-        "Some money",
-        "Warm blankets",
-        "Heavy boots",
-        "Climbing ropes"
-      ],
-      "answer": "Some money",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：Some money。原因：第三段提及「they have to bring some money.」用於在餐廳買午餐。錯誤選項原因：毯子、重靴與登山繩皆非去動物園的必備品。"
-    },
-    {
-      "id": "q_0509",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "What does Ji-Min want to take to the zoo?",
-      "options": [
-        "Her camera",
-        "Her bicycle",
-        "Her cat",
-        "Her radio"
-      ],
-      "answer": "Her camera",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Her camera。原因：第四段開頭說「Ji-Min wants to bring her camera to take photos...」。錯誤選項原因：腳踏車、貓與收音機非 Ji-Min 想帶去拍動物的物品。"
-    },
-    {
-      "id": "q_0510",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "When did Jae visit the zoo previously?",
-      "options": [
-        "Two days ago",
-        "Two months ago",
-        "Two years ago",
-        "Ten years ago"
-      ],
-      "answer": "Two months ago",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：Two months ago。原因：第四段提及「his trip to the zoo two months ago during winter.」。錯誤選項原因：兩天、兩年或十年前均不符合課文時間描述。"
-    },
-    {
-      "id": "q_0511",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "Why did Jae have to wear his dad's heavy jacket during his previous zoo visit?",
-      "options": [
-        "Because it was raining cats and dogs",
-        "Because it was very cold in winter",
-        "Because his jacket was stolen",
-        "Because he wanted to look cool"
-      ],
-      "answer": "Because it was very cold in winter",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：Because it was very cold in winter。原因：第四段說明冬天去動物園「It was very cold, so he had to wear his dad's heavy jacket.」。錯誤選項原因：是因為天氣極為寒冷，非下大雨、外套被偷或為了裝酷。"
-    },
-    {
-      "id": "q_0512",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "Where did Jae want to stay all day during his winter zoo trip?",
-      "options": [
-        "In the monkey cage",
-        "Inside the cafeteria to keep warm",
-        "Outside on the grass",
-        "At the bus stop"
-      ],
-      "answer": "Inside the cafeteria to keep warm",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：Inside the cafeteria to keep warm。原因：第四段結尾提到「He wanted to stay inside the cafeteria all day to keep warm!」。錯誤選項原因：猴子籠、草地與公車站非保暖場所。"
-    },
-    {
-      "id": "q_0513",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "How long do you need to spend at the zoo to see lots of animals?",
-      "options": [
-        "Five minutes",
-        "One hour",
-        "All day",
-        "One week"
-      ],
-      "answer": "All day",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：All day。原因：第五段提到「You need to spend all day there because there are lots of animals...」。錯誤選項原因：5分鐘或1小時太短，1週太長。"
-    },
-    {
-      "id": "q_0514",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "How should you behave at the zoo according to the text?",
-      "options": [
-        "You have to be very noisy",
-        "You have to be quiet because animals don't like noisy people",
-        "You should shout at the lions",
-        "You should run around and scream"
-      ],
-      "answer": "You have to be quiet because animals don't like noisy people",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：You have to be quiet because animals don't like noisy people。原因：第五段警告「you have to be quiet at the zoo because the animals don't like noisy people」。錯誤選項原因：大聲吵鬧、對獅子大叫或奔跑尖叫皆會驚嚇動物。"
-    },
-    {
-      "id": "q_0515",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "What rule must visitors follow regarding food at the zoo?",
-      "options": [
-        "Feed all food to the tigers",
-        "Keep your food away from the animals",
-        "Throw sandwiches at the monkeys",
-        "Leave food on the ground"
-      ],
-      "answer": "Keep your food away from the animals",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：Keep your food away from the animals。原因：第五段指出「you have to keep your food away from them. (It isn't good to feed the animals.)」。錯誤選項原因：亂喂動物或扔食物於地皆違反動物園安全規定。"
-    },
-    {
-      "id": "q_0516",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "What is the main difference between 'want to' and 'have to' in the text?",
-      "options": [
-        "'Want to' is for rules, 'have to' is for fun",
-        "'Want to' expresses desire, while 'have to' expresses obligation/necessity",
-        "Both mean the exact same thing",
-        "'Have to' is used only for past events"
-      ],
-      "answer": "Want to' expresses desire, while 'have to' expresses obligation/necessity",
-      "difficulty": "★★★☆☆",
-      "explanation": "正確答案：'Want to' expresses desire, while 'have to' expresses obligation/necessity。原因：want to 表達主觀「想要」，have to 表達客觀「必須/必要」。錯誤選項原因：其餘選項之文法與語意概念皆不正確。"
-    },
-    {
-      "id": "q_0517",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "Why did Jordan Romero need a good team for his expedition?",
-      "options": [
-        "To carry his video games",
-        "To support him during the dangerous climb",
-        "To sing songs on the mountain",
-        "To cook pizza"
-      ],
-      "answer": "To support him during the dangerous climb",
-      "difficulty": "★★★☆☆",
-      "explanation": "正確答案：To support him during the dangerous climb。原因：攀登高山非常危險，需要專業團隊全程提供支援與協助。錯誤選項原因：非為了拿電玩、唱歌或做披薩。"
-    },
-    {
-      "id": "q_0518",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "Which sentence uses the past tense of 'have to' correctly based on Jae's winter trip?",
-      "options": [
-        "Jae has to wear a jacket yesterday.",
-        "Jae had to wear his dad's jacket when it was cold.",
-        "Jae will have to wear a jacket next week.",
-        "Jae don't have to wear a jacket."
-      ],
-      "answer": "Jae had to wear his dad's jacket when it was cold.",
-      "difficulty": "★★★☆☆",
-      "explanation": "正確答案：Jae had to wear his dad's jacket when it was cold.。原因：描述過去發生的客觀必要動作，have to 需轉為過去式 had to。錯誤選項原因：A 混用現在式；C 為未來式；D 語法錯誤。"
-    },
-    {
-      "id": "q_0519",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "Why is a school trip to the zoo called an 'expedition' in a fun sense?",
-      "options": [
-        "Because it involves flying in a rocket",
-        "Because it is an exciting journey to explore and learn new things",
-        "Because it is very scary and painful",
-        "Because students get lost forever"
-      ],
-      "answer": "Because it is an exciting journey to explore and learn new things",
-      "difficulty": "★★★★☆",
-      "explanation": "正確答案：Because it is an exciting journey to explore and learn new things。原因：expedition 意指帶著特定目的（探索、學習）的興奮旅程。錯誤選項原因：非搭火箭、痛苦經歷或迷路。"
-    },
-    {
-      "id": "q_0520",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "reading",
-      "question": "What is the primary focus of Unit 18's reading passages?",
-      "options": [
-        "How to cook food in a cafeteria",
-        "Planning and rules for exciting expeditions like mountain climbing and zoo trips",
-        "The history of camera inventions",
-        "How to drive cars in winter"
-      ],
-      "answer": "Planning and rules for exciting expeditions like mountain climbing and zoo trips",
-      "difficulty": "★★★★☆",
-      "explanation": "正確答案：Planning and rules for exciting expeditions like mountain climbing and zoo trips。原因：全文圍繞攀登高山與動物園遠足的計畫、準備與安全規則。錯誤選項原因：煮飯、相機歷史或開車皆非全文核心。"
-    },
-    {
       "id": "q_0521",
       "book_id": "od3",
       "unit_id": "od3_7",
@@ -36208,326 +36468,6 @@ const ENGLISH_DATA = {
       "answer": "packet",
       "difficulty": "★★★☆☆",
       "explanation": "正確答案：packet。原因：咖啡糖通常是一小紙袋包裝，即 a packet of sugar。錯誤選項原因：sugar (糖) 在此不用 bottle (瓶)、bar (條) 或 slice (薄片) 形容。"
-    },
-    {
-      "id": "q_1021",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "I _____ to the gym every Monday afternoon.",
-      "options": [
-        "go",
-        "went",
-        "going",
-        "was going"
-      ],
-      "answer": "go",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：go。原因：every Monday 表示平時固定習慣，主詞為 I，使用現在簡單式 go。錯誤選項原因：went 是過去式；going 缺少 be 動詞；was going 是過去進行式。"
-    },
-    {
-      "id": "q_1022",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "She _____ a mountain climbing group last year.",
-      "options": [
-        "joins",
-        "joined",
-        "was joining",
-        "join"
-      ],
-      "answer": "joined",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：joined。原因：last year 指明確過去時間，使用過去簡單式 joined。錯誤選項原因：joins 是現在式；was joining 是過去進行式；join 是原形。"
-    },
-    {
-      "id": "q_1023",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "Was he riding his bike at three o'clock yesterday? Yes, he _____.",
-      "options": [
-        "is",
-        "was",
-        "did",
-        "does"
-      ],
-      "answer": "was",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：was。原因：Was he... 提問的簡答固定用 Yes, he was.。br>錯誤選項原因：is 是現在式；did/does 助動詞不符。"
-    },
-    {
-      "id": "q_1024",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "They were climbing a mountain when it _____ to snow.",
-      "options": [
-        "starts",
-        "started",
-        "was starting",
-        "start"
-      ],
-      "answer": "started",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：started。原因：when 引導短暫打斷的動作，主句為過去進行式時，when 子句用過去簡單式 started。錯誤選項原因：starts 是現在式；was starting 重複進行式。"
-    },
-    {
-      "id": "q_1025",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "Do you _____ to go on the school trip to the zoo tomorrow?",
-      "options": [
-        "want",
-        "wanted",
-        "having",
-        "needed"
-      ],
-      "answer": "want",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：want。原因：助動詞 Do 後面接動詞原形 want。錯誤選項原因：wanted 是過去式；having/needed 形態或文法不符。"
-    },
-    {
-      "id": "q_1026",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "You _____ to have the right equipment to climb Mount Everest.",
-      "options": [
-        "need",
-        "wanting",
-        "needed to",
-        "needs"
-      ],
-      "answer": "need",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：need。原因：You 後面接現在簡單式動詞原形 need。錯誤選項原因：wanting 是分詞；needed to 多了 to；needs 用於三單。"
-    },
-    {
-      "id": "q_1027",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "You _____ to follow the safety rules when you visit the zoo.",
-      "options": [
-        "have",
-        "had",
-        "wanting",
-        "has"
-      ],
-      "answer": "have",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：have。原因：表示客觀規則與必要性，主詞 You 搭配 have to。錯誤選項原因：had 是過去式；has 用於第三人稱單數。"
-    },
-    {
-      "id": "q_1028",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "Yesterday it was very cold, so I _____ to wear my dad's heavy jacket.",
-      "options": [
-        "have",
-        "has",
-        "had",
-        "wanting"
-      ],
-      "answer": "had",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：had。原因：Yesterday 時間點為過去，have to 的過去式為 had to。錯誤選項原因：have/has 是現在式；wanting 是分詞。"
-    },
-    {
-      "id": "q_1029",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "We _____ need to bring sandwiches because there is a cafeteria at the zoo.",
-      "options": [
-        "don't",
-        "doesn't",
-        "didn't",
-        "haven't"
-      ],
-      "answer": "don't",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：don't。原因：主詞 We 的現在式否定助動詞用 don't (don't need to)。錯誤選項原因：doesn't 用於三單；didn't 用於過去式；haven't 語法不符。"
-    },
-    {
-      "id": "q_1030",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "He _____ to take lots of photos of the lions when he visited the zoo.",
-      "options": [
-        "wanted",
-        "needs",
-        "having",
-        "have"
-      ],
-      "answer": "wanted",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：wanted。原因：當主句和後句 (visited) 皆為過去時間時，主觀願望使用 wanted to。錯誤選項原因：needs/have 是現在式；having 是分詞。"
-    },
-    {
-      "id": "q_1031",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "Did you _____ to bring a flashlight for the camping trip last night?",
-      "options": [
-        "have",
-        "had",
-        "having",
-        "has"
-      ],
-      "answer": "have",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：have。原因：助動詞 Did 後面動詞打回原形 have (Did you have to...?)。錯誤選項原因：had 是過去式，前面已有 Did，不能雙重過去式。"
-    },
-    {
-      "id": "q_1032",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "They _____ have to pay for tickets because the park entry was free yesterday.",
-      "options": [
-        "didn't",
-        "don't",
-        "doesn't",
-        "wasn't"
-      ],
-      "answer": "didn't",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：didn't。原因：過去式的否定句使用 didn't + have to。錯誤選項原因：don't/doesn't 是現在式；wasn't 不能接 have to。"
-    },
-    {
-      "id": "q_1033",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "What _____ you doing at five o'clock yesterday afternoon?",
-      "options": [
-        "were",
-        "are",
-        "did",
-        "do"
-      ],
-      "answer": "were",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：were。原因：過去特定時間點正在進行的動作，使用過去進行式 What were you doing...錯誤選項原因：are 是現在式；did 不能搭配 doing。"
-    },
-    {
-      "id": "q_1034",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "While I _____ skiing down the mountain, my phone rang.",
-      "options": [
-        "was",
-        "am",
-        "did",
-        "were"
-      ],
-      "answer": "was",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：was。原因：While 引導長時間持續動作，主詞 I 搭配 was + V-ing (was skiing)。錯誤選項原因：am 是現在式；were 用於複數主詞。"
-    },
-    {
-      "id": "q_1035",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "Does Ji-Min _____ to bring warm clothes on the trip tomorrow?",
-      "options": [
-        "need",
-        "needs",
-        "needed",
-        "needing"
-      ],
-      "answer": "need",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：need。原因：助動詞 Does 後面接原形動詞 need。錯誤選項原因：needs (加s)、needed (過去式)、needing (V-ing) 皆非原形。"
-    },
-    {
-      "id": "q_1036",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "Which sentence is grammatically CORRECT?",
-      "options": [
-        "I had to wear a coat yesterday because it was cold.",
-        "I have to wore a coat yesterday.",
-        "I had to wearing a coat yesterday.",
-        "I must to wear a coat yesterday."
-      ],
-      "answer": "I had to wear a coat yesterday because it was cold.",
-      "difficulty": "★★★☆☆",
-      "explanation": "正確答案：I had to wear a coat yesterday because it was cold.。原因：had to + 動詞原形 wear 描述過去必須發生的動作，完全正確。錯誤選項原因：B 混用 wore；C had to 後面不能接 V-ing；D must 後面不加 to。"
-    },
-    {
-      "id": "q_1037",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "Which sentence is grammatically INCORRECT?",
-      "options": [
-        "You don't have to feed the animals at the zoo.",
-        "He wanted to go on a sailing trip last week.",
-        "We didn't needed to bring sandwiches.",
-        "She needs to wear a life vest on the boat."
-      ],
-      "answer": "We didn't needed to bring sandwiches.",
-      "difficulty": "★★★☆☆",
-      "explanation": "正確答案：We didn't needed to bring sandwiches.。原因：這是錯誤的句子！didn't 後面必須接原形動詞 need，不能寫成 needed。錯誤選項原因：其他三個選項的文法與動詞變化完全正確。"
-    },
-    {
-      "id": "q_1038",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "You don't need to take your camera.' means:",
-      "options": [
-        "You must not bring a camera.",
-        "It is not necessary to bring a camera.",
-        "You really want to bring a camera.",
-        "You forgot your camera."
-      ],
-      "answer": "It is not necessary to bring a camera.",
-      "difficulty": "★★★☆☆",
-      "explanation": "正確答案：It is not necessary to bring a camera.。原因：don't need to 代表「不需要/沒有必要做某事」。錯誤選項原因：must not 是絕對禁止；want to 是想要。"
-    },
-    {
-      "id": "q_1039",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "Fill in the blanks: 'When I was young, I _____ to be a pilot, so I _____ to study hard.'",
-      "options": [
-        "want / need",
-        "wanted / had",
-        "wanting / needed",
-        "wanted / have"
-      ],
-      "answer": "wanted / had",
-      "difficulty": "★★★☆☆",
-      "explanation": "正確答案：wanted / had。原因：When I was young 奠定過去時態背景，兩空格皆需用過去式 wanted / had to。錯誤選項原因：其餘選項包含現在式或分詞，時態不一致。"
-    },
-    {
-      "id": "q_1040",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "grammar",
-      "question": "You have to be quiet at the zoo.' In this sentence, 'have to' expresses:",
-      "options": [
-        "An optional desire",
-        "An essential rule or necessity",
-        "A past habit",
-        "A future guess"
-      ],
-      "answer": "An essential rule or necessity",
-      "difficulty": "★★★★☆",
-      "explanation": "正確答案：An essential rule or necessity。原因：have to 用於表達客觀環境下的「規定、規則或必要性」。錯誤選項原因：非個人隨意願望或過去習慣。"
     },
     {
       "id": "q_1041",
@@ -44402,326 +44342,6 @@ const ENGLISH_DATA = {
       "explanation": "正確答案：Piece。原因：從大物體(如蛋糕或紙)上切下、分出的一個部分是 piece (塊/張/片)。錯誤選項原因：Bar 是條，Can 是罐頭，Bottle 是瓶子，均不能用來指代切下來的蛋糕。"
     },
     {
-      "id": "q_1573",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "An organized journey made for a special purpose, like climbing a mountain, is an:",
-      "options": [
-        "Expedition",
-        "Apartment",
-        "Accident",
-        "Ingredient"
-      ],
-      "answer": "Expedition",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Expedition。原因：Expedition (探險/遠征) 是指有特定目標的組織性遠途旅程。錯誤選項原因：Apartment 是公寓；Accident 是意外；Ingredient 是食材。"
-    },
-    {
-      "id": "q_1574",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "The highest mountain peak in the world is Mount:",
-      "options": [
-        "Everest",
-        "Fuji",
-        "Olympus",
-        "Alps"
-      ],
-      "answer": "Everest",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Everest。原因：世界第一高峰是聖母峰 (Mount Everest)。錯誤選項原因：Fuji 是富士山；Olympus 是奧林帕斯山。"
-    },
-    {
-      "id": "q_1575",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "Tools, clothes, and items needed for a specific activity like climbing are called:",
-      "options": [
-        "Equipment",
-        "Chemicals",
-        "Groceries",
-        "Luggage"
-      ],
-      "answer": "Equipment",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Equipment。原因：特定活動（如登山）所需的器材裝備總稱為 equipment。錯誤選項原因：Chemicals 是化學物質；Groceries 是雜貨；Luggage 是普通行李。"
-    },
-    {
-      "id": "q_1576",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "A giant natural elevation of the Earth's surface rising abruptly is a:",
-      "options": [
-        "Mountain",
-        "Canyon",
-        "Valley",
-        "River"
-      ],
-      "answer": "Mountain",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Mountain。原因：拔地而起的高聳地形是高山 (mountain)。錯誤選項原因：Canyon 是峽谷；Valley 是山谷；River 是河流。"
-    },
-    {
-      "id": "q_1577",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "The quality of being physically strong or having energy is your:",
-      "options": [
-        "Strength",
-        "Sight",
-        "Fever",
-        "Weight"
-      ],
-      "answer": "Strength",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：Strength。原因：身體的強壯力量與體能稱為 strength。錯誤選項原因：Sight 是視力/景象；Fever 是發燒；Weight 是重量。"
-    },
-    {
-      "id": "q_1578",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "To exercise and eat healthily so your body is fit means to 'get in ____':",
-      "options": [
-        "Shape",
-        "Line",
-        "Bed",
-        "Trouble"
-      ],
-      "answer": "Shape",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：Shape。原因：get in shape 是固定片語，意為「鍛鍊體能/保持良好健康狀態」。錯誤選項原因：get in line 是排隊；get in bed 是上床；get in trouble 是惹麻煩。"
-    },
-    {
-      "id": "q_1579",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "A restaurant in a school, zoo, or business where customers serve themselves is a:",
-      "options": [
-        "Cafeteria",
-        "Bakery",
-        "Library",
-        "Pharmacy"
-      ],
-      "answer": "Cafeteria",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Cafeteria。原因：學校或機構內自選取餐的食堂稱為 cafeteria。錯誤選項原因：Bakery 是麵包店；Library 是圖書館；Pharmacy 是藥局。"
-    },
-    {
-      "id": "q_1580",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "A device used for taking photographs or recording videos is a:",
-      "options": [
-        "Camera",
-        "Compass",
-        "Telescope",
-        "Flashlight"
-      ],
-      "answer": "Camera",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Camera。原因：用來拍照錄影的設備是相機 (camera)。錯誤選項原因：Compass 是指南針；Telescope 是望遠鏡；Flashlight 是手電筒。"
-    },
-    {
-      "id": "q_1581",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "A short, warm coat with sleeves worn on the upper body is a:",
-      "options": [
-        "Jacket",
-        "Vest",
-        "Scarf",
-        "Helmet"
-      ],
-      "answer": "Jacket",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Jacket。原因：保暖的上衣短外套是夾克 (jacket)。錯誤選項原因：Vest 是無袖背心；Scarf 是圍巾；Helmet 是頭盔。"
-    },
-    {
-      "id": "q_1582",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "An instrument with a magnetic needle that points to North to guide direction is a:",
-      "options": [
-        "Compass",
-        "Camera",
-        "Microscope",
-        "Thermometer"
-      ],
-      "answer": "Compass",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：Compass。原因：帶有磁針指向北方的辨別方向儀器是指南針 (compass)。錯誤選項原因：Microscope 是顯微鏡；Thermometer 是溫度計。"
-    },
-    {
-      "id": "q_1583",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "A floating jacket worn around the body to prevent drowning in water is a:",
-      "options": [
-        "Life vest",
-        "Leather coat",
-        "Raincoat",
-        "Sweater"
-      ],
-      "answer": "Life vest",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：Life vest。原因：航海或水上活動防止溺水的保命裝備是救生衣 (life vest)。錯誤選項原因：皮衣、雨衣或毛衣都不具備救生浮力功能。"
-    },
-    {
-      "id": "q_1584",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "To travel on water in a boat powered by wind is to:",
-      "options": [
-        "Sail",
-        "Drive",
-        "Fly",
-        "Climb"
-      ],
-      "answer": "Sail",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Sail。原因：駕駛帆船在水上航行的動詞是 sail。錯誤選項原因：Drive 是開車；Fly 是飛；Climb 是爬。"
-    },
-    {
-      "id": "q_1585",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "To stay in a tent outdoors for fun or vacation is to go:",
-      "options": [
-        "Camping",
-        "Shopping",
-        "Bowling",
-        "Skiing"
-      ],
-      "answer": "Camping",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Camping。原因：野外搭帳篷過夜的活動是露營 (go camping)。錯誤選項原因：Shopping 是購物；Bowling 是打保齡球；Skiing 是滑雪。"
-    },
-    {
-      "id": "q_1586",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "A small electric light powered by batteries that you hold in your hand is a:",
-      "options": [
-        "Flashlight",
-        "Candle",
-        "Lamp",
-        "Sunlight"
-      ],
-      "answer": "Flashlight",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：Flashlight。原因：裝電池、手持式方便照射的手電筒是 flashlight。錯誤選項原因：Candle 是蠟燭；Lamp 是檯燈。"
-    },
-    {
-      "id": "q_1587",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "Making very little or no noise at all means being:",
-      "options": [
-        "Quiet",
-        "Noisy",
-        "Loud",
-        "Excited"
-      ],
-      "answer": "Quiet",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Quiet。原因：安靜、不吵鬧的狀態是 quiet。錯誤選項原因：Noisy 和 Loud 意思皆相反。"
-    },
-    {
-      "id": "q_1588",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "To give food to an animal or a person is to:",
-      "options": [
-        "Feed",
-        "Eat",
-        "Cook",
-        "Bake"
-      ],
-      "answer": "Feed",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Feed。原因：給予食物讓動物或人吃，動詞是餵食 (feed)。錯誤選項原因：Eat 是自己吃；Cook 是烹飪。"
-    },
-    {
-      "id": "q_1589",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "Enjoyable activities that provide pleasure and happiness are:",
-      "options": [
-        "Fun",
-        "Boring",
-        "Sad",
-        "Dangerous"
-      ],
-      "answer": "Fun",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Fun。原因：帶來快樂與享受的活動是 fun (有趣的)。錯誤選項原因：Boring (無聊) 與 Sad (悲傷) 意思不符。"
-    },
-    {
-      "id": "q_1590",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "To get things ready before an event or journey is to:",
-      "options": [
-        "Prepare",
-        "Prevent",
-        "Protect",
-        "Perform"
-      ],
-      "answer": "Prepare",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：Prepare。原因：事先預備整理好，動詞是 prepare。錯誤選項原因：Prevent 是預防；Protect 是保護；Perform 是表演。"
-    },
-    {
-      "id": "q_1591",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "Your thoughts, feelings, and mental ability belong to your:",
-      "options": [
-        "Mind",
-        "Leg",
-        "Hand",
-        "Foot"
-      ],
-      "answer": "Mind",
-      "difficulty": "★★☆☆☆",
-      "explanation": "正確答案：Mind。原因：思考、情緒與心理意志力總稱為心智 (mind)。錯誤選項原因：Leg, Hand, Foot 皆為實體肢體器官。"
-    },
-    {
-      "id": "q_1592",
-      "book_id": "gra3",
-      "unit_id": "gra3_18",
-      "type": "vocab",
-      "question": "A group of people working together to achieve the same goal is a:",
-      "options": [
-        "Team",
-        "Solo",
-        "Stranger",
-        "Enemy"
-      ],
-      "answer": "Team",
-      "difficulty": "★☆☆☆☆",
-      "explanation": "正確答案：Team。原因：為了共同目標一起合作的一群人是團隊 (team)。錯誤選項原因：Solo 是單獨；Stranger 是陌生人；Enemy 是敵人。"
-    },
-    {
       "id": "q_1593",
       "book_id": "rd6",
       "unit_id": "rd6_5",
@@ -46667,7 +46287,8 @@ const ENGLISH_DATA = {
       "masked_example": "My sister is very ________ in cooking international food.",
       "masked_example_chi": "我姊姊對烹飪國際各國美食非常感興趣。",
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_02",
@@ -46727,7 +46348,8 @@ const ENGLISH_DATA = {
       "masked_example": "Mom is ________ about eating too many chemicals in snacks.",
       "masked_example_chi": "媽媽很擔心零食裡面吃進太多化學添加物。",
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_03",
@@ -46787,7 +46409,8 @@ const ENGLISH_DATA = {
       "masked_example": "I am ________ with these dry cookies because they have no flavor.",
       "masked_example_chi": "我對這些乾巴巴的餅乾感到很失望，因為它們毫無風味。",
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_04",
@@ -46847,7 +46470,8 @@ const ENGLISH_DATA = {
       "masked_example": "We were ________ by how much sugar there was in the fruit juice.",
       "masked_example_chi": "我們對果汁裡面竟然含有那麼多糖分感到非常驚訝。",
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_05",
@@ -46907,7 +46531,8 @@ const ENGLISH_DATA = {
       "masked_example": "You can check the list of ________ before buying cereal.",
       "masked_example_chi": "在購買麥片之前，你可以先檢查成分清單。",
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_06",
@@ -46967,7 +46592,8 @@ const ENGLISH_DATA = {
       "masked_example": "Many parents try to avoid buying foods that contain harmful ________.",
       "masked_example_chi": "許多父母盡量避免購買含有有害化學物質的食品。",
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_07",
@@ -47021,7 +46647,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於紙筆造句填空、連貫句子改寫以及克漏字介系詞選填。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_08",
@@ -47076,7 +46703,8 @@ const ENGLISH_DATA = {
         "examVariations": "常見題型包含紙筆填空、改錯題 (糾正 surprised of) 及食品標籤閱讀問答。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_09",
@@ -47131,7 +46759,8 @@ const ENGLISH_DATA = {
         "examVariations": "常考於食品標籤購買建議對話、克漏字測驗及手寫整句翻譯。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_10",
@@ -47186,7 +46815,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於烘焙篇章閱讀、克漏字選填、抓錯題及紙筆造句題。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_11",
@@ -47263,7 +46893,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於段考句型轉換、手寫重組題及錯題訂正改寫。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_12",
@@ -47306,7 +46937,8 @@ const ENGLISH_DATA = {
         "examVariations": "常見題型包括紙筆句子改寫、代名詞格位填空題及連貫故事寫作翻譯。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_13",
@@ -47349,7 +46981,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於口語意見表達、對話題改寫、論說文開頭句型手寫運用。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_14",
@@ -47426,7 +47059,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於主謂一致填空題、提示字造句題、克漏字動詞型態選填題。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_15",
@@ -47469,7 +47103,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於課文克漏字填空、括號動詞正確形式填空、烘焙情境句子重寫。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_16",
@@ -47512,7 +47147,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於段考進階除錯題、主謂一致造句題以及會考克漏字文法陷阱題。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_17",
@@ -47606,7 +47242,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常考介系詞四選一選擇題、動名詞型態選填題以及對話情境填空。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_18",
@@ -47686,7 +47323,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於 of vs for 辨析選擇題、段考錯題改錯題以及虛主詞重組題。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_19",
@@ -47781,7 +47419,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於食品科普閱讀克漏字、介系詞選擇題與抓錯訂正題。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_20",
@@ -47867,7 +47506,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常考地理特產配對、形容詞介系詞選擇題及名詞短語填空。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_21",
@@ -47947,7 +47587,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於故事閱讀理解、介系詞四選一選擇題及段考克漏字填空。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_22",
@@ -48028,7 +47669,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於會考第一大題文法選擇、非謂語動詞形式判斷題及段考長句結構分析。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_23",
@@ -48069,7 +47711,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於素養閱讀理解、細節事實定位題及生活健康常識英文推論題。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_24",
@@ -48110,7 +47753,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於說明文閱讀測驗、標籤圖文資訊對照題及條件句細節匹配題。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_25",
@@ -48151,7 +47795,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於角色情感動機推論題、對話細節檢索題及因果關係配對題。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_26",
@@ -48192,7 +47837,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於對話主旨推論、末句情感轉折題及篇章跨段落細節辨析。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_27",
@@ -48268,7 +47914,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常考故事原因分析、順序排列題及篇章代名詞指涉題。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_28",
@@ -48317,7 +47964,8 @@ const ENGLISH_DATA = {
         "examVariations": "題型常見於角色態度推論題、故事主旨總結題及課後閱讀素養評量。"
       },
       "is_week13": true,
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_29",
@@ -48412,7 +48060,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "excited about 後接名詞（the movie）或動名詞（watching the movie）；注意 excited 修飾人，exciting 修飾事物。",
         "examVariations": "考卷常考五格公式造句、錯題抓漏（補出 because 子句中的 be 動詞）及看圖寫句。"
       },
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_30",
@@ -48502,7 +48151,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "disappointed with + 事物／結果（the quiz / the cake）；disappointed in + 人（my brother / myself）；disappointed about + 事件消息。",
         "examVariations": "常見於 W12/W13 真卷造句題、錯題訂正及單複數名詞辨析題。"
       },
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_31",
@@ -48587,7 +48237,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "confused about（對某主題或題目不解）vs confused by（受到複雜指示或外觀相似事物影響而糊塗），兩者皆屬課本正解。",
         "examVariations": "常考於介系詞選填、how to + V 不定詞結構改錯及閱讀測驗詞義辨析。"
       },
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_32",
@@ -48682,7 +48333,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "famous for＋特色事物（Taiwan is famous for bubble tea）；famous as＋身分角色（He is famous as an artist）。",
         "examVariations": "常與 Write Right 傳記寫作跨單元連動：介紹歷史人物以哪項成就聞名（was famous for his paintings）。"
       },
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_33",
@@ -48788,7 +48440,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "interested（感到有興趣，修飾人）必須搭配 in；interesting（令人感興趣的，修飾事物）則不需要固定配 in。",
         "examVariations": "常與 good at 並列出現在對比對話填空、造句與改錯題中。"
       },
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_34",
@@ -48883,7 +48536,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "worried about（心裡焦急擔憂）vs afraid of（害怕恐懼），介系詞完全不同；worried about 後接動名詞，afraid of 亦接動名詞。",
         "examVariations": "常出現於食品安全閱讀寫作題、介系詞與動名詞雙空填充題及短文改錯題。"
       },
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_35",
@@ -48964,7 +48618,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "surprised by＋名詞／子句（被某事驚訝）vs surprised to＋原形動詞（驚訝地發現／看到某事，如 surprised to see）。",
         "examVariations": "屬於 L7-10 綜合素養寫作題型，常同時檢核介系詞、時態一致性與存在句 there be。"
       },
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w12_odg3_u16_36",
@@ -49049,7 +48704,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "be good at（擅長某技藝）vs be good for（對健康有益，如 Milk is good for you）vs be good of sb（某人真好，如 good of you to help）。",
         "examVariations": "大考極常將 good at（擅長）、good for（有益）與 good of（人品好）放在同一題組進行介系詞辨析。"
       },
-      "is_week14": true
+      "is_week14": true,
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u16_37",
@@ -49151,7 +48807,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "afraid of（害怕某事）與 worried about（擔憂某事）介系詞不同；U17 的 into（進入裡面）與 out of（走出外面）則構成空間反義組。",
         "examVariations": "Week 14 期末衝刺高頻將 U16 固定介系詞與 U17 方向介系詞合併出在單題雙空克漏字中。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u16_38",
@@ -49239,7 +48896,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "否定祈使句 Don't walk through...（直接命令禁止）vs 動名詞主詞 Walking through flooding water is dangerous（陳述事實，動詞用單數 is）。",
         "examVariations": "常考於颱風防災海報填空、Don't 與 Doesn't 祈使句辨析及 U16 介系詞綜合選填。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u16_39",
@@ -49331,6 +48989,619 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "U16 的介系詞（interested in / afraid of / good at / famous for / different from）緊接在形容詞後並要求名詞或 V-ing；U17 的動態介系詞（into / through / over / around）緊接在動作動詞後表示移動路線。",
         "examVariations": "常見於 Week 14 期末綜合造句、安全指示海報改寫及看圖合併句子題。"
+      },
+      "is_week16": true
+    },
+    {
+      "id": "q_w16_odg3_u16_40",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W14 Part C 實戰補強：單數 was + curious about + so 結果子句",
+      "part_title": "Part C: Write a sentence using Adjective + Preposition + so...",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must state the result of this feeling:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + so ...",
+      "tense_hint": "Check 3 things: singular 'was' (NOT were), curious ABOUT (NOT of), and a complete past-tense result clause after 'so'!",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 4,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W16_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_PREP_COLLOCATION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "Choose a preposition from the box and write a complete sentence using [the cat / curious]. Your sentence must state the result starting with \"so ...\":",
+      "answer": "The cat was curious about the box in the living room, so it jumped inside to look.",
+      "options": [],
+      "self_check": [
+        "單數主詞 The cat 後方過去式 be 動詞是否寫成 was（絕不可誤寫成 *The cat were）",
+        "是否選用正確介系詞 about 與 curious 搭配（curious about，不可寫成 *curious of）",
+        "逗號＋so 後方結果子句是否包含完整「主詞 it＋過去式動詞（如 jumped）」且沒有漏掉主詞或忘記變化動詞"
+      ],
+      "explanation": {
+        "point": "W14 Part C 公式造句：單數主詞 The cat + was curious about + 受詞 + , so + 過去式結果子句",
+        "examPurpose": "針對 Week 14 真卷 Part C 第 3 題暴露的三重失分點（單數誤用 were、curious of 錯配、so 子句漏主詞與動詞變化）進行精準單點補強。",
+        "correctReason": "主詞 The cat 為第三人稱單數，過去情境必須搭配 was；形容「對某物好奇」固定使用 curious about；結果子句承接前面過去時態，補上代名詞主詞 it 並將動作改為過去式 jumped。",
+        "note": "Part C 與 W12 Part A 最大的差別在連接詞：Part A 用 because 寫「原因」，Part C 用 , so 寫「結果」，且逗號通常放在 so 前方。",
+        "trap": "W14 真卷實考高頻三連錯：把 The cat was 寫成 *The cat were；受中文「的」干擾寫成 *curious of；擦改後在 so 後漏掉主詞 it 或把動詞寫成原形 *jump。",
+        "commonTraps": [
+          "單數主詞誤用 were（ENG_UNCOUNTABLE_SVA）：只要主詞不是複數（如 the cat / my sister），過去式一律用 was，看到 were 先停手檢查。",
+          "介系詞與結果子句動詞雙雷（ENG_PREP_COLLOCATION / ENG_TENSE_MISMATCH）：curious 固定配 about（不可配 of），且 so 後必須有「主詞＋對齊時態的動詞」。"
+        ],
+        "steps": [
+          "① 判定主詞單複數：The cat 是單數 ➔ 過去式 be 動詞用 was（不寫 were）",
+          "② 鎖定詞庫介系詞：curious 固定搭 about ➔ was curious about the box in the living room",
+          "③ 加上結果連接詞 , so：補齊主詞 it 與過去式動詞 jumped ➔ , so it jumped inside to look."
+        ],
+        "insight": "💡 動筆前先喊口訣：「單數 was、複數 were；好奇 curious 配 ABOUT；so 後主詞＋動詞不能漏！」",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 W14 Part C 五格結果句構槽（單數過去式＋curious about）",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 單數主詞",
+                "text": "The cat",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 單數 be 動詞",
+                "text": "was",
+                "accent": "ok"
+              },
+              {
+                "role": "3. 形容詞＋介系詞",
+                "text": "curious about",
+                "accent": "warn"
+              },
+              {
+                "role": "4. 受詞",
+                "text": "the box in the living room,",
+                "accent": "pri"
+              },
+              {
+                "role": "5. so 結果子句",
+                "text": "so it jumped inside to look.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 第 2 格鎖死單數 was、第 3 格鎖死 about、第 5 格檢查 it jumped 時態對齊！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "interested in ... , so ...",
+          "eager to know about ... , so ..."
+        ],
+        "grammarCompare": "curious about（對...感到好奇，接名詞或 V-ing）vs curious to know/see（好奇想知道／想看，接不定詞 to V）；不可寫 *curious of。",
+        "examVariations": "常出現在 Week 14/16 句型改寫 Part C、錯題改錯（修正 *were 與 *curious of）及克漏字介系詞選填。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u16_41",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W14 Part C 實戰補強：複數 were + surprised by + so 結果子句",
+      "part_title": "Part C: Write a sentence using Adjective + Preposition + so...",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must state the result of this feeling:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + so ...",
+      "tense_hint": "Check 3 things: plural 'were' for 'The students', surprised BY (or AT), and past-tense verb in the 'so' clause!",
+      "difficulty": "★★☆☆☆",
+      "difficulty_level": 2,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W16_T2",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "trapCode": "ENG_PREP_COLLOCATION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "Choose a preposition from the box and write a complete sentence using [the students / surprised]. Your sentence must state the result starting with \"so ...\":",
+      "answer": "The students were surprised by the sudden snow, so they ran outside to watch.",
+      "options": [],
+      "self_check": [
+        "複數主詞 The students 後方過去式 be 動詞是否正確寫成 were（不可寫成 *was）",
+        "surprised 後方是否搭配課本標準介系詞 by（或 at），而非誤寫成 *surprised of / *surprised with",
+        "so 後方結果子句代名詞是否用複數 they 且動詞 ran 與前面 were 維持過去式一致"
+      ],
+      "explanation": {
+        "point": "W14 Part C 公式造句：複數主詞 The students + were surprised by + 受詞 + , so + 過去式結果子句",
+        "examPurpose": "建立單複數主謂一致的對比直覺（複數主詞配 were，單數配 was），同時鞏固課本高頻搭配 surprised by 與過去式結果句書寫。",
+        "correctReason": "The students 結尾有 -s 為複數主詞，過去式必須用 were；對突發事件或消息感到驚訝時，課本固定使用 surprised by（亦可用 at）；結果子句以複數代名詞 they 指代學生並使用過去式動詞 ran。",
+        "note": "注意 surprised 是過去分詞當形容詞（人感到驚訝），surprising 才用來修飾令人驚訝的事物。",
+        "trap": "易錯陷阱：複數主詞誤寫成 *The students was，或把 surprised 搭配成 *surprised about / *surprised of，以及 so 子句忘記把 run 改成過去式 ran。",
+        "commonTraps": [
+          "介系詞誤搭陷阱（ENG_PREP_COLLOCATION）：受 excited about / proud of 干擾，常把 surprised 寫成 *surprised about 或 *surprised of，課本標準搭配為 surprised by。",
+          "前後時態與代名詞不合（ENG_TENSE_MISMATCH）：主句用 were 時，so 後面不可寫成 *so they run outside（漏轉過去式 ran）。"
+        ],
+        "steps": [
+          "① 判定主詞單複數：The students 有複數 -s ➔ 過去式用 were",
+          "② 選用詞庫介系詞：surprised 搭 by ➔ were surprised by the sudden snow",
+          "③ 寫出 , so 結果句：用複數代名詞 they 接過去式動詞 ran ➔ , so they ran outside to watch."
+        ],
+        "insight": "💡 複數主詞（parents / students）才配 WERE；對突發事件「被嚇到／驚訝」用 surprised BY！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 W14 Part C 五格結果句構槽（複數過去式＋surprised by）",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 複數主詞",
+                "text": "The students",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 複數 be 動詞",
+                "text": "were",
+                "accent": "ok"
+              },
+              {
+                "role": "3. 形容詞＋介系詞",
+                "text": "surprised by",
+                "accent": "warn"
+              },
+              {
+                "role": "4. 受詞",
+                "text": "the sudden snow,",
+                "accent": "pri"
+              },
+              {
+                "role": "5. so 結果子句",
+                "text": "so they ran outside to watch.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 主詞有 -s（The students）用 were，結果子句動詞 ran 同步過去式！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "amazed by ... , so ...",
+          "shocked at ... , so ..."
+        ],
+        "grammarCompare": "surprised by＋名詞（被某事驚訝，強調觸發驚訝的原因/事物）vs surprised at＋人或事（對...感到意外，兩者在部分語境可互換，但本單元課文主推 surprised by）。",
+        "examVariations": "常考單複數主詞混出（The student vs The students）與不規則過去式動詞（ran / bought / saw）在 so 子句的應用。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u16_42",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W14 Part C 實戰補強：單數 was + disappointed with + so 結果子句",
+      "part_title": "Part C: Write a sentence using Adjective + Preposition + so...",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must state the result of this feeling:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + so ...",
+      "tense_hint": "Check 3 things: singular 'was' for 'My best friend', disappointed WITH a score (NOT by/of), and past-tense verb after 'so'!",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 6,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W16_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_PREP_COLLOCATION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "Choose a preposition from the box and write a complete sentence using [my best friend / disappointed]. Your sentence must state the result starting with \"so ...\":",
+      "answer": "My best friend was disappointed with his quiz score, so he studied harder for the next test.",
+      "options": [],
+      "self_check": [
+        "單數主詞 My best friend 後是否使用 was 而非誤寫成 *were",
+        "對成績或結果感到失望是否使用 disappointed with（不可寫成 *disappointed by 或 *disappointed of）",
+        "disappointed 拼寫是否正確（一個 s、兩個 p：d-i-s-a-p-p-o-i-n-t-e-d）且 so 子句動詞 studied 使用過去式"
+      ],
+      "explanation": {
+        "point": "W14 Part C 公式造句：單數主詞 My best friend + was disappointed with + 具體事物 + , so + 過去式結果子句",
+        "examPurpose": "精準復刻 Week 14 真卷 Part C 第 4 題雙失分點，訓練區分 disappointed with（對事物／成績）與 surprised by 的介系詞界線，並根除單數主詞誤用 were 的慣性錯誤。",
+        "correctReason": "My best friend 是單數主詞（一位好朋友），過去式 be 動詞必須用 was；對測驗分數或具體結果感到失望固定用 disappointed with（對某人的表現才用 in）；後半句承接過去時態，用 he studied harder 表達結果。",
+        "note": "注意拼寫細節：disappointed 是 dis + appointed，只有一個 s 和兩個 p，且 study 過去式要去 y 加 ied 變成 studied。",
+        "trap": "W14 真卷實考真實扣分：學生寫成 *My best friend were disappointed by his score，一口氣踩中「單數誤用 were」與「對分數失望誤用 by」兩項紅筆扣分！",
+        "commonTraps": [
+          "與 surprised by 混淆誤寫 *disappointed by（ENG_PREP_COLLOCATION）：雖然中文都有「被...弄得失望／驚訝」的感覺，但 3C 考卷規定對成績／事物失望用 disappointed with（或 in 人）。",
+          "單數主詞誤用 were（ENG_UNCOUNTABLE_SVA）：friend 沒有加 -s，絕對不能寫 *My best friend were。"
+        ],
+        "steps": [
+          "① 檢查主詞單複數：My best friend 無 -s ➔ 單數用 was",
+          "② 對照失望物件：his quiz score 是具體成績事物 ➔ 搭配介系詞 with（disappointed with）",
+          "③ 寫出 , so 結果句：主詞 he + 過去式動詞 studied ➔ , so he studied harder for the next test."
+        ],
+        "insight": "💡 成績不好「對分數失望」用 disappointed WITH（不用 by）；只有一個朋友用 WAS！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ W14 真卷紅筆批改對照：disappointed with vs 錯寫拆解",
+          "data": {
+            "headers": [
+              "句子片段",
+              "W14 真卷扣分錯寫 ❌",
+              "滿分修正寫法 ✅"
+            ],
+            "rows": [
+              [
+                "單數主詞＋be 動詞",
+                "My best friend were",
+                "My best friend was"
+              ],
+              [
+                "對分數失望介系詞",
+                "disappointed by his score",
+                "disappointed with his quiz score"
+              ],
+              [
+                "so 結果子句動詞",
+                "so he study harder",
+                "so he studied harder"
+              ]
+            ]
+          },
+          "caption": "📊 把紅筆圈錯的三個位置變成反射檢查點，Part C 直接拿滿分！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "unhappy with ... , so ...",
+          "upset about ... , so ..."
+        ],
+        "grammarCompare": "disappointed with＋事物/結果（對某件東西或分數失望）vs disappointed in＋人（對某人的品行或表現感到失望，如 disappointed in him）。",
+        "examVariations": "Week 14/16 期末考極高頻考出 [my best friend / disappointed] 或 [the coach / disappointed] 測試單數 was 與 with/in 的區別。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u16_43",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W14 Part C 實戰補強：複數現在式 are + worried about + so 結果子句",
+      "part_title": "Part C: Write a sentence using Adjective + Preposition + so...",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must state the result of this feeling:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + so ...",
+      "tense_hint": "Try present tense here: plural 'are' for 'My parents', worried ABOUT, and present-tense 'check' in the 'so' clause!",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W16_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_PREP_COLLOCATION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_TENSE_MISMATCH",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "Choose a preposition from the box and write a complete present-tense sentence using [my parents / worried]. Your sentence must state the result starting with \"so ...\":",
+      "answer": "My parents are worried about the heavy rain, so they check the weather report every hour.",
+      "options": [],
+      "self_check": [
+        "複數主詞 My parents 在現在式下是否使用 are（不可寫成 *is，若改過去式則須與後句同步）",
+        "worried 後方是否搭配正確介系詞 about（worried about，不可誤寫成 *worried for / *worried with）",
+        "逗號＋so 結果子句中主詞 they 與現在式動詞 check 是否保留且前後時態一致"
+      ],
+      "explanation": {
+        "point": "W14 Part C 公式造句：複數主詞 My parents + are worried about + 受詞 + , so + 現在式結果子句",
+        "examPurpose": "切換為現在式常態情境，測驗學生對複數主詞現在式 be 動詞（are）與 worried about 搭配，以及前後時態一致性（are ... so they check）的掌握。",
+        "correctReason": "題目指定現在式，複數主詞 My parents 必配 are；對天氣或特定狀況感到憂慮固定使用 worried about；結果子句以 they check 表達經常性動作，與前面現在式 are 時態完全呼應。",
+        "note": "若將主句改為過去式 My parents were worried about...，後方結果子句也必須跟著改成過去式 , so they checked...。",
+        "trap": "常見失誤：把 worried about 錯寫成 *worried for 或 *worried of；或者寫了現在式 are worried 後，後面卻突然跳成過去式 *checked。",
+        "commonTraps": [
+          "介系詞誤選 for / of（ENG_PREP_COLLOCATION）：雖然中文常說「為...擔心」，英文表達對某狀況感到焦慮憂心一律用 worried about。",
+          "前後子句時態錯亂（ENG_TENSE_MISMATCH）：主句用現在式 are，結果子句就要用現在式 check（不可突然混入過去式動詞）。"
+        ],
+        "steps": [
+          "① 確認複數與現在式：My parents（複數）＋ 現在式 ➔ are",
+          "② 搭配正確介系詞：worried 固定配 about ➔ are worried about the heavy rain",
+          "③ 串接結果子句：, so they check the weather report every hour.（檢查前後都是現在式）"
+        ],
+        "insight": "💡 「擔心某件事」固定用 worried ABOUT；主句現在式 are，so 後面就用現在式動詞！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 W14 Part C 五格結果句構槽（複數現在式＋worried about）",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 複數主詞",
+                "text": "My parents",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 現在式複數 be",
+                "text": "are",
+                "accent": "ok"
+              },
+              {
+                "role": "3. 形容詞＋介系詞",
+                "text": "worried about",
+                "accent": "warn"
+              },
+              {
+                "role": "4. 受詞",
+                "text": "the heavy rain,",
+                "accent": "pri"
+              },
+              {
+                "role": "5. 現在式結果子句",
+                "text": "so they check the weather report every hour.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 第 2 格與第 5 格時態鎖定「現在式＋複數」，完全對齊不跳針！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "nervous about ... , so ...",
+          "anxious about ... , so ..."
+        ],
+        "grammarCompare": "worried about（形容詞狀態：感到擔憂，前配 be 動詞）vs worry about（一般動詞動作：為...擔憂，如 Don't worry about the rain，不可寫 *are worry about）。",
+        "examVariations": "常與 be + worry（漏寫 -ed 變成 *are worry about）或時態切換（are vs were）一起考在改錯與造句大題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u16_44",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W14 Part C 實戰補強：單數現在式 is + afraid of + so 第三人稱單數動詞",
+      "part_title": "Part C: Write a sentence using Adjective + Preposition + so...",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must state the result of this feeling:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + so ...",
+      "tense_hint": "Present tense + singular subject 'My little sister': use 'is', afraid OF, and add '-s' to the verb in the 'so' clause (she always sleeps)!",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 6,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W16_T3",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_TENSE_MISMATCH",
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_PREP_COLLOCATION",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Choose a preposition from the box and write a complete present-tense sentence using [my little sister / afraid]. Your sentence must state the result starting with \"so ...\":",
+      "answer": "My little sister is afraid of the dark, so she always sleeps with a night light on.",
+      "options": [],
+      "self_check": [
+        "單數主詞 My little sister 在現在式下是否使用 is（不可誤寫成 *are）",
+        "是否正確搭配 afraid of（不可受 worried about 影響寫成 *afraid about）",
+        "so 後方現在式第三人稱單數主詞 she（搭配 always）的動詞是否加上 -s 寫成 sleeps（不可漏寫 -s 寫成 *always sleep）"
+      ],
+      "explanation": {
+        "point": "W14 Part C 公式造句：單數主詞 My little sister + is afraid of + 名詞 + , so + 第三人稱單數動詞 (-s)",
+        "examPurpose": "同時堵住兩大真卷失分缺口：afraid of 介系詞搭配，以及現在式結果子句遇到第三人稱單數（she / he / it）＋ always 時必須將動詞加 -s。",
+        "correctReason": "表達對某人或某事物感到害怕，課本固定搭配為 afraid of；主詞 My little sister 在現在式中配單數 is；結果子句的主詞 she 是第三人稱單數，配合頻率副詞 always，動詞 sleep 必須加 -s 成為 sleeps。",
+        "note": "若受詞是動作（例如怕黑睡不著、害怕走過暗巷），afraid of 後方動詞也要記得加 -ing（afraid of walking in the dark）。",
+        "trap": "W14 真卷第 3 題型態同源陷阱：寫到 so she always ... 時忘了第三人稱單數變化，直接抄出原形 *always sleep（如同真卷錯寫 *always walk）；或受 worried about 干擾誤寫 *afraid about。",
+        "commonTraps": [
+          "so 子句漏第三人稱單數 -s（ENG_TENSE_MISMATCH）：主詞是 he / she / it 且全句為現在式習慣（always），動詞一定要加 -s（sleeps / walks），絕不可留原形！",
+          "害怕介系詞錯配（ENG_PREP_COLLOCATION）：害怕某物固定是 afraid of（與 scared of 相同），不可誤寫成 *afraid about 或 *afraid to the dark。"
+        ],
+        "steps": [
+          "① 鎖定單數現在式：My little sister（單數）＋ 現在式 ➔ is",
+          "② 配對害怕介系詞：afraid 固定配 of ➔ is afraid of the dark",
+          "③ 檢查結果子句三單：, so she always sleeps...（圈出 she 確認動詞有加 -s！）"
+        ],
+        "insight": "💡 現在式「he / she / it ＋ always」後面動詞必加 -s！怕什麼東西固定用 afraid OF！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 現在式結果子句第三人稱單數 & afraid 介系詞雙檢核表",
+          "data": {
+            "headers": [
+              "檢查項目",
+              "常見失分錯寫 ❌",
+              "滿分正確寫法 ✅"
+            ],
+            "rows": [
+              [
+                "單數主詞現在式 be",
+                "My little sister are",
+                "My little sister is"
+              ],
+              [
+                "害怕搭配介系詞",
+                "afraid about / for the dark",
+                "afraid of the dark"
+              ],
+              [
+                "so 子句三單習慣動詞",
+                "so she always sleep",
+                "so she always sleeps"
+              ]
+            ]
+          },
+          "caption": "📊 寫完對照三行紅綠燈：is、of、sleeps(-s) 全數對勾就穩拿滿分！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "scared of ... , so ...",
+          "frightened of ... , so ..."
+        ],
+        "grammarCompare": "afraid of＋名詞/V-ing（害怕某事物或某動作發生）vs afraid to＋原形動詞（不敢做某個動作，如 afraid to go out alone）。",
+        "examVariations": "常與 afraid of V-ing、第三人稱單數動詞變化（always walks / sleeps）合併測驗於改錯與句子造寫。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u16_45",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W14 Part C 實戰補強：複數過去式 were + proud of + 不規則過去式結果子句",
+      "part_title": "Part C: Write a sentence using Adjective + Preposition + so...",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must state the result of this feeling:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + so ...",
+      "tense_hint": "Plural past tense 'were' + proud OF + irregular past verb in the 'so' clause (check spelling of 'bought', NOT 'bough')!",
+      "difficulty": "★★★★★",
+      "difficulty_level": 8,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W16_T3",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCode": "ENG_SPELLING_PHONICS",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_SPELLING_PHONICS",
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "Choose a preposition from the box and write a complete past-tense sentence using [our teachers / proud]. Your sentence must state the result starting with \"so ...\":",
+      "answer": "Our teachers were proud of our team's hard work, so they bought us ice cream after the game.",
+      "options": [],
+      "self_check": [
+        "複數主詞 Our teachers 是否搭配複數過去式 were（不可錯寫成 *was）",
+        "是否使用課本固定搭配 proud of（不可受中文影響寫成 *proud about / *proud for）",
+        "結果子句不規則過去式動詞是否拼寫完整（例如 bought 結尾必有 t，不可漏寫成 *bough）"
+      ],
+      "explanation": {
+        "point": "W14 Part C 壓軸綜合題：複數主詞 Our teachers + were proud of + 受詞 + , so + 不規則過去式 bought",
+        "examPurpose": "統整檢核複數過去式 were、高頻搭配 proud of，並刻意重現 Week 14 真卷 Part C 第 1 題「bought 漏尾字母 t 寫成 bough」的不規則動詞拼寫地雷。",
+        "correctReason": "主詞 Our teachers 為複數，過去式搭配 were；表示「以...為榮、感到驕傲」固定用 proud of；逗號接 so 引導結果子句，動詞 buy 的過去式必須完整拼寫為 b-o-u-g-h-t（含結尾 /t/ 音字母 t）。",
+        "note": "同屬 -ought 家族的不規則過去式還有 bring → brought、think → thought、fight → fought，結尾通通都有字母 t。",
+        "trap": "雙重隱藏扣分：將 proud of 誤寫為 *proud about / *proud for；以及寫出 *so they bough us ice cream（與 W14 真卷第 1 題 bough me a dog 同款拼字漏字錯誤）。",
+        "commonTraps": [
+          "不規則過去式拼字漏字母（ENG_SPELLING_PHONICS）：buy 的過去式 bought 結尾必有 t，寫成 *bough 會直接變成「樹枝」而被紅筆圈錯扣分！",
+          "驕傲搭配介系詞錯誤（ENG_PREP_COLLOCATION）：「為某人或某事感到驕傲」只能用 proud of，不可混用 about 或 for。"
+        ],
+        "steps": [
+          "① 確認複數過去式：Our teachers（有 -s）➔ were",
+          "② 鎖定固定搭配：proud 必搭 of ➔ were proud of our team's hard work",
+          "③ 串接過去式結果子句：, so they bought us ice cream after the game.（逐字母檢查 b-o-u-g-h-t 結尾 t！）"
+        ],
+        "insight": "💡 以你為榮 proud OF；買了東西是 bough「T」— 沒有 t 的 bough 就少了一分！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ W14 Part C 過去成就與獎勵結果時間軸",
+          "data": {
+            "events": [
+              {
+                "time": "比賽結束當下 (Past)",
+                "label": "Our teachers were proud of our team's hard work",
+                "highlight": true
+              },
+              {
+                "time": "隨後的獎勵結果 (Past)",
+                "label": "so they bought us ice cream after the game",
+                "highlight": true
+              }
+            ],
+            "rule": "複數主詞配 were、proud 固定配 of，且兩端同為過去事件時，so 後面不規則過去式 bought 務必拼對結尾 t"
+          },
+          "caption": "📊 先對齊兩段過去式（were ... so they bought），再檢查 proud OF 與 bought 尾字母 t！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "pleased with ... , so ...",
+          "happy with ... , so ..."
+        ],
+        "grammarCompare": "be proud of＋名詞/代名詞/V-ing（形容詞片語：對...感到驕傲）vs take pride in＋名詞/V-ing（名詞片語：以...自豪），兩者介系詞不同（of vs in）。",
+        "examVariations": "常見於 Week 14/16 Part C 結果句造寫，常同時測驗 proud of 搭配與 bought / brought / gave 等不規則過去式拼寫。"
       }
     },
     {
@@ -49388,7 +49659,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Mrs. Washington saved an extra big slice of pie for a good little ________ she knows.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_02",
@@ -49445,7 +49717,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Mrs. Willie Mae Washington dug up orange ________ to bake a warm autumn pie.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_03",
@@ -49502,7 +49775,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Mr. Singh carried away a basket full of fresh ________ from the community garden.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_04",
@@ -49559,7 +49833,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Standing higher than all the plants and climbing ________ was a giant golden sunflower.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_05",
@@ -49616,7 +49891,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Marisol planted her precious seed in the small community ________.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_06",
@@ -49673,7 +49949,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "A golden ________ shone on the street as cheerful neighbors gathered together.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_07",
@@ -49730,7 +50007,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "A creative group of ________ wanted to paint a beautiful mural on the brick wall.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_08",
@@ -49787,7 +50065,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "The neighbors worked side by side to build a warm ________ where everyone helped.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_09",
@@ -49844,7 +50123,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "A large ________ of smiling people filled the street like on a holiday.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_10",
@@ -49901,7 +50181,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Mrs. Anderson pushed her metal ________ along the street.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_11",
@@ -49958,7 +50239,8 @@ const ENGLISH_DATA = {
       "target_pos": "動詞 (Verb) / 名詞",
       "masked_example": "Every morning Marisol went to ________ her little green sprout.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_12",
@@ -50015,7 +50297,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective)",
       "masked_example": "Marisol was very ________ about what kind of plant would grow from the seed.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_13",
@@ -50073,7 +50356,8 @@ const ENGLISH_DATA = {
       "masked_example": "Mrs. Washington said there is a time to ________ and a time to die.",
       "masked_example_chi": "Washington 太太說萬物皆有盛開之時，也有衰亡之日。",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_14",
@@ -50130,7 +50414,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective)",
       "masked_example": "Marisol was too heartbroken to look at the ________ lot where her sunflower had stood.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_15",
@@ -50187,7 +50472,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective)",
       "masked_example": "The city allowed neighbors to plant flowers in the ________ lot on the corner.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_16",
@@ -50244,7 +50530,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective)",
       "masked_example": "The brave little girl stood ________ when working hard in the soil.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_17",
@@ -50301,7 +50588,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective)",
       "masked_example": "When the plant became ________, its yellow petals opened wide in the sun.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_18",
@@ -50343,7 +50631,8 @@ const ENGLISH_DATA = {
         "examVariations": "常見改寫題：She wants to know about X. -> She is curious about X."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_19",
@@ -50385,7 +50674,8 @@ const ENGLISH_DATA = {
         "examVariations": "句子合併題：The basket had many beans. Mr. Singh was happy. -> Mr. Singh was proud of the basket full of beans."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_20",
@@ -50427,7 +50717,8 @@ const ENGLISH_DATA = {
         "examVariations": "三合一辨析題：Apples are good for you, she is good at sports, and it is good of you to help."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_21",
@@ -50469,7 +50760,8 @@ const ENGLISH_DATA = {
         "examVariations": "情節問答題：Where did Marisol plant her seed? -> She planted it in a vacant lot in her neighborhood."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_22",
@@ -50511,7 +50803,8 @@ const ENGLISH_DATA = {
         "examVariations": "主題探討題：What does the mural represent? -> It represents everlasting happiness and community unity."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_23",
@@ -50551,7 +50844,8 @@ const ENGLISH_DATA = {
         "examVariations": "改寫題：She wants to know about the flower. = She is curious about the flower."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_24",
@@ -50591,7 +50885,8 @@ const ENGLISH_DATA = {
         "examVariations": "對話填空：The teacher was surprised at all your mistakes."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_25",
@@ -50631,7 +50926,8 @@ const ENGLISH_DATA = {
         "examVariations": "反義對比：happy with (滿意) vs disappointed with (失望)。"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_26",
@@ -50671,7 +50967,8 @@ const ENGLISH_DATA = {
         "examVariations": "分類題：Which crop grows in the ground? (A) Sweet potatoes (B) Apples (C) Pumpkins."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_27",
@@ -50711,7 +51008,8 @@ const ENGLISH_DATA = {
         "examVariations": "寫作練習：Pumpkins and beans grow on vines in the community garden."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_28",
@@ -50751,7 +51049,8 @@ const ENGLISH_DATA = {
         "examVariations": "情節判斷題：What was Marisol's plant at the beginning? (A single mystery seed)."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_29",
@@ -50791,7 +51090,8 @@ const ENGLISH_DATA = {
         "examVariations": "明喻修辭：The flower was brighter than a yellow taxi (運用比喻描寫耀眼金黃)。"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_30",
@@ -50831,7 +51131,8 @@ const ENGLISH_DATA = {
         "examVariations": "角色安慰對話：Mrs. Rodriguez told her to save the seeds and plant again next spring."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_31",
@@ -50871,7 +51172,8 @@ const ENGLISH_DATA = {
         "examVariations": "同義字代換：She walked to the vacant lot. = She walked to the empty lot."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_od3_u16_32",
@@ -50911,7 +51213,8 @@ const ENGLISH_DATA = {
         "examVariations": "主旨題：What kept happiness in the garden? -> The mural painted by caring teenagers."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_01",
@@ -50969,7 +51272,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective)",
       "masked_example": "I don't know how you can be so ________, Nora, after so much time in space.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_02",
@@ -51027,7 +51331,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective)",
       "masked_example": "I remember Nora being quiet, but ________ when she was little.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_03",
@@ -51085,7 +51390,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective)",
       "masked_example": "Rayyan, you were always so ________, I don't think you can be rude.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_04",
@@ -51143,7 +51449,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective)",
       "masked_example": "Their ________ parents left Earth years before with a group of explorers to live on planet Regulus.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_05",
@@ -51202,7 +51509,8 @@ const ENGLISH_DATA = {
       "masked_example": "His twin sister, Nora, knew that Rayyan talked a lot when he was ________.",
       "masked_example_chi": "他的雙胞胎妹妹諾拉心裡明白，拉揚感到緊張時就會說個不停。",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_06",
@@ -51261,7 +51569,8 @@ const ENGLISH_DATA = {
       "masked_example": "Sorry, I don't mean to be ________, but I don't remember you.",
       "masked_example_chi": "抱歉，我不是故意沒禮貌，但我記不得妳了。",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_07",
@@ -51320,7 +51629,8 @@ const ENGLISH_DATA = {
       "masked_example": "Yes, I'm Rayyan, and this is Nora. She's the ________ one.",
       "masked_example_chi": "是的，我是拉揚，這是諾拉。她比較害羞。",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_08",
@@ -51378,7 +51688,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective)",
       "masked_example": "Nora just smiled and looked ________ as she recognized cousin Irdina.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_09",
@@ -51436,7 +51747,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective)",
       "masked_example": "If you're more ________, you probably like to play team sports like soccer or basketball.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_10",
@@ -51495,7 +51807,8 @@ const ENGLISH_DATA = {
       "masked_example": "If you're quiet, you may ________ an individual sport, like tennis or golf.",
       "masked_example_chi": "如果你比較安靜，你可能會偏好網球或高爾夫球等個人運動。",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_11",
@@ -51554,7 +51867,8 @@ const ENGLISH_DATA = {
       "masked_example": "Are you usually ________ or usually laughing? How would you describe yourself?",
       "masked_example_chi": "你通常是神情嚴肅還是總是笑口常開？你會如何描述自己？",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_12",
@@ -51612,7 +51926,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "The ________ make sure they have crafts to do and games to play at the family reunion.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_13",
@@ -51670,7 +51985,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective)",
       "masked_example": "Tennis and golf are examples of ________ sports that you can play on your own.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_14",
@@ -51729,7 +52045,8 @@ const ENGLISH_DATA = {
       "masked_example": "He talked almost ________ all morning to everyone on the shuttle.",
       "masked_example_chi": "整個早晨他在太空梭上幾乎滔滔不絕地跟每個人說話。",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_15",
@@ -51772,7 +52089,8 @@ const ENGLISH_DATA = {
         "examVariations": "原因分析題：Why did Rayyan talk nonstop? -> Because he was very nervous."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_16",
@@ -51815,7 +52133,8 @@ const ENGLISH_DATA = {
         "examVariations": "同義句改寫：I don't want to seem impolite. -> I don't mean to be rude."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_17",
@@ -51858,7 +52177,8 @@ const ENGLISH_DATA = {
         "examVariations": "細節推論題：What did Irdina think of young Nora? -> She was quiet, but confident."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_18",
@@ -51901,7 +52221,8 @@ const ENGLISH_DATA = {
         "examVariations": "句型轉換題：They like soccer better than tennis. -> They prefer soccer to tennis."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_19",
@@ -51944,7 +52265,8 @@ const ENGLISH_DATA = {
         "examVariations": "平行結構改錯題：She prefers swimming to run in the park. (run -> running)"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_20",
@@ -51987,7 +52309,8 @@ const ENGLISH_DATA = {
         "examVariations": "句子合併題：Do not speak loudly in the library. It is rude. -> It is rude to speak loudly in the library."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_21",
@@ -52030,7 +52353,8 @@ const ENGLISH_DATA = {
         "examVariations": "簡答題：How do we know Rayyan was nervous? -> Because he talked nonstop all morning."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_22",
@@ -52073,7 +52397,8 @@ const ENGLISH_DATA = {
         "examVariations": "角色對比題：How was Nora different from Rayyan? -> Rayyan was nervous and talkative, while Nora was calm and confident."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_23",
@@ -52114,7 +52439,8 @@ const ENGLISH_DATA = {
         "examVariations": "介系詞選填：He prefers swimming _______ running. (正解：to)"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_24",
@@ -52155,7 +52481,8 @@ const ENGLISH_DATA = {
         "examVariations": "改錯題：I don't mean to be rudely to my classmates. (rudely -> rude)"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_25",
@@ -52196,7 +52523,8 @@ const ENGLISH_DATA = {
         "examVariations": "語意辨析題：Why are you _______ so silly today? (正解：being)"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_26",
@@ -52237,7 +52565,8 @@ const ENGLISH_DATA = {
         "examVariations": "虛主詞轉換題：Interrupting the speaker is rude. -> It is rude _______ the speaker. (to interrupt)"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_27",
@@ -52278,7 +52607,8 @@ const ENGLISH_DATA = {
         "examVariations": "平行結構改錯：He prefers playing tennis to watch television. (watch -> watching)"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_28",
@@ -52319,7 +52649,8 @@ const ENGLISH_DATA = {
         "examVariations": "細節是非題：Did Rayyan talk a lot because he was bored? (No, because he was nervous.)"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_29",
@@ -52360,7 +52691,8 @@ const ENGLISH_DATA = {
         "examVariations": "背景細節題：Where did the twins grow up? -> On the planet Regulus."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_30",
@@ -52401,7 +52733,8 @@ const ENGLISH_DATA = {
         "examVariations": "角色對比題：Who remembered cousin Irdina first? -> Nora did."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_31",
@@ -52442,7 +52775,8 @@ const ENGLISH_DATA = {
         "examVariations": "主旨歸納題：What is the main idea of Personalities and Sports? (Sports show our personality.)"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_rww6_u09_32",
@@ -52483,7 +52817,8 @@ const ENGLISH_DATA = {
         "examVariations": "細節填空題：The adults plan activities so the kids don't get _______. (bored)"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_01",
@@ -52540,7 +52875,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Early astronomers thought they saw lines on Mars and believed they were great ________ built by aliens.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_02",
@@ -52597,7 +52933,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun) / 形容詞",
       "masked_example": "People wrote stories and made exciting movies about aliens from Mars called ________ visiting Earth.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_03",
@@ -52654,7 +52991,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun, 複數)",
       "masked_example": "________ are simple living things on Earth, and they can live even inside solid rocks.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_04",
@@ -52711,7 +53049,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective) / 副詞",
       "masked_example": "Scientists think that there might be liquid water in the soil or even in ________ rivers on Mars.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_05",
@@ -52768,7 +53107,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞 (Adjective) / 名詞",
       "masked_example": "When scientists look for life on other planets, they always look for places that have ________ water.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_06",
@@ -52825,7 +53165,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Saturn's largest moon, Titan, is the only moon in our solar system with a thick ________.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_07",
@@ -52882,7 +53223,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun, 複數)",
       "masked_example": "The rivers, lakes, and clouds on Saturn's moon Titan are made of chemicals called ________.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_08",
@@ -52939,7 +53281,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun) / 形容詞",
       "masked_example": "In science fiction stories, ________ are intelligent living things visiting us from another world.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_09",
@@ -52996,7 +53339,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun, 縮寫)",
       "masked_example": "Sometimes people see unusual flying objects in the sky called ________, but they are usually weather balloons.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_10",
@@ -53053,7 +53397,8 @@ const ENGLISH_DATA = {
       "target_pos": "動詞 (Verb)",
       "masked_example": "Early astronomers could only ________ aliens building cities and canals across the red planet.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_11",
@@ -53110,7 +53455,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "An ________ uses powerful optical and space telescopes to observe distant stars and planets.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_12",
@@ -53167,7 +53513,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Scientists believe there are billions of galaxies and millions of Earth-like planets in the ________.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_13",
@@ -53224,7 +53571,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Our solar system is just a tiny part of a massive spiral system of stars called the Milky Way ________.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_14",
@@ -53281,7 +53629,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun, 單複數同形)",
       "masked_example": "Some people thought the glowing lights were alien ________, but they were actually high-altitude balloons.",
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_15",
@@ -53352,7 +53701,8 @@ const ENGLISH_DATA = {
         "examVariations": "問答題變形：What do astrobiologists search for first when exploring planets? -> Liquid water."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_16",
@@ -53394,7 +53744,8 @@ const ENGLISH_DATA = {
         "examVariations": "名詞解釋題：Explain why Earth is in the habitable zone while Venus and Mars are not."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_17",
@@ -53456,7 +53807,8 @@ const ENGLISH_DATA = {
         "examVariations": "閱讀理解改寫：What geological clues prove that Mars was once a wet planet?"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_18",
@@ -53522,7 +53874,8 @@ const ENGLISH_DATA = {
         "examVariations": "是非推論題：True or False: Europa has liquid oceans on its outer surface. (False)"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_19",
@@ -53564,7 +53917,8 @@ const ENGLISH_DATA = {
         "examVariations": "寫作句型應用：How can robots assist scientists in extreme environments?"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_20",
@@ -53606,7 +53960,8 @@ const ENGLISH_DATA = {
         "examVariations": "閱讀問答題：Why do astronomers need space telescopes to detect Earth-like exoplanets?"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_21",
@@ -53677,7 +54032,8 @@ const ENGLISH_DATA = {
         "examVariations": "句型轉換題：Perhaps alien life exists on Europa. -> Alien life might exist on Europa."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_22",
@@ -53743,7 +54099,8 @@ const ENGLISH_DATA = {
         "examVariations": "段考句型改寫：Venus is so hot that it cannot have liquid oceans. -> Venus is too hot to have liquid oceans."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_23",
@@ -53812,7 +54169,8 @@ const ENGLISH_DATA = {
         "examVariations": "時態選擇題：Astronomers think that there (could be) life in subterranean oceans."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_24",
@@ -53881,7 +54239,8 @@ const ENGLISH_DATA = {
         "examVariations": "非選擇改寫：The lake was too frozen to sail. = The lake was so frozen that boats could not sail."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_25",
@@ -53921,7 +54280,8 @@ const ENGLISH_DATA = {
         "examVariations": "克漏字填空：The planet was (so) faint that ordinary equipment could not detect it."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_26",
@@ -53961,7 +54321,8 @@ const ENGLISH_DATA = {
         "examVariations": "介系詞克漏字：The northern polar cap of Mars is covered (in) frozen carbon dioxide."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_27",
@@ -54025,7 +54386,8 @@ const ENGLISH_DATA = {
         "examVariations": "句子改寫：Astronomers observed mysterious flying objects (called) UFOs in the sky."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_28",
@@ -54065,7 +54427,8 @@ const ENGLISH_DATA = {
         "examVariations": "閱讀是非題：Titan is unique because it is the only moon in the solar system with atmosphere. (True)"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_29",
@@ -54105,7 +54468,8 @@ const ENGLISH_DATA = {
         "examVariations": "多選配合題：Which of the following is NOT an essential requirement for Earth life? -> Gold."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_30",
@@ -54165,7 +54529,8 @@ const ENGLISH_DATA = {
         "examVariations": "閱讀問答：What famous Earth canal inspired the idea of Martian waterways? -> The Panama Canal."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_31",
@@ -54205,7 +54570,8 @@ const ENGLISH_DATA = {
         "examVariations": "推理選擇題：What makes Europa attractive to astrobiologists? -> The presence of subsurface liquid water."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_32",
@@ -54245,7 +54611,8 @@ const ENGLISH_DATA = {
         "examVariations": "閱讀是非題：Most reported UFOs are confirmed to be alien spacecraft. -> False (usually balloons or comets)."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_33",
@@ -54322,7 +54689,8 @@ const ENGLISH_DATA = {
         "examVariations": "問答變體：Why was it difficult for astronomers 100 years ago to see Mars clearly?"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_34",
@@ -54410,7 +54778,8 @@ const ENGLISH_DATA = {
         "examVariations": "改錯練習：Because there aren't any water on the Mars, it only have ice."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_35",
@@ -54491,7 +54860,8 @@ const ENGLISH_DATA = {
         "examVariations": "推論對比題：Why might bacteria survive underground on Mars even though the surface is frozen?"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_36",
@@ -54572,7 +54942,8 @@ const ENGLISH_DATA = {
         "examVariations": "是非與改錯：Scientists expect to find intelligent human-like aliens before bacteria. (False)"
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_space_ch06_37",
@@ -54654,7 +55025,8 @@ const ENGLISH_DATA = {
         "examVariations": "比較問答：Compare why Titan and Europa are both exciting targets in the search for life."
       },
       "is_week13": false,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_01",
@@ -54712,7 +55084,8 @@ const ENGLISH_DATA = {
       "masked_example": "Thomas Edison was an ________ from the United States.",
       "masked_example_chi": "湯瑪斯·愛迪生是一位來自美國的發明家。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_02",
@@ -54770,7 +55143,8 @@ const ENGLISH_DATA = {
       "masked_example": "Wolfgang Amadeus Mozart was a ________ from Austria.",
       "masked_example_chi": "沃夫岡·阿瑪迪斯·莫札特是一位來自奧地利的作曲家。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_03",
@@ -54828,7 +55202,8 @@ const ENGLISH_DATA = {
       "masked_example": "Isaac Newton was a ________ from England.",
       "masked_example_chi": "艾薩克·牛頓是一位來自英國的科學家。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_04",
@@ -54886,7 +55261,8 @@ const ENGLISH_DATA = {
       "masked_example": "Mohandas Gandhi was a ________ from India.",
       "masked_example_chi": "莫罕達斯·甘地是一位來自印度的政治領袖。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_05",
@@ -54944,7 +55320,8 @@ const ENGLISH_DATA = {
       "masked_example": "A ________ is someone who teaches the meaning of life.",
       "masked_example_chi": "哲學家是教導人們生命意義的人。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_06",
@@ -55002,7 +55379,8 @@ const ENGLISH_DATA = {
       "masked_example": "The person I ________ the most is Thomas Edison.",
       "masked_example_chi": "我最欽佩的人是湯瑪斯·愛迪生。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_07",
@@ -55060,7 +55438,8 @@ const ENGLISH_DATA = {
       "masked_example": "Isaac Newton made many important scientific ________.",
       "masked_example_chi": "艾薩克·牛頓做出了許多重要的科學發現。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_08",
@@ -55118,7 +55497,8 @@ const ENGLISH_DATA = {
       "masked_example": "His most famous ________ is the Fifth Symphony.",
       "masked_example_chi": "他最著名的音樂作品是《第五號交響曲》。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_09",
@@ -55176,7 +55556,8 @@ const ENGLISH_DATA = {
       "masked_example": "His most famous ________ is helping India become free.",
       "masked_example_chi": "他最著名的功績是協助印度贏得自由與獨立。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_10",
@@ -55234,7 +55615,8 @@ const ENGLISH_DATA = {
       "masked_example": "Helen Keller overcame her ________ and inspired the world.",
       "masked_example_chi": "海倫·凱勒克服了自身的身體障礙，並激勵了全世界。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_11",
@@ -55292,7 +55674,8 @@ const ENGLISH_DATA = {
       "masked_example": "Thanks to Newton, we understand ________ better.",
       "masked_example_chi": "多虧了牛頓，我們才能更深入理解地心引力。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_12",
@@ -55350,7 +55733,8 @@ const ENGLISH_DATA = {
       "masked_example": "Beethoven composed the famous Fifth ________.",
       "masked_example_chi": "貝多芬創作了著名的《第五號交響曲》。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_13",
@@ -55408,7 +55792,8 @@ const ENGLISH_DATA = {
       "masked_example": "He became successful because he never ________ on his dreams.",
       "masked_example_chi": "他之所以成功，是因為他從未放棄過自己的夢想。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_14",
@@ -55466,7 +55851,8 @@ const ENGLISH_DATA = {
       "masked_example": "Transition words show ________ and connect ideas logically.",
       "masked_example_chi": "因果轉折詞能展現因果影響並將不同觀點合乎邏輯地串聯起來。",
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_15",
@@ -55557,7 +55943,8 @@ const ENGLISH_DATA = {
         "examVariations": "仿寫練習：Isaac Newton was born on January 4, 1643, in Woolsthorpe, England."
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_16",
@@ -55648,7 +56035,8 @@ const ENGLISH_DATA = {
         "examVariations": "身分與成就對比：He was famous as a scientist, and was famous for discovering gravity."
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_17",
@@ -55729,7 +56117,8 @@ const ENGLISH_DATA = {
         "examVariations": "克漏字改錯：Thomas Edison was one of the greatest (inventor / inventors) in the world."
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_18",
@@ -55821,7 +56210,8 @@ const ENGLISH_DATA = {
         "examVariations": "句型轉換：Mozart wrote his first symphony when he was only eight years old."
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_19",
@@ -55902,7 +56292,8 @@ const ENGLISH_DATA = {
         "examVariations": "課文原句比對：Thanks to Keller, disabled people have more hope."
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_20",
@@ -55979,7 +56370,8 @@ const ENGLISH_DATA = {
         "examVariations": "發明家事蹟配對：Thanks to the Wright brothers, modern air travel is fast and convenient."
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_21",
@@ -56060,7 +56452,8 @@ const ENGLISH_DATA = {
         "examVariations": "選擇題題型：Thomas Edison _______ in Ohio in 1847. (A) born (B) was born (C) is born (D) has born (正解：B)"
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_22",
@@ -56150,7 +56543,8 @@ const ENGLISH_DATA = {
         "examVariations": "文法改錯：The great composer died on 1791 at age 35. (on -> in)"
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_23",
@@ -56192,7 +56586,8 @@ const ENGLISH_DATA = {
         "examVariations": "填空題：Helen Keller is one of the most famous (writer / writers) in the world. (正解：writers)"
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_24",
@@ -56268,7 +56663,8 @@ const ENGLISH_DATA = {
         "examVariations": "類似句型改錯：I admire Keller because she never complain about her disabilities. (complain -> complained)"
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_25",
@@ -56356,7 +56752,8 @@ const ENGLISH_DATA = {
         "examVariations": "選詞填空：_______ Isaac Newton, we understand gravity better. (正解：Thanks to)"
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_26",
@@ -56440,7 +56837,8 @@ const ENGLISH_DATA = {
         "examVariations": "句型代換：His most famous composition _______ the Fifth Symphony. (正解：is)"
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_27",
@@ -56528,7 +56926,8 @@ const ENGLISH_DATA = {
         "examVariations": "改錯題：Isaac Newton was one of the greatest scientist in history. (scientist -> scientists)"
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_28",
@@ -56612,7 +57011,8 @@ const ENGLISH_DATA = {
         "examVariations": "寫作提示：Transition words like \"therefore\" and \"for these reasons\" show consequence."
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_29",
@@ -56652,7 +57052,8 @@ const ENGLISH_DATA = {
         "examVariations": "閱讀問答：Why does Ella admire Thomas Edison most of all?"
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_30",
@@ -56692,7 +57093,8 @@ const ENGLISH_DATA = {
         "examVariations": "人物事蹟配對：Match Isaac Newton with \"discovered gravity and formulated laws of motion\"."
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_31",
@@ -56732,7 +57134,8 @@ const ENGLISH_DATA = {
         "examVariations": "閱讀問答：How did Helen Keller help people with disabilities around the world?"
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w12_wr3_u06_32",
@@ -56772,7 +57175,8 @@ const ENGLISH_DATA = {
         "examVariations": "寫作步驟排序：Organize a biography: 1. Introduce admired person 2. Explain deeds 3. Conclude with reasons."
       },
       "is_week13": true,
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_wr3_u06_33",
@@ -56865,7 +57269,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "單一國名零冠詞 (from Italy / England / Austria) vs 聯合複數國名 (from the United States)。",
         "examVariations": "換角仿寫：將 Outline 換成 Galileo Galilei from Italy，同樣檢查 from Italy 不加 the 與 made/was 過去式。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_wr3_u06_34",
@@ -56944,7 +57349,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "made scientific discoveries (發現本已存在之自然律) vs invented new machines (發明創造新裝置)。",
         "examVariations": "句型擴充：寫作時可額外加入 He was one of the greatest scientists in history. 強化主體段評價。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_wr3_u06_35",
@@ -57038,7 +57444,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "study -> studied (子音 + y 去 y 加 ied) vs compose -> composed (字尾 e 直接加 d)。",
         "examVariations": "轉折詞替換：結論句首的 For these reasons, 可換寫為 Therefore, 或 As a result,。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_wr3_u06_36",
@@ -57132,7 +57539,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "be curious about sth (對……感到好奇) vs complain about sth (抱怨某事)，兩者皆搭配介系詞 about。",
         "examVariations": "出題預判：老師常把上週學生寫作卷最常錯的 12–14 個句子拼成一篇短文作為次週 Proofreading 考題。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_wr3_u06_37",
@@ -57212,7 +57620,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "單一國名 (Italy, England, Austria, India) 零冠詞 vs 複數/聯合政體國名 (the United States, the Philippines) 必加 the。",
         "examVariations": "考前口訣測驗：比較 \"an artist from Italy\" 與 \"an inventor from the United States\" 的兩處冠詞規則。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_01",
@@ -57332,7 +57741,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "Instead of + 名詞 (directions) 與 Instead of + 動名詞 (running) 在同一句中平行對稱出現。",
         "examVariations": "3C Dictation 教師不唸任何標點符號，須靠停頓判斷逗號、雙引號與驚嘆號。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_02",
@@ -57440,7 +57850,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "stations, which are called controls (指複數 stations) vs. ..., which means (指代整件事情，動詞用單數 means)。",
         "examVariations": "3C 聽寫常單獨抽考此段作為括號標點與關係子句盲聽評量。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_03",
@@ -57520,7 +57931,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "If someone misses a control (現在式條件) + they won't have... (未來必然結果)。",
         "examVariations": "除聽寫外，第 4 句常改編為閱讀測驗勝負判斷選擇題或問答簡答題。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_04",
@@ -57594,7 +58006,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "need to cross (動詞) vs. likely run along / climb over / go up and down (三個平行原形動詞片語共用 will)。",
         "examVariations": "此段常與第 3 段合併進行整頁總複習盲聽，並衍生空間介系詞填空題。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_05",
@@ -57722,7 +58135,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "前段以條件與轉折邏輯為主 (because / If / but)；後段以對比空間介系詞片語為主 (along / over / up and down)。",
         "examVariations": "比照 Week 5 Page 7 考券，老師常挑選連續兩段全文進行 25 分高比重聽寫測驗。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_06",
@@ -57789,7 +58203,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "單數 a compass；複數 their maps and compasses（以 s 結尾加 -es）。",
         "examVariations": "聽寫測驗、圖片配對題及手寫短文改錯高頻必考字。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_07",
@@ -57856,7 +58271,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "in the direction of (朝著…方向，單數) vs. ask for directions (詢問怎麼走，複數)。",
         "examVariations": "句子改錯題與聽寫題必考此字的複數變化形式。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_08",
@@ -57923,7 +58339,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "orienteering 作主詞視為單數運動名稱，後方接單數動詞 is / makes / requires。",
         "examVariations": "任何本課段落聽寫必出現至少 2 次的核心高頻長單字。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_09",
@@ -57990,7 +58407,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "each control (單數) vs. all the controls (複數)；miss a control (漏掉一個檢查點)。",
         "examVariations": "克漏字常搭配 Figure 1 (control flag) 與 Figure 2 (control card) 複合出題。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_10",
@@ -58057,7 +58475,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "standing on a corner（戶外街角）vs. sitting in the corner of the room（室內房間角落）。",
         "examVariations": "Context Clues 單選題常考 corner = a place where two roads meet。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_11",
@@ -58125,7 +58544,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "The desk is made of wood (不可數材料) vs. Racers run in the woods (複數指樹林)。",
         "examVariations": "克漏字常與 forest 作同義替換，或考單複數名詞辨析。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_12",
@@ -58192,7 +58612,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "a visual (可數名詞：一張視覺圖表) vs. visual details (形容詞：視覺的細節)。",
         "examVariations": "Get Ready 必考是非題與閱讀理解策略題主關鍵字。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_13",
@@ -58259,7 +58680,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "cross the finish line (動詞 cross) vs. finish the race (動詞 finish)。",
         "examVariations": "第 3 與第 4 段雙段共現高頻詞，亦是勝負陷阱題核心關鍵字。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_14",
@@ -58327,7 +58749,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "be across the street from (靜態在對面) vs. cross the street (動作過馬路)。",
         "examVariations": "Get Ready 與 Context Clues 常考此片語與 on the other side 同義配對。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_15",
@@ -58395,7 +58818,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "in front of the rock (岩石外部前方) vs. in the front of the car (汽車內部前座)。",
         "examVariations": "空間位置配對題與短文聽寫必考三字片語。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_16",
@@ -58463,7 +58887,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "run along a river (順河岸跑) vs. swim across a river (橫渡河流)。",
         "examVariations": "地形介系詞四選一與第 4 段聽寫高頻必考片語。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_17",
@@ -58531,7 +58956,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "climb over (越過障礙到達另一側) vs. climb up (向上攀登至高處)。",
         "examVariations": "第 4 段段落聽寫與地形片語配對常考項目。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_18",
@@ -58586,7 +59012,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "in order to + V 與 to + V 皆表達「為了…」的目的。",
         "examVariations": "課本是非題常改寫成 You must finish first to win an orienteering event. (False!)"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_19",
@@ -58668,7 +59095,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "might cross ... first（讓步事實）+ , but ... will win（真正結果）。",
         "examVariations": "段考素養情境題常加入具體站號（如 missed Control #7）考勝負判斷。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_20",
@@ -58766,7 +59194,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "If + S + V(s/es), S + won't + V（條件結果）vs. Because ..., S + V（不可與 so 並用）。",
         "examVariations": "3C Reading Comprehension 常出 2~3 分簡答題：Explain why the first runner didn't win."
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_21",
@@ -58821,7 +59250,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "provide information that is not in a text（關係代名詞 that 引導形容詞子句修飾 information）。",
         "examVariations": "Get Ready 是非題原題：A visual gives the same information that is in a text. (False)"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_22",
@@ -58910,7 +59340,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "rather than（而不是）連接兩個對比片語：from the visuals rather than the written text。",
         "examVariations": "亦常結合 Treasure Hunt 短文插圖（盒子寫 COOKIES）考「如何知道寶藏是餅乾」。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_23",
@@ -58965,7 +59396,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "while 在此當對比連接詞（然而；與此同時），比較 text 與 visual 各自貢獻的資訊。",
         "examVariations": "KET / Flyers 閱讀理解極愛在圖文配對題中將關鍵答案放在插圖招牌或盒子標籤上。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_24",
@@ -59021,7 +59453,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "will be across the street from (介系詞狀態) vs. need to cross the street (動詞動作)。",
         "examVariations": "Context Clues 亦常考 across the street from = on the other side。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_25",
@@ -59122,7 +59555,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "climb over (從上方翻越) vs. go up and down (在高低地形間上下穿梭)。",
         "examVariations": "三格連動填空題是私立中學入學考與 3C 段考最愛出的綜合文法題型。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_26",
@@ -59215,7 +59649,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "have to + 原形 V1, 原形 V2, and 原形 V3（三個動作共享同一個情態助動詞結構）。",
         "examVariations": "Topic 3 Check & Write 寫作實戰（步驟說明文或尋寶指南）常須運用此類並列動作句。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_27",
@@ -59295,7 +59730,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "stations, which are called controls (補充說明名詞定義) vs. stations that are near the river (限定篩選)。",
         "examVariations": "國一銜接必考「, which vs. , that」辨析單選題與改錯題。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_28",
@@ -59351,7 +59787,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "trees, which grow tall (which 指複數 trees ➔ 複數動詞 grow) vs. hidden behind trees, which means... (which 指整句事 ➔ 單數動詞 means)。",
         "examVariations": "升私中與國一先修高頻魔王選擇題（4 句找正確句）。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_29",
@@ -59441,7 +59878,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "獨立兩句 (. This means) vs. 複合長句 (, which means)。",
         "examVariations": "3C 考券 Sentence Combining 大題常考兩句合併為關係子句。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_30",
@@ -59496,7 +59934,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "where two roads meet（關係副詞 where 引導形容詞子句修飾 a place）。",
         "examVariations": "課本 Understand Part D Context Clues 第 1 題自足式改編題。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_31",
@@ -59551,7 +59990,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "go + 距離片語 (two blocks) + 方位副詞 (north) 中間不加介系詞。",
         "examVariations": "課本 Understand Part D Context Clues 第 2 題自足式改編題。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_32",
@@ -59635,7 +60075,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "(see Figure 1). 為句尾附註括號，屬於前句一部分；若獨立成句括號才將句點置內。",
         "examVariations": "亦可用於檢查 \"Treasure Hunt\" 引述語句點：\"...walk east for 50 steps.\""
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w13_rww6_u06_33",
@@ -59734,7 +60175,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "said, \"Start...\"（直接引述，句首大寫加雙引號）vs. told us to \"go...\"（融入不定詞片語時首字母小寫）。",
         "examVariations": "Write Right / RWW6 Topic 3 寫作實戰必考「設計三步尋寶指示」。"
       },
-      "is_week14": false
+      "is_week14": false,
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_01",
@@ -59811,7 +60253,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "cloud (單數可數名詞) ➔ clouds (複數) ➔ cloudy (形容詞：多雲的)。",
         "examVariations": "天氣分類題：clouds 屬於 Weather 類別，不屬於 Landforms。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_02",
@@ -59888,7 +60331,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "fog (名詞，不可數：There is heavy fog.) vs. foggy (形容詞，須雙寫 g：It is foggy.)。",
         "examVariations": "字詞轉換題：fog → foggy（與 sun → sunny 同為短母音單子音字尾雙寫規則）。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_03",
@@ -59965,7 +60409,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "health (不可數名詞：Good health is important.) vs. healthy (形容詞：Stay healthy.)。",
         "examVariations": "反義詞定義題：This is the opposite of sick. ➔ healthy。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_04",
@@ -60042,7 +60487,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "journey 複數直接加 s（journeys），不可改成 journies。",
         "examVariations": "語境定義題：It has a beginning and an end, and it can be short or long. ➔ journey。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_05",
@@ -60119,7 +60565,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "look after 為不可分片語：look after him (O) / look him after (X)。",
         "examVariations": "同義替換題：She takes care of her pet. = She looks after her pet."
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_06",
@@ -60196,7 +60643,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "look for (尋找的過程) vs. find (已經找到的結果)。",
         "examVariations": "時態題：I looked for my keys everywhere, and finally I found them."
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_07",
@@ -60274,7 +60722,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "look through (翻閱整份資料；透過窗戶看) vs. look for (尋找單一失物)。",
         "examVariations": "拼寫辨析：through (穿過) vs. though (雖然) vs. thought (思考/想法)。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_08",
@@ -60351,7 +60800,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "river（流動的長形水道）vs. lake（四周受陸地包圍的靜止湖泊）。",
         "examVariations": "地形分類題：river 屬於 Landforms 地形類別。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_09",
@@ -60428,7 +60878,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "storm (名詞：a big storm) vs. stormy (形容詞：stormy weather)。",
         "examVariations": "衍生複合詞：thunderstorm (雷雨)、sandstorm (沙塵暴)、snowstorm (暴風雪)。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_10",
@@ -60505,7 +60956,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "waterfall (天然瀑布，水往下掉) vs. fountain (人造噴泉，水往上噴)。",
         "examVariations": "構詞家族：waterfall（瀑布）、rainfall（降雨）、snowfall（降雪）。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_11",
@@ -60582,7 +61034,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "coast（大範圍的海岸地帶）vs. beach（可踩沙戲水的沙灘）vs. shore（河湖海岸邊）。",
         "examVariations": "形容詞衍生：coastal（沿海的，如 coastal cities）。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_12",
@@ -60659,7 +61112,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "hail (名詞：There was hail. / 動詞：It hailed yesterday.)。",
         "examVariations": "天氣家族排序：rain（雨）→ sleet（雨夾雪）→ snow（雪）→ hail（固體冰雹）。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_13",
@@ -60769,7 +61223,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "island (普通名詞「島嶼」，s 不發音) vs. Iceland (專有名詞「冰島」，c 要發 /s/ 音)。",
         "examVariations": "介系詞用法：live on an island / on the island of Mactan（在島上用 on）。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_14",
@@ -60875,7 +61330,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "a flash of lightning (不可數名詞需借用量詞 flash)，常與 thunder (雷聲) 成對出現。",
         "examVariations": "三胞胎辨析：lightning (閃電) vs. lighting (燈光) vs. lightening (變輕)。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_15",
@@ -60953,7 +61409,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "look around（可單獨結束於句尾：Go up and look around.）也可後接地點名詞。",
         "examVariations": "英英釋義題：Means to look in all directions. ➔ look around。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_16",
@@ -61030,7 +61487,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "look out（動詞片語，兩字分開）vs. lookout（名詞「瞭望台」，兩字連寫）。",
         "examVariations": "介系詞補充：Look out for falling rocks!（小心落石！）"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_17",
@@ -61107,7 +61565,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "look up the word = look the word up（名詞可放中間或後面）；look it up（代名詞只能放中間）。",
         "examVariations": "課文延伸：I really looked up to Captain Magellan.（我非常敬仰麥哲倫船長。）"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_18",
@@ -61184,7 +61643,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "sail (v. 航行 / n. 帆) ➔ sailor (n. 水手，字尾為 -or 而非 -er)。",
         "examVariations": "課本定義題：You always need wind to do this. ➔ sail。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_19",
@@ -61300,7 +61760,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "strait（天然形成、狹窄的水道）vs. canal（人工開鑿的運河）。",
         "examVariations": "課本定義題：Ships sail through this from one ocean to another. ➔ strait。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_20",
@@ -61378,7 +61839,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "It is windy today.（用形容詞）vs. There is a strong wind today.（用名詞）。",
         "examVariations": "天氣形容詞家族：wind → windy、cloud → cloudy、fog → foggy（須雙寫 g）。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_21",
@@ -61432,7 +61894,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "strait（狹窄天然水道）vs. island（四周環海的陸地）vs. coast（陸海交界線）。",
         "examVariations": "課文配對題：Ships sail through this from one ocean to another. ➔ strait。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_22",
@@ -61531,7 +61994,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "up / down 表垂直方向移動；around 表繞行外圍；through 表貫穿中空空間。",
         "examVariations": "動線連貫題：get out of bed ➔ into the kitchen ➔ down the stairs ➔ through the box ➔ up the ladder ➔ around the pole。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_23",
@@ -61642,7 +62106,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "look around（朝四周看）vs. look up to（敬仰崇拜某人，如 Juan looked up to Magellan）。",
         "examVariations": "課文細節題：What does Juan do when he goes up to the deck? (He looks around.)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_24",
@@ -61730,7 +62195,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "look up + 資訊名詞 vs. look for + 遺失物 vs. look after + 人/寵物。",
         "examVariations": "代名詞測試：look the word up = look it up（可分），但 look after him（不可分）。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_25",
@@ -61805,7 +62271,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "Please come inside before it rains. = Before it rains, please come inside.（逗號注意）",
         "examVariations": "時間對調考題：The plant grew faster after I gave it water every day."
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_26",
@@ -61884,7 +62351,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "Before + 2nd, 1st. ⟷ After + 1st, 2nd.（句首有逗號，句中無逗號）。",
         "examVariations": "歷屆閱讀理解與排序綜合必考「選出時間順序正確的句子」。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_27",
@@ -61968,7 +62436,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "across the ocean（橫跨大洋）、down the coast（沿海岸南下）、through the strait（穿過海峽）、around Africa（繞過非洲）。",
         "examVariations": "閱讀理解圖表排序題（Number the sentences 1–5）。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_28",
@@ -62022,7 +62491,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "historical fiction（歷史記實小說：真實歷史事件 + 虛構人物 Juan 的第一人稱日記視角）。",
         "examVariations": "Open-book 素養簡答題：How many men started the journey, and how many came home?"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_29",
@@ -62106,7 +62576,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "Congratulations on + V-ing / N vs. Great job on + N（兩者皆搭配介系詞 on）。",
         "examVariations": "手寫造句或改錯題：Great job on your math test! Thank you!"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_30",
@@ -62186,7 +62657,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "I brushed my teeth before I went to bed.（句中無逗號）vs. Before I went to bed, I brushed my teeth.（句首有逗號）。",
         "examVariations": "同義轉換寫作：用 after 重新改寫含 before 的句子。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_31",
@@ -62275,7 +62747,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "After I studied hard, I took the test.（句首有逗號）vs. I took the test after I studied hard.（句中無逗號）。",
         "examVariations": "課本 Writing Study 進階改寫題（Before ↔ After 雙向互換）。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_32",
@@ -62338,7 +62811,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "will + 原形動詞 (will look after) vs. 現在簡單式三單 (she looks after)。",
         "examVariations": "延伸改寫：I need to check this word in the dictionary. ➔ I need to look up this word in the dictionary."
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_33",
@@ -62431,7 +62905,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "現在簡單式敘述日常動線（gets, goes, climbs）vs. 過去式敘述歷史航海（got, went, climbed）。",
         "examVariations": "常見手寫題：請用 down, through, around 寫出一句校園指路句。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_34",
@@ -62523,7 +62998,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "there is / was no + 名詞（存在句「沒有…」）vs. it has / had no（不可用來表示天氣環境存在）。",
         "examVariations": "延伸簡答：What does Juan mean when he writes 'The ocean looks like glass'? (There is no wind and no waves.)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_35",
@@ -62586,7 +63062,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "look up + 單字（查閱）vs. look up to + 人（敬仰崇拜某位人物）。",
         "examVariations": "人物推論題：Why did Juan say 'I am now 13 years old'? (Because he left at 10 and the journey took 3 years.)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_od3_u17_36",
@@ -62649,7 +63126,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "on winning (介系詞 + 動名詞) vs. proud of you (形容詞 + 介系詞 + 受格代名詞)。",
         "examVariations": "口說情境對話補全：A: Congratulations on winning the contest! ➔ B: Thank you!"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_odg3_u17_01",
@@ -62709,7 +63187,8 @@ const ENGLISH_DATA = {
       "target_chi": "颶風；強烈熱帶風暴",
       "target_pos": "名詞 (Noun)",
       "masked_example": "Stay inside a strong building during a dangerous ________.",
-      "masked_example_chi": "在危險的颶風期間，請待在堅固的建築物室內。"
+      "masked_example_chi": "在危險的颶風期間，請待在堅固的建築物室內。",
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_02",
@@ -62769,7 +63248,8 @@ const ENGLISH_DATA = {
       "target_chi": "緊急情況；突發危急事件",
       "target_pos": "名詞 (Noun)",
       "masked_example": "Where can you go in an ________? Find the hospital and police station on the map.",
-      "masked_example_chi": "緊急狀況發生時你可以去哪裡？在地圖上找出醫院和警察局。"
+      "masked_example_chi": "緊急狀況發生時你可以去哪裡？在地圖上找出醫院和警察局。",
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_03",
@@ -62829,7 +63309,8 @@ const ENGLISH_DATA = {
       "target_chi": "穿過；貫穿內部空間",
       "target_pos": "介系詞 (Preposition)",
       "masked_example": "Don't drive ________ flooding water after a hurricane.",
-      "masked_example_chi": "颶風過後切勿開車穿越淹水路段。"
+      "masked_example_chi": "颶風過後切勿開車穿越淹水路段。",
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_04",
@@ -62889,7 +63370,8 @@ const ENGLISH_DATA = {
       "target_chi": "繞過；沿著外圍",
       "target_pos": "介系詞 (Preposition)",
       "masked_example": "She is walking ________ the puddle so her shoes stay dry.",
-      "masked_example_chi": "她正繞著水窪外圍走，好讓鞋子保持乾燥。"
+      "masked_example_chi": "她正繞著水窪外圍走，好讓鞋子保持乾燥。",
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_05",
@@ -62949,7 +63431,8 @@ const ENGLISH_DATA = {
       "target_chi": "在⋯⋯下方（穿過或停留）",
       "target_pos": "介系詞 (Preposition)",
       "masked_example": "Never walk ________ damaged trees or bridges after a hurricane.",
-      "masked_example_chi": "颶風過後絕對不要走在受損的樹木或橋樑下方。"
+      "masked_example_chi": "颶風過後絕對不要走在受損的樹木或橋樑下方。",
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_06",
@@ -63009,7 +63492,8 @@ const ENGLISH_DATA = {
       "target_chi": "從外部進入⋯⋯裡面",
       "target_pos": "介系詞 (Preposition)",
       "masked_example": "Bring garden furniture ________ the house before the hurricane arrives.",
-      "masked_example_chi": "在颶風來臨前，把花園家具搬進屋子裡。"
+      "masked_example_chi": "在颶風來臨前，把花園家具搬進屋子裡。",
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_07",
@@ -63095,7 +63579,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "肯定祈使句（Go into...）使用原形動詞；若改寫為動名詞主詞（Going into a building is safe.）才用 V-ing。",
         "examVariations": "題型常見於逗號後祈使句動詞型態選擇、防災海報填空及句子改寫。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_08",
@@ -63151,7 +63636,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "bring ... into the house（從外往內拿進來）vs take ... out of the house（從內往外拿出去）。",
         "examVariations": "題型常與看圖對比（男進女出建築物）或防災除錯題一起測驗。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_09",
@@ -63206,7 +63692,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "go up to a higher place（往上前往高處）vs go down the hill（下山坡往低處）。",
         "examVariations": "題型常見於爬山圖片對比、避難地圖爬階梯（go up the steps）與防災改錯題。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_10",
@@ -63291,7 +63778,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "Don't drive（日常口語與海報最常用）與 Do not drive（較正式嚴肅書面警告）文法皆正確，後方皆接原形動詞。",
         "examVariations": "題型常見於文法四選一、錯題改錯（mistake buster）及句型改寫題。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_11",
@@ -63371,7 +63859,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "肯定與否定祈使句皆適用雙位置原則：Please don't move. ＝ Don't move, please.",
         "examVariations": "段考常考「選出唯一語法與標點正確的句子」或紙筆重組加標點題。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_12",
@@ -63453,7 +63942,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "put a blanket over the bed（把毯子蓋在床上）與 put boards over windows 皆屬 over 的「表面覆蓋」用法。",
         "examVariations": "題型常見於防颱除錯題（將錯誤的 under 改為 over）及情境選擇題。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_13",
@@ -63533,7 +64023,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "walk around the puddle（繞過水窪）vs walk through the park（穿過公園內部小徑）。",
         "examVariations": "題型極常以雙人對照圖或因果句（so ... stay dry）出現在段考選擇題中。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_14",
@@ -63615,7 +64106,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "bridge 搭配 over 指走橋面過河；搭配 under 指從橋孔底下經過。",
         "examVariations": "常見於雙空克漏字與看圖完成句子大題。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_15",
@@ -63671,7 +64163,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "from A to B 既可用於空間移動（from the school to the firehouse），也可用於時間範圍（from 8:00 to 5:00）。",
         "examVariations": "題型常見於地圖對話第一句開頭填空與路線問答寫作。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_16",
@@ -63756,7 +64249,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "go along the road（沿著道路走，維持同一條線）vs walk through the park（穿過一片區域）。",
         "examVariations": "常與反向路線題（從藥局或學校回到警察局）出成題組，測驗介系詞正反轉換。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_17",
@@ -63811,7 +64305,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "go up the steps（由低處上階梯）↔ go down the steps（由高處下階梯）；walk through the park 雙向皆適用。",
         "examVariations": "題型常見於看圖簡答寫作（How do you get from the drugstore to the police station?）。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_18",
@@ -63891,7 +64386,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "cans of food 與 bottles of water 複習了前面單元的量詞搭配結構（Measure Phrases）。",
         "examVariations": "題型常見於閱讀測驗三階段配對、是非題或資訊整理簡答題。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_19",
@@ -63947,7 +64443,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "damaged trees（被破壞的樹木，被動含意用 -ed）與 flooding water（正在淹上來的水，進行含意用 -ing）都是分詞形容詞。",
         "examVariations": "題型常見於 Open-book 閱讀問答題（Explain why...）及單字字義推論題。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_20",
@@ -64037,7 +64534,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "If 條件子句描述現在事實用現在式（tells），主句給予指令用祈使句（follow and leave），兩者是真實條件句黃金組合。",
         "examVariations": "屬於 L7-10 跨句型結合考點，常出現在條件句與祈使句混合克漏字中。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_21",
@@ -64093,7 +64591,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "walk under damaged trees（樹還立著，危險在頭頂下方）vs walk around fallen branches（樹枝已掉地上，危險在腳邊障礙）。",
         "examVariations": "常出現於跨情境進階克漏字，測驗學生是否真正讀懂名詞狀態而非死背固定搭配。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_22",
@@ -64179,7 +64678,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "口語與寫作皆可將句首的 Please don't walk... 換為句尾加逗號的 Don't walk..., please.",
         "examVariations": "私中與國小進階段考最愛的壓軸單選題型：四句長相接近，考驗細微文法與拼寫敏銳度。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_23",
@@ -64267,7 +64767,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "若方向改為「從醫院前往消防局」，則必須將 down 反轉為 walk up the road past the school。",
         "examVariations": "題型常與「從醫院到藥局」或「從學校到消防局」連動出現於閱讀寫作問答題。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_24",
@@ -64322,7 +64823,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "follow instructions（遵照指示，instruction 常用複數表多項步驟指示）。",
         "examVariations": "常出現於跨單元防災素養閱讀題，搭配 Explain your answer 問答。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_25",
@@ -64404,7 +64906,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "Don't + V 為一般禁止警告；若語氣更強烈警告「絕對不要」，可用 Never + V（Never drive through flooding water.）。",
         "examVariations": "題型常見於句型轉換（Rewrite in the negative）及海報安全標語書寫。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_26",
@@ -64462,7 +64965,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "「Please don't + V...」與「Don't + V..., please.」語意完全相同，唯獨句尾寫法多一個逗號。",
         "examVariations": "段考手寫常考「改寫並加入 please 至句尾」以檢驗標點符號意識。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_27",
@@ -64528,7 +65032,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "bring ... into（由外拿進屋內）vs take ... out of（由內拿出屋外）；furniture 恆為不可數名詞。",
         "examVariations": "題型常見於填空改寫、看圖寫作與不可數名詞綜合考題。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_28",
@@ -64641,7 +65146,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "go up / climb up 皆可表示上坡，但不可寫 *going up to the hill（直接接 the hill 即可，不需要多加 to）。",
         "examVariations": "題型常見於雙人看圖寫作，可能互換為 into/out of、around/through 或 over/under。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_29",
@@ -64738,7 +65244,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "「Walk through the park」指沿步道由一端穿至另一端；若說「walk around the park」則是繞著公園外圍圍牆走。",
         "examVariations": "題型常見於地圖問路對話填空、方向介系詞選擇與完整段落聽寫。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_30",
@@ -64820,7 +65327,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "Listen to（專心聽）固定搭配介系詞 to，不可寫成 *Listen the radio。",
         "examVariations": "常作為短文改錯 (Proofreading) 與防災規則寫作的熱身題。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_31",
@@ -64878,7 +65386,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "walk up the road（在地圖上往上方/北邊走）vs walk down the road（在地圖上往下方/南邊走）。",
         "examVariations": "題型常見於看地圖寫句子（Write directions）與口語問路對話延伸寫作。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_32",
@@ -64936,7 +65445,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "walk past the school（路過學校，past 是介系詞）vs passed the school（已經經過學校，passed 是過去式動詞）。",
         "examVariations": "屬於課本開放式地圖寫作壓軸題型，亦可改考「從學校到住家的路線說明」。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_33",
@@ -65028,7 +65538,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "同主詞或並列的祈使句可直接用 and 連接「肯定指令 + and + 否定指令」（Stay inside and don't open the door）。",
         "examVariations": "常見於期末手寫提綱造句題，同時檢核動詞補全與動態介系詞搭配。"
-      }
+      },
+      "is_week16": true
     },
     {
       "id": "q_w14_odg3_u17_34",
@@ -65132,6 +65643,617 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "Don't drive through water or walk under damaged trees.（兩者皆禁止，否定後用 or）；也可以拆成兩句各用一次 Don't。",
         "examVariations": "對標素養導向小短文寫作（Mini-Guide Writing），常考於期末綜合評量最後一大題。"
+      },
+      "is_week16": true
+    },
+    {
+      "id": "q_w16_odg3_u17_35",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Prepositions of Movement + Reason (W14 Real-Exam Format)",
+      "part_instructions": "Choose a preposition from the word bank and write a sentence using the given [subject / noun / reason]. You MUST add an action verb (not just is/are!) and check verb tenses and agreement.",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + <reason>",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W16_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_VERB_OMISSION",
+        "ENG_PREP_COLLOCATION",
+        "ENG_POS_CONFUSION"
+      ],
+      "question": "Choose a preposition from the word bank and write a complete sentence with \"because ... needs to ...\" using the prompt cues: [dog / fence / chase a ball]. Remember to add an action verb!",
+      "answer": "The dog jumps over the fence because it needs to chase a ball.",
+      "options": [],
+      "self_check": [
+        "主句是否加上動作動詞 jumps（或 is jumping / jumped），而非只寫靜態的 The dog is over the fence",
+        "越過圍籬上方是否正確選用動態介系詞 over（而非 under 或 into）",
+        "原因子句是否以單數代名詞 it 回指 The dog，並寫出完整的 needs to chase（不可漏掉不定詞 to）"
+      ],
+      "explanation": {
+        "point": "動態介系詞造句公式：補動作動詞 jumps + over + 原因子句 it needs to + V",
+        "examPurpose": "針對 Week 14 真卷 Part B 錯因進行矯正，訓練學生看到動態介系詞時主動補出動作動詞，並保持原因子句的代名詞與不定詞完整。",
+        "correctReason": "「越過圍籬」必須搭配動作動詞 jumps 與位移介系詞 over（jumps over the fence）；原因子句中，單數主詞 The dog 用 it 回指，且「需要去追球」固定為 needs to chase a ball。",
+        "note": "亦可使用現在進行式（The dog is jumping over the fence...）或過去式（The dog jumped over the fence because it needed to chase a ball.），重點是絕不能只寫 *is over。",
+        "trap": "高頻失分點有三：(1) 直接寫 *The dog is over the fence（漏動作動詞）；(2) 寫成 *because it need chase a ball（漏三單 -s 與不定詞 to）；(3) 代名詞錯寫成 they。",
+        "commonTraps": [
+          "靜態 be 動詞誤代動作動詞（ENG_VERB_OMISSION）：介系詞 over/into 表移動軌跡，不可寫 *The dog is over the fence，須補出 jumps/runs/leaps。",
+          "不定詞 to 遺漏陷阱（ENG_POS_CONFUSION）：need 後接動詞 chase 時不可寫 *needs chase，必須保留不定詞 to 成為 needs to chase。"
+        ],
+        "steps": [
+          "① 補上動作動詞與介系詞：The dog jumps over the fence",
+          "② 加上原因連接詞與一致代名詞：because it",
+          "③ 寫出三單動詞與不定詞：needs to chase a ball."
+        ],
+        "insight": "💡 看到 [subject / noun / reason] 提示時，馬上檢查兩件事：主句有動作動詞嗎？because 後面的代名詞和 needs to 有對齊嗎？",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 W14 Part B 句型公式四格槽（動作動詞＋原因子句）",
+          "data": {
+            "slots": [
+              {
+                "role": "1. <subject>",
+                "text": "The dog",
+                "accent": "pri"
+              },
+              {
+                "role": "2. <verb + prep>",
+                "text": "jumps over",
+                "accent": "ok"
+              },
+              {
+                "role": "3. <noun>",
+                "text": "the fence",
+                "accent": "pri"
+              },
+              {
+                "role": "4. <reason>",
+                "text": "because it needs to chase a ball.",
+                "accent": "warn"
+              }
+            ]
+          },
+          "caption": "📊 第 2 格一定要有動作動詞，第 4 格單數 it 配 needs to！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The dog leaps over the fence because it wants to catch a ball.",
+          "The dog is jumping over the fence in order to chase a ball."
+        ],
+        "grammarCompare": "The dog jumps over the fence（跳過圍籬上方，有動作）vs The dog is over the fence（只表達靜態位置，不符合題目要求動態動詞）。",
+        "examVariations": "對標 3C 實戰考卷 Part B 提綱造句題，常替換動物與障礙物（如 cat / wall、horse / gate）。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u17_36",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Prepositions of Movement + Reason (W14 Real-Exam Format)",
+      "part_instructions": "Choose a preposition from the word bank and write a sentence using the given [subject / noun / reason]. You MUST add an action verb (not just is/are!) and check verb tenses and agreement.",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + <reason>",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 6,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W16_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_VERB_OMISSION",
+        "ENG_POS_CONFUSION"
+      ],
+      "question": "Choose a preposition from the word bank and write a complete sentence with \"because ... need to ...\" using the prompt cues: [hikers / mountain / watch the sunrise]. Remember to add an action verb and check plural agreement!",
+      "answer": "The hikers climb up the mountain because they need to watch the sunrise.",
+      "options": [],
+      "self_check": [
+        "複數主詞 The hikers 是否搭配複數動作動詞 climb up（或 are climbing up），不可誤寫成 *is up 或 *climbs up",
+        "往山頂移動的方向介系詞是否選用 up（climb up the mountain）",
+        "原因子句是否使用複數代名詞 they 搭配原形動詞 need to watch（不可誤寫成 *they needs）"
+      ],
+      "explanation": {
+        "point": "複數主詞雙向一致性：The hikers climb up ... because they need to ...",
+        "examPurpose": "精準打擊 W14 真卷中「複數主詞誤配單數 is」與「複數代名詞誤接 needs」兩大主謂一致盲點。",
+        "correctReason": "主詞 The hikers 為複數名詞，因此動作動詞用原形 climb 搭配往上介系詞 up；原因子句必須用複數代名詞 they 回指登山客，並接複數動詞 need 與不定詞 to watch。",
+        "note": "若改用現在進行式，主句應寫 The hikers are climbing up the mountain，不可漏掉複數 be 動詞 are 或誤用 is。",
+        "trap": "常錯成 *The hikers is up the mountain 或 *because they needs to watch the sunrise。",
+        "commonTraps": [
+          "複數主詞配單數動詞（ENG_UNCOUNTABLE_SVA）：看到 hikers 字尾 -s，主句不可寫 is/climbs，原因子句不可寫 *they needs。",
+          "動態動詞遺漏與不定詞漏 to（ENG_VERB_OMISSION）：不可只寫 *are up the mountain，且 need 後必接 to watch。"
+        ],
+        "steps": [
+          "① 確認主詞單複數並補動作動詞：The hikers climb up the mountain",
+          "② 對齊複數代名詞與動詞：because they need",
+          "③ 補齊不定詞與目標動作：to watch the sunrise."
+        ],
+        "insight": "💡 主詞字尾有 -s 時立刻在心裡畫雙箭頭：前面動詞不加 -s（climb / are），後面 they 後面的 need 也不加 -s！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 複數主詞主謂與代名詞一致紅綠燈表",
+          "data": {
+            "headers": [
+              "常見實考錯寫 ❌",
+              "道地正確寫法 ✅",
+              "核心檢查重點"
+            ],
+            "rows": [
+              [
+                "The hikers is up the mountain",
+                "The hikers climb up the mountain",
+                "複數主詞配複數動作動詞，不用單數 is"
+              ],
+              [
+                "because they needs watch",
+                "because they need to watch",
+                "they 配原形 need，且後接不定詞 to + V"
+              ]
+            ]
+          },
+          "caption": "📊 複數主詞雙向檢查：主句動詞不加 -s，they 後面的 need 也不加 -s！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The hikers are walking up the mountain because they want to see the sunrise.",
+          "The hikers hike up the mountain in order to watch the sunrise."
+        ],
+        "grammarCompare": "The hikers climb up... because they need to...（複數搭配）vs The hiker climbs up... because he/she needs to...（單數搭配）。",
+        "examVariations": "常考複數人物名詞主詞替換（如 students / children / firefighters），檢驗雙子句單複數一致。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u17_37",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Prepositions of Movement + Reason (W14 Real-Exam Format)",
+      "part_instructions": "Choose a preposition from the word bank and write a sentence using the given [subject / noun / reason]. You MUST add an action verb (not just is/are!) and check verb tenses and agreement.",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + <reason>",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 6,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W16_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_VERB_OMISSION",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Choose a preposition from the word bank and write a complete sentence with \"because ... needs to ...\" using the prompt cues: [submarine / ocean / explore coral]. Remember to add an action verb!",
+      "answer": "The submarine dives into the ocean because it needs to explore coral.",
+      "options": [],
+      "self_check": [
+        "主句是否加入動態動作動詞 dives（或 goes / is diving），而非只寫 *The submarine is into the ocean",
+        "潛入海洋內部是否正確使用介系詞 into（或潛入水面下方用 under）",
+        "原因子句是否以單數 it 回指 submarine，並正確搭配 needs to explore coral（coral 為不可數集合概念，不須亂加 a）"
+      ],
+      "explanation": {
+        "point": "單數載具動態入水：dives into the ocean ＋ because it needs to explore coral",
+        "examPurpose": "結合海洋單元核心詞彙 submarine 與 coral，考核載具進入空間的動態介系詞選擇與單數代名詞回指一致性。",
+        "correctReason": "潛水艇從海面潛入海水內部應搭配動作動詞 dives 與介系詞 into（dives into the ocean）；原因子句以單數代名詞 it 回指 The submarine，搭配三單動詞 needs 與不定詞 to explore coral。",
+        "note": "若想表達潛水艇在海浪底下航行，亦可寫 The submarine goes under the ocean waves，視語意選擇 into（進入海裡）或 through（穿越海洋）。",
+        "trap": "常見錯法：(1) *The submarine is into the ocean（漏動作動詞）；(2) *because they needs to explore（單數主詞誤用 they）；(3) 漏寫不定詞 to。",
+        "commonTraps": [
+          "移動動詞與靜態 be 混淆（ENG_VERB_OMISSION）：潛入水中是動態過程，不可寫 *The submarine is into the ocean，必用 dives / goes into。",
+          "代名詞單複數誤切換（ENG_UNCOUNTABLE_SVA）：單數主詞 submarine 後方只能用 it needs，不可受後方動詞影響錯寫 *they needs。"
+        ],
+        "steps": [
+          "① 選對動詞＋入內介系詞：The submarine dives into the ocean",
+          "② 單數回指與三單動詞：because it needs",
+          "③ 補上不定詞與受詞：to explore coral."
+        ],
+        "insight": "💡 交通工具／載具（spaceship / train / submarine）在英文裡只要是單數，後面一律用 it 回指！",
+        "visualBlock": {
+          "kind": "prep_ladder",
+          "title": "🧭 海洋與海底移動介系詞精準對照階梯",
+          "data": {
+            "levels": [
+              {
+                "prep": "into",
+                "scope": "從外部進入空間內部（潛入海中）",
+                "examples": [
+                  "The submarine dives into the ocean."
+                ],
+                "highlight": true
+              },
+              {
+                "prep": "through",
+                "scope": "從空間中段穿行通過（穿越深海）",
+                "examples": [
+                  "The submarine travels through the deep ocean."
+                ],
+                "highlight": false
+              },
+              {
+                "prep": "under",
+                "scope": "位於某物體表面正下方（在海冰下）",
+                "examples": [
+                  "The submarine moves under the ice."
+                ],
+                "highlight": false
+              }
+            ]
+          },
+          "caption": "📊 先想清楚物體移動軌跡，再挑選對應的動態動詞＋介系詞！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The submarine is diving into the ocean because it has to explore the coral reef.",
+          "The submarine goes into the ocean to explore coral."
+        ],
+        "grammarCompare": "dive into the ocean（從海面潛進海裡，強調進入邊界）vs swim around the coral（繞著珊瑚游動，強調外圍繞行）。",
+        "examVariations": "延伸自 Week 14 真卷 spaceship 題型的海洋版變式，常與 Unit 17 海洋單字（coral / kelp / squid）連動出題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u17_38",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Prepositions of Movement + Reason (W14 Real-Exam Format)",
+      "part_instructions": "Choose a preposition from the word bank and write a sentence using the given [subject / noun / reason]. You MUST add an action verb (not just is/are!) and check verb tenses and agreement.",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + <reason>",
+      "difficulty": "★★★★★",
+      "difficulty_level": 8,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W16_T2",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_POS_CONFUSION",
+        "ENG_PREP_COLLOCATION",
+        "ENG_ARTICLE_ERROR"
+      ],
+      "question": "Choose a preposition from the word bank and write a complete sentence with \"because ... need to ...\" using the prompt cues: [children / tunnel / get to the park]. Remember to add an action verb and check every preposition and article!",
+      "answer": "The children walk through the tunnel because they need to get to the park.",
+      "options": [],
+      "self_check": [
+        "不規則複數名詞 The children 是否配複數動作動詞 walk through（不可寫成 *is through 或 *walks through）",
+        "穿過封閉管道（tunnel）是否使用動態介系詞 through",
+        "原因子句是否寫齊雙 to 與冠詞：they need to get to the park（不可漏寫 need 後面的 to、get 後面的 to 或 the）"
+      ],
+      "explanation": {
+        "point": "不規則複數主詞＋穿過隧道 through＋雙 to 結構 need to get to the park",
+        "examPurpose": "直擊 W14 真卷 Part B 第 4 題 Rex 同款雙重遺漏陷阱（漏不定詞 to 與到達介系詞 to＋定冠詞 the），並合併考驗不規則複數 children 的主謂一致。",
+        "correctReason": "children 為不規則複數名詞（沒有 -s 結尾但指複數），主句動詞用原形 walk 搭配穿過隧道的介系詞 through；原因子句用 they 回指，且「需要到達公園」必須同時保留不定詞 to（need to get）與方向介系詞＋定冠詞（to the park）。",
+        "note": "「need to get to the park」與真卷「needs to go to the other side」結構完全一致，兩個 to 與定冠詞 the 缺一不可。",
+        "trap": "高頻連環扣分：(1) 寫出 *The children walks（誤把沒有 -s 的 children 當單數）；(2) 寫出 *need get park（同時漏了兩個 to 與一個 the）。",
+        "commonTraps": [
+          "不規則複數與介系詞雙 to 遺漏（ENG_POS_CONFUSION）：children 是複數，配 walk 與 they need；且 need 後必接 to get，get 後必接 to 才能接到地點。",
+          "特定地點冠詞遺漏（ENG_ARTICLE_ERROR）：隧道與公園在情境中為特定設施，tunnel 與 park 前須補定冠詞 the。"
+        ],
+        "steps": [
+          "① 不規則複數主詞＋動作穿越：The children walk through the tunnel",
+          "② 複數代名詞＋不定詞：because they need to get",
+          "③ 到達介系詞＋定冠詞＋地點：to the park."
+        ],
+        "insight": "💡 遇到 get / go 到達某地時，唸出節奏口訣：「need 【to】 get 【to】 【the】 park」，雙 to 加 the 一次檢核！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 不規則複數＋雙 to 到達句構五格槽",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 不規則複數主詞",
+                "text": "The children",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 動態動詞＋介系詞",
+                "text": "walk through",
+                "accent": "ok"
+              },
+              {
+                "role": "3. 貫穿對象",
+                "text": "the tunnel",
+                "accent": "pri"
+              },
+              {
+                "role": "4. 不定詞 need to + V",
+                "text": "because they need to get",
+                "accent": "warn"
+              },
+              {
+                "role": "5. 介系詞 to + the 地點",
+                "text": "to the park.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 第 4 格與第 5 格各自需要一個 to，缺一不可！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The children are walking through the tunnel because they want to reach the park.",
+          "The children run through the tunnel in order to get to the park."
+        ],
+        "grammarCompare": "reach the park（及物動詞直接接地點，不加 to）vs get to the park / go to the park（不及物動詞必須加 to 再接地點）。",
+        "examVariations": "完全對應 3C 真卷「train / tunnel / other side」的複數升級變式題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u17_39",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Prepositions of Movement + Reason (W14 Real-Exam Format)",
+      "part_instructions": "Choose a preposition from the word bank and write a sentence using the given [subject / noun / reason]. You MUST add an action verb (not just is/are!) and check verb tenses and agreement.",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + <reason>",
+      "difficulty": "★★★★★",
+      "difficulty_level": 8,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W16_T3",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_VERB_OMISSION",
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_POS_CONFUSION"
+      ],
+      "question": "Choose a preposition from the word bank and write a complete sentence with \"because ... need to ...\" using the prompt cues: [firefighters / building / rescue a cat]. Remember to add an action verb and check plural agreement!",
+      "answer": "The firefighters run into the building because they need to rescue a cat.",
+      "options": [],
+      "self_check": [
+        "複數主詞 The firefighters 是否搭配動態動作動詞 run into（或 are running into），不可寫成 *is into 或 *are into",
+        "進入建築物內部是否正確使用介系詞 into（若表示救出後離開，則須寫 run out of the building）",
+        "原因子句是否以複數代名詞 they 回指 firefighters，並寫出完整的 need to rescue a cat（不可漏 to 或多加 -s）"
+      ],
+      "explanation": {
+        "point": "防災救援複數句構：run into the building ＋ because they need to rescue a cat",
+        "examPurpose": "綜合檢測複數主詞、動態進入介系詞 into 與原因子句一致性的高頻防災情境寫作題。",
+        "correctReason": "消防員衝進大樓救貓，主詞 The firefighters 為複數，應配動作動詞 run（或 are running）與進入介系詞 into；原因子句以複數代名詞 they 回指，並接原形 need 與不定詞 to rescue a cat。",
+        "note": "若將情境改為「救完貓後衝出大樓」，則介系詞可改用 out of（run out of the building），唯語意上通常是先衝入建築物救貓。",
+        "trap": "學生常將複數人物誤搭單數 be 動詞寫成 *The firefighters is into...，或在原因子句誤寫 *because they needs rescue a cat。",
+        "commonTraps": [
+          "靜態 be 動詞誤用與複數錯搭（ENG_VERB_OMISSION）：絕不可寫 *The firefighters is/are into the building，必須補出動作動詞 run/rush。",
+          "不定詞與主謂一致雙誤（ENG_UNCOUNTABLE_SVA）：複數 they 後面只能用 need，且不可寫成 *need rescue（漏 to）。"
+        ],
+        "steps": [
+          "① 複數主詞＋動態衝入：The firefighters run into the building",
+          "② 複數代名詞對齊：because they",
+          "③ 原形 need＋不定詞受詞：need to rescue a cat."
+        ],
+        "insight": "💡 寫複數職業（firefighters / students / doctors）時，主詞、be 動詞、動作動詞、代名詞 they 全部都要鎖定在「複數頻道」！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 防災動作句三處連環陷阱對照表",
+          "data": {
+            "headers": [
+              "高頻錯寫句 ❌",
+              "標準滿分句 ✅",
+              "失分盲點診斷"
+            ],
+            "rows": [
+              [
+                "The firefighters is into...",
+                "The firefighters run into...",
+                "複數誤用 is ＋ 動態介系詞漏動作動詞"
+              ],
+              [
+                "...because it needs rescue a cat.",
+                "...because they need to rescue a cat.",
+                "複數誤寫 it needs ＋ 漏掉不定詞 to"
+              ]
+            ]
+          },
+          "caption": "📊 一口氣避開「漏動作動詞、單複數錯亂、漏不定詞 to」三大扣分點！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The firefighters are rushing into the building because they need to save a cat.",
+          "The firefighters go into the building in order to rescue a cat."
+        ],
+        "grammarCompare": "run into the building（跑進大樓裡）vs run out of the building（跑出大樓外），兩者皆須搭配動作動詞，不可只用 is/are。",
+        "examVariations": "常見於防災與社區英雄主題的看圖寫句（Picture Writing）或單句改錯題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u17_40",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Prepositions of Movement + Reason (W14 Real-Exam Format)",
+      "part_instructions": "Choose a preposition from the word bank and write a sentence using the given [subject / noun / reason]. You MUST add an action verb (not just is/are!) and check verb tenses and agreement.",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + <reason>",
+      "difficulty": "★★★★★",
+      "difficulty_level": 9,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W16_T3",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS",
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_ARTICLE_ERROR"
+      ],
+      "question": "Choose a preposition from the word bank and write a complete sentence with \"because ... needs to ...\" using the prompt cues: [drone / bridge / check traffic]. Remember to add an action verb and watch spelling and uncountable nouns!",
+      "answer": "The drone flies over the bridge because it needs to check traffic.",
+      "options": [],
+      "self_check": [
+        "單數主詞 The drone 的三單動詞 fly 是否正確去 y 加 -ies 寫成 flies（或寫 is flying）",
+        "在橋樑正上方飛過是否選用介系詞 over（或繞著橋飛用 around）",
+        "原因子句是否以單數 it 回指 drone、寫出 needs to check，且不可數名詞 traffic 前沒有多加冠詞 a"
+      ],
+      "explanation": {
+        "point": "單數科技載具壓軸綜合：flies over the bridge ＋ because it needs to check traffic",
+        "examPurpose": "將三單動詞拼寫變形（fly → flies）、動態介系詞 over、單數代名詞 it、不定詞 needs to 與不可數名詞零冠詞一次整合檢核。",
+        "correctReason": "無人機在橋樑上方飛行，單數主詞 The drone 搭配三單動詞 flies（子音＋y 結尾去 y 加 -ies）與介系詞 over；原因子句以 it 回指 The drone，搭配 needs to check，而 traffic（交通流量）為不可數名詞，前方不加不定冠詞 a。",
+        "note": "若改用現在進行式 The drone is flying over the bridge，flying 則直接加 -ing（不可去 y）。",
+        "trap": "高難度四重失分陷阱：(1) 拼寫成 *flys；(2) 寫出 *The drone is over the bridge（漏動作動詞）；(3) 代名詞誤用 *they needs；(4) 寫成 *a traffic（不可數名詞濫加冠詞）。",
+        "commonTraps": [
+          "三單拼寫變形陷阱（ENG_SPELLING_PHONICS）：子音 l 加 y 結尾的 fly，第三人稱單數必須去 y 加 -ies 成為 flies（不可寫 *flys）。",
+          "不可數名詞冠詞濫加（ENG_ARTICLE_ERROR）：traffic（車流／交通）為不可數名詞，不可寫 *check a traffic 或 *traffics。"
+        ],
+        "steps": [
+          "① 單數主詞＋三單拼寫＋介系詞：The drone flies over the bridge",
+          "② 單數代名詞＋三單不定詞：because it needs to check",
+          "③ 不可數受詞零冠詞：traffic."
+        ],
+        "insight": "💡 壓軸四重檢查口訣：「fly → flies（拼寫）＋ over（方向）＋ it needs to（主謂）＋ traffic 不加 a（不可數）」！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 壓軸句型四重防護檢核槽",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 單數主詞",
+                "text": "The drone",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 三單拼寫＋介系詞",
+                "text": "flies over",
+                "accent": "ok"
+              },
+              {
+                "role": "3. 特定建物",
+                "text": "the bridge",
+                "accent": "pri"
+              },
+              {
+                "role": "4. 單數回指＋need to",
+                "text": "because it needs to check",
+                "accent": "warn"
+              },
+              {
+                "role": "5. 不可數名詞零冠詞",
+                "text": "traffic.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 五格全對，代表 W14 Part B 實考痛點全部清零！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The drone is flying over the bridge because it needs to monitor traffic.",
+          "A drone flies above the bridge in order to check the traffic flow."
+        ],
+        "grammarCompare": "The drone flies over the bridge（三單去 y 加 -ies）vs The drones fly over the bridge（複數原形），且 traffic 恆為不可數單數。",
+        "examVariations": "屬於 Week 16 衝刺考前壓軸變式題，融合了單複數切換、動態介系詞與不可數名詞綜合判斷。"
       }
     },
     {
@@ -65190,7 +66312,8 @@ const ENGLISH_DATA = {
       "target_chi": "扭傷",
       "target_pos": "動詞 (Verb)",
       "masked_example": "I heard that you ________ your ankle during PE class yesterday.",
-      "masked_example_chi": "我聽說你昨天在體育課時扭傷了腳踝。"
+      "masked_example_chi": "我聽說你昨天在體育課時扭傷了腳踝。",
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_02",
@@ -65248,7 +66371,8 @@ const ENGLISH_DATA = {
       "target_chi": "燙傷；燒傷",
       "target_pos": "動詞 (Verb)",
       "masked_example": "Be careful with hot water so you don't ________ your arm.",
-      "masked_example_chi": "拿熱水時要小心，才不會燙傷你的手臂。"
+      "masked_example_chi": "拿熱水時要小心，才不會燙傷你的手臂。",
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_03",
@@ -65306,7 +66430,8 @@ const ENGLISH_DATA = {
       "target_chi": "撞傷瘀青",
       "target_pos": "動詞／名詞 (Verb / Noun)",
       "masked_example": "You fell off your bike and ________ your face badly.",
-      "masked_example_chi": "你從腳踏車摔下來，把臉撞得嚴重瘀青。"
+      "masked_example_chi": "你從腳踏車摔下來，把臉撞得嚴重瘀青。",
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_04",
@@ -65364,7 +66489,8 @@ const ENGLISH_DATA = {
       "target_chi": "感染；發炎",
       "target_pos": "名詞 (Noun)",
       "masked_example": "You had an eye ________ and had to wear an eye patch.",
-      "masked_example_chi": "你眼睛發炎感染，不得不戴上眼罩。"
+      "masked_example_chi": "你眼睛發炎感染，不得不戴上眼罩。",
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_05",
@@ -65422,7 +66548,8 @@ const ENGLISH_DATA = {
       "target_chi": "住院治療的",
       "target_pos": "形容詞／過去分詞 (Adjective)",
       "masked_example": "I also heard that you were ________ for a few days.",
-      "masked_example_chi": "我也聽說你住院住了幾天。"
+      "masked_example_chi": "我也聽說你住院住了幾天。",
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_06",
@@ -65480,7 +66607,8 @@ const ENGLISH_DATA = {
       "target_chi": "過敏反應",
       "target_pos": "名詞片語 (Noun Phrase)",
       "masked_example": "I heard that you had an ________ and got a rash.",
-      "masked_example_chi": "我聽說你產生了過敏反應而且起了紅疹。"
+      "masked_example_chi": "我聽說你產生了過敏反應而且起了紅疹。",
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_07",
@@ -65538,7 +66666,8 @@ const ENGLISH_DATA = {
       "target_chi": "署名；簽名",
       "target_pos": "名詞 (Noun)",
       "masked_example": "Don't forget to write your ________ at the bottom of the card.",
-      "masked_example_chi": "別忘了在卡片最下方寫上你的署名。"
+      "masked_example_chi": "別忘了在卡片最下方寫上你的署名。",
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_08",
@@ -65596,7 +66725,8 @@ const ENGLISH_DATA = {
       "target_chi": "週年紀念日",
       "target_pos": "名詞 (Noun)",
       "masked_example": "With a nice card, you can congratulate someone's birthday or ________.",
-      "masked_example_chi": "透過一張漂亮的卡片，你可以祝賀某人的生日或週年紀念日。"
+      "masked_example_chi": "透過一張漂亮的卡片，你可以祝賀某人的生日或週年紀念日。",
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_09",
@@ -65654,7 +66784,8 @@ const ENGLISH_DATA = {
       "target_chi": "畢業",
       "target_pos": "名詞 (Noun)",
       "masked_example": "My friends gave me a wonderful card for my ________.",
-      "masked_example_chi": "我的朋友們在我的畢業典禮時送了我一張很棒的卡片。"
+      "masked_example_chi": "我的朋友們在我的畢業典禮時送了我一張很棒的卡片。",
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_10",
@@ -65712,7 +66843,8 @@ const ENGLISH_DATA = {
       "target_chi": "昏倒；短暫失去意識（過去式 ________）",
       "target_pos": "動詞片語 (Phrasal Verb)",
       "masked_example": "I heard that you ________ during morning assembly.",
-      "masked_example_chi": "我聽說你在朝會時昏倒了。"
+      "masked_example_chi": "我聽說你在朝會時昏倒了。",
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_11",
@@ -65800,7 +66932,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "broke 為簡單過去式 (you broke your leg)；broken 為過去分詞或形容詞 (a broken leg)。",
         "examVariations": "改錯題：I heard that you fall down the stairs and breaked your leg. (fall -> fell; breaked -> broke)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_12",
@@ -65849,7 +66982,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "slip -> slipped（短母音雙寫 p）vs bruise -> bruised（字尾有 e 直接加 d）。",
         "examVariations": "同類三態同形考點：cut -> cut（非 cutted）、hit -> hit（非 hitted）。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_13",
@@ -65933,7 +67067,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "an x-ray（母音音素 /ɛ/ 起首）vs a uniform（字母 u 但發子音 /j/ 起首）。",
         "examVariations": "綜合改錯：I heard you had a eye infection and got an cast on your leg. (a -> an; an -> a)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_14",
@@ -66024,7 +67159,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "at Christmas（指聖誕節期數日）vs on Christmas Day（特別指 12 月 25 日當天）。",
         "examVariations": "介系詞改錯：We always send cards to grandparents at New Year's Day. (at -> on)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_15",
@@ -66112,7 +67248,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "直接問句 Why did you leave early? vs 間接問句 I was wondering why you left early.",
         "examVariations": "句型改寫：(be taken to the hospital) -> I was wondering why you were taken to the hospital."
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_16",
@@ -66190,7 +67327,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "You must be + 形容詞 + to V（即將面對某事：excited to travel）vs after V-ing（經歷某事之後：sleepy after staying up）。",
         "examVariations": "情境配對：You must be _______ after hitting your head on the door. (正解：hurting)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_17",
@@ -66268,7 +67406,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "bring + 人 + 物 (bring you your homework) = bring + 物 + to + 人 (bring your homework to you)。",
         "examVariations": "詞組填空：If you want, I can _______ you at the hospital. (正解：visit)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_18",
@@ -66357,7 +67496,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "We all want you to come back (want + 人 + to V) vs I hope you come back soon (hope + that 子句，不用 hope you to)。",
         "examVariations": "動詞變化：We all want you _______ healthy again and _______ to school. (正解：to be / return)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_19",
@@ -66406,7 +67546,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "hit a ball (主動打球) vs were hit by a ball (被球打到；hit 過去分詞同形)。",
         "examVariations": "傷病配對：Because she was hit in the face by a basketball, she _______ a black eye. (正解：got)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_20",
@@ -66455,7 +67596,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "had an allergic reaction（母音音素開頭用 an）vs got a rash（子音開頭用 a）。",
         "examVariations": "生活應對：If you have an allergic reaction, you should go to the nurse's office right away."
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_21",
@@ -66503,7 +67645,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "congratulate someone on + 喜慶事件 vs send best wishes when someone is sick or going away。",
         "examVariations": "情境選答：Which phrase is NOT suitable for a get-well card? -> Congratulations on your wedding!"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_22",
@@ -66551,7 +67694,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "hear from + 人 (從某人那裡聽說／收到消息) vs hear about + 事 (聽說某件事)。",
         "examVariations": "課後簡答題：How did Penny break her leg? -> She fell down the stairs."
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_23",
@@ -66599,7 +67743,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "bring + 人 + 物（從別處帶去給對方）表達貼心主動幫忙。",
         "examVariations": "結構對應題：In a get-well card organizer, \"can bring you comic books\" belongs to the \"My offer\" slot."
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_24",
@@ -66687,7 +67832,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "Closing (簡短結尾祝福：Get well soon! / Best wishes,) vs Signature (親筆署名：Danny / Cindy)。",
         "examVariations": "模板填空：In the card organizer, \"your leg doesn't hurt too much\" goes into the _______ slot. (正解：My hopes)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_25",
@@ -66757,7 +67903,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "go to the nurse's office (過去式 went) vs be taken to the hospital (過去式 were taken)。",
         "examVariations": "課本同源提示：(be crying in pain) -> I was wondering why you were crying in pain."
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_26",
@@ -66808,7 +67955,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "you were in a car accident（狀態用 be 動詞 were）vs you had surgery（動作或醫療處置用 had）。",
         "examVariations": "同組練習：(eat rotten food / and / have surgery) -> I heard that you ate rotten food and had surgery."
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_27",
@@ -66859,7 +68007,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "had to wear（過去必須穿戴，to 後接原形）vs had an x-ray taken（過去去照 X 光）。",
         "examVariations": "改錯練習：She had to wore an eye patch for five days. (wore -> wear)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_28",
@@ -66950,7 +68099,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "visit you at the hospital (在醫院探病) vs come by your house (去你家順道探望)。",
         "examVariations": "單句改寫：(feel better / be healthy again) -> We all want you to feel better and be healthy again."
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_29",
@@ -67001,7 +68151,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "congratulate someone's anniversary (直接受詞) vs send a card for an anniversary (介系詞 for)。",
         "examVariations": "克漏字改錯：We send cards on Christmas and at Mother's Day. (on -> at; at -> on)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_30",
@@ -67085,7 +68236,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "第一段敘事過去式 (broke / fell / were hospitalized) vs 第二段當下感同身受 (must be bored / misses)。",
         "examVariations": "換角寫作：若對象改為 Chris 或 Sam，務必將 Greeting 與 Signature 同步替換，切忌照抄 Penny / Danny。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_31",
@@ -67178,7 +68330,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "bring you your homework (帶作業給你) vs bring you comic books (帶漫畫書給你)。",
         "examVariations": "如果提綱將對象改為 Sam 並給予 sports injury，同樣依此檢查表逐項代換人名與傷病詞彙。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_32",
@@ -67272,7 +68425,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "Your face doesn't hurt (動詞 hurt 表示痛) vs You must be hurting (be + 形容詞 hurting 表示正在劇痛)。",
         "examVariations": "動詞拼寫補充：hit -> hitting（短母音雙寫 t）、slip -> slipped（短母音雙寫 p）。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_33",
@@ -67366,7 +68520,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "did not + 原形動詞 (did not cut) 與 I hope it doesn't hurt (doesn't 後接原形 hurt)。",
         "examVariations": "改錯變體：若將本題主角改為 Chris 或 Sam，同樣檢查上述四大掃描關卡與人名一致性。"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_34",
@@ -67448,7 +68603,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "had to wear（過去必須戴，to 後接原形）vs excited to travel（人感到興奮，用 -ed 形容詞）。",
         "examVariations": "獨立單句改錯：I was wondering why you leaved school early and hurted your ankle. (leaved -> left; hurted -> hurt)"
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_35",
@@ -67499,7 +68655,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "want you to be healthy（healthy 為形容詞，前須有 be）vs want you to feel better（feel 為感官動詞，直接接比較級）。",
         "examVariations": "單句訓練：(embarrassed / have a stain on your shirt) -> You must be embarrassed to have a stain on your shirt."
-      }
+      },
+      "is_week16": false
     },
     {
       "id": "q_w14_wr3_u07_36",
@@ -67551,6 +68708,2827 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "at Christmas (無 Day) vs on New Year's Day / on Mother's Day / on Valentine's Day (含 Day)。",
         "examVariations": "填空題：I made a card for you _______ Christmas, and I will visit you _______ New Year's Day. (正解：at / on)"
+      },
+      "is_week16": false
+    },
+    {
+      "id": "q_w16_odg3_u18_01",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★☆☆☆☆",
+      "difficulty_level": 1,
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "🎧 聽力拼字測驗：請仔細聆聽發音，拼寫出表示「遠征；探險考察旅程」的名詞單字（提示：e 開頭，字尾為 -tion）。",
+      "answer": "expedition",
+      "options": [],
+      "masked_example": "Jordan prepared carefully for his ________ to Mount Everest.",
+      "masked_example_chi": "Jordan 為他前往聖母峰的探險旅程做了周全準備。",
+      "target_chi": "遠征；探險考察旅程",
+      "target_pos": "名詞 (Noun)",
+      "self_check": [
+        "開頭是否拼寫為 ex-pe-（非 *ex-pi-）",
+        "中間的 di 是否完整保留未漏掉字母 i",
+        "字尾是否正確拼寫為 -tion"
+      ],
+      "vocab_card": {
+        "word": "expedition",
+        "ipa": "/ˌekspəˈdɪʃən/",
+        "phonetic": "/ˌekspəˈdɪʃən/",
+        "syllables": "ex·pe·di·tion",
+        "pos": "名詞 (Noun)",
+        "chi": "遠征；探險隊；考察旅行",
+        "meaning": "為了探險、科學研究或登山挑戰而進行的有組織長途旅程",
+        "breakdown": "ex-(向外) + ped(腳步) + -ition(名詞字尾) -> 邁開腳步走出去探險",
+        "trick": "拆字：ex（出去）+ ped（腳）+ -ition -> 邁出雙腳去遠征探險！",
+        "scene": "登山隊揹著重裝向世界七大洲最高峰推進，準備展開刺激的遠征計畫",
+        "collocation": "exciting expeditions, plan an expedition, go on an expedition",
+        "img": "🧭",
+        "context_eng": "Jordan prepared carefully for his expedition to Mount Everest.",
+        "example": "Jordan prepared carefully for his expedition to Mount Everest.",
+        "context_chi": "Jordan 為他前往聖母峰的探險旅程做了周全準備。",
+        "chant": "Expedition, expedition, pack your gear! Climb the highest mountain without any fear!",
+        "compare": "expedition (有明確目標與裝備的探險/遠征) vs trip / vacation (一般旅遊或度假)",
+        "note": "字尾 -tion 發 /ʃən/，拼寫常漏掉中間的 i 或誤寫成 *expidition。"
+      },
+      "explanation": {
+        "point": "單元主題核心名詞 expedition 之多音節拼寫規則",
+        "examPurpose": "考核學生依據音節切分（ex-pe-di-tion）聽音拼寫長音節探險名詞的能力。",
+        "correctReason": "拆解四音節 ex-pe-di-tion，第二音節為 pe、第三音節為 di，字尾固定為 -tion。",
+        "note": "本單元標題即為 Exciting Expeditions，為週考聽寫極高頻單字。",
+        "trap": "第二音節輕音節 /ə/ 容易誤聽而拼成 *expidition，或誤拼字尾為 *-sion。",
+        "commonTraps": [
+          "弱化母音誤拼陷阱（ENG_SPELLING_PHONICS）：受輕讀音節 /pə/ 影響誤拼成 *expidition。",
+          "字尾混用陷阱（ENG_SPELLING_PHONICS）：將名詞字尾 -tion 誤拼成 *-sion。"
+        ],
+        "steps": [
+          "① 先寫前綴：ex-",
+          "② 補上詞根：pe-di",
+          "③ 加上名詞字尾：-tion ➔ expedition"
+        ],
+        "insight": "💡 四段節奏念一次：ex - pe - di - tion，輕鬆不漏字！"
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "journey",
+          "exploration",
+          "adventure"
+        ],
+        "grammarCompare": "expedition 為可數名詞，前面常加冠詞 an（an expedition）或複數 expeditions。",
+        "examVariations": "題型常見於聽力拼字、文意字彙與閱讀標題主題判斷。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_02",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★★☆☆☆",
+      "difficulty_level": 2,
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "🎧 聽力拼字測驗：請仔細聆聽發音，拼寫出表示「裝備；器材」的不可數名詞單字（提示：e 開頭，字尾為 -ment，不可加 s）。",
+      "answer": "equipment",
+      "options": [],
+      "masked_example": "Did he buy this climbing ________ yesterday?",
+      "masked_example_chi": "他昨天買了這套登山裝備嗎？",
+      "target_chi": "裝備；器材",
+      "target_pos": "不可數名詞 (Uncountable Noun)",
+      "self_check": [
+        "q 後方是否緊接 uip（不可少寫 u）",
+        "字尾是否拼為 -ment（不可多加 s）",
+        "確認拼寫完整為 equipment"
+      ],
+      "vocab_card": {
+        "word": "equipment",
+        "ipa": "/ɪˈkwɪpmənt/",
+        "phonetic": "/ɪˈkwɪpmənt/",
+        "syllables": "e·quip·ment",
+        "pos": "不可數名詞 (Uncountable Noun)",
+        "chi": "裝備；器材；設備",
+        "meaning": "完成特定活動、運動或工作所需的成套工具、器械與用品總稱",
+        "breakdown": "equip(配備) + -ment(名詞字尾) -> 配備好的所有器材",
+        "trick": "字尾 -ment 表名詞集合概念；把所有用具「一塊配齊 (e-quip-ment)」就是裝備！",
+        "scene": "登山前把繩索、安全帽、冰爪、防寒衣一字排開做最後檢查",
+        "collocation": "climbing equipment, the right equipment, buy new equipment",
+        "img": "🧗",
+        "context_eng": "Did he buy this climbing equipment yesterday?",
+        "example": "Did he buy this climbing equipment yesterday?",
+        "context_chi": "他昨天買了這套登山裝備嗎？",
+        "chant": "Equipment is uncountable, never add an S! Right equipment keeps you safe on Mount Everest!",
+        "compare": "equipment (不可數集合名詞，不可寫 *equipments) vs tool / gear (tool 可數；gear 亦多作不可數)",
+        "note": "極重要文法陷阱：equipment 是不可數名詞！永遠用 this equipment / some equipment，絕不能加 -s。"
+      },
+      "explanation": {
+        "point": "不可數集合名詞 equipment 之拼寫與單複數陷阱",
+        "examPurpose": "考核學生對單元高頻詞 equipment 的拼寫精準度，以及對 -ment 集合名詞不可數特性的掌握。",
+        "correctReason": "拆解三音節 e-quip-ment，q 後必須帶 u（qu-），字尾加上名詞後綴 -ment，且本字永遠為單數型態不可加 -s。",
+        "note": "課本出現兩次：the right equipment 與 this climbing equipment。",
+        "trap": "極容易寫成複數 *equipments，或誤拼中間字母成 *equiptment（多一個 t）。",
+        "commonTraps": [
+          "多餘字母 t 陷阱（ENG_SPELLING_PHONICS）：常受到發音干擾誤寫為 *equiptment。",
+          "不可數複數化陷阱（ENG_UNCOUNTABLE_SVA）：誤將集合名詞加上 -s 寫成 *equipments。"
+        ],
+        "steps": [
+          "① 寫出動詞詞根：e-quip（沒有 t）",
+          "② 接上名詞後綴：-ment",
+          "③ 檢查不加 -s ➔ equipment"
+        ],
+        "insight": "💡 牢記口訣：equip 沒有 t，equipment 沒有 s！"
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "gear",
+          "supplies",
+          "tools"
+        ],
+        "grammarCompare": "equipment 與 information、homework 一樣是不可數名詞，必須搭配 this / some / a piece of。",
+        "examVariations": "題型常見於不可數名詞文法選擇、改錯與聽寫拼字。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_03",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★☆☆☆☆",
+      "difficulty_level": 1,
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "🎧 聽力拼字測驗：請仔細聆聽發音，拼寫出表示「雙肩背包；登山包」的複合名詞單字（提示：b 開頭，由兩個單字合併而成）。",
+      "answer": "backpack",
+      "options": [],
+      "masked_example": "When you climb a mountain, you have to climb for long hours with a heavy ________.",
+      "masked_example_chi": "當你爬山時，你必須揹著沉重的背包攀爬好幾個小時。",
+      "target_chi": "雙肩背包；登山包",
+      "target_pos": "名詞 (Noun)",
+      "self_check": [
+        "前半部 back 是否保留 ck 結尾",
+        "後半部是否拼寫為 pack（而非 *pak 或 *bag）",
+        "兩字是否合併為一個單字不加空格"
+      ],
+      "vocab_card": {
+        "word": "backpack",
+        "ipa": "/ˈbækˌpæk/",
+        "phonetic": "/ˈbækˌpæk/",
+        "syllables": "back·pack",
+        "pos": "名詞 (Noun)",
+        "chi": "雙肩背包；登山包",
+        "meaning": "用雙肩背帶揹在背上的袋子，適合登山、露營或上學裝載物品",
+        "breakdown": "back(背部) + pack(包裹／行囊) -> 揹在背上的包裹",
+        "trick": "複合字超好記：back（背部）+ pack（打包）= 揹在背上的背包！",
+        "scene": "登山者揹著裝滿水、食物與保暖裝備的沉重登山包在寒風中前行",
+        "collocation": "a heavy backpack, carry a backpack, pack your backpack",
+        "img": "🎒",
+        "context_eng": "When you climb a mountain, you have to climb for long hours with a heavy backpack.",
+        "example": "When you climb a mountain, you have to climb for long hours with a heavy backpack.",
+        "context_chi": "當你爬山時，你必須揹著沉重的背包攀爬好幾個小時。",
+        "chant": "Heavy backpack on my back! Check my gear before we pack!",
+        "compare": "backpack (雙肩背包) vs suitcase (手提/拉桿行李箱) vs jacket (外套)",
+        "note": "搭配介系詞：with a heavy backpack（揹著重背包）或 on your back。"
+      },
+      "explanation": {
+        "point": "複合名詞 backpack（back + pack）之構詞拼寫",
+        "examPurpose": "考核學生透過複合字拆解記憶法精確拼寫雙 ck 結尾單字的能力。",
+        "correctReason": "由「背部 back」與「打包行囊 pack」直接合併成單一複合字，兩個詞根皆保留完整 -ck 結尾。",
+        "note": "課文原句：climb for long hours in the cold, with a heavy backpack.",
+        "trap": "容易受口語發音連讀影響漏寫第一個 k 寫成 *bacpack，或誤拆成兩個分開的字 *back pack。",
+        "commonTraps": [
+          "漏寫子音 k 陷阱（ENG_SPELLING_PHONICS）：兩段都有 ck，常把前半部漏拼成 *bacpack。",
+          "複合字誤分空格陷阱（ENG_SPELLING_PHONICS）：名詞形態須合併為 backpack，不可加空格。"
+        ],
+        "steps": [
+          "① 先寫「背部」：back",
+          "② 緊接「行囊」：pack",
+          "③ 合併無空格 ➔ backpack"
+        ],
+        "insight": "💡 兩個 -ck 雙胞胎黏在一起：back + pack = backpack！"
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "rucksack",
+          "schoolbag",
+          "knapsack"
+        ],
+        "grammarCompare": "backpack 作名詞指背包（a heavy backpack）；若作動詞 backpacked 則指「當背包客徒步旅行」。",
+        "examVariations": "題型常見於聽力拼字、登山裝備對話填空與看圖寫句。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_04",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 3,
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "🎧 聽力拼字測驗：請仔細聆聽發音，拼寫出表示「自助餐廳；學校食堂」的名詞單字（提示：c 開頭，字尾為 -ria）。",
+      "answer": "cafeteria",
+      "options": [],
+      "masked_example": "We don't need to take sandwiches because we're going to have lunch in a ________.",
+      "masked_example_chi": "我們不需要帶三明治，因為我們要在自助餐廳吃午餐。",
+      "target_chi": "自助餐廳；學校食堂",
+      "target_pos": "名詞 (Noun)",
+      "self_check": [
+        "前半部是否為 ca-fe-（非 *ca-fa-）",
+        "中間是否為 -te-（非 *ti）",
+        "字尾是否完整拼為 -ria"
+      ],
+      "vocab_card": {
+        "word": "cafeteria",
+        "ipa": "/ˌkæfəˈtɪriə/",
+        "phonetic": "/ˌkæfəˈtɪriə/",
+        "syllables": "caf·e·te·ri·a",
+        "pos": "名詞 (Noun)",
+        "chi": "自助餐廳；學校餐廳",
+        "meaning": "顧客或學生自行取餐結帳的餐廳（常見於學校、動物園或博物館）",
+        "breakdown": "cafe-(咖啡／餐飲) + -teria(場所) -> 自助取餐的餐廳",
+        "trick": "拆字：cafe（咖啡館）+ te + ria -> 像咖啡廳一樣自己拿餐盤取餐的自助餐廳！",
+        "scene": "Jae 告訴同學不用帶三明治，因為動物園裡有可以買熱食午餐與躲冷風的自助餐廳",
+        "collocation": "have lunch in a cafeteria, stay in the cafeteria, school cafeteria",
+        "img": "🍽️",
+        "context_eng": "We don't need to take sandwiches because we're going to have lunch in a cafeteria.",
+        "example": "We don't need to take sandwiches because we're going to have lunch in a cafeteria.",
+        "context_chi": "我們不需要帶三明治，因為我們要在自助餐廳吃午餐。",
+        "chant": "Warm and cozy cafeteria! Eat good lunch inside the area!",
+        "compare": "cafeteria (自助取餐食堂) vs restaurant (由服務生桌邊點餐送餐的一般餐廳)",
+        "note": "拼字高難度注意：中間是 ca-fe-te-ri-a，不是 *cafatiria 或 *cafiteria！"
+      },
+      "explanation": {
+        "point": "五音節場所名詞 cafeteria 之母音精準拼寫",
+        "examPurpose": "考核學生在長音節場所名詞中辨識輕讀母音 e（ca-fe-te）與字尾 -ria 的拼字準確度。",
+        "correctReason": "前半段直接聯想 cafe（咖啡廳），後面加上 te-ri-a，母音順序為 a - e - e - i - a。",
+        "note": "在 Jae 與 Ji-Min 的對話與動物園閱讀中重複出現 3 次，是本單元大魔王拼字題。",
+        "trap": "第二、三音節兩個 e 極易拼錯成 *cafatiria 或漏掉 i 寫成 *cafetera。",
+        "commonTraps": [
+          "輕母音混淆陷阱（ENG_SPELLING_PHONICS）：常將 cafe 的 e 誤拼成 a 或 i 寫成 *cafatiria。",
+          "字尾少字陷阱（ENG_SPELLING_PHONICS）：受快速連讀影響漏寫 r 後面的 i。"
+        ],
+        "steps": [
+          "① 先寫熟悉字：cafe",
+          "② 接上中間音節：te",
+          "③ 補齊字尾：ria ➔ cafeteria"
+        ],
+        "insight": "💡 拆成「cafe（咖啡廳）+ te + ria」三塊記，母音一個都不會錯！"
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "dining hall",
+          "canteen",
+          "lunchroom"
+        ],
+        "grammarCompare": "「在自助餐廳裡吃午餐」介系詞常用 in a cafeteria 或 at the cafeteria。",
+        "examVariations": "題型常見於對話情境判斷（因有食堂故不需帶三明治）與高難度單字聽寫。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_05",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★★☆☆☆",
+      "difficulty_level": 2,
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "🎧 聽力拼字測驗：請仔細聆聽發音，拼寫出表示「指南針；羅盤」的名詞單字（提示：c 開頭，字尾為雙寫字母 ss）。",
+      "answer": "compass",
+      "options": [],
+      "masked_example": "Do you need to bring a ________ when you go on a sailing trip?",
+      "masked_example_chi": "當你去帆船航行時，你需要帶指南針嗎？",
+      "target_chi": "指南針；羅盤",
+      "target_pos": "名詞 (Noun)",
+      "self_check": [
+        "字母 o 是否拼對而非誤寫成 u（com- 而非 *cum-）",
+        "中間單寫 m、字尾雙寫 ss 是否正確",
+        "確認拼寫完整為 compass"
+      ],
+      "vocab_card": {
+        "word": "compass",
+        "ipa": "/ˈkʌmpəs/",
+        "phonetic": "/ˈkʌmpəs/",
+        "syllables": "com·pass",
+        "pos": "名詞 (Noun)",
+        "chi": "指南針；羅盤",
+        "meaning": "利用磁針指出北方與其他方位的導航儀器",
+        "breakdown": "com-(共同) + pass(步調／圓周) -> 畫出方位圓盤的導航針",
+        "trick": "口訣記憶：com-pass 雙寫 s！探險時帶著它才能順利「通過 (pass)」迷霧找到方向！",
+        "scene": "在海上航行或森林健行時，探險家低頭確認手上的指南針以辨別北方",
+        "collocation": "bring a compass, use a compass, read a compass",
+        "img": "🧭",
+        "context_eng": "Do you need to bring a compass when you go on a sailing trip?",
+        "example": "Do you need to bring a compass when you go on a sailing trip?",
+        "context_chi": "當你去帆船航行時，你需要帶指南針嗎？",
+        "chant": "North, South, East, and West! Bring a compass, it's the best!",
+        "compare": "compass (辨別方向的指南針) vs map (標示地形與道路的地圖)",
+        "note": "拼寫雙重陷阱：o 發 /ʌ/ 音，容易誤拼為 *cumpass；字尾為雙寫 ss，複數為 compasses。"
+      },
+      "explanation": {
+        "point": "航海探險核心名詞 compass 之 /ʌ/ 拼寫與雙寫 ss 規則",
+        "examPurpose": "考核學生在 /ʌ/ 音發成 o（com-）與雙寫字尾（-pass）的常見聽寫失誤防範。",
+        "correctReason": "前綴為 com-（其中 o 發 /ʌ/ 音），後半段直接為 pass（雙寫 ss），合起來即 compass。",
+        "note": "本字曾多次出現於 3C 實戰拼寫考卷（Rex 曾誤拼成 *comepass）。",
+        "trap": "容易多加不發音 e 寫成 *comepass，或依讀音 /ʌ/ 寫成 *cumpass。",
+        "commonTraps": [
+          "多餘靜音 e 陷阱（ENG_SPELLING_PHONICS）：誤把 com- 加上 e 寫成 *comepass。",
+          "母音讀音誤導陷阱（ENG_SPELLING_PHONICS）：聽見 /ʌ/ 音誤寫為 u（*cumpass），或漏掉字尾雙寫 s。"
+        ],
+        "steps": [
+          "① 寫出前綴：com（絕對沒有 e）",
+          "② 接上通過字根：pass（雙寫 ss）",
+          "③ 檢查沒有多餘 e ➔ compass"
+        ],
+        "insight": "💡 「com（無 e）+ pass（雙 s）」= compass，別再多寫 e 啦！"
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "magnetic needle",
+          "navigation tool",
+          "direction finder"
+        ],
+        "grammarCompare": "compass 若要變複數表示兩個以上指南針，因字尾為 s，須加 -es 寫成 compasses。",
+        "examVariations": "題型常見於帆船必備物品清單、聽寫拼字與探險裝備配合題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_06",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★★☆☆☆",
+      "difficulty_level": 2,
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "🎧 聽力拼字測驗：請仔細聆聽發音，拼寫出表示「手電筒」的複合名詞單字（提示：f 開頭，後半部包含不發音字母組合 gh）。",
+      "answer": "flashlight",
+      "options": [],
+      "masked_example": "You have to take a ________ when you go camping at night.",
+      "masked_example_chi": "當你去露營過夜時，你必須帶一支手電筒。",
+      "target_chi": "手電筒",
+      "target_pos": "名詞 (Noun)",
+      "self_check": [
+        "前半部 flash 的 sh 拼寫是否正確",
+        "後半部 light 是否包含不發音的 gh",
+        "確認拼寫完整為單一複合字 flashlight"
+      ],
+      "vocab_card": {
+        "word": "flashlight",
+        "ipa": "/ˈflæʃˌlaɪt/",
+        "phonetic": "/ˈflæʃˌlaɪt/",
+        "syllables": "flash·light",
+        "pos": "名詞 (Noun)",
+        "chi": "手電筒",
+        "meaning": "使用電池供電、可手持照明黑暗處的可攜式燈具",
+        "breakdown": "flash(閃光) + light(光線) -> 一按就會發出亮光的小燈",
+        "trick": "複合字：flash（閃光）+ light（燈光）= 露營夜晚照亮帳篷與山路的手電筒！",
+        "scene": "露營夜裡四周一片漆黑，小朋友打開手電筒照亮通往帳篷的小徑",
+        "collocation": "take a flashlight, turn on the flashlight, bring a flashlight",
+        "img": "🔦",
+        "context_eng": "You have to take a flashlight when you go camping at night.",
+        "example": "You have to take a flashlight when you go camping at night.",
+        "context_chi": "當你去露營過夜時，你必須帶一支手電筒。",
+        "chant": "Flashlight shining bright at night! Camping safely with warm light!",
+        "compare": "flashlight (美式：手電筒) vs torch (英式：手電筒；美式常指火把)",
+        "note": "注意中間字母組合 sh 與 gh：flash + light（gh 不發音），切勿漏寫 gh。"
+      },
+      "explanation": {
+        "point": "複合名詞 flashlight 之靜音 gh 拼寫規則",
+        "examPurpose": "考核學生在複合露營核心詞彙中正確保留靜音字母組合 gh 的聽寫能力。",
+        "correctReason": "由「閃光 flash」與「光線 light」合併而成，light 中的 gh 雖然不發音但絕不可省略。",
+        "note": "露營必備用品之一，與 tent、first-aid kit、warm clothes 並列高頻考詞。",
+        "trap": "極容易忘記 light 中的靜音字母拼成 *flashlite，或誤寫前半部母音成 *fleshlight。",
+        "commonTraps": [
+          "靜音字母遺漏陷阱（ENG_SPELLING_PHONICS）：依發音 /laɪt/ 誤拼為 *flashlite，漏掉 gh。",
+          "母音誤換陷阱（ENG_SPELLING_PHONICS）：將開頭的 a (/æ/) 誤聽拼成 e。"
+        ],
+        "steps": [
+          "① 先寫「閃光」：flash",
+          "② 緊接「燈光」：light（記住有 gh）",
+          "③ 合併成單字 ➔ flashlight"
+        ],
+        "insight": "💡 「閃光 flash + 光線 light」= 露營必帶的手電筒 flashlight！"
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "torch",
+          "hand lamp",
+          "camping light"
+        ],
+        "grammarCompare": "打開手電筒是 turn on the flashlight；關掉則是 turn off the flashlight。",
+        "examVariations": "題型常見於露營必備清單對話（You have to take a flashlight.）與聽力拼字。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_07",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★☆☆☆☆",
+      "difficulty_level": 1,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T1",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "_____ you ski in the mountains every winter?",
+      "options": [
+        "Do",
+        "Are",
+        "Did",
+        "Were"
+      ],
+      "answer": "Do",
+      "explanation": {
+        "point": "現在簡單式疑問句：辨識規律習慣時間詞 every winter",
+        "examPurpose": "考核學生依據時間訊號詞 every winter 選用現在簡單式助動詞 Do 構成疑問句的能力。",
+        "correctReason": "句尾時間訊號詞 every winter 表示每年冬天固定重複的習慣動作，主詞為 you 且動詞為原形 ski，故句首須用現在簡單式助動詞 Do。",
+        "note": "看到 every + 時間（every morning / every Monday / every winter），第一反應就是現在簡單式！",
+        "trap": "容易受動詞 ski 影響誤以為要用進行式 Are，或沒看時間詞隨意選過去式 Did。",
+        "distractorAnalysis": {
+          "Are": "Are 用於現在進行式（Are you skiing...）或形容詞句，後方不可直接接原形動詞 ski。",
+          "Did": "Did 用於過去簡單式，但時間詞是 every winter（現在的規律習慣），並非特定過去時間。",
+          "Were": "Were 為過去進行式 be 動詞，搭配 V-ing 與過去時間，與 every winter 及原形 ski 雙重衝突。"
+        },
+        "steps": [
+          "① 圈出句尾時間訊號詞：every winter（每年冬天＝習慣重複）",
+          "② 檢查主詞與動詞形態：you + 原形動詞 ski",
+          "③ 確認時態骨架：Do + you + V? ➔ 選 Do"
+        ],
+        "insight": "💡 看到「every + 時間」就是現在習慣動作，問句直接找 Do 或 Does！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 四大時態時間軸鎖定：習慣重複 vs 此刻",
+          "data": {
+            "events": [
+              {
+                "time": "Every winter (規律重複)",
+                "label": "Do you ski...? (現在簡單式)",
+                "highlight": true
+              },
+              {
+                "time": "At the moment (此刻)",
+                "label": "Are you skiing...? (現在進行式)",
+                "highlight": false
+              },
+              {
+                "time": "Last winter (已結束過去)",
+                "label": "Did you ski...? (過去簡單式)",
+                "highlight": false
+              }
+            ],
+            "rule": "every winter 屬常態性重複動作，鎖定現在簡單式助動詞 Do！"
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Does he ski every winter?",
+          "Do they go skiing every winter?"
+        ],
+        "grammarCompare": "若主詞換成第三人稱單數 he/she，助動詞須改為 Does（Does she ski every winter?）。",
+        "examVariations": "題型常見於四大時態混合疑問句填空與選擇題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_08",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★☆☆☆",
+      "difficulty_level": 2,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T1",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "Look! They _____ for their mountain expedition at the moment.",
+      "options": [
+        "pack",
+        "are packing",
+        "packed",
+        "were packing"
+      ],
+      "answer": "are packing",
+      "explanation": {
+        "point": "現在進行式規則：at the moment 與 Look! 引導此刻正在進行的動作",
+        "examPurpose": "考核學生辨識現在進行式雙重訊號詞（Look! 與 at the moment）並選出正確 be + V-ing 的能力。",
+        "correctReason": "句首的 Look! 與句尾的 at the moment（此刻）皆明確指出動作正在說話當下進行，主詞為複數 They，故選現在進行式 are packing。",
+        "note": "at the moment 與 right now / now 同義，都是現在進行式的鐵證。",
+        "trap": "容易受一般敘事語氣誤導選現在簡單式 pack，或誤選過去進行式 were packing。",
+        "distractorAnalysis": {
+          "pack": "pack 為現在簡單式，表示平日習慣或常態，無法表達 Look! 與 at the moment 所強調的此刻動作。",
+          "packed": "packed 為過去簡單式，表示過去已完成的動作，與此刻時間詞 at the moment 矛盾。",
+          "were packing": "were packing 為過去進行式，只能用在過去特定時間點（如 at five o'clock yesterday）。"
+        },
+        "steps": [
+          "① 圈出關鍵時間訊號：Look! ... at the moment（就在這一刻）",
+          "② 確認主詞人稱數：They（複數）",
+          "③ 套用現在進行式公式：They + are + V-ing ➔ 選 are packing"
+        ],
+        "insight": "💡 看到 Look! / Listen! / at the moment，時態一定選「am/is/are + V-ing」！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 此刻進行式時間定位圖",
+          "data": {
+            "events": [
+              {
+                "time": "Yesterday",
+                "label": "packed / were packing (過去)",
+                "highlight": false
+              },
+              {
+                "time": "Right Now / At the moment",
+                "label": "are packing (現在正在打包)",
+                "highlight": true
+              },
+              {
+                "time": "Every trip",
+                "label": "pack (每次習慣)",
+                "highlight": false
+              }
+            ],
+            "rule": "at the moment 指向時間軸正中央「此刻」，選現在進行式 are packing。"
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "are packing right now",
+          "are getting their bags ready now"
+        ],
+        "grammarCompare": "疑問句形式為 Are they packing for their trip at the moment?，只需將 Are 移至主詞前。",
+        "examVariations": "題型常見於看時間副詞選時態及動詞變化填空。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_09",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★☆☆☆",
+      "difficulty_level": 2,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T1",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "She _____ a climbing group last year and made many new friends.",
+      "options": [
+        "joins",
+        "is joining",
+        "joined",
+        "was joining"
+      ],
+      "answer": "joined",
+      "explanation": {
+        "point": "過去簡單式規則：last year 搭配過去已結束的單一事實動作",
+        "examPurpose": "考核學生依據明確過去時間訊號詞 last year 及平行過去式動詞 made 選出過去簡單式的能力。",
+        "correctReason": "last year（去年）為已結束的過去時間，且連接詞 and 後方的動詞 made 也是過去式，兩者共同證明此動作為過去簡單式 joined。",
+        "note": "join 為規則變化動詞，字尾直接加 -ed 成為 joined。",
+        "trap": "容易忽略 last year 而因主詞 She 誤選三單現在式 joins。",
+        "distractorAnalysis": {
+          "joins": "joins 為第三人稱單數現在簡單式，但句子明確發生於去年 (last year) 且後方搭配過去式 made。",
+          "is joining": "is joining 為現在進行式，只能描述此時此刻正在發生的事件，不符 last year。",
+          "was joining": "was joining 強調過去某特定時刻正在進行的過程，而「去年加入社團」是單純已完成的過去事實，用 joined 最正確。"
+        },
+        "steps": [
+          "① 圈出時間線索與平行動詞：last year 與 and made",
+          "② 判斷為過去已完成動作 ➔ 過去簡單式",
+          "③ join 過去式為規則變化 ➔ 選 joined"
+        ],
+        "insight": "💡 看到 last year / yesterday / ago，加上後面有 and made，過去簡單式跑不掉！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 平行過去式事件時間軸",
+          "data": {
+            "events": [
+              {
+                "time": "Last year (動作 1)",
+                "label": "She joined a climbing group",
+                "highlight": true
+              },
+              {
+                "time": "Last year (動作 2)",
+                "label": "and made many new friends.",
+                "highlight": true
+              },
+              {
+                "time": "Now",
+                "label": "與現在無時間重疊",
+                "highlight": false
+              }
+            ],
+            "rule": "and 連接兩個在 last year 先後完成的過去動作，時態須一致用過去簡單式。"
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "became a member of",
+          "signed up for"
+        ],
+        "grammarCompare": "過去簡單式強調「事實發生並完成」；過去進行式則須有具體鐘點（如 at 5:00）或被打斷情境。",
+        "examVariations": "題型常見於句型重組（She joined a climbing group last year.）與平行時態克漏字。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_10",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★☆☆☆",
+      "difficulty_level": 2,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T2",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "trapCodes": [
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_POS_CONFUSION"
+      ],
+      "question": "Before you climb a high mountain, your body _____ be ready for the cold weather.",
+      "options": [
+        "have to",
+        "need to",
+        "has",
+        "has to"
+      ],
+      "answer": "has to",
+      "explanation": {
+        "point": "半情態動詞第三人稱單數變化：單數主詞 your body 搭配 has to + 原形動詞",
+        "examPurpose": "考核學生在長句主詞辨識中注意單數主詞 your body 並正確使用 has to（不漏 to）的基礎文法能力。",
+        "correctReason": "主句主詞為單數名詞 your body（相當於 it），在現在式一般事實語氣下，表達「必須」須使用第三人稱單數形式 has to，後方接原形動詞 be。",
+        "note": "課本原句再現：Your body has to be ready for that, and your mind has to be ready, too.",
+        "trap": "容易受前方 Before you climb 的 you 干擾誤選 have to 或 need to，或漏掉 to 誤選 has。",
+        "distractorAnalysis": {
+          "have to": "have to 用於 I / you / we / they 或複數主詞，主詞 your body 為第三人稱單數，不可用 have to。",
+          "need to": "need to 雖表需要，但因為主詞是第三人稱單數 your body，現在式必須加 -s 寫成 needs to，不能用原形 need to。",
+          "has": "has 單獨使用時表示「擁有」名詞，後方不能直接接原形動詞 be，必須加上不定詞標記 to 成為 has to。"
+        },
+        "steps": [
+          "① 找真正的主句主詞：your body（單數，不是前面的 you）",
+          "② 看後方詞性：原形動詞 be（所以前面必須有 to）",
+          "③ 三單肯定「必須」➔ 選 has to"
+        ],
+        "insight": "💡 抓出逗號後的真正主詞 your body（單數），動詞立刻選 has to！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 第三人稱單數 has to 句型積木槽",
+          "data": {
+            "slots": [
+              {
+                "role": "單數主詞",
+                "text": "Your body",
+                "accent": "pri"
+              },
+              {
+                "role": "三單半情態動詞",
+                "text": "has to",
+                "accent": "warn"
+              },
+              {
+                "role": "原形動詞",
+                "text": "be",
+                "accent": "ok"
+              },
+              {
+                "role": "補語說明",
+                "text": "ready for the cold weather.",
+                "accent": "pri"
+              }
+            ]
+          },
+          "caption": "📊 Your body 是第三人稱單數，因此必須用 has to ＋ 原形 be！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "needs to be ready",
+          "must be ready"
+        ],
+        "grammarCompare": "has to 強調客觀必須；若改寫為否定「不必準備好」，則須借用助動詞變成 doesn't have to be ready。",
+        "examVariations": "題型常見於主詞動詞一致性（Your mind / Your body / My dad）配合 has to / needs to / wants to 選擇。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_11",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 3,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "_____ your bike at three o'clock yesterday afternoon?",
+      "options": [
+        "Did you ride",
+        "Were you riding",
+        "Are you riding",
+        "Did you riding"
+      ],
+      "answer": "Were you riding",
+      "explanation": {
+        "point": "過去進行式疑問句：過去某個精確鐘點正在進行的動作",
+        "examPurpose": "考核學生區分「過去某一段時間點 (at three o'clock yesterday)」與單純過去日期 (yesterday) 的時態敏感度。",
+        "correctReason": "看到 yesterday 只決定「過去」，加上精確時刻 at three o'clock（昨天下午三點整）就鎖定「當時正在做某事」的過去進行式；主詞為 you，故問句為 Were you riding。",
+        "note": "單獨 yesterday ➔ Did you ride；加上具體時刻 at three o'clock yesterday ➔ Were you riding。",
+        "trap": "極容易只看到句尾 yesterday 就直覺選 Did you ride，漏看了前面的特定時刻 at three o'clock。",
+        "distractorAnalysis": {
+          "Did you ride": "Did you ride 用於詢問過去整天或單一完成動作（如 yesterday），無法精準呈現「下午三點鐘當下正在進行」的畫面。",
+          "Are you riding": "Are you riding 是現在進行式，只能用於此刻，與 yesterday 時間衝突。",
+          "Did you riding": "Did 與 V-ing 是致命語法衝突！助動詞 Did 後面只能接原形動詞，絕對不能接 riding。"
+        },
+        "steps": [
+          "① 抓時間兩層線索：yesterday（過去）＋ at three o'clock（精確時刻）",
+          "② 過去＋精確時刻正在進行 ➔ 過去進行式",
+          "③ 主詞為 you，過去式 be 動詞選 Were ➔ Were you riding"
+        ],
+        "insight": "💡 「過去日期 ＋ 精確幾點鐘」＝ 過去進行式（Was / Were + S + V-ing）！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 過去某時刻正在進行 vs 整天過去動作",
+          "data": {
+            "events": [
+              {
+                "time": "Yesterday (整天事實)",
+                "label": "Did you ride your bike?",
+                "highlight": false
+              },
+              {
+                "time": "At 3:00 yesterday (正進行的那一秒)",
+                "label": "Were you riding your bike?",
+                "highlight": true
+              },
+              {
+                "time": "Right now",
+                "label": "Are you riding your bike?",
+                "highlight": false
+              }
+            ],
+            "rule": "有具體時間點 (at 3:00 / at five o'clock) 切入過去畫面時，必用過去進行式！"
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "What were you doing at three o'clock yesterday?",
+          "Were you cycling at 3:00 p.m. yesterday?"
+        ],
+        "grammarCompare": "肯定回答為 Yes, I was.（注意單數第一人稱 I 搭配 was），否定為 No, I wasn't.。",
+        "examVariations": "題型常見於時態疑問句動詞變化填空與過去特定時刻情境對比。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_12",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 3,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T3",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "Were they climbing a mountain when they _____ the dark cave?",
+      "options": [
+        "found",
+        "find",
+        "were finding",
+        "are finding"
+      ],
+      "answer": "found",
+      "explanation": {
+        "point": "過去雙時態中斷結構：when 引導「瞬間發現」的過去簡單式短動作",
+        "examPurpose": "考核學生在過去進行式背景句（Were they climbing...）後方，正確接續過去簡單式不規則動詞 found 表打斷動作的能力。",
+        "correctReason": "主句 Were they climbing a mountain 描述持續進行中的背景長動作，「發現山洞」是攀爬途中突然發生的一瞬間短動作，因此 when 子句必須用過去簡單式 found。",
+        "note": "find 為不規則動詞，三態為 find - found - found，切勿誤寫為 *finded。",
+        "trap": "容易受前方 Were they climbing 進行式影響誤選 were finding，或忽略過去情境誤選原形 find。",
+        "distractorAnalysis": {
+          "find": "find 為現在簡單式原形，但主句是過去進行式 Were they climbing，前後時態無法搭配。",
+          "were finding": "were finding 表示持續「正在尋找或發現」的過程，但「發現山洞」是瞬間打斷爬山的事件，不應用進行式。",
+          "are finding": "are finding 為現在進行式，與過去背景動作 Were they climbing 完全時空錯置。"
+        },
+        "steps": [
+          "① 看主句時態：Were they climbing（過去進行的背景長動作）",
+          "② 判斷 when 子句動作性質：發現山洞是瞬間發生的短動作",
+          "③ 瞬間打斷動作選過去簡單式，find 過去式 ➔ found"
+        ],
+        "insight": "💡 「正在爬山（長）」突然「發現山洞（短）」➔ 短動作永遠用過去簡單式 found！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 長動作被打斷事件時間軸",
+          "data": {
+            "events": [
+              {
+                "time": "持續背景長動作",
+                "label": "Were they climbing a mountain...",
+                "highlight": false
+              },
+              {
+                "time": "瞬間打斷點 (when)",
+                "label": "...when they found the dark cave?",
+                "highlight": true
+              }
+            ],
+            "rule": "Past Continuous（持續中）被 Simple Past（一瞬間發現）切斷！"
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "discovered",
+          "spotted",
+          "came across"
+        ],
+        "grammarCompare": "find (找到/發現，過去式 found) 與 found (建立/創辦，原形即 found，過去式 founded) 字形易混需區辨。",
+        "examVariations": "題型常見於挖空問句動詞變化、長短動作時態選擇與句子重組。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_13",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 4,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T3",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_VERB_OMISSION"
+      ],
+      "question": "_____ to snow when you were skiing down the mountain?",
+      "options": [
+        "Was it starting",
+        "Did it started",
+        "Does it start",
+        "Did it start"
+      ],
+      "answer": "Did it start",
+      "explanation": {
+        "point": "逆向位置的中斷句型：when 子句已給出進行式，主句疑問須用過去簡單式",
+        "examPurpose": "考核學生不盲從固定順序，能依據動作長短正確判斷 when 後半句為長動作、前方疑問主句為短動作的能力。",
+        "correctReason": "when you were skiing down the mountain 已明確標示「正在滑雪下山」是持續中的背景長動作；「突然開始下雪 (start to snow)」是打斷滑雪的瞬間變化，因此前方疑問句須用過去簡單式 Did it start。",
+        "note": "本題為課本核心逆向題型，打破「when 前必為進行式」的死背迷思。",
+        "trap": "極容易因為看到過去事件就誤選 Was it starting，或忘記 Did 後方動詞要還原而誤選 Did it started。",
+        "distractorAnalysis": {
+          "Was it starting": "start（開始下雪）是瞬間切入的變化動作，當背景已是進行式 were skiing 時，打斷事件應用過去簡單式而非進行式。",
+          "Did it started": "助動詞 Did 已承載過去時態，後方主要動詞必須還原為原形 start，不可再加 -ed。",
+          "Does it start": "Does it start 為現在簡單式，與後半句的過去進行式 were skiing 時態不相容。"
+        },
+        "steps": [
+          "① 先看後半句：when you were skiing（過去進行式背景已經在那裡了！）",
+          "② 判斷前半句動詞 start：開始下雪是瞬間切入事件 ➔ 過去簡單式",
+          "③ 檢查過去式疑問句還原：Did + it + 原形 start ➔ 選 Did it start"
+        ],
+        "insight": "💡 when 後面已經放了 were skiing，前面主句就放瞬間打斷動作 Did it start！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 逆向位置的長短動作對照",
+          "data": {
+            "events": [
+              {
+                "time": "背景長動作 (when 子句)",
+                "label": "...when you were skiing down the mountain?",
+                "highlight": false
+              },
+              {
+                "time": "瞬間切入短動作 (主句)",
+                "label": "Did it start to snow...",
+                "highlight": true
+              }
+            ],
+            "rule": "時態跟著「動作長短」走，不跟「when 的前後位置」走！"
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Did it begin to snow",
+          "When did it start snowing"
+        ],
+        "grammarCompare": "start 後方接不定詞 to snow 或動名詞 snowing 兩者皆通（start to snow = start snowing）。",
+        "examVariations": "題型常見於高階時態辨析選擇題與括號動詞填空題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_14",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 3,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T3",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "_____ when you saw him near the park yesterday?",
+      "options": [
+        "Did he run",
+        "Was he running",
+        "Is he running",
+        "Was he runing"
+      ],
+      "answer": "Was he running",
+      "explanation": {
+        "point": "過去進行式疑問句與短母音重讀字尾雙寫拼字規則",
+        "examPurpose": "考核學生將「正在進行的背景動作（跑步）」與「打斷／目擊點（看見他）」搭配過去進行式問句，並辨識 running 雙寫 n 拼法。",
+        "correctReason": "when you saw him（當你看見他那一刻）是過去時間切點，詢問當時「他是不是正在跑步」屬於持續中的過去動作，主詞 he 搭配 Was he running。",
+        "note": "單音節短母音＋單子音結尾的 run，加 -ing 必須重複字尾 n 寫成 running。",
+        "trap": "容易誤選拼錯字尾的 *Was he runing，或用過去簡單式 Did he run 破壞「當時正在進行」的畫面。",
+        "distractorAnalysis": {
+          "Did he run": "Did he run 表示單純詢問過去是否發生過跑步這件事，無法表現「在你看到他的那一瞬間正處於跑步狀態」。",
+          "Is he running": "Is he running 是現在進行式，與過去時間點 when you saw him yesterday 發生時態衝突。",
+          "Was he runing": "文法結構雖想用過去進行式，但 running 屬短母音＋單子音結尾必須雙寫 n，*runing 為拼字錯誤。"
+        },
+        "steps": [
+          "① 看切入時間點：when you saw him（當你看到他時）",
+          "② 詢問當時進行中動作 ➔ 過去進行式 Was he + V-ing",
+          "③ 檢查雙寫拼字：run -> running ➔ 選 Was he running"
+        ],
+        "insight": "💡 看到雙重考點時（時態 + 拼字），記得 run 變 running 要雙寫 n！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 疑問句時態與拼字紅綠燈對照",
+          "data": {
+            "headers": [
+              "常見誤寫 ❌",
+              "正確寫法 ✅",
+              "關鍵檢查點"
+            ],
+            "rows": [
+              [
+                "Was he runing?",
+                "Was he running?",
+                "短母音 u + n 須雙寫 n 再加 -ing"
+              ],
+              [
+                "Is he running when you saw him?",
+                "Was he running when you saw him?",
+                "saw 為過去式，問句 be 動詞必為 Was"
+              ]
+            ]
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Was he jogging",
+          "Was he out for a run"
+        ],
+        "grammarCompare": "同類需重複字尾再加 -ing 的本單元核心動詞還有：swim -> swimming、get -> getting。",
+        "examVariations": "題型常見於字詞重組（Was he running when you saw him?）與改錯題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_15",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 3,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "Jae: You don't _____ take your camera to the zoo. You can buy postcards with pictures of all the animals there!",
+      "options": [
+        "want to",
+        "need to",
+        "has to",
+        "needed to"
+      ],
+      "answer": "need to",
+      "explanation": {
+        "point": "語意辨析：don't need to（沒有必要）vs don't want to（不想要）",
+        "examPurpose": "考核學生在真實對話語境中精確區分「缺乏必要性 (don't need to)」與「缺乏個人意願 (don't want to)」。",
+        "correctReason": "前文 Ji-Min 才剛說她想帶相機拍照，Jae 接著告訴她現場買得到所有動物明信片，所以「你不需要帶相機」是講求必要性，在 don't 後方接原形 need to。",
+        "note": "don't want to 是「你不想帶」，完全不符合 Jae 勸她不必費事攜帶的語氣。",
+        "trap": "中文常順口講成「你不用帶」卻在英文誤選為「你不想帶 (don't want to)」，或誤選三單 has to。",
+        "distractorAnalysis": {
+          "want to": "You don't want to take your camera 意思是「你不想帶你的相機」，與前文 Ji-Min 很想帶相機的事實相反，語意不通。",
+          "has to": "前面已經有助動詞 don't，後方必須使用原形動詞，絕不可放入第三人稱單數 has to。",
+          "needed to": "助動詞 don't 為現在式且後方必接原形動詞，不可填入過去式 needed to。"
+        },
+        "steps": [
+          "① 看後半句理由：You can buy postcards（買得到明信片＝帶相機『非必要』）",
+          "② 選擇表必要性的動詞：need to（或 have to），排除 want to",
+          "③ 檢查前面助動詞 don't ➔ 後接原形 need to"
+        ],
+        "insight": "💡 「不必／不需要做某事」＝ don't need to / don't have to，絕對不是 don't want to！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 否定語意超級比一比",
+          "data": {
+            "headers": [
+              "否定句型",
+              "中文精準語意",
+              "適用情境"
+            ],
+            "rows": [
+              [
+                "don't need to + V",
+                "不需要／沒必要做",
+                "動物園買得到明信片 ➔ 不必帶相機"
+              ],
+              [
+                "don't have to + V",
+                "不需要／沒義務做",
+                "帆船航行不一定要會衝浪"
+              ],
+              [
+                "don't want to + V",
+                "不想做（個人意願）",
+                "爸爸今年不想在海邊曬太陽"
+              ]
+            ]
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "have to",
+          "are required to"
+        ],
+        "grammarCompare": "肯定句中 want to 與 need to 常只是個人 vs 必要差別；否定句中 don't need to（不必）與 don't want to（不想）更是截然不同。",
+        "examVariations": "題型常見於 Jae & Ji-Min 動物園對話圈選題與情境克漏字。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_16",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 3,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "When I went to the zoo two months ago, it was very cold! I _____ wear my dad's jacket!",
+      "options": [
+        "have to",
+        "has to",
+        "had to",
+        "want to"
+      ],
+      "answer": "had to",
+      "explanation": {
+        "point": "過去式必須表現：have to 在過去時間點須轉變為 had to",
+        "examPurpose": "考核學生在過去敘事段落中（went / two months ago / was）正確將「必須」轉換成 had to 的能力。",
+        "correctReason": "時間詞 two months ago 與過去式動詞 went、was 表明整個事件發生在兩個月前；天氣太冷不得不穿爸爸外套，故「必須」須用過去式 had to。",
+        "note": "had to 不分主詞單複數，I / he / they 一律都用 had to。",
+        "trap": "容易忽略前面的 went 與 was，受主詞 I 影響誤選現在式 have to。",
+        "distractorAnalysis": {
+          "have to": "have to 為現在式，但句中明確出現過去時間 two months ago 以及過去式 went 與 was。",
+          "has to": "has to 為現在式第三人稱單數形式，不僅時態與過去不符，主詞 I 也不能配 has。",
+          "want to": "want to 也是現在式，且當時天冷穿爸爸大外套是「不得不」的必要防護，非單純想要。"
+        },
+        "steps": [
+          "① 圈出過去時間鏈：went ... two months ago ... was very cold",
+          "② 確定必須使用過去式動詞",
+          "③ have to 的過去式 ➔ 選 had to"
+        ],
+        "insight": "💡 看到 two months ago / last year / yesterday，立刻把 have to 升級成過去式 had to！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 動物園兩次造訪時態對照軸",
+          "data": {
+            "events": [
+              {
+                "time": "Two months ago (很冷)",
+                "label": "I had to wear my dad's jacket!",
+                "highlight": true
+              },
+              {
+                "time": "Tomorrow (大晴天)",
+                "label": "We don't need to bring warm clothes.",
+                "highlight": false
+              }
+            ],
+            "rule": "回憶兩個月前的往事，半情態動詞一律切換成過去式 (had to / wanted to)。"
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "needed to wear",
+          "was forced to put on"
+        ],
+        "grammarCompare": "肯定過去必須用 had to；否定過去不必則必須還原助動詞，用 didn't have to（絕不是 *hadn't to）。",
+        "examVariations": "題型常見於對比去年 vs 今年度假計畫的克漏字（Module 9 Review Part A）。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_17",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 4,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T4",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "This year, my dad _____ relax in the sun. He wants to ski in the snow instead!",
+      "options": [
+        "don't want to",
+        "doesn't wants to",
+        "didn't wanted to",
+        "doesn't want to"
+      ],
+      "answer": "doesn't want to",
+      "explanation": {
+        "point": "現在式第三人稱單數否定還原：doesn't + 原形 want to",
+        "examPurpose": "考核學生同時判斷時態（This year / wants）、人稱（my dad）與助動詞後還原原形（doesn't want to）的綜合力。",
+        "correctReason": "時間詞 This year 與後句 He wants to ski 證明為現在式；主詞 my dad 為第三人稱單數，故否定用 doesn't，且後方動詞必須還原為原形 want to。",
+        "note": "Module 9 Review Part A 核心原句題。",
+        "trap": "Rex 最易誤選 *doesn't wants to（沒還原 -s），或沒注意主詞單數誤選 don't want to。",
+        "distractorAnalysis": {
+          "don't want to": "主詞 my dad 為第三人稱單數，現在式否定助動詞必須用 doesn't，不可用 don't。",
+          "doesn't wants to": "doesn't 已經將第三人稱單數變化吸走了，後方的 want 必須還原為原形，不可再加 -s。",
+          "didn't wanted to": "不僅 This year 與 wants 皆為現在式不該用過去 didn't，didn't 後方也不可保留過去式 wanted。"
+        },
+        "steps": [
+          "① 看時間與後句時態：This year / He wants to（現在式）",
+          "② 看主詞人稱數：my dad（第三人稱單數）➔ 否定助動詞選 doesn't",
+          "③ 檢查助動詞後原形還原：want to（絕不加 -s）➔ 選 doesn't want to"
+        ],
+        "insight": "💡 記住助動詞磁鐵理論：doesn't 把 -s 吸走了，後面永遠還原為光溜溜的 want to！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 第三人稱單數否定除錯對照表",
+          "data": {
+            "headers": [
+              "常見錯誤寫法 ❌",
+              "正確寫法 ✅",
+              "錯誤診斷"
+            ],
+            "rows": [
+              [
+                "My dad don't want to...",
+                "My dad doesn't want to...",
+                "單數主詞須用 doesn't"
+              ],
+              [
+                "My dad doesn't wants to...",
+                "My dad doesn't want to...",
+                "doesn't 後面不可重複加 -s"
+              ],
+              [
+                "My dad haven't to...",
+                "My dad doesn't have to...",
+                "半情態動詞須借用助動詞 doesn't"
+              ]
+            ]
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "does not want to relax",
+          "prefers not to relax"
+        ],
+        "grammarCompare": "肯定句 He wants to ski 需要加 -s；否定句 He doesn't want to relax 則因 doesn't 出現而拿掉 -s。",
+        "examVariations": "題型常見於文章選詞填空、句型改否定以及短文改錯。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_18",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 4,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T4",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "Last year, we went to the beach on our vacation. We _____ take warm clothes because the weather was very hot.",
+      "options": [
+        "don't need to",
+        "didn't needed to",
+        "didn't need to",
+        "didn't want"
+      ],
+      "answer": "didn't need to",
+      "explanation": {
+        "point": "過去否定「不需要」：didn't + 原形 need to",
+        "examPurpose": "考核學生在過去式語境（Last year / went / was）中正確運用過去助動詞否定及還原原形的雙重能力。",
+        "correctReason": "時間詞 Last year 與過去式動詞 went、was 鎖定過去時態，因天氣很熱「沒有必要」帶保暖衣物，須使用過去否定 didn't need to（助動詞 didn't 後接原形 need）。",
+        "note": "本句也可替換為 We didn't have to take warm clothes.",
+        "trap": "容易忘記還原而選 *didn't needed to，或漏掉時間線索誤選現在式 don't need to，或漏掉 to 選 *didn't want。",
+        "distractorAnalysis": {
+          "don't need to": "don't need to 是現在式，與句首的 Last year 及過去式動詞 went、was 衝突。",
+          "didn't needed to": "助動詞 didn't 已經表示過去，後方的 need 必須還原為原形，不可再加 -ed。",
+          "didn't want": "後方有原形動詞 take，中間絕不可漏掉不定詞標記 to，且語意為「當時不需要」而非「不想要」。"
+        },
+        "steps": [
+          "① 圈出過去時間線索：Last year / went / was very hot",
+          "② 語意：天熱「不必」帶保暖衣物 ➔ 過去否定",
+          "③ 套用過去否定公式：didn't + 原形 need + to ➔ 選 didn't need to"
+        ],
+        "insight": "💡 過去否定雙保險：前面用 didn't，後面 need / have / want 通通變原形，再加 to！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 過去式肯定 vs 否定對照表",
+          "data": {
+            "headers": [
+              "去年海邊旅行 (肯定 ✅)",
+              "去年海邊旅行 (否定 ✅)",
+              "絕對禁區 ❌"
+            ],
+            "rows": [
+              [
+                "We needed to wear sun lotion.",
+                "We didn't need to take warm clothes.",
+                "*We didn't needed to..."
+              ],
+              [
+                "We had to wear sun lotion.",
+                "We didn't have to take warm clothes.",
+                "*We didn't had to..."
+              ]
+            ]
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "didn't have to take",
+          "did not need to bring"
+        ],
+        "grammarCompare": "過去疑問句同理：Did you need to take warm clothes last year? 必須使用原形 need。",
+        "examVariations": "題型常見於假期對比短文填空、句子改寫及錯誤辨識。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_19",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★★★",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T4",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_VERB_OMISSION"
+      ],
+      "question": "_____ to the gym last Friday, or did he stay at home to rest?",
+      "options": [
+        "Did he went",
+        "Was he go",
+        "Does he go",
+        "Did he go"
+      ],
+      "answer": "Did he go",
+      "explanation": {
+        "point": "過去簡單式疑問句最高頻四大陷阱總檢驗",
+        "examPurpose": "考核學生在對比問句（... or did he stay...）中同時避開「助動詞後未還原」「be 動詞配原形」「時態錯用現在式」三大陷阱。",
+        "correctReason": "時間訊號詞 last Friday 與後方對等句 or did he stay 清楚表明這是過去簡單式一般動詞問句，必須使用 Did + 主詞 he + 原形動詞 go。",
+        "note": "遇到 or 連接的對等問句時，前後時態通常保持一致（Did he go ... or did he stay ...）。",
+        "trap": "三個錯誤選項恰好分別對應考試三大盲點：重複過去式 (Did he went)、be 動詞混用原形 (Was he go)、以及時態誤選現在式 (Does he go)。",
+        "distractorAnalysis": {
+          "Did he went": "Did 已經表現過去式，後方主要動詞必須還原為原形 go，絕不可保留不規則過去式 went。",
+          "Was he go": "一般動作動詞 go 的過去簡單式疑問句必須借用助動詞 Did，不可誤用 be 動詞 Was 搭配原形動詞 go。",
+          "Does he go": "Does 為現在簡單式助動詞，與明確過去時間 last Friday 及後方過去式問句 or did he stay 完全衝突。"
+        },
+        "steps": [
+          "① 圈出時間訊號詞與對等線索：last Friday ＋ or did he stay",
+          "② 確定過去簡單式一般動詞問句骨架：Did + 主詞 + 原形動詞",
+          "③ 檢查不規則動詞 went 是否成功還原為原形 go ➔ 選 Did he go"
+        ],
+        "insight": "💡 疑問句看到 Did 出馬，後面動詞不管本來多會變，通通還原成原形 go / stay / buy！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 過去式問句三大魔王陷阱破除",
+          "data": {
+            "headers": [
+              "錯誤選項 ❌",
+              "犯錯類型",
+              "正確寫法 ✅"
+            ],
+            "rows": [
+              [
+                "Did he went...?",
+                "重複標記過去式（未還原）",
+                "Did he go...?"
+              ],
+              [
+                "Was he go...?",
+                "be 動詞與一般動詞混用",
+                "Did he go...?"
+              ],
+              [
+                "Does he go... last Friday?",
+                "時態與過去時間衝突",
+                "Did he go...?"
+              ]
+            ]
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Did he visit the gym",
+          "Did he work out at the gym"
+        ],
+        "grammarCompare": "唯有當動作為「正在進行」時才會出現 Was he going to the gym at 5:00 last Friday?；詢問是否去了健身房一律用 Did he go。",
+        "examVariations": "題型常見於私中與六上期末考時態疑問句改寫與單句克漏字。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_20",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★★★",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T1",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Usually Tom _____ to school by bus, but right now he _____ his bike to get fit.",
+      "options": [
+        "goes / is riding",
+        "is going / rides",
+        "go / is riding",
+        "went / was riding"
+      ],
+      "answer": "goes / is riding",
+      "explanation": {
+        "point": "雙格對比時態切換：日常習慣（Usually）vs 此刻進行（right now）",
+        "examPurpose": "考核學生在同一句中依據連接詞 but 兩側不同的時間訊號詞，精準切換現在簡單式三單與現在進行式的進階能力。",
+        "correctReason": "前半句有頻率副詞 Usually（通常），主詞 Tom 為第三人稱單數，故選現在簡單式 goes；後半句轉折詞 but 後接時間詞 right now（就在此刻），須切換為現在進行式 is riding。",
+        "note": "ride 字尾有不發音 e，變進行式須「去 e 加 -ing」寫成 riding。",
+        "trap": "容易在第一格忘記三單加 -es 選 go，或把兩格時態順序顛倒選 is going / rides。",
+        "distractorAnalysis": {
+          "is going / rides": "把日常習慣（Usually）與此刻動作（right now）的時態完全顛倒了！",
+          "go / is riding": "第二格正確，但第一格主詞是第三人稱單數 Tom，現在簡單式必須加 -es 寫成 goes，不可用原形 go。",
+          "went / was riding": "句中沒有任何過去時間詞，Usually 與 right now 都屬於現在時間軸，不應誤用過去式。"
+        },
+        "steps": [
+          "① 分割句子：but 前看 Usually（習慣），but 後看 right now（此刻）",
+          "② 第一格主詞 Tom（三單）＋ 通常習慣 ➔ goes",
+          "③ 第二格此刻正在發生 ＋ 去 e 加 -ing ➔ is riding"
+        ],
+        "insight": "💡 遇到 Usually ..., but right now ... 雙格題，口訣就是「習慣三單 goes，此刻進行 is riding」！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 單句雙時態跨時空對比軸",
+          "data": {
+            "events": [
+              {
+                "time": "Usually (平日習慣)",
+                "label": "Tom goes to school by bus",
+                "highlight": true
+              },
+              {
+                "time": "But right now (此刻例外)",
+                "label": "he is riding his bike to get fit.",
+                "highlight": true
+              }
+            ],
+            "rule": "同一句遇到轉折詞 but 時，前後半句各有獨立的時間訊號詞！"
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "takes the bus / is cycling",
+          "rides the bus / is riding his bicycle"
+        ],
+        "grammarCompare": "對比同樣概念的過去版：Last year Tom went by bus, but at 7:30 yesterday he was riding his bike.",
+        "examVariations": "題型常見於小六綜合文法測驗之雙空格時態辨析題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_21",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★★★",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T2",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_POS_CONFUSION"
+      ],
+      "question": "If you are outside when a storm starts, you _____ find a strong building or get _____ a car to stay safe.",
+      "options": [
+        "need to / into",
+        "needs to / out of",
+        "want to / under",
+        "need / through"
+      ],
+      "answer": "need to / into",
+      "explanation": {
+        "point": "Module 9 跨單元總複習：need to 必要安全行動 ＋ Unit 17 動態介系詞 into",
+        "examPurpose": "考核學生整合 Unit 18 半情態動詞（need to + 原形）與 Unit 17 空間移動介系詞（get into a car）的跨單元素養應用。",
+        "correctReason": "戶外遇到暴風雨時，找堅固建物躲避是攸關安全的「必要行動」，主詞 you 搭配 need to（不可漏 to 且不加 -s）；「進入車內」避雷必須使用動態介系詞 into。",
+        "note": "本題出自 Module 9 Review 暴風雨安全守則閱讀填空整合。",
+        "trap": "容易誤用單三 needs to，或受語感誤導漏掉 to，或錯選靜態或反方向介系詞 out of / under。",
+        "distractorAnalysis": {
+          "needs to / out of": "主詞為 you 不可用三單 needs to；且暴風雨來時應「進入 (into)」車內而非「離開 (out of)」車子。",
+          "want to / under": "暴風雨避難是「必須／需要」而非個人意願 want to；且躲在汽車「下方 (under)」非常危險且錯誤。",
+          "need / through": "need 後方接原形動詞 find 不可漏掉不定詞標記 to；get through a car 意為「穿過汽車」，不合防災常識。"
+        },
+        "steps": [
+          "① 看第一格主詞 you 與後方原形動詞 find：表安全必要 ➔ need to",
+          "② 看第二格動作 get _____ a car：從車外進入車內空間 ➔ into",
+          "③ 檢驗雙格組合：need to / into"
+        ],
+        "insight": "💡 暴風雨躲避雙招：You need to find a building or get into a car!",
+        "visualBlock": {
+          "kind": "prep_ladder",
+          "title": "🧭 暴風雨避難動態介系詞階梯",
+          "data": {
+            "levels": [
+              {
+                "prep": "into",
+                "scope": "從外面進入車內／堅固建物內部",
+                "examples": [
+                  "get into a car",
+                  "go into a strong building"
+                ],
+                "highlight": true
+              },
+              {
+                "prep": "away from",
+                "scope": "遠離高樹與金屬圍欄",
+                "examples": [
+                  "move away from tall trees"
+                ],
+                "highlight": false
+              },
+              {
+                "prep": "out of",
+                "scope": "從室內往外跑（暴風雨時禁止！）",
+                "examples": [
+                  "don't go out of your house"
+                ],
+                "highlight": false
+              }
+            ]
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "have to / inside",
+          "must / into"
+        ],
+        "grammarCompare": "Module 9 複習結合 Unit 17 祈使句＋動態介系詞（Don't go out of... / Move away from...）與 Unit 18 半情態動詞（you need to find...）。",
+        "examVariations": "題型常見於安全海報克漏字與單字填空（Write one word on each line）。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_22",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "choice",
+      "category_tag": "reading",
+      "difficulty": "★★★★★",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T2",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_CHINGLISH_LITERAL",
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "According to Jordan Romero's climbing blog, which statement is TRUE about mountain climbers?",
+      "options": [
+        "They don't need to get in shape before climbing.",
+        "They don't have to climb in the cold with a backpack.",
+        "Both their body and their mind have to be ready, and they need the right equipment.",
+        "They don't need to have a good team to climb high mountains."
+      ],
+      "answer": "Both their body and their mind have to be ready, and they need the right equipment.",
+      "explanation": {
+        "point": "閱讀理解整合：從 Climbing Blog 辨析「必要條件」的肯定與否定描述",
+        "examPurpose": "考核學生讀懂 Jordan Romero 部落格原文細節，並能排除與原文相反的 don't need to / don't have to 錯誤敘述。",
+        "correctReason": "部落格原文明確指出：「Your body has to be ready for that, and your mind has to be ready, too. You need to have the right equipment, and you have to have a good team.」因此只有身心皆備與正確裝備為真。",
+        "note": "本題直接整合課文真假判斷題的多個選項細節。",
+        "trap": "錯誤選項皆刻意在原句加入 don't，將「必須做的事」反轉成「不需要做的事」。",
+        "distractorAnalysis": {
+          "They don't need to get in shape before climbing.": "與原文「Mountain climbers need to work hard to get fit.」及 Jordan 跑步騎車訓練完全相反。",
+          "They don't have to climb in the cold with a backpack.": "原文寫道「you have to climb for long hours in the cold, with a heavy backpack」，並不是不用在寒冷中攀爬。",
+          "They don't need to have a good team to climb high mountains.": "原文最後強調「and you have to have a good team」，好團隊是必要條件而非不需要。"
+        },
+        "steps": [
+          "① 回想或對照 Climbing Blog 原文四大要件：鍛鍊體能、寒中揹重包、身心準備好、好裝備＋好團隊",
+          "② 逐一檢查選項中的 don't（反轉詞）是否違反原文",
+          "③ 確認身心準備好＋正確裝備與原文完全相符 ➔ 選 C"
+        ],
+        "insight": "💡 閱讀判斷題最愛在原句偷偷加 don't！看到 don't need to / don't have to 務必回頭對照課文！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 課文登山四大必要條件清單",
+          "data": {
+            "slots": [
+              {
+                "role": "體能訓練",
+                "text": "need to work hard to get fit",
+                "accent": "ok"
+              },
+              {
+                "role": "身心狀態",
+                "text": "body & mind have to be ready",
+                "accent": "ok"
+              },
+              {
+                "role": "裝備需求",
+                "text": "need to have the right equipment",
+                "accent": "warn"
+              },
+              {
+                "role": "團隊合作",
+                "text": "have to have a good team",
+                "accent": "pri"
+              }
+            ]
+          },
+          "caption": "📊 四大要件全數為「必要肯定」，選項加上 don't 即為錯！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Climbers must prepare physically and mentally and bring proper gear.",
+          "Both body and mind must be trained, along with having the right equipment."
+        ],
+        "grammarCompare": "注意主詞變化：Both their body and their mind（複數主詞）接 have to；單獨 Your body 或 your mind 則接 has to。",
+        "examVariations": "題型常見於閱讀測驗 True/False 判斷與簡答題 Explain your answer。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_23",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Unscramble the Sentences (四大時態句型重組)",
+      "part_instructions": "請將下列打亂順序的字詞重新排列為語法正確的英文句子，注意句首大小寫與句尾標點符號。",
+      "sentence_form": "Subject + am/is/are + V-ing + Time Signal (at the moment).",
+      "difficulty": "★★☆☆☆",
+      "difficulty_level": 2,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T1",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_PUNCT_DICTATION"
+      ],
+      "question": "Write the words in the correct order: the moment. / training / We're / at",
+      "answer": "We're training at the moment.",
+      "options": [],
+      "self_check": [
+        "主詞＋be 動詞縮寫 We're 是否正確放在句首且 W 大寫",
+        "現在分詞 training 是否緊接在 We're 後方",
+        "時間片語 at the moment 是否完整置於句尾並加上句點"
+      ],
+      "explanation": {
+        "point": "現在進行式陳述句語序與時間片語 at the moment 位置",
+        "examPurpose": "考核學生依據英文語序「主詞＋進行式動詞＋時間副詞片語」重組現在進行式句子的基本能力。",
+        "correctReason": "依英語基本語序，主詞與縮寫 be 動詞 We're 放最前，接動作 training，時間副詞片語 at the moment（包含介系詞 at 與 the moment）放句尾並保留句點。",
+        "note": "at the moment 是不可拆散的固定介系詞片語，不能拆成 *the moment at。",
+        "trap": "容易把 at 拆錯位置寫成 *at training the moment，或忘記把時間片語放句尾。",
+        "commonTraps": [
+          "片語拆散陷阱（ENG_PREP_COLLOCATION）：將固定時間片語 at the moment 拆開誤排。",
+          "標點漏寫陷阱（ENG_PUNCT_DICTATION）：重組抄寫時漏掉 We're 的縮寫撇號或句尾句點。"
+        ],
+        "steps": [
+          "① 找大寫字當開頭：We're",
+          "② 接上現在分詞動作：training",
+          "③ 放上有句點的句尾時間詞：at the moment."
+        ],
+        "insight": "💡 英文句子重組黃金順序：大寫主詞頭 ➔ 動詞在中間 ➔ 有句點的時間詞放最後！"
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "We are training right now.",
+          "We are practicing now."
+        ],
+        "grammarCompare": "若要改寫為疑問句，需拆開縮寫並把 Are 移至句首：Are we training at the moment?",
+        "examVariations": "題型常見於段落重組與四大時態基礎句構練習。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_24",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Unscramble the Sentences (四大時態句型重組)",
+      "part_instructions": "請將下列打亂順序的字詞重新排列為語法正確的英文句子，注意句首大小寫與句尾標點符號。",
+      "sentence_form": "Subject + was/were + V-ing + Object + Time Signal.",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 3,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "Write the words in the correct order: doing / at five o'clock. / was / I / my homework",
+      "answer": "I was doing my homework at five o'clock.",
+      "options": [],
+      "self_check": [
+        "過去進行式動詞片語 was doing 是否緊接在主詞 I 後方",
+        "受詞 my homework 是否放在動詞後、時間詞前",
+        "特定時間片語 at five o'clock 與句點是否完整無誤"
+      ],
+      "explanation": {
+        "point": "過去進行式語序與「地點／事件在前、時間在後」鐵律",
+        "examPurpose": "考核學生在重組過去進行式長句時，避免中式語序「我五點的時候正在寫功課」干擾而將時間正確置於句尾。",
+        "correctReason": "英文基本語序為「主詞 I ＋ 過去進行式 was doing ＋ 受詞 my homework ＋ 時間片語 at five o'clock.」，切勿受中文「我在五點鐘寫功課」影響把時間塞在動詞前面。",
+        "note": "at five o'clock 置於句尾是英文最自然的結構。",
+        "trap": "受中式英文語序影響誤排成 *I at five o'clock was doing my homework.，或忘記把 was 與 doing 連在一起。",
+        "commonTraps": [
+          "中式時間語序陷阱（ENG_CHINGLISH_LITERAL）：誤照中文「我五點在做功課」排成 *I at five o'clock was doing...。",
+          "助動詞分離陷阱（ENG_TENSE_MISMATCH）：把 was 與 doing 拆開，無法構成完整過去進行式動詞組。"
+        ],
+        "steps": [
+          "① 主詞＋過去進行式：I was doing",
+          "② 接上受詞（做什麼事）：my homework",
+          "③ 時間放句尾＋句點：at five o'clock."
+        ],
+        "insight": "💡 英文跟中文相反：「人 + 動作 + 事情」寫完後，再把時間 at five o'clock 放最後面！"
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "At five o'clock, I was doing my homework.",
+          "I was working on my schoolwork at 5:00."
+        ],
+        "grammarCompare": "時間片語若移至句首強調（At five o'clock, I was doing...），後方必須加逗號，且五點鐘之寫法較無此必要，通常放句尾。",
+        "examVariations": "題型常見於句子重組與看圖寫過去進行式句子。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_25",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Unscramble the Sentences (四大時態句型重組)",
+      "part_instructions": "請將下列打亂順序的字詞重新排列為語法正確的英文疑問句，注意句首大寫與問號位置。",
+      "sentence_form": "Was/Were + Subject + V-ing + when + Subject + Simple Past Verb?",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 4,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T3",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_PUNCT_DICTATION"
+      ],
+      "question": "Write the words in the correct order: him? / you saw / he running / when / Was",
+      "answer": "Was he running when you saw him?",
+      "options": [],
+      "self_check": [
+        "句首是否以大寫 Was 開頭構成疑問句",
+        "主句 Was he running 是否排列於 when 子句前方",
+        "when you saw him? 順序與問號是否正確無誤"
+      ],
+      "explanation": {
+        "point": "過去進行式疑問句與 when 打斷子句的複合句重組",
+        "examPurpose": "考核學生辨識大寫疑問字 Was 置首，並正確銜接主句疑問語序與 when 時間副詞子句的能力。",
+        "correctReason": "題目給出大寫 Was 與附帶問號的 him?，代表主句為疑問句「Was he running」，後方接連接詞 when 引導過去簡單式子句「when you saw him?」。",
+        "note": "注意不可把疑問句寫成肯定語序 *He was running when you saw him?，因為大寫給的是 Was。",
+        "trap": "容易錯排成 *Was he running when saw you him? 或把 when 放最前面導致大寫錯誤。",
+        "commonTraps": [
+          "疑問語序錯置陷阱（ENG_TENSE_MISMATCH）：將 you saw 倒裝成 *when saw you him，不可忘記 when 子句需用正常陳述語序！",
+          null,
+          "大小寫與問號忽略陷阱（ENG_PUNCT_DICTATION）：提示已給出大寫 Was 與附問號的 him?，不可擅自改動大小寫。"
+        ],
+        "steps": [
+          "① 找大寫字開頭組成主問句：Was he running",
+          "② 接時間連接詞：when",
+          "③ 放陳述語序子句＋問號：you saw him?"
+        ],
+        "insight": "💡 複合疑問句只有前面主句需要倒裝（Was he running），when 後面保持正常順序（you saw him）！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 複合疑問句兩段結構時間軸",
+          "data": {
+            "events": [
+              {
+                "time": "前段主句（疑問倒裝）",
+                "label": "Was he running",
+                "highlight": true
+              },
+              {
+                "time": "後段 when 子句（正常語序）",
+                "label": "when you saw him?",
+                "highlight": false
+              }
+            ],
+            "rule": "問號只需把主句的 Was 移到 he 前面，when 子句絕對不可再倒裝！"
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "When you saw him, was he running?",
+          "Was he jogging when you saw him?"
+        ],
+        "grammarCompare": "肯定回答為 Yes, he was.；否定回答為 No, he wasn't.。",
+        "examVariations": "題型常見於複合時態句子重組與看圖問答改寫。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_26",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part C: Complete the Questions (四大時態疑問句變化)",
+      "part_instructions": "請依據句中時間訊號詞與括號內的提示主詞與動詞，寫出完整的英文疑問句。",
+      "sentence_form": "Do / Does + Subject + Base Verb + Time Signal?",
+      "difficulty": "★★☆☆☆",
+      "difficulty_level": 2,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T1",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Complete the question using the correct form of the verb in parentheses: _____ (she / run) every morning?",
+      "answer": "Does she run every morning?",
+      "options": [],
+      "self_check": [
+        "句首是否正確使用第三人稱單數助動詞 Does（而非 Do 或 Is）",
+        "助動詞 Does 後方的動詞 run 是否還原為原形（絕不寫成 *runs 或 *running）",
+        "句尾時間訊號詞 every morning 與問號是否完整"
+      ],
+      "explanation": {
+        "point": "現在簡單式第三人稱單數疑問句：Does + she + 原形 run",
+        "examPurpose": "考核學生依據 every morning 鎖定現在簡單式，並配合三單主詞 she 選出 Does 且保持動詞原形的能力。",
+        "correctReason": "時間詞 every morning 表示每天早上的規律習慣動作，屬於現在簡單式；主詞為第三人稱單數 she，故疑問句用 Does she run（run 維持原形）。",
+        "note": "記得在考試紙上寫時，句首 D 要大寫，結尾要帶問號。",
+        "trap": "極容易寫成 *Does she runs（忘記拿掉 -s）或 *Is she running every morning?（誤用進行式）。",
+        "commonTraps": [
+          "重複加 -s 陷阱（ENG_UNCOUNTABLE_SVA）：在 Does 後方仍保留三單字尾寫成 *Does she runs。",
+          "時態錯選進行式陷阱（ENG_TENSE_MISMATCH）：忽略 every morning 寫成 *Is she running。"
+        ],
+        "steps": [
+          "① 圈時間詞：every morning ➔ 現在簡單式",
+          "② 看主詞：she（第三人稱單數）➔ 句首放 Does",
+          "③ 動詞還原成原形：run ➔ Does she run every morning?"
+        ],
+        "insight": "💡 看到 every morning 配上 she，句首放 Does、動詞變乾淨原形 run！"
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Does she go running every morning?",
+          "Does she jog every morning?"
+        ],
+        "grammarCompare": "若把時間詞改為 right now，才變成 Is she running right now?；改為 yesterday 則變成 Did she run yesterday?。",
+        "examVariations": "題型常見於時態疑問句動詞填空及看時間詞改寫句子。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_27",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part C: Complete the Questions (四大時態疑問句變化)",
+      "part_instructions": "請依據句中情境與括號內的提示主詞與動詞，寫出完整的英文疑問句。",
+      "sentence_form": "Was / Were + Subject + V-ing + when + Simple Past?",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 4,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T3",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Complete the question using the correct form of the verb in parentheses: _____ (they / climb) a mountain when they found the cave?",
+      "answer": "Were they climbing a mountain when they found the cave?",
+      "options": [],
+      "self_check": [
+        "句首過去進行式 be 動詞是否配合複數主詞 they 寫為 Were（而非 Was 或 Did）",
+        "動詞 climb 是否加上 -ing 寫成 climbing（注意沒有雙寫 b）",
+        "後半段 a mountain when they found the cave? 是否完整抄寫無誤"
+      ],
+      "explanation": {
+        "point": "過去進行式＋when 過去簡單式打斷問句實戰書寫",
+        "examPurpose": "考核學生判斷「爬山」為持續背景動作並寫出完整複數過去進行式疑問句（Were they climbing）的造句力。",
+        "correctReason": "when they found the cave 為瞬間打斷的過去事件，主句詢問當時「是否正在爬山」這個持續較久的動作，主詞 they 為複數，因此使用 Were they climbing。",
+        "note": "注意 climb 為子音組合 mb 結尾，直接加 -ing 成 climbing，不可雙寫 b。",
+        "trap": "容易寫成 *Did they climb（漏掉當時「正在進行」的過程）或把 Were 誤寫為單數 Was。",
+        "commonTraps": [
+          "助動詞誤選陷阱（ENG_TENSE_MISMATCH）：受 found 過去式影響寫成 *Did they climb，忽略了背景動作持續性。",
+          "單複數誤選陷阱（ENG_UNCOUNTABLE_SVA）：複數主詞 they 誤配成 *Was they climbing。"
+        ],
+        "steps": [
+          "① 看 when 子句：when they found the cave（發現山洞的一瞬間）",
+          "② 判斷主句動作：爬山是當時正在持續進行的長動作 ➔ 過去進行式",
+          "③ 套複數公式：Were + they + climbing ➔ Were they climbing a mountain when they found the cave?"
+        ],
+        "insight": "💡 複數 they 配 Were，爬山持續中用 climbing，瞬間發現用 found！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 爬山背景與發現山洞時間軸",
+          "data": {
+            "events": [
+              {
+                "time": "持續進行中的長動作",
+                "label": "Were they climbing a mountain...",
+                "highlight": true
+              },
+              {
+                "time": "一瞬間打斷事件",
+                "label": "...when they found the cave?",
+                "highlight": false
+              }
+            ],
+            "rule": "持續進行的背景動作須用過去進行式（Were they climbing）！"
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Were they hiking up a mountain when they discovered the cave?",
+          "Did they find the cave while they were climbing a mountain?"
+        ],
+        "grammarCompare": "注意單複數對應：主詞若是 he/she 用 Was；主詞若是 they/you/we 必須用 Were。",
+        "examVariations": "題型常見於挖空問句填充與雙時態問答寫作。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_28",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part C: Complete the Questions (四大時態疑問句變化)",
+      "part_instructions": "請依據句中情境與括號內的提示主詞與動詞，寫出完整的英文疑問句。",
+      "sentence_form": "Did + Subject + Base Verb + ... + when + Past Continuous?",
+      "difficulty": "★★★★★",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T3",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_VERB_OMISSION"
+      ],
+      "question": "Complete the question using the correct form of the verb in parentheses: _____ (it / start) to snow when you were skiing down the mountain?",
+      "answer": "Did it start to snow when you were skiing down the mountain?",
+      "options": [],
+      "self_check": [
+        "是否辨識出 when 後方已是過去進行式 were skiing，故主句應選過去簡單式",
+        "助動詞 Did 後方的 start 是否保持原形（絕不寫成 *started）",
+        "是否完整寫出 to snow when you were skiing down the mountain?"
+      ],
+      "explanation": {
+        "point": "逆向中斷疑問句高階書寫：when 子句已為進行式時，主句用 Did + 原形動詞",
+        "examPurpose": "考核學生克服「問句第一格一定要寫 Was/Were + V-ing」的機械反應，依動作性質寫出 Did it start 的精熟文法力。",
+        "correctReason": "when you were skiing down the mountain（當你們正在滑雪下山時）已經是過去進行式背景長動作，主句詢問「那時是不是開始下雪了」屬突然發生的事件，故必須用過去簡單式疑問句 Did it start。",
+        "note": "skiing 拼字保留原本的 i 再加 -ing（兩個 i 連在一起：s-k-i-i-n-g）。",
+        "trap": "超過半數學生沒看後半段就直接模仿上一題寫成 *Was it starting，或寫成 *Did it started。",
+        "commonTraps": [
+          "機械模仿慣性陷阱（ENG_TENSE_MISMATCH）：沒注意到後半段已經是進行式 were skiing，在第一格誤寫成 *Was it starting。",
+          "助動詞後未還原陷阱（ENG_TENSE_MISMATCH）：寫出 Did 後忘記把 start 還原，誤寫成 *Did it started。"
+        ],
+        "steps": [
+          "① 先檢查後半段：when you were skiing（已經是背景長動作了！）",
+          "② 確定前半段為瞬間切入事件 ➔ 過去簡單式疑問句",
+          "③ 寫出 Did + it + 原形 start ➔ Did it start to snow when you were skiing down the mountain?"
+        ],
+        "insight": "💡 大考必考逆向題：when 後面有 were skiing 了，前面就一定是 Did it start！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 兩種 when 疑問句位置高階對照",
+          "data": {
+            "headers": [
+              "題目特徵",
+              "主句問法 ✅",
+              "when 子句結構"
+            ],
+            "rows": [
+              [
+                "when 後是瞬間動詞 (found)",
+                "Were they climbing...?",
+                "when they found the cave?"
+              ],
+              [
+                "when 後是持續進行 (were skiing)",
+                "Did it start to snow...?",
+                "when you were skiing?"
+              ]
+            ]
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Did it begin to snow while you were skiing down the mountain?",
+          "Did snow start falling when you were skiing down?"
+        ],
+        "grammarCompare": "while 後方幾乎固定接進行式，when 後方則兩者皆可；因此看清「誰是長動作」比死背連接詞更可靠。",
+        "examVariations": "題型常見於小六資優班時態整合填空與雙向句型改寫。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_29",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part D: Negative & Third-Person Transformations (否定與單三改寫)",
+      "part_instructions": "請依括號指示將原句改寫為正確的否定句，務必檢查助動詞後的動詞還原。",
+      "sentence_form": "Subject + didn't + need to / have to + Base Verb + ...",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 3,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T4",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH"
+      ],
+      "question": "Rewrite the sentence in the negative: We needed to take warm clothes last summer.",
+      "answer": "We didn't need to take warm clothes last summer.",
+      "options": [],
+      "self_check": [
+        "過去式否定是否正確使用 didn't（不可使用 don't 或 *needn't）",
+        "didn't 後方的 needed 是否成功還原成原形 need",
+        "to take warm clothes last summer. 是否完整抄寫無漏字"
+      ],
+      "explanation": {
+        "point": "過去式半情態動詞轉否定改寫：needed to ➔ didn't need to",
+        "examPurpose": "考核學生將過去肯定句改為過去否定句時，加入 didn't 並同步去掉 needed 字尾 -ed 的精確操作力。",
+        "correctReason": "原句為過去式 needed to，改為否定句時須借用過去助動詞 didn't，並將原先的 needed 還原成原形 need，寫作 We didn't need to take warm clothes last summer.。",
+        "note": "也可以寫作完整形式 We did not need to take warm clothes last summer.。",
+        "trap": "最常犯的錯是直接留下 -ed 寫成 *We didn't needed to take，或改用現在式 *We don't need to。",
+        "commonTraps": [
+          "未還原 -ed 陷阱（ENG_TENSE_MISMATCH）：加入 didn't 後仍留著過去式詞尾寫成 *didn't needed to。",
+          "時態忘記保留陷阱（ENG_TENSE_MISMATCH）：無視句尾 last summer 而錯用現在式 *don't need to。"
+        ],
+        "steps": [
+          "① 保留主詞：We",
+          "② 加入過去否定助動詞：didn't",
+          "③ 把 needed 還原原形 need，接完後半句 ➔ We didn't need to take warm clothes last summer."
+        ],
+        "insight": "💡 過去肯定變否定口訣：「加 didn't，砍 -ed（或改回原形）」！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 過去式否定轉換積木槽",
+          "data": {
+            "slots": [
+              {
+                "role": "主詞",
+                "text": "We",
+                "accent": "pri"
+              },
+              {
+                "role": "過去否定助動詞",
+                "text": "didn't",
+                "accent": "warn"
+              },
+              {
+                "role": "還原原形 need",
+                "text": "need to",
+                "accent": "ok"
+              },
+              {
+                "role": "原形動詞與時間",
+                "text": "take warm clothes last summer.",
+                "accent": "pri"
+              }
+            ]
+          },
+          "caption": "📊 didn't 出現後，needed 的 -ed 必須拿掉！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "We did not need to take warm clothes last summer.",
+          "We didn't have to take warm clothes last summer."
+        ],
+        "grammarCompare": "同理，I had to wear a jacket. 轉否定必為 I didn't have to wear a jacket.。",
+        "examVariations": "題型常見於句型轉換（Rewrite in the negative）與助動詞填空。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_30",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part D: Negative & Third-Person Transformations (否定與單三改寫)",
+      "part_instructions": "請依括號指示替換句子的主詞並配合修改動詞形態，寫出完整正確的句子。",
+      "sentence_form": "He + has to + Base Verb + ...",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 4,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Rewrite the sentence by changing the subject 'I' to 'He': I have to make sure the boat is safe before sailing.",
+      "answer": "He has to make sure the boat is safe before sailing.",
+      "options": [],
+      "self_check": [
+        "主詞換成 He 後，have to 是否已同步改為 has to",
+        "後方動詞 make sure 是否維持原形（不可誤改成 *makes sure）",
+        "句子後半段 the boat is safe before sailing. 是否完整無誤"
+      ],
+      "explanation": {
+        "point": "單三主詞變換：have to 變 has to，且後方不定詞動詞維持原形",
+        "examPurpose": "考核學生在主詞改為第三人稱單數時，只將第一動詞 have 改為 has，而不去動到後方 to + make 的雙重文法控制力。",
+        "correctReason": "將主詞 I 替換為第三人稱單數 He 後，現在式半情態動詞 have to 須改為 has to；但是不定詞 to 後方的 make 永遠維持原形，不可誤改為 makes。",
+        "note": "make sure 表示「確保、確認」，帆船航行安全必背片語。",
+        "trap": "常見兩大失誤：忘記把 have 改成 has（*He have to），或過度修正連後方也加 s（*He has to makes sure）。",
+        "commonTraps": [
+          "漏改三單陷阱（ENG_UNCOUNTABLE_SVA）：把 I 換成 He 卻忘記把 have 改成 has。",
+          "過度修正陷阱（ENG_POS_CONFUSION）：連帶把 to 後面的 make 也加上 -s 寫成 *He has to makes sure。"
+        ],
+        "steps": [
+          "① 替換主詞：I ➔ He",
+          "② 連動改第一個動詞：have to ➔ has to",
+          "③ 不定詞後方保持原形：make sure the boat is safe before sailing."
+        ],
+        "insight": "💡 單三變化只做一次在最前面的 has to！後面的 to make sure 絕對不能再加 s！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 單三改寫只改一個地方原則",
+          "data": {
+            "headers": [
+              "錯誤改寫 ❌",
+              "正確改寫 ✅",
+              "檢核重點"
+            ],
+            "rows": [
+              [
+                "He have to make sure...",
+                "He has to make sure...",
+                "He 必須搭配 has to"
+              ],
+              [
+                "He has to makes sure...",
+                "He has to make sure...",
+                "to 後方的 make 必為原形，不可加 -s"
+              ]
+            ]
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "He needs to make sure the boat is safe before sailing.",
+          "He must check that the boat is safe before going sailing."
+        ],
+        "grammarCompare": "若再將此句改成否定，則變回 He doesn't have to make sure...，此時 has 又會還原為 have。",
+        "examVariations": "題型常見於主詞替換改寫（Rewrite with 'He' / 'Your body'）與單三除錯。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_31",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part E: Sailing & Camping Safety Q&A (探險安全問答寫作)",
+      "part_instructions": "請使用提示詞與句型 'Do you have to ...?' 寫出帆船航行安全問句，並根據安全常識寫出簡答（Yes, you do. 或 No, you don't.）。",
+      "sentence_form": "Do you have to + Base Verb Phrase? Yes, you do. / No, you don't.",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 3,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_POS_CONFUSION",
+        "ENG_VERB_OMISSION"
+      ],
+      "question": "Write a sailing safety question using 'Do you have to ...?' and give the short answer with the phrase: (be able to swim)",
+      "answer": "Do you have to be able to swim? Yes, you do.",
+      "options": [],
+      "self_check": [
+        "Do you have to 後方是否直接接原形 be able to swim（不可漏掉 be）",
+        "是否依據帆船安全常識回答肯定簡答 Yes, you do.",
+        "問句結尾是否有問號、簡答 Yes 後是否有逗號及句尾句點"
+      ],
+      "explanation": {
+        "point": "Do you have to + be able to... 疑問句與簡答規則",
+        "examPurpose": "考核學生運用 Do you have to 接「be able to + V」片語造出正確問句，並依帆船安全常理正確簡答的實戰寫作能力。",
+        "correctReason": "在 Do you have to 後方直接放入原形片語 be able to swim? 構成問句；因為帆船航行有落水風險，會游泳是安全必備能力，故簡答用 Yes, you do.。",
+        "note": "簡答問的是 Do you...?，用第二人稱通則回答 Yes, you do.（指「是的，你／大家必須會游泳」）。",
+        "trap": "極容易漏掉 be 動詞寫成 *Do you have to able to swim?，或簡答錯寫成 *Yes, you have.。",
+        "commonTraps": [
+          "漏掉 be 動詞陷阱（ENG_VERB_OMISSION）：able 是形容詞，to 後面不能直接接 able，漏掉 be 寫成 *to able to swim。",
+          "簡答助動詞錯誤陷阱（ENG_TENSE_MISMATCH）：問句開頭是 Do，簡答只能用 Yes, you do.，絕對不可回答 *Yes, you have.。"
+        ],
+        "steps": [
+          "① 寫問句開頭：Do you have to",
+          "② 接上完整片語並加問號：be able to swim?",
+          "③ 根據航海安全給肯定簡答：Yes, you do."
+        ],
+        "insight": "💡 問句用 Do you have to...，簡答永遠回 Yes, you do. / No, you don't.，不能回 *Yes, you have.！"
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Do you need to be able to swim? Yes, you do.",
+          "Is swimming required on a sailing trip? Yes, it is."
+        ],
+        "grammarCompare": "be able to 後面也必須接原形動詞（be able to swim），意思與 can 相近，但可接在 have to / need to 後方。",
+        "examVariations": "題型常見於選詞框問答造句（Sailing trip / Camping trip safety checklists）。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_32",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part E: Sailing & Camping Safety Q&A (探險安全問答寫作)",
+      "part_instructions": "請使用提示詞與句型 'Do you need to ...?' 寫出帆船航行問句，並判斷該事項是否為必要安全條件以寫出簡答。",
+      "sentence_form": "Do you need to + Base Verb Phrase? Yes, you do. / No, you don't.",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 3,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "Write a sailing trip question using 'Do you need to ...?' and give the short answer with the phrase: (bring a camera)",
+      "answer": "Do you need to bring a camera? No, you don't.",
+      "options": [],
+      "self_check": [
+        "問句是否完整寫為 Do you need to bring a camera?",
+        "是否判斷出「帶相機」非航行安全必要條件，回答否定簡答 No, you don't.",
+        "簡答是否寫成 No, you don't.（而非 *No, you needn't. 或 *No, you don't need.）"
+      ],
+      "explanation": {
+        "point": "分辨非必要個人意願事項與 Do you need to...? 否定簡答",
+        "examPurpose": "考核學生判斷帆船航行中「帶相機」純屬個人娛樂意願而非安全必要條件，並用道地助動詞簡答的能力。",
+        "correctReason": "套入句型寫出問句 Do you need to bring a camera?；因為帶相機不是帆船安全或航行必需品，故否定簡答使用 No, you don't.。",
+        "note": "同類非必要項目還有 be able to surf（會衝浪）與 play the guitar（露營彈吉他）。",
+        "trap": "簡答容易受語意影響寫成不完整的 *No, you don't need.，忘記用助動詞 don't 收尾。",
+        "commonTraps": [
+          "簡答結構不完整陷阱（ENG_CHINGLISH_LITERAL）：直譯寫成 *No, you don't need.；英語標準簡答為 No, you don't.。",
+          "必要與非必要混淆陷阱（ENG_CHINGLISH_LITERAL）：未能分辨救生衣／指南針（必要）與相機／衝浪（非必要）的差異。"
+        ],
+        "steps": [
+          "① 寫出標準疑問句：Do you need to bring a camera?",
+          "② 判斷帶相機是否關乎安全必要：否（純屬個人喜好）",
+          "③ 用標準助動詞否定簡答：No, you don't."
+        ],
+        "insight": "💡 帶相機、會衝浪、彈吉他都只是「娛樂／想做」，不是探險必須！問是否必要一律答 No, you don't.！"
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Do you have to bring a camera? No, you don't.",
+          "Is bringing a camera necessary on a sailing trip? No, it isn't."
+        ],
+        "grammarCompare": "若問「你想帶相機嗎？(Do you want to bring a camera?)」才可能答 Yes, I do.；問「有必要嗎？」則答 No, you don't.。",
+        "examVariations": "題型常見於露營／帆船物品清單分類討論與簡答書寫。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_33",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part F: 3C Guided Sentence Writing (提示詞進階造句)",
+      "part_instructions": "請依照下列提示詞與句構公式，在紙上寫出完整過去式複合句（注意連接詞 so 前的逗號與前後動詞時態一致）。",
+      "sentence_form": "<subject> + <wanted to + V> + ..., so + <subject> + <needed to + V> + ...",
+      "word_bank": [
+        "Jordan",
+        "wanted to",
+        "climb Mount Everest",
+        "so",
+        "he",
+        "needed to",
+        "get in shape"
+      ],
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 4,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_PUNCT_DICTATION"
+      ],
+      "question": "Write a complete sentence using the prompts: [Jordan / wanted to / climb Mount Everest / so / needed to / get in shape]",
+      "answer": "Jordan wanted to climb Mount Everest, so he needed to get in shape.",
+      "options": [],
+      "self_check": [
+        "so 子句前方是否加上逗號（, so）且補上代名詞主詞 he",
+        "前後兩個半情態動詞是否一致使用過去式（wanted to 與 needed to）",
+        "專有名詞 Mount Everest 首字母是否皆大寫且 get in shape 拼寫無誤"
+      ],
+      "explanation": {
+        "point": "因果複合句造句：個人過去夢想（wanted to）引發過去必要行動（so + needed to）",
+        "examPurpose": "考核學生在 3C 實戰提示詞造句中，補齊連接詞後的隱藏主詞 he、維持過去式一致及加上標準逗號的能力。",
+        "correctReason": "前半句表達 Jordan 過去的目標「想爬聖母峰 (wanted to climb Mount Everest)」，逗號後接結果連接詞 so，並必須補上主詞 he 接「必須鍛鍊體能 (needed to get in shape)」。",
+        "note": "Mount Everest（聖母峰）兩字首字母皆須大寫。",
+        "trap": "提示詞刻意省略逗號與第二個主詞 he，學生容易直抄寫成 *...Mount Everest so needed to...（漏主詞又漏逗號）。",
+        "commonTraps": [
+          "連接詞後漏主詞陷阱（ENG_VERB_OMISSION）：照抄提示詞寫成 *...so needed to get in shape，忘記補主詞 he！",
+          "逗號與專有名詞大小寫漏失陷阱（ENG_PUNCT_DICTATION）：在對等連接詞 so 前方漏掉逗號，或把 Mount Everest 小寫。"
+        ],
+        "steps": [
+          "① 寫出前半句意願目標：Jordan wanted to climb Mount Everest,",
+          "② 加上逗號、so 與代名詞主詞 he：so he",
+          "③ 補上過去必要行動：needed to get in shape."
+        ],
+        "insight": "💡 看到 [ ... / so / needed to ... ] 提示詞，一定要記得在 so 前加逗號、so 後補主詞 he！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 3C 提示詞因果造句積木槽",
+          "data": {
+            "slots": [
+              {
+                "role": "過去目標（個人意願）",
+                "text": "Jordan wanted to climb Mount Everest,",
+                "accent": "pri"
+              },
+              {
+                "role": "連接詞＋補主詞",
+                "text": "so he",
+                "accent": "warn"
+              },
+              {
+                "role": "過去必要行動",
+                "text": "needed to get in shape.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 別忘記第 2 格的逗號與代名詞主詞 he！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Jordan needed to get in shape because he wanted to climb Mount Everest.",
+          "Because Jordan wanted to climb Mount Everest, he had to get in shape."
+        ],
+        "grammarCompare": "英文中 because 與 so 不可同時出現在同一句中（不可寫 *Because Jordan wanted..., so he needed...）。",
+        "examVariations": "題型常見於看圖提示詞造句與仿寫課本重點句。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_34",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part F: 3C Guided Sentence Writing (提示詞進階造句)",
+      "part_instructions": "請依照下列提示詞與句構公式，在紙上寫出包含 because 原因子句的完整句子（特別檢查存在句 there is）。",
+      "sentence_form": "<subject> + <don't need to + V> + ... + because + <there is + noun> + ...",
+      "word_bank": [
+        "You",
+        "don't need to",
+        "bring sandwiches",
+        "because",
+        "there is",
+        "a cafeteria",
+        "at the zoo"
+      ],
+      "difficulty": "★★★★☆",
+      "difficulty_level": 4,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_THERE_BE_VS_HAVE",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "Write a complete sentence using the prompts: [You / don't need to / bring sandwiches / because / there is / a cafeteria / at the zoo]",
+      "answer": "You don't need to bring sandwiches because there is a cafeteria at the zoo.",
+      "options": [],
+      "self_check": [
+        "是否使用 don't need to bring（而非語意錯誤的 *don't want to）",
+        "because 後方是否使用存在句 there is a cafeteria（絕不可誤寫成 *because have a cafeteria）",
+        "sandwiches 複數拼寫與 cafeteria 拼寫是否全部正確"
+      ],
+      "explanation": {
+        "point": "半情態動詞 don't need to ＋ because + there is 存在句整合寫作",
+        "examPurpose": "考核學生寫作「某地有某物因此不需帶某物」時，兼顧 don't need to 原形接法與防範 Rex 高頻盲點「存在句誤用 have」的能力。",
+        "correctReason": "主句用 You don't need to bring sandwiches 說明沒有必要帶三明治，原因子句用 because there is a cafeteria at the zoo（存在句「有」）說明原因。",
+        "note": "there is 可縮寫為 there's，課本原句即為 because there's a cafeteria at the zoo.",
+        "trap": "中式英文最常在此處犯下兩大錯：① 用 *because the zoo have a cafeteria 或 *because have a cafeteria；② 漏寫 sandwiches 的複數 -es。",
+        "commonTraps": [
+          "存在句誤用 have 陷阱（ENG_THERE_BE_VS_HAVE）：受中文「因為動物園有一個食堂」影響誤寫成 *because have a cafeteria。",
+          "複數名詞拼寫陷阱（ENG_SPELLING_PHONICS）：sandwich 字尾是 ch，複數必須加 -es 寫成 sandwiches。"
+        ],
+        "steps": [
+          "① 主句表「沒有必要」：You don't need to bring sandwiches",
+          "② 接原因連接詞：because",
+          "③ 用存在句接「有一個餐廳在動物園」：there is a cafeteria at the zoo."
+        ],
+        "insight": "💡 表達「某個地方有什麼東西」永遠用 There is / There are，千萬不要寫成 *have！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 don't need to + because there is 句構槽",
+          "data": {
+            "slots": [
+              {
+                "role": "主詞＋不必",
+                "text": "You don't need to",
+                "accent": "ok"
+              },
+              {
+                "role": "原形動詞＋受詞",
+                "text": "bring sandwiches",
+                "accent": "pri"
+              },
+              {
+                "role": "原因存在句",
+                "text": "because there is a cafeteria",
+                "accent": "warn"
+              },
+              {
+                "role": "地點片語",
+                "text": "at the zoo.",
+                "accent": "pri"
+              }
+            ]
+          },
+          "caption": "📊 第 3 格牢記用 there is，絕不誤寫成 have！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "You don't have to bring sandwiches because there's a cafeteria at the zoo.",
+          "Bringing sandwiches isn't necessary since the zoo has a cafeteria."
+        ],
+        "grammarCompare": "because 連接兩個完整子句；注意因為前面是肯定或否定一般陳述，通常不在 because 前加逗號。",
+        "examVariations": "題型常見於 3C 提示詞造句與動物園規則閱讀問答（Module 9 Review Extra C）。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_35",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part F: 3C Guided Sentence Writing (提示詞進階造句)",
+      "part_instructions": "請依照下列提示詞與句構公式，在紙上寫出包含 when 時間子句與 because 原因子句的露營安全長句。",
+      "sentence_form": "<subject> + <have to + V> + ... + when ... + because + <subject> + <verb> + ...",
+      "word_bank": [
+        "We",
+        "have to",
+        "wear warm clothes",
+        "when we go camping",
+        "because",
+        "it",
+        "gets cold at night"
+      ],
+      "difficulty": "★★★★☆",
+      "difficulty_level": 4,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_VERB_OMISSION",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "Write a complete sentence using the prompts: [We / have to / wear warm clothes / when we go camping / because / it gets cold at night]",
+      "answer": "We have to wear warm clothes when we go camping because it gets cold at night.",
+      "options": [],
+      "self_check": [
+        "have to 後方是否維持原形動詞 wear（不可寫成 *wearing）",
+        "when we go camping 是否保留固定片語 go camping",
+        "because 後方是否完整寫出主詞 it 與三單動詞 gets（不可漏動詞寫成 *because cold at night）"
+      ],
+      "explanation": {
+        "point": "露營安全複合長句造句：have to + when + because 子句完整結構",
+        "examPurpose": "考核學生在多子句長句中維持「每個子句皆有完整主詞＋動詞」並正確使用 go camping 與三單 gets 的書寫能力。",
+        "correctReason": "主句為 We have to wear warm clothes（必須穿暖衣），時間子句補充情境 when we go camping（當我們去露營時），最後用原因子句 because it gets cold at night（因為晚上會變冷）作結。",
+        "note": "天氣主詞為虛主詞 it，表示一般事實故使用現在簡單式第三人稱單數 gets。",
+        "trap": "3C 考卷最常寫成 *because cold at night（漏掉主詞 it 與動詞 gets），或把 wear 誤加 -ing。",
+        "commonTraps": [
+          "原因子句漏主詞動詞陷阱（ENG_VERB_OMISSION）：受中文「因為晚上很冷」影響直接寫 *because cold at night 或 *because it cold。",
+          "三單動詞漏 -s 陷阱（ENG_UNCOUNTABLE_SVA）：忽略天氣主詞 it 為三單，誤寫成 *it get cold at night。"
+        ],
+        "steps": [
+          "① 主句義務：We have to wear warm clothes",
+          "② 接時間情境：when we go camping",
+          "③ 補完整原因（主詞＋三單動詞）：because it gets cold at night."
+        ],
+        "insight": "💡 寫完 because 一定要數一數：後面有沒有「主詞 it ＋ 動詞 gets」？少一個都會扣分！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 三段式露營安全複合長句槽",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 主句（必須做）",
+                "text": "We have to wear warm clothes",
+                "accent": "ok"
+              },
+              {
+                "role": "2. when 時間子句",
+                "text": "when we go camping",
+                "accent": "pri"
+              },
+              {
+                "role": "3. because 完整原因（含 S+V）",
+                "text": "because it gets cold at night.",
+                "accent": "warn"
+              }
+            ]
+          },
+          "caption": "📊 第 3 格務必檢查 it（主詞）＋ gets（三單動詞）都沒漏！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "When we go camping, we need to wear warm clothes because nights are cold.",
+          "Because it gets cold at night, campers have to wear warm clothes."
+        ],
+        "grammarCompare": "go + V-ing（從事戶外休閒活動）固定用法還有：go sailing、go skiing、go climbing、go swimming。",
+        "examVariations": "題型常見於露營準備對話改寫成完整書寫句與造句練習。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u18_36",
+      "book_id": "gra3",
+      "unit_id": "gra3_18",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part F: 3C Guided Sentence Writing (提示詞進階造句)",
+      "part_instructions": "請依照下列提示詞與句構公式，在紙上寫出完整的過去式否定與肯定對比複合句（注意過去助動詞 didn't 後動詞還原）。",
+      "sentence_form": "<subject> + <didn't want to + V> + ... + <past time> + because + <subject> + <wanted to + V> + ...",
+      "word_bank": [
+        "My dad",
+        "didn't want to",
+        "relax on the beach",
+        "last year",
+        "because",
+        "he",
+        "wanted to",
+        "ski in the snow"
+      ],
+      "difficulty": "★★★★★",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U18_T4",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_PREP_COLLOCATION"
+      ],
+      "question": "Write a complete sentence using the prompts: [My dad / didn't want to / relax on the beach / last year / because / wanted to / ski in the snow]",
+      "answer": "My dad didn't want to relax on the beach last year because he wanted to ski in the snow.",
+      "options": [],
+      "self_check": [
+        "主句否定是否正確使用 didn't want to（絕不可寫成 *didn't wanted to）",
+        "because 後方是否補上代名詞主詞 he 且使用過去式肯定 wanted to",
+        "介系詞搭配 on the beach 與 in the snow 是否精準無誤"
+      ],
+      "explanation": {
+        "point": "終極整合造句：過去否定還原（didn't want to）vs 過去肯定（wanted to）",
+        "examPurpose": "考核學生在同一句中同時操控「助動詞後還原 (didn't want to)」與「肯定子句加 -ed (wanted to)」，並補出代名詞 he 的最高階寫作力。",
+        "correctReason": "時間為 last year（去年），主句表達不想在海邊放鬆須用 didn't want to relax（因 didn't 存在，want 維持原形）；because 子句補上主詞 he 後為肯定句，故須改回過去式 wanted to ski。",
+        "note": "介系詞固定搭配：on the beach（在沙灘上）、in the snow（在雪地裡）、in the sun（在陽光下）。",
+        "trap": "極容易出現兩極失誤：不是把前面寫成 *didn't wanted to，就是把後面也還原成 *because he want to。",
+        "commonTraps": [
+          "否定與肯定過去式混淆陷阱（ENG_TENSE_MISMATCH）：前面多加 -ed 寫成 *didn't wanted to，或後面忘了加 -ed 寫成 *because he want to。",
+          "代名詞漏補與介系詞錯誤（ENG_VERB_OMISSION）：照抄提示詞漏掉 because 後的 he，或將 in the snow 誤寫成 *on the snow。"
+        ],
+        "steps": [
+          "① 主句過去否定（還原 want）：My dad didn't want to relax on the beach last year",
+          "② 接原因連接詞並補主詞 he：because he",
+          "③ 寫過去肯定（加 -ed）：wanted to ski in the snow."
+        ],
+        "insight": "💡 終極心法：同一句裡「有 didn't 就用原形 want」，「沒 didn't 的肯定句就用過去式 wanted」！",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 同一過去時間軸上的否定與肯定切換",
+          "data": {
+            "events": [
+              {
+                "time": "Last year (過去否定：有 didn't)",
+                "label": "My dad didn't want to relax on the beach",
+                "highlight": true
+              },
+              {
+                "time": "Last year (過去肯定：無 didn't)",
+                "label": "because he wanted to ski in the snow.",
+                "highlight": true
+              }
+            ],
+            "rule": "同屬 last year 過去時間：否定用 didn't + 原形 want；肯定用過去式 wanted！"
+          }
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Last year, my dad wanted to ski in the snow instead of relaxing on the beach.",
+          "My dad chose to ski in the snow last year because he didn't want to relax at the beach."
+        ],
+        "grammarCompare": "比較現在式版：My dad doesn't want to relax on the beach this year because he wants to ski in the snow.",
+        "examVariations": "題型常見於小六上學期期末考壓軸提示詞長句寫作與改寫。"
       }
     }
   ]

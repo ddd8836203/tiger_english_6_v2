@@ -1,15 +1,14 @@
 # 六年級上學期英語高效特訓系統 — 專案目標與路線圖 (goals_and_roadmap.log)
 
 ⚡ 0. 當下狀態快照 (TL;DR Current Snapshot)
-- **最後更新**：2026-11-30
-- **目前版本狀態**：**Phase 13（Week 14 12/02 小考四科全範圍衝刺：`OD3 U17`、`ODG3 U17`、`ODG3 U16`、`WR3 U7`，及首頁 W14/W13/W12 三週膠囊切換）＋ A4 列印 `PrintQRCore v1.0.0` 升級（`renderDynamicExamSections()` 保序 `printedIds` 真實 QR、`q_idx` 壓縮與本機 fallback、`checkDeepLinkOnLoad()` 保序開考、`#print-type-seg` 題型級聯、換一批與 `printSelectionIds` 鎖定，`?v=20261130_1`）已完成（分支 `feat/w14-4d-sprint`）**
-- **遠端與部署**：GitHub Repo `ddd8836203/tiger_english_6_v2`（Zero-Build 靜態 SPA；當前位於本機 `feat/w14-4d-sprint`，基準 tag `pre-w14-4d-sprint`，待使用者確認後合併推送）
-- **本週核心考試範圍**：**Week 14 Quiz（12/02 三，\*EL-3C）** — Oxford Discover 3 (Unit 17 Spelling 20 字, `36` 題)、Oxford Discover Grammar 3 (Unit 17 `34` 題 & Unit 16 `39` 題)、Write Right 3 (Unit 7 `36` 題)（共 4 單元、**145 題**；同時可透過首頁膠囊切換回 **Week 13** `109/110` 題與 **Week 12** `177` 題 + `tea_w12` 真卷複習）
+- **最後更新**：2026-12-13
+- **目前版本狀態**：**Phase 14（Week 16 12/16 小考 Grammar 3 三單元總衝刺：`ODG3 U18` 36 題 + `ODG3 U17` 40 題 + `ODG3 U16` 45 題 = `WEEK16_ALL` 121 題、首頁四週切換 W16/W14/W13/W12 ＋ Reading with Writing 6 Spelling 外部超連結卡 `https://ddd8836203.github.io/tiger_spelling_bee_6/` ＋ `tea_w14` W14 真卷文法閉環 ＋ 2 份單頁 A4 重點整理，`?v=20261213_p14`）已完成（分支 `feat/w16-grammar3-sprint`，還原 Tag `pre-w16-grammar3-sprint`）**
+- **遠端與部署**：GitHub Repo `ddd8836203/tiger_english_6_v2`（Zero-Build 靜態 SPA；當前位於本機 `feat/w16-grammar3-sprint`，待使用者確認後合併 `main` 並推送）
+- **本週核心考試範圍**：**Week 16 Quiz（12/16 三，\*EL-3C）** — Reading with Writing 6 (Units 11 & 12 Spelling ➔ 外連 Tiger Spelling Bee 6)、Oxford Discover Grammar 3 (`Unit 18` `36` 題、`Unit 17` `40` 題、`Unit 16` `45` 題；共 **121 題** Grammar 3 + `tea_w14` 8 題重測 / 14 題抓錯；同時可切換回 W14 / W13 / W12)
 - **下一步待辦 (Next Actions)**：
-  1. `[✅ Phase 1~11]` 完成素材轉正、4-Log、Week 12 五大單元 156 題 4D、視覺文法積木、聽寫零洩漏、10.2" iPad 橫向字體縮放與 A/B 雙模式課文。
-  2. `[✅ Phase 12 (2026-11-22)]` 完成 Week 12 實體真卷（`38/46`）四層數位化與 18 道抓錯入庫；建立 `4D_英文科_出題與詳解規範.md`；新建 `RWW6_U06` 段落逐句盲聽 (`passage_dictation`)；上線 `SPRINT_WEEKS` 與 4 種視覺圖解渲染器。
-  3. `[✅ Phase 13 (2026-11-28)]` 完成 Week 14 四科衝刺（`OD3_U17` / `ODG3_U17` / `ODG3_U16` / `WR3_U07`，145 題含 `WEEK14_ALL`、`?v=20261128_p13` 與 W14/W13/W12 三週膠囊切換）。
-  4. `[⏸️ 後續規劃]`（待使用者確認後啟動）補完 `OD3 U13~15`、期中舊單元 4D 升級，以及推送 `feat/w14-4d-sprint` 至遠端。
+  1. `[✅ Phase 1~13]` 完成素材轉正、4-Log、W12/W13/W14 雙層與 4D 題庫、視覺文法積木、10.2" iPad 橫向縮放、`PrintQRCore v1.0.0` 升級。
+  2. `[✅ Phase 14 (2026-12-13)]` 完成 Week 16 Grammar 3 三單元總衝刺（`ODG3_U18` 新建 + `ODG3_U16/U17` 校正、`tea_w14` W14 真卷文法閉環、`WEEK16_ALL=121`、Spelling Bee 外連卡、`ODG3_U18` & `W16 總檢核表` 單頁 A4、`?v=20261213_p14`）。
+  3. `[⏸️ 後續規劃]`（待使用者確認後啟動）合併 `feat/w16-grammar3-sprint` 至 `main` 並 `git push`；後續可視需要補完 `OD3 U13~15` 與期中舊單元 4D 升級。
 
 ---
 
@@ -26,6 +25,7 @@
 - [#GOAL-10] 2026-11-18 Phase 11 10.2 吋 iPad 橫向易讀排版與字體控制器升級：實作雙層字體縮放（1.0x~1.45x，平板預設 1.15x）、課文 A 雙欄／B 單欄即時切換、專注閱讀模式、護眼暖紙底、1080px 文法單欄寬卡、2×2 測驗選項與抓錯 CSS 修復。
 - [#GOAL-11] 2026-11-22 Phase 12 Week 13 衝刺、4D 英文科視覺圖解與 Week 12 真卷閉環：建立 `4D_英文科_出題與詳解規範.md` 與 `SPRINT_WEEKS` 可切換週次膠囊，上線 `RWW6_U06` 段落逐句盲聽、4 種 D4 視覺圖解積木、Week 12 真卷 (`38/46`) 入庫並依真卷失分校正 `ODG3 U16` / `WR3 U6` / `SPACE Ch6` 模擬考。
 - [#GOAL-12] 2026-11-28 Phase 13 Week 14 (12/02 三) 四科衝刺上線：新增 `OD3_U17`（20 字 100% 唯讀對齊 Spelling Bee `d3_u17` 並零洩漏遮罩 6 個 `look` 片語動詞）、`ODG3_U17`（祈使句＋10 動態介系詞）、`WR3_U07`（補抽 p.60–61 含 8 傷病過去式＋3 慰問卡寫作＋2 改錯），升級 `ODG3_U16` 跨單元辨析至 39 題，並上線 W14/W13/W12 三週切換膠囊（`WEEK14_ALL` 145 題）。
+- [#GOAL-13] 2026-12-13 Phase 14 Week 16 (12/16 三) Grammar 3 三單元衝刺與 W14 真卷文法閉環：新建 `ODG3_U18`（36 題含四大時態與 `want/need/have to`）、數位化 W14 真卷為 `tea_w14.js`（只收 Part B+C 8 題重測與 14 題共通文法抓錯）、強化校正 `ODG3_U16` (45 題) 與 `ODG3_U17` (40 題)，首頁上線 W16/W14/W13/W12 四週切換、Spelling Bee 外部連結卡及兩份單頁 A4 重點整理。
 
 ---
 
@@ -309,3 +309,13 @@
   3. **Write Right 3 Unit 7 完整補齊**：從 `Write right 3_05_08.pdf` 補抽 p.60–61 (`wr3_u5_pdf_p23~24.png`)，產出含 8 大傷病過去式、慰問卡結構、3 題完整大綱寫作與 2 題短文改錯的 4D 題庫；並將 `ODG3_U16` 增補 3 題 U16×U17 跨單元介系詞＆祈使句辨析（總計 `39` 題）。
   4. **三週無縫切換體驗**：升級 `SPRINT_WEEKS` 註冊表為 W14 (`12/02`) → W13 (`11/25`) → W12 (`11/18`)，透過 `eng_sprint_week_v2` 自動預設導向最新 Week 14，同時保留 W13 與 W12 真卷復習一鍵直達。
 - **驗收結果**：`verify_phase_1/2/3/13.js` 全數 `0 Failures`（`1,899` 題渲染 0 錯誤），`1080×680` Chromium 實機 Console `0` Error、`1.30x` 字體零溢位、W14 A4 出卷正常。
+
+---
+
+### [#GOAL-13] 27. Phase 14 Week 16 (12/16 三) Grammar 3 三單元總衝刺、W14 真卷文法閉環與 Spelling Bee 外連 (2026-12-13 定案並完成)
+- **核心目標**：
+  1. 針對 **Week 16 Quiz (12/16 三，\*EL-3C)** 聚焦 Grammar 3 三大單元（`ODG3_U18` + `ODG3_U17` + `ODG3_U16` = `WEEK16_ALL` **121 題**），`Reading with Writing 6 (Units 11 & 12) : Spelling` 由首頁 W16 首張外部連結卡直連 `https://ddd8836203.github.io/tiger_spelling_bee_6/` 進行練習。
+  2. **W14 真卷（`IMG_4480/4481`, 65.5/70）精準文法閉環 (`tea_w14.js`)**：只收 Grammar 3（Part B U17 + Part C U16 共 8 題原卷重測）與 Part B/C/D 共通文法紅筆抓錯（14 題 Mistake Buster），針對性狙擊「單複數 `was/were` 誤配」、「動態介系詞漏動作動詞 (`is into`)」、「`need/want + V` 漏 `to` / 否定漏助動詞」及「`curious of → about` / 過去式拼寫」4 大失分點，並反向於 `ODG3_U16` (45 題) 與 `ODG3_U17` (40 題) 補齊同款手寫造句實戰。
+  3. **新建 `ODG3_U18` (*Exciting Expeditions*, p.89–93)**：補抽缺失尾頁 `odg3_pdf_p082~083.png`，涵蓋四大時態訊號詞／疑問句與 `want to / need to / have to` 變形及 3C 預判手寫造句（36 題 / 12 抓錯 / 25 `visualBlock`）。
+  4. **雙份單頁 A4 考前重點整理**：產出 `ODG3_U18_考前重點整理_A4.html` 與 `ODG3_W16_U16_U17_U18_考前總檢核表_A4.html`（含交卷前 10 秒 5 大防呆清單）。
+- **驗收結果**：`verify_phase_1/2/3/14.js` 全數 `0 Failures`（1,887 題渲染 0 錯誤），`1080×680` 實機瀏覽器 Console `0` Error，兩份 A4 重點整理實測單頁（`1122.52px` & `994.88px`）無裁切溢頁。

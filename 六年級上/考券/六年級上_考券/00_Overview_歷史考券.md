@@ -1,13 +1,13 @@
 # 國小六年級上學期 英語歷史考券總綱與數位化清冊 (00_Overview_歷史考券.md)
-建立日期：2026-10-19（最後更新：2026-11-22，納入 Week 12 雙頁真卷）
-資料來源：岱崙美語 (Tiger English Academy) 3C Quiz 歷史實體考卷（共 12 頁實拍圖）
+建立日期：2026-10-19（最後更新：2026-12-13，納入 Week 14 雙頁真卷）
+資料來源：岱崙美語 (Tiger English Academy) 3C Quiz 歷史實體考卷（共 14 頁實拍圖）
 受測學生：Rex
 數位化規範：四層筆跡嚴格分離架構 (Four-Layer Decoupled Architecture)
 
 ================================================================================
 目錄導覽 (Overview Index)
 ================================================================================
-一、12 頁考券全景清查與跳轉索引
+一、14 頁考券全景清查與跳轉索引
 二、四層筆跡分離標準定義 (Four Layers Standard)
 三、學生歷史成績與失分盲點總矩陣 (Error Diagnostics Matrix)
 四、後續教研應用：AI 針對性測驗出題與錯題狙擊器 (Mistake Buster)
@@ -15,7 +15,7 @@
 
 ---
 
-## 一、12 頁考券全景清查與跳轉索引
+## 一、14 頁考券全景清查與跳轉索引
 
 | 週次 | 頁碼 | 原始影像檔 | 考查教材與大題板塊 | 學生得分 | 得分率 | 獨立四層分離 MD 檔案連結 |
 |:---:|:---:|:---:|:---|:---:|:---:|:---|
@@ -31,6 +31,8 @@
 | **Week 7** | Page 12 | `IMG_4071.HEIC` / `.jpg` | Grammar 3 U13 倒裝附和句 (4題) + Grammar 3 U14 副詞三級比較問答 (5題) | 24 / 30 | 80.0% | [考券_六上_Week07_Page12.md](file:///c:/@植善課業/AI/英語學習網頁/六年級上/考券/六年級上_考券/考券_六上_Week07_Page12.md) |
 | **Week 12** | Page 25 | `IMG_4385.HEIC` / `.jpg` | Grammar 3 U16 形容詞介系詞+because造句 (4題, 13/16) + Space Ch6 Open-book問答 (5題, 7/10) | 20 / 26 | 76.9% | [考券_六上_Week12_Page25.md](file:///c:/@植善課業/AI/英語學習網頁/六年級上/考券/六年級上_考券/考券_六上_Week12_Page25.md) |
 | **Week 12** | Page 26 | `IMG_4386.HEIC` / `.jpg` | Write Right 3 U6 歷史人物提綱傳記寫作 (Leonardo da Vinci; 全卷 38/46) | 18 / 20 | **90.0%** | [考券_六上_Week12_Page26.md](file:///c:/@植善課業/AI/英語學習網頁/六年級上/考券/六年級上_考券/考券_六上_Week12_Page26.md) |
+| **Week 14** | Page 29 | `IMG_4480.HEIC` / `.jpg` | Discover 3 U17 單字聽寫 (18題, 18/18) + Grammar 3 U17 移動介系詞造句 (4題, 15.5/16) | 33.5 / 34 | **98.5%** | [考券_六上_Week14_Page29.md](file:///Users/shun/AI/英語學習網頁/六年級上/考券/六年級上_考券/考券_六上_Week14_Page29.md) |
+| **Week 14** | Page 30 | `IMG_4481.HEIC` / `.jpg` | Grammar 3 U16 形容詞介系詞+so造句 (4題, 14/16) + Write Right 3 U7 慰問卡寫作 (18/20; 全卷 65.5/70, Bonus +5) | 32 / 36 | 88.9% | [考券_六上_Week14_Page30.md](file:///Users/shun/AI/英語學習網頁/六年級上/考券/六年級上_考券/考券_六上_Week14_Page30.md) |
 
 ---
 
@@ -72,6 +74,11 @@
    - **存在句誤用 `only have` (`ENG_THERE_BE_VS_HAVE`)**：受中文「只有冰」影響寫出 `only have ice`，應使用 `there is only ice`。
    - **不可數名詞主詞動詞不一致 (`ENG_UNCOUNTABLE_SVA`)**：寫出 `there aren't any water`（`water` 不可數必用 `isn't`）。
    - **形容詞介系詞搭配與過去式轉換 (`ENG_PREP_COLLOCATION` / `ENG_TENSE_MISMATCH`)**：誤寫 `disappointed of`（應 `with`）、`confused with`（應 `about`）、`don't know how understand`（應 `didn't understand`）、傳記動詞 `He make`（應 `made`）。
+6. **Week 14 持續追蹤與新發掘高頻盲點群組（Page 29–30 實卷診斷，65.5/70 = 93.6%, Bonus +5）**：
+   - **主詞單複數與 `was/were`、代名詞數不一致 (`ENG_SVA_SINGULAR_WERE` / `ENG_SVA_PLURAL_SUBJECT` / `ENG_PRONOUN_AGREEMENT`)**：Part C 三題單數主詞連環誤寫 `were`（`sister were / cat were / friend were`）；Part B 寫出 `The students is`（應 `are`）與 `The spaceship ... because they needs`（應 `it needs`）。
+   - **位移介系詞誤搭靜態 `be` 動詞 (`ENG_STATIC_BE_FOR_MOVEMENT`)**：寫出 `The cat is into the box`，忘記移動介系詞須配合動態動詞（`jumps into`）。
+   - **不定詞 `to` 與助動詞 `does` 遺漏 (`ENG_INFINITIVE_TO_OMISSION` / `ENG_DO_SUPPORT_OMISSION`)**：受提綱精簡字誘導，漏寫 `needs to go to the other side` 之 `to` 與 `to the`、`want you to come back` 之 `to come`，以及一般動詞否定句 `ankle not hurt` 漏補 `does`（應 `does not hurt`）。
+   - **介系詞搭配與形音近拼寫 (`ENG_PREP_COLLOCATION` / `TRAP_SPELLING_*`)**：誤寫 `disappointed by`（應 `with`）、`curious of`（應 `about`）；拼字誤換 `heal`（應 `hail`）、`dophin`（應 `dolphin`）、`coast`（應 `cast`）、`bough`（應 `bought`）；另慰問卡稱謂未審題誤寫 `Hi Gary!`（題幹對象為 `Edward`）。
 
 ---
 

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grammar 3｜Unit 16：Food Facts 考前重點整理（1 張 A4）</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 7.5mm 10mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      color: #1e293b;
+      background: #e2e8f0;
+      line-height: 1.38;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 12px auto 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 15px;
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 8px;
+      font-size: 13.5px;
+    }
+
+    .toolbar button {
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .toolbar button:hover {
+      background: #1d4ed8;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto 20px;
+      background: #ffffff;
+      padding: 7.5mm 10mm;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.14);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px solid #1d4ed8;
+      padding-bottom: 5px;
+      gap: 8px;
+    }
+
+    .header-title {
+      font-size: 17.5px;
+      font-weight: 800;
+      color: #1e3a8a;
+      white-space: nowrap;
+    }
+
+    .header-sub {
+      font-size: 10.6px;
+      color: #475569;
+      margin-top: 1.5px;
+    }
+
+    .check-strip {
+      display: flex;
+      gap: 9px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f1f5f9;
+      padding: 4.5px 10px;
+      border-radius: 6px;
+      border: 1.5px solid #cbd5e1;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Rule Banner */
+    .rules-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 7px;
+    }
+
+    .rule-box {
+      border: 1.5px solid #93c5fd;
+      background: #eff6ff;
+      border-radius: 7px;
+      padding: 6px 9px;
+    }
+
+    .rule-box.warn {
+      border-color: #fca5a5;
+      background: #fef2f2;
+    }
+
+    .rule-title {
+      font-size: 11.8px;
+      font-weight: 800;
+      color: #1e40af;
+      margin-bottom: 2.5px;
+    }
+
+    .rule-box.warn .rule-title {
+      color: #991b1b;
+    }
+
+    .rule-text {
+      font-size: 10.8px;
+      line-height: 1.38;
+      color: #1e293b;
+    }
+
+    /* Main Card */
+    .card {
+      border: 2px solid #cbd5e1;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .card-header {
+      padding: 5px 11px;
+      font-weight: 800;
+      font-size: 13px;
+      background: #1e293b;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .card-header span:last-child {
+      font-size: 10.5px;
+      font-weight: 500;
+      color: #cbd5e1;
+    }
+
+    .prep-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+    }
+
+    .prep-table th,
+    .prep-table td {
+      border: 1px solid #cbd5e1;
+      padding: 4px 7px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .prep-table th {
+      background: #f1f5f9;
+      font-weight: 800;
+      color: #0f172a;
+      font-size: 11.2px;
+    }
+
+    .prep-badge {
+      display: inline-block;
+      min-width: 48px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 11.5px;
+      padding: 1.5px 6px;
+      border-radius: 5px;
+      background: #dbeafe;
+      color: #1e3a8a;
+      border: 1px solid #93c5fd;
+    }
+
+    .prep-badge.red {
+      background: #fee2e2;
+      color: #991b1b;
+      border-color: #fca5a5;
+    }
+
+    .prep-badge.green {
+      background: #d1fae5;
+      color: #065f46;
+      border-color: #6ee7b7;
+    }
+
+    .kw {
+      text-decoration: underline;
+      text-decoration-color: #ef4444;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 2px;
+      font-weight: 700;
+      color: #991b1b;
+    }
+
+    /* Two columns bottom */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 7px;
+    }
+
+    .sub-card {
+      border: 1.5px solid #cbd5e1;
+      border-radius: 7px;
+      overflow: hidden;
+    }
+
+    .sub-card-h {
+      background: #f1f5f9;
+      border-bottom: 1.5px solid #cbd5e1;
+      padding: 4.5px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .sub-card-b {
+      padding: 6px 10px;
+      font-size: 10.9px;
+      line-height: 1.42;
+    }
+
+    .fix-item {
+      margin-bottom: 3.5px;
+      padding-bottom: 3px;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+
+    .fix-item:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .sent-item {
+      margin-bottom: 4px;
+      padding-bottom: 3px;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+
+    .sent-item:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .sent-en {
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 11.2px;
+    }
+
+    .sent-zh {
+      color: #475569;
+      font-size: 10.2px;
+    }
+
+    .exam-bar {
+      background: #fffbeb;
+      border: 1.5px solid #f59e0b;
+      border-radius: 7px;
+      padding: 6px 10px;
+    }
+
+    .exam-bar-title {
+      font-size: 11.8px;
+      font-weight: 800;
+      color: #92400e;
+      margin-bottom: 2.5px;
+    }
+
+    .exam-bar-text {
+      font-size: 10.9px;
+      line-height: 1.42;
+      color: #1e293b;
+    }
+
+    .footer-note {
+      margin-top: auto;
+      font-size: 9.5px;
+      color: #64748b;
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 3px;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>📄 <b>Grammar 3｜Unit 16 重點整理</b>（1 張 A4 直式・不用背整篇課文，主攻搭配＋造句＋改錯）</div>
+    <button onclick="window.print()">🖨️ 列印這 1 張 A4</button>
+  </div>
+
+  <main class="page">
+    <header class="header">
+      <div>
+        <div class="header-title">Grammar 3｜Unit 16：Food Facts（形容詞 ＋ 介系詞）</div>
+        <div class="header-sub">課本 p.80–83　｜　不背整篇課文，主攻「介系詞配對」、「+ V-ing」與「because 造句」</div>
+      </div>
+      <div class="check-strip">
+        <span>□ 8 家族背熟</span>
+        <span>□ 改錯 6 題全對</span>
+        <span>□ because 造句過關</span>
+      </div>
+    </header>
+
+    <!-- 3 Golden Rules -->
+    <section class="rules-grid">
+      <div class="rule-box">
+        <div class="rule-title">🔑 鐵則 1：介系詞後遇動詞必 + ing</div>
+        <div class="rule-text">
+          所有介系詞（about, at, in, by, of, for, with）後面<b>不能接原形動詞或 to V</b>，一律改 <b>V-ing</b>！<br/>
+          ✔ good at <b>cooking</b>（❌ cook）<br/>
+          ✔ worried about <b>burning</b>（❌ burn）
+        </div>
+      </div>
+      <div class="rule-box">
+        <div class="rule-title">🔑 鐵則 2：評價人的特質用 of</div>
+        <div class="rule-text">
+          稱讚或批評某人「真聰明／糊塗／好心」：<br/>
+          <b>It is + 形容詞 + <span class="kw">of</span> + 人 + to V</b><br/>
+          ✔ It was silly <b>of</b> me to do that.<br/>
+          （❌ 不可寫成 nice <b>with</b> Grandma 或 silly <b>for</b> me）
+        </div>
+      </div>
+      <div class="rule-box warn">
+        <div class="rule-title">🔑 鐵則 3：because 造句不能漏動詞</div>
+        <div class="rule-text">
+          3C Quiz 考法：<b>&lt;主詞&gt; + &lt;be&gt; + &lt;adj + prep&gt; + &lt;受詞&gt; + because ...</b><br/>
+          ⚠️ <b>because 後面要寫完整句子</b>（必須有動詞或 be 動詞！❌ 不可寫 because it funny）
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 Preposition Families Table -->
+    <section class="card">
+      <div class="card-header">
+        <span>📋 Unit 16 八大介系詞固定搭配總表（p.80–81 核心必背）</span>
+        <span>看到左邊形容詞，反射選出正確介系詞！</span>
+      </div>
+      <table class="prep-table">
+        <thead>
+          <tr>
+            <th style="width:10%;">介系詞</th>
+            <th style="width:34%;">搭配形容詞家族</th>
+            <th style="width:24%;">核心語意／用法口訣</th>
+            <th style="width:32%;">課本高頻例句 ＆ ❌ 常見錯法</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="prep-badge">about</span></td>
+            <td><b>happy, excited, confused, worried, sorry, concerned, sure, curious, angry, sad</b></td>
+            <td>對「某件事／做某事」的心理情緒（+ 名詞 / V-ing / 子句）</td>
+            <td>Are you <span class="kw">worried about</span> eating chemicals?<br/>She is <span class="kw">confused about</span> the quiz.（❌ with）</td>
+          </tr>
+          <tr>
+            <td><span class="prep-badge">with</span></td>
+            <td><b>happy, bored, disappointed</b></td>
+            <td>對「具體事物結果／某人」滿意、厭倦、失望</td>
+            <td>Don't buy it if you're not <span class="kw">happy with</span> it.<br/>He is <span class="kw">disappointed with</span> his quiz.（❌ of）</td>
+          </tr>
+          <tr>
+            <td><span class="prep-badge red">of</span></td>
+            <td>① <b>nice, kind, good, bad, stupid, silly, smart, sensible, rude</b><br/>② <b>full</b></td>
+            <td>① 評價「人的性格行為」<br/>② 容器「充滿……」</td>
+            <td>① It's <span class="kw">silly of</span> people to eat junk food.<br/>② Junk food is <span class="kw">full of</span> fat.（❌ full with）</td>
+          </tr>
+          <tr>
+            <td><span class="prep-badge green">in</span></td>
+            <td><b>interested, disappointed</b></td>
+            <td>對某領域「感興趣」／對某人表現失望</td>
+            <td>My sister is <span class="kw">interested in</span> cooking.<br/>（❌ interested <b>about</b> cooking）</td>
+          </tr>
+          <tr>
+            <td><span class="prep-badge green">by</span></td>
+            <td><b>surprised, amazed, confused</b></td>
+            <td>受「外在事實／數據」觸動感到驚訝、困惑</td>
+            <td>We're <span class="kw">surprised by</span> how much sugar is in juice.<br/>（❌ surprised <b>of</b>）</td>
+          </tr>
+          <tr>
+            <td><span class="prep-badge">at</span></td>
+            <td><b>good, bad, excellent</b></td>
+            <td>「擅長／不擅長」做某件事（+ 名詞 / V-ing）</td>
+            <td>I'm <span class="kw">good at</span> making pizza.<br/>（❌ good <b>in</b> cooking，中文直譯陷阱！）</td>
+          </tr>
+          <tr>
+            <td><span class="prep-badge red">for / to</span></td>
+            <td><b>famous</b> + <span class="kw">for</span><br/><b>allergic</b> + <span class="kw">to</span></td>
+            <td>以特產/名勝「聞名」<br/>對某物「過敏」</td>
+            <td>Italy is <span class="kw">famous for</span> its pizza.（❌ about）<br/>something that you are <span class="kw">allergic to</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Bottom 2 Columns: p.82 Mistake Correction + High-Value Model Sentences -->
+    <section class="two-col">
+      <div class="sub-card">
+        <div class="sub-card-h">🛠️ 課本 p.82 改錯必練 6 題（考試最常直接出改錯！）</div>
+        <div class="sub-card-b">
+          <div class="fix-item">1. It was nice <del>with</del> → <b>of</b> Grandma to make us a cake.</div>
+          <div class="fix-item">2. I'm disappointed <del>of</del> → <b>with (或 in)</b> these cookies.</div>
+          <div class="fix-item">3. My brother isn't interested <del>about</del> → <b>in</b> cooking.</div>
+          <div class="fix-item">4. We're surprised <del>of</del> → <b>by</b> how much sugar there is in juice.</div>
+          <div class="fix-item">5. Italy is famous <del>about</del> → <b>for</b> its pizza and pasta.</div>
+          <div class="fix-item">6. The children are excited <del>with</del> → <b>about</b> going to a restaurant.</div>
+        </div>
+      </div>
+
+      <div class="sub-card">
+        <div class="sub-card-h">💬 課文精選 5 句黃金語感句（不必背整篇，熟讀這 5 句）</div>
+        <div class="sub-card-b">
+          <div class="sent-item">
+            <div class="sent-en">1. Are you <span class="kw">worried about eating</span> lots of chemicals?</div>
+            <div class="sent-zh">你擔心吃進很多化學物質嗎？（介系詞 + V-ing）</div>
+          </div>
+          <div class="sent-item">
+            <div class="sent-en">2. Read the label if you're <span class="kw">afraid of eating</span> something you're <span class="kw">allergic to</span>.</div>
+            <div class="sent-zh">若怕吃到過敏食物請看標籤。（afraid of + allergic to）</div>
+          </div>
+          <div class="sent-item">
+            <div class="sent-en">3. Are you <span class="kw">curious about</span> how to cook the product?</div>
+            <div class="sent-zh">你對如何烹煮這項產品感到好奇嗎？</div>
+          </div>
+          <div class="sent-item">
+            <div class="sent-en">4. That was very <span class="kw">silly of me</span>. I was <span class="kw">sorry about making</span> that mistake.</div>
+            <div class="sent-zh">我真糊塗。我對犯了那個錯很抱歉。</div>
+          </div>
+          <div class="sent-item">
+            <div class="sent-en">5. I'm <span class="kw">not sure about</span> what a product is.</div>
+            <div class="sent-zh">我不確定這項產品是什麼。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Week 12 Real Quiz Trap Box -->
+    <section class="exam-bar">
+      <div class="exam-bar-title">⚡ 3C Quiz 實戰防扣分清單（整理自 Week 12 真卷 Page 25 實際失分點！）</div>
+      <div class="exam-bar-text">
+        上次 Week 12 考這課 <b>Adjective + Preposition + because</b> 造句（13/16 分），這 4 個坑下週三考試一定要避開：<br/>
+        <b>① 介系詞別選錯</b>：對測驗失望用 <b>disappointed with</b>（❌ of）；對題目困惑用 <b>confused about</b>（❌ with）。<br/>
+        <b>② because 子句不能漏動詞</b>：❌ <i>because it funny</i> ➔ ✔ <b>because it was a funny movie</b>（形容詞前必有 is/was）。<br/>
+        <b>③ 形容詞 vs 副詞別混用</b>：❌ <i>he drew very beautiful</i> ➔ ✔ <b>he drew very beautifully</b>（修飾動詞 drew 要用副詞 -ly，或改寫成 <i>the drawing is very beautiful</i>）。<br/>
+        <b>④ 單複數與時態一致</b>：❌ <i>a bad points</i> ➔ ✔ <b>a bad score</b>；描述過去考卷沒看懂要用 <b>didn't understand</b>（❌ <i>don't know how understand</i>）。
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <span>Oxford Discover Grammar 3｜Unit 16 考前速效單（A4 單面）</span>
+      <span>口訣速記：擅長 at、興趣 in、聞名 for、充滿與讚人用 of、情緒 about、滿意失望 with</span>
+    </footer>
+  </main>
+</body>
+</html>

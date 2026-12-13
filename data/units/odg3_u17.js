@@ -13,6 +13,7 @@ module.exports = {
   "is_week12": false,
   "is_week13": false,
   "is_week14": true,
+  "is_week16": true,
   "page_images": [
     "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p075.png",
     "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p076.png",
@@ -806,6 +807,74 @@ module.exports = {
       "correct_word": "over",
       "fixed_sentence": "He is walking over the bridge on the road above the river.",
       "reason": "句尾明確指出是在河面上方的橋面道路 (above the river) 行走，跨越橋頂上方必須使用介系詞 over！"
+    },
+    {
+      "trap_id": "ODG17_ERR_9",
+      "sentence": "The cat is into the box because it's hiding there.",
+      "tokens": [
+        "The",
+        "cat",
+        "is",
+        "into",
+        "the",
+        "box",
+        "because",
+        "it's",
+        "hiding",
+        "there."
+      ],
+      "wrong_index": 2,
+      "wrong_word": "is",
+      "correct_word": "jumps",
+      "fixed_sentence": "The cat jumps into the box because it's hiding there.",
+      "reason": "into 是表示「進入⋯⋯內部」的動態位移介系詞，句中不能只寫靜態 be 動詞 is，必須補上動作動詞（如 jumps 或 climbs）！"
+    },
+    {
+      "trap_id": "ODG17_ERR_10",
+      "sentence": "The students is out of the classroom because there is a fire.",
+      "tokens": [
+        "The",
+        "students",
+        "is",
+        "out",
+        "of",
+        "the",
+        "classroom",
+        "because",
+        "there",
+        "is",
+        "a",
+        "fire."
+      ],
+      "wrong_index": 2,
+      "wrong_word": "is",
+      "correct_word": "are",
+      "fixed_sentence": "The students are out of the classroom because there is a fire.",
+      "reason": "主詞 The students 為複數名詞，動詞不可誤用單數 is，必須配合改為複數動詞 are（寫作時更建議用動作動詞 run out of）！"
+    },
+    {
+      "trap_id": "ODG17_ERR_11",
+      "sentence": "The spaceship is flying around the moon because they needs to take pictures.",
+      "tokens": [
+        "The",
+        "spaceship",
+        "is",
+        "flying",
+        "around",
+        "the",
+        "moon",
+        "because",
+        "they",
+        "needs",
+        "to",
+        "take",
+        "pictures."
+      ],
+      "wrong_index": 8,
+      "wrong_word": "they",
+      "correct_word": "it",
+      "fixed_sentence": "The spaceship is flying around the moon because it needs to take pictures.",
+      "reason": "先行詞 The spaceship 為單數名詞，原因子句回指代名詞不可跳換成複數 they，必須使用單數 it 才能與後方的 needs 一致！"
     }
   ],
   "quizzes": [
@@ -3266,6 +3335,616 @@ module.exports = {
         ],
         "grammarCompare": "Don't drive through water or walk under damaged trees.（兩者皆禁止，否定後用 or）；也可以拆成兩句各用一次 Don't。",
         "examVariations": "對標素養導向小短文寫作（Mini-Guide Writing），常考於期末綜合評量最後一大題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u17_35",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Prepositions of Movement + Reason (W14 Real-Exam Format)",
+      "part_instructions": "Choose a preposition from the word bank and write a sentence using the given [subject / noun / reason]. You MUST add an action verb (not just is/are!) and check verb tenses and agreement.",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + <reason>",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W16_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_VERB_OMISSION",
+        "ENG_PREP_COLLOCATION",
+        "ENG_POS_CONFUSION"
+      ],
+      "question": "Choose a preposition from the word bank and write a complete sentence with \"because ... needs to ...\" using the prompt cues: [dog / fence / chase a ball]. Remember to add an action verb!",
+      "answer": "The dog jumps over the fence because it needs to chase a ball.",
+      "options": [],
+      "self_check": [
+        "主句是否加上動作動詞 jumps（或 is jumping / jumped），而非只寫靜態的 The dog is over the fence",
+        "越過圍籬上方是否正確選用動態介系詞 over（而非 under 或 into）",
+        "原因子句是否以單數代名詞 it 回指 The dog，並寫出完整的 needs to chase（不可漏掉不定詞 to）"
+      ],
+      "explanation": {
+        "point": "動態介系詞造句公式：補動作動詞 jumps + over + 原因子句 it needs to + V",
+        "examPurpose": "針對 Week 14 真卷 Part B 錯因進行矯正，訓練學生看到動態介系詞時主動補出動作動詞，並保持原因子句的代名詞與不定詞完整。",
+        "correctReason": "「越過圍籬」必須搭配動作動詞 jumps 與位移介系詞 over（jumps over the fence）；原因子句中，單數主詞 The dog 用 it 回指，且「需要去追球」固定為 needs to chase a ball。",
+        "note": "亦可使用現在進行式（The dog is jumping over the fence...）或過去式（The dog jumped over the fence because it needed to chase a ball.），重點是絕不能只寫 *is over。",
+        "trap": "高頻失分點有三：(1) 直接寫 *The dog is over the fence（漏動作動詞）；(2) 寫成 *because it need chase a ball（漏三單 -s 與不定詞 to）；(3) 代名詞錯寫成 they。",
+        "commonTraps": [
+          "靜態 be 動詞誤代動作動詞（ENG_VERB_OMISSION）：介系詞 over/into 表移動軌跡，不可寫 *The dog is over the fence，須補出 jumps/runs/leaps。",
+          "不定詞 to 遺漏陷阱（ENG_POS_CONFUSION）：need 後接動詞 chase 時不可寫 *needs chase，必須保留不定詞 to 成為 needs to chase。"
+        ],
+        "steps": [
+          "① 補上動作動詞與介系詞：The dog jumps over the fence",
+          "② 加上原因連接詞與一致代名詞：because it",
+          "③ 寫出三單動詞與不定詞：needs to chase a ball."
+        ],
+        "insight": "💡 看到 [subject / noun / reason] 提示時，馬上檢查兩件事：主句有動作動詞嗎？because 後面的代名詞和 needs to 有對齊嗎？",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 W14 Part B 句型公式四格槽（動作動詞＋原因子句）",
+          "data": {
+            "slots": [
+              {
+                "role": "1. <subject>",
+                "text": "The dog",
+                "accent": "pri"
+              },
+              {
+                "role": "2. <verb + prep>",
+                "text": "jumps over",
+                "accent": "ok"
+              },
+              {
+                "role": "3. <noun>",
+                "text": "the fence",
+                "accent": "pri"
+              },
+              {
+                "role": "4. <reason>",
+                "text": "because it needs to chase a ball.",
+                "accent": "warn"
+              }
+            ]
+          },
+          "caption": "📊 第 2 格一定要有動作動詞，第 4 格單數 it 配 needs to！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The dog leaps over the fence because it wants to catch a ball.",
+          "The dog is jumping over the fence in order to chase a ball."
+        ],
+        "grammarCompare": "The dog jumps over the fence（跳過圍籬上方，有動作）vs The dog is over the fence（只表達靜態位置，不符合題目要求動態動詞）。",
+        "examVariations": "對標 3C 實戰考卷 Part B 提綱造句題，常替換動物與障礙物（如 cat / wall、horse / gate）。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u17_36",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Prepositions of Movement + Reason (W14 Real-Exam Format)",
+      "part_instructions": "Choose a preposition from the word bank and write a sentence using the given [subject / noun / reason]. You MUST add an action verb (not just is/are!) and check verb tenses and agreement.",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + <reason>",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 6,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W16_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_VERB_OMISSION",
+        "ENG_POS_CONFUSION"
+      ],
+      "question": "Choose a preposition from the word bank and write a complete sentence with \"because ... need to ...\" using the prompt cues: [hikers / mountain / watch the sunrise]. Remember to add an action verb and check plural agreement!",
+      "answer": "The hikers climb up the mountain because they need to watch the sunrise.",
+      "options": [],
+      "self_check": [
+        "複數主詞 The hikers 是否搭配複數動作動詞 climb up（或 are climbing up），不可誤寫成 *is up 或 *climbs up",
+        "往山頂移動的方向介系詞是否選用 up（climb up the mountain）",
+        "原因子句是否使用複數代名詞 they 搭配原形動詞 need to watch（不可誤寫成 *they needs）"
+      ],
+      "explanation": {
+        "point": "複數主詞雙向一致性：The hikers climb up ... because they need to ...",
+        "examPurpose": "精準打擊 W14 真卷中「複數主詞誤配單數 is」與「複數代名詞誤接 needs」兩大主謂一致盲點。",
+        "correctReason": "主詞 The hikers 為複數名詞，因此動作動詞用原形 climb 搭配往上介系詞 up；原因子句必須用複數代名詞 they 回指登山客，並接複數動詞 need 與不定詞 to watch。",
+        "note": "若改用現在進行式，主句應寫 The hikers are climbing up the mountain，不可漏掉複數 be 動詞 are 或誤用 is。",
+        "trap": "常錯成 *The hikers is up the mountain 或 *because they needs to watch the sunrise。",
+        "commonTraps": [
+          "複數主詞配單數動詞（ENG_UNCOUNTABLE_SVA）：看到 hikers 字尾 -s，主句不可寫 is/climbs，原因子句不可寫 *they needs。",
+          "動態動詞遺漏與不定詞漏 to（ENG_VERB_OMISSION）：不可只寫 *are up the mountain，且 need 後必接 to watch。"
+        ],
+        "steps": [
+          "① 確認主詞單複數並補動作動詞：The hikers climb up the mountain",
+          "② 對齊複數代名詞與動詞：because they need",
+          "③ 補齊不定詞與目標動作：to watch the sunrise."
+        ],
+        "insight": "💡 主詞字尾有 -s 時立刻在心裡畫雙箭頭：前面動詞不加 -s（climb / are），後面 they 後面的 need 也不加 -s！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 複數主詞主謂與代名詞一致紅綠燈表",
+          "data": {
+            "headers": [
+              "常見實考錯寫 ❌",
+              "道地正確寫法 ✅",
+              "核心檢查重點"
+            ],
+            "rows": [
+              [
+                "The hikers is up the mountain",
+                "The hikers climb up the mountain",
+                "複數主詞配複數動作動詞，不用單數 is"
+              ],
+              [
+                "because they needs watch",
+                "because they need to watch",
+                "they 配原形 need，且後接不定詞 to + V"
+              ]
+            ]
+          },
+          "caption": "📊 複數主詞雙向檢查：主句動詞不加 -s，they 後面的 need 也不加 -s！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The hikers are walking up the mountain because they want to see the sunrise.",
+          "The hikers hike up the mountain in order to watch the sunrise."
+        ],
+        "grammarCompare": "The hikers climb up... because they need to...（複數搭配）vs The hiker climbs up... because he/she needs to...（單數搭配）。",
+        "examVariations": "常考複數人物名詞主詞替換（如 students / children / firefighters），檢驗雙子句單複數一致。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u17_37",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Prepositions of Movement + Reason (W14 Real-Exam Format)",
+      "part_instructions": "Choose a preposition from the word bank and write a sentence using the given [subject / noun / reason]. You MUST add an action verb (not just is/are!) and check verb tenses and agreement.",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + <reason>",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 6,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W16_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_VERB_OMISSION",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Choose a preposition from the word bank and write a complete sentence with \"because ... needs to ...\" using the prompt cues: [submarine / ocean / explore coral]. Remember to add an action verb!",
+      "answer": "The submarine dives into the ocean because it needs to explore coral.",
+      "options": [],
+      "self_check": [
+        "主句是否加入動態動作動詞 dives（或 goes / is diving），而非只寫 *The submarine is into the ocean",
+        "潛入海洋內部是否正確使用介系詞 into（或潛入水面下方用 under）",
+        "原因子句是否以單數 it 回指 submarine，並正確搭配 needs to explore coral（coral 為不可數集合概念，不須亂加 a）"
+      ],
+      "explanation": {
+        "point": "單數載具動態入水：dives into the ocean ＋ because it needs to explore coral",
+        "examPurpose": "結合海洋單元核心詞彙 submarine 與 coral，考核載具進入空間的動態介系詞選擇與單數代名詞回指一致性。",
+        "correctReason": "潛水艇從海面潛入海水內部應搭配動作動詞 dives 與介系詞 into（dives into the ocean）；原因子句以單數代名詞 it 回指 The submarine，搭配三單動詞 needs 與不定詞 to explore coral。",
+        "note": "若想表達潛水艇在海浪底下航行，亦可寫 The submarine goes under the ocean waves，視語意選擇 into（進入海裡）或 through（穿越海洋）。",
+        "trap": "常見錯法：(1) *The submarine is into the ocean（漏動作動詞）；(2) *because they needs to explore（單數主詞誤用 they）；(3) 漏寫不定詞 to。",
+        "commonTraps": [
+          "移動動詞與靜態 be 混淆（ENG_VERB_OMISSION）：潛入水中是動態過程，不可寫 *The submarine is into the ocean，必用 dives / goes into。",
+          "代名詞單複數誤切換（ENG_UNCOUNTABLE_SVA）：單數主詞 submarine 後方只能用 it needs，不可受後方動詞影響錯寫 *they needs。"
+        ],
+        "steps": [
+          "① 選對動詞＋入內介系詞：The submarine dives into the ocean",
+          "② 單數回指與三單動詞：because it needs",
+          "③ 補上不定詞與受詞：to explore coral."
+        ],
+        "insight": "💡 交通工具／載具（spaceship / train / submarine）在英文裡只要是單數，後面一律用 it 回指！",
+        "visualBlock": {
+          "kind": "prep_ladder",
+          "title": "🧭 海洋與海底移動介系詞精準對照階梯",
+          "data": {
+            "levels": [
+              {
+                "prep": "into",
+                "scope": "從外部進入空間內部（潛入海中）",
+                "examples": [
+                  "The submarine dives into the ocean."
+                ],
+                "highlight": true
+              },
+              {
+                "prep": "through",
+                "scope": "從空間中段穿行通過（穿越深海）",
+                "examples": [
+                  "The submarine travels through the deep ocean."
+                ],
+                "highlight": false
+              },
+              {
+                "prep": "under",
+                "scope": "位於某物體表面正下方（在海冰下）",
+                "examples": [
+                  "The submarine moves under the ice."
+                ],
+                "highlight": false
+              }
+            ]
+          },
+          "caption": "📊 先想清楚物體移動軌跡，再挑選對應的動態動詞＋介系詞！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The submarine is diving into the ocean because it has to explore the coral reef.",
+          "The submarine goes into the ocean to explore coral."
+        ],
+        "grammarCompare": "dive into the ocean（從海面潛進海裡，強調進入邊界）vs swim around the coral（繞著珊瑚游動，強調外圍繞行）。",
+        "examVariations": "延伸自 Week 14 真卷 spaceship 題型的海洋版變式，常與 Unit 17 海洋單字（coral / kelp / squid）連動出題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u17_38",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Prepositions of Movement + Reason (W14 Real-Exam Format)",
+      "part_instructions": "Choose a preposition from the word bank and write a sentence using the given [subject / noun / reason]. You MUST add an action verb (not just is/are!) and check verb tenses and agreement.",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + <reason>",
+      "difficulty": "★★★★★",
+      "difficulty_level": 8,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W16_T2",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_POS_CONFUSION",
+        "ENG_PREP_COLLOCATION",
+        "ENG_ARTICLE_ERROR"
+      ],
+      "question": "Choose a preposition from the word bank and write a complete sentence with \"because ... need to ...\" using the prompt cues: [children / tunnel / get to the park]. Remember to add an action verb and check every preposition and article!",
+      "answer": "The children walk through the tunnel because they need to get to the park.",
+      "options": [],
+      "self_check": [
+        "不規則複數名詞 The children 是否配複數動作動詞 walk through（不可寫成 *is through 或 *walks through）",
+        "穿過封閉管道（tunnel）是否使用動態介系詞 through",
+        "原因子句是否寫齊雙 to 與冠詞：they need to get to the park（不可漏寫 need 後面的 to、get 後面的 to 或 the）"
+      ],
+      "explanation": {
+        "point": "不規則複數主詞＋穿過隧道 through＋雙 to 結構 need to get to the park",
+        "examPurpose": "直擊 W14 真卷 Part B 第 4 題 Rex 同款雙重遺漏陷阱（漏不定詞 to 與到達介系詞 to＋定冠詞 the），並合併考驗不規則複數 children 的主謂一致。",
+        "correctReason": "children 為不規則複數名詞（沒有 -s 結尾但指複數），主句動詞用原形 walk 搭配穿過隧道的介系詞 through；原因子句用 they 回指，且「需要到達公園」必須同時保留不定詞 to（need to get）與方向介系詞＋定冠詞（to the park）。",
+        "note": "「need to get to the park」與真卷「needs to go to the other side」結構完全一致，兩個 to 與定冠詞 the 缺一不可。",
+        "trap": "高頻連環扣分：(1) 寫出 *The children walks（誤把沒有 -s 的 children 當單數）；(2) 寫出 *need get park（同時漏了兩個 to 與一個 the）。",
+        "commonTraps": [
+          "不規則複數與介系詞雙 to 遺漏（ENG_POS_CONFUSION）：children 是複數，配 walk 與 they need；且 need 後必接 to get，get 後必接 to 才能接到地點。",
+          "特定地點冠詞遺漏（ENG_ARTICLE_ERROR）：隧道與公園在情境中為特定設施，tunnel 與 park 前須補定冠詞 the。"
+        ],
+        "steps": [
+          "① 不規則複數主詞＋動作穿越：The children walk through the tunnel",
+          "② 複數代名詞＋不定詞：because they need to get",
+          "③ 到達介系詞＋定冠詞＋地點：to the park."
+        ],
+        "insight": "💡 遇到 get / go 到達某地時，唸出節奏口訣：「need 【to】 get 【to】 【the】 park」，雙 to 加 the 一次檢核！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 不規則複數＋雙 to 到達句構五格槽",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 不規則複數主詞",
+                "text": "The children",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 動態動詞＋介系詞",
+                "text": "walk through",
+                "accent": "ok"
+              },
+              {
+                "role": "3. 貫穿對象",
+                "text": "the tunnel",
+                "accent": "pri"
+              },
+              {
+                "role": "4. 不定詞 need to + V",
+                "text": "because they need to get",
+                "accent": "warn"
+              },
+              {
+                "role": "5. 介系詞 to + the 地點",
+                "text": "to the park.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 第 4 格與第 5 格各自需要一個 to，缺一不可！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The children are walking through the tunnel because they want to reach the park.",
+          "The children run through the tunnel in order to get to the park."
+        ],
+        "grammarCompare": "reach the park（及物動詞直接接地點，不加 to）vs get to the park / go to the park（不及物動詞必須加 to 再接地點）。",
+        "examVariations": "完全對應 3C 真卷「train / tunnel / other side」的複數升級變式題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u17_39",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Prepositions of Movement + Reason (W14 Real-Exam Format)",
+      "part_instructions": "Choose a preposition from the word bank and write a sentence using the given [subject / noun / reason]. You MUST add an action verb (not just is/are!) and check verb tenses and agreement.",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + <reason>",
+      "difficulty": "★★★★★",
+      "difficulty_level": 8,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W16_T3",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_VERB_OMISSION",
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_POS_CONFUSION"
+      ],
+      "question": "Choose a preposition from the word bank and write a complete sentence with \"because ... need to ...\" using the prompt cues: [firefighters / building / rescue a cat]. Remember to add an action verb and check plural agreement!",
+      "answer": "The firefighters run into the building because they need to rescue a cat.",
+      "options": [],
+      "self_check": [
+        "複數主詞 The firefighters 是否搭配動態動作動詞 run into（或 are running into），不可寫成 *is into 或 *are into",
+        "進入建築物內部是否正確使用介系詞 into（若表示救出後離開，則須寫 run out of the building）",
+        "原因子句是否以複數代名詞 they 回指 firefighters，並寫出完整的 need to rescue a cat（不可漏 to 或多加 -s）"
+      ],
+      "explanation": {
+        "point": "防災救援複數句構：run into the building ＋ because they need to rescue a cat",
+        "examPurpose": "綜合檢測複數主詞、動態進入介系詞 into 與原因子句一致性的高頻防災情境寫作題。",
+        "correctReason": "消防員衝進大樓救貓，主詞 The firefighters 為複數，應配動作動詞 run（或 are running）與進入介系詞 into；原因子句以複數代名詞 they 回指，並接原形 need 與不定詞 to rescue a cat。",
+        "note": "若將情境改為「救完貓後衝出大樓」，則介系詞可改用 out of（run out of the building），唯語意上通常是先衝入建築物救貓。",
+        "trap": "學生常將複數人物誤搭單數 be 動詞寫成 *The firefighters is into...，或在原因子句誤寫 *because they needs rescue a cat。",
+        "commonTraps": [
+          "靜態 be 動詞誤用與複數錯搭（ENG_VERB_OMISSION）：絕不可寫 *The firefighters is/are into the building，必須補出動作動詞 run/rush。",
+          "不定詞與主謂一致雙誤（ENG_UNCOUNTABLE_SVA）：複數 they 後面只能用 need，且不可寫成 *need rescue（漏 to）。"
+        ],
+        "steps": [
+          "① 複數主詞＋動態衝入：The firefighters run into the building",
+          "② 複數代名詞對齊：because they",
+          "③ 原形 need＋不定詞受詞：need to rescue a cat."
+        ],
+        "insight": "💡 寫複數職業（firefighters / students / doctors）時，主詞、be 動詞、動作動詞、代名詞 they 全部都要鎖定在「複數頻道」！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 防災動作句三處連環陷阱對照表",
+          "data": {
+            "headers": [
+              "高頻錯寫句 ❌",
+              "標準滿分句 ✅",
+              "失分盲點診斷"
+            ],
+            "rows": [
+              [
+                "The firefighters is into...",
+                "The firefighters run into...",
+                "複數誤用 is ＋ 動態介系詞漏動作動詞"
+              ],
+              [
+                "...because it needs rescue a cat.",
+                "...because they need to rescue a cat.",
+                "複數誤寫 it needs ＋ 漏掉不定詞 to"
+              ]
+            ]
+          },
+          "caption": "📊 一口氣避開「漏動作動詞、單複數錯亂、漏不定詞 to」三大扣分點！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The firefighters are rushing into the building because they need to save a cat.",
+          "The firefighters go into the building in order to rescue a cat."
+        ],
+        "grammarCompare": "run into the building（跑進大樓裡）vs run out of the building（跑出大樓外），兩者皆須搭配動作動詞，不可只用 is/are。",
+        "examVariations": "常見於防災與社區英雄主題的看圖寫句（Picture Writing）或單句改錯題。"
+      }
+    },
+    {
+      "id": "q_w16_odg3_u17_40",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part B: Prepositions of Movement + Reason (W14 Real-Exam Format)",
+      "part_instructions": "Choose a preposition from the word bank and write a sentence using the given [subject / noun / reason]. You MUST add an action verb (not just is/are!) and check verb tenses and agreement.",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + <reason>",
+      "difficulty": "★★★★★",
+      "difficulty_level": 9,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W16_T3",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS",
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_ARTICLE_ERROR"
+      ],
+      "question": "Choose a preposition from the word bank and write a complete sentence with \"because ... needs to ...\" using the prompt cues: [drone / bridge / check traffic]. Remember to add an action verb and watch spelling and uncountable nouns!",
+      "answer": "The drone flies over the bridge because it needs to check traffic.",
+      "options": [],
+      "self_check": [
+        "單數主詞 The drone 的三單動詞 fly 是否正確去 y 加 -ies 寫成 flies（或寫 is flying）",
+        "在橋樑正上方飛過是否選用介系詞 over（或繞著橋飛用 around）",
+        "原因子句是否以單數 it 回指 drone、寫出 needs to check，且不可數名詞 traffic 前沒有多加冠詞 a"
+      ],
+      "explanation": {
+        "point": "單數科技載具壓軸綜合：flies over the bridge ＋ because it needs to check traffic",
+        "examPurpose": "將三單動詞拼寫變形（fly → flies）、動態介系詞 over、單數代名詞 it、不定詞 needs to 與不可數名詞零冠詞一次整合檢核。",
+        "correctReason": "無人機在橋樑上方飛行，單數主詞 The drone 搭配三單動詞 flies（子音＋y 結尾去 y 加 -ies）與介系詞 over；原因子句以 it 回指 The drone，搭配 needs to check，而 traffic（交通流量）為不可數名詞，前方不加不定冠詞 a。",
+        "note": "若改用現在進行式 The drone is flying over the bridge，flying 則直接加 -ing（不可去 y）。",
+        "trap": "高難度四重失分陷阱：(1) 拼寫成 *flys；(2) 寫出 *The drone is over the bridge（漏動作動詞）；(3) 代名詞誤用 *they needs；(4) 寫成 *a traffic（不可數名詞濫加冠詞）。",
+        "commonTraps": [
+          "三單拼寫變形陷阱（ENG_SPELLING_PHONICS）：子音 l 加 y 結尾的 fly，第三人稱單數必須去 y 加 -ies 成為 flies（不可寫 *flys）。",
+          "不可數名詞冠詞濫加（ENG_ARTICLE_ERROR）：traffic（車流／交通）為不可數名詞，不可寫 *check a traffic 或 *traffics。"
+        ],
+        "steps": [
+          "① 單數主詞＋三單拼寫＋介系詞：The drone flies over the bridge",
+          "② 單數代名詞＋三單不定詞：because it needs to check",
+          "③ 不可數受詞零冠詞：traffic."
+        ],
+        "insight": "💡 壓軸四重檢查口訣：「fly → flies（拼寫）＋ over（方向）＋ it needs to（主謂）＋ traffic 不加 a（不可數）」！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 壓軸句型四重防護檢核槽",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 單數主詞",
+                "text": "The drone",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 三單拼寫＋介系詞",
+                "text": "flies over",
+                "accent": "ok"
+              },
+              {
+                "role": "3. 特定建物",
+                "text": "the bridge",
+                "accent": "pri"
+              },
+              {
+                "role": "4. 單數回指＋need to",
+                "text": "because it needs to check",
+                "accent": "warn"
+              },
+              {
+                "role": "5. 不可數名詞零冠詞",
+                "text": "traffic.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 五格全對，代表 W14 Part B 實考痛點全部清零！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The drone is flying over the bridge because it needs to monitor traffic.",
+          "A drone flies above the bridge in order to check the traffic flow."
+        ],
+        "grammarCompare": "The drone flies over the bridge（三單去 y 加 -ies）vs The drones fly over the bridge（複數原形），且 traffic 恆為不可數單數。",
+        "examVariations": "屬於 Week 16 衝刺考前壓軸變式題，融合了單複數切換、動態介系詞與不可數名詞綜合判斷。"
       }
     }
   ]

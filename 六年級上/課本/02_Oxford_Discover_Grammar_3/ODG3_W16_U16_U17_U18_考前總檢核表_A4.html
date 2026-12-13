@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>W16 (12/16 三) Grammar 3｜U16＋U17＋U18 考前總檢核表（1 張 A4）</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 7.5mm 10mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      color: #0f172a;
+      background: #e2e8f0;
+      line-height: 1.32;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 12px auto 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 15px;
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 8px;
+      font-size: 13px;
+    }
+
+    .toolbar button {
+      background: #dc2626;
+      color: #fff;
+      border: none;
+      padding: 7px 15px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .toolbar button:hover {
+      background: #b91c1c;
+    }
+
+    .page {
+      width: 210mm;
+      margin: 0 auto 20px;
+      background: #ffffff;
+      padding: 7.5mm 10mm;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.14);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px solid #1e3a8a;
+      padding-bottom: 4px;
+      gap: 8px;
+    }
+
+    .header-title {
+      font-size: 16.5px;
+      font-weight: 900;
+      color: #0f172a;
+      letter-spacing: -0.2px;
+      white-space: nowrap;
+    }
+
+    .header-sub {
+      font-size: 10px;
+      color: #475569;
+      margin-top: 1px;
+    }
+
+    .check-strip {
+      display: flex;
+      gap: 8px;
+      font-size: 10.5px;
+      font-weight: 800;
+      color: #0f172a;
+      background: #f1f5f9;
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1.5px solid #94a3b8;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Section Card Base */
+    .sec-card {
+      border: 1.8px solid #cbd5e1;
+      border-radius: 7px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .sec-head {
+      padding: 3.5px 10px;
+      font-weight: 800;
+      font-size: 12px;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .sec-head span:last-child {
+      font-size: 9.8px;
+      font-weight: 600;
+      opacity: 0.92;
+    }
+
+    .u16-card { border-color: #60a5fa; }
+    .u16-card .sec-head { background: #1e40af; }
+
+    .u17-card { border-color: #34d399; }
+    .u17-card .sec-head { background: #065f46; }
+
+    .u18-card { border-color: #a78bfa; }
+    .u18-card .sec-head { background: #5b21b6; }
+
+    .sec-body {
+      padding: 5px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4.5px;
+      font-size: 10.2px;
+    }
+
+    /* Unit 16 */
+    .colloc-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+    }
+
+    .colloc-item {
+      border: 1px solid #bfdbfe;
+      background: #eff6ff;
+      border-radius: 5px;
+      padding: 3px 6px;
+      font-size: 10.1px;
+      line-height: 1.28;
+    }
+
+    .colloc-item.hot {
+      border: 1.5px solid #ef4444;
+      background: #fef2f2;
+    }
+
+    .colloc-item b {
+      color: #1e3a8a;
+    }
+
+    .colloc-item.hot b {
+      color: #b91c1c;
+    }
+
+    .tag-no {
+      display: inline-block;
+      font-size: 9px;
+      font-weight: 800;
+      color: #991b1b;
+      background: #fee2e2;
+      padding: 0 3px;
+      border-radius: 3px;
+      margin-left: 2px;
+    }
+
+    .formula-row {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 5px;
+    }
+
+    .formula-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 3.5px 7px;
+      font-size: 9.9px;
+      line-height: 1.32;
+    }
+
+    .formula-box.blue-tint {
+      background: #f0f9ff;
+      border-color: #93c5fd;
+    }
+
+    /* Unit 17 */
+    .prep10-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4px;
+    }
+
+    .prep-pair {
+      border: 1px solid #a7f3d0;
+      background: #ecfdf5;
+      border-radius: 5px;
+      padding: 3px 5px;
+      font-size: 9.7px;
+      line-height: 1.3;
+    }
+
+    .prep-pair .p-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .prep-pair .p-line + .p-line {
+      margin-top: 2px;
+      padding-top: 2px;
+      border-top: 1px dashed #a7f3d0;
+    }
+
+    .p-word {
+      font-weight: 800;
+      color: #065f46;
+      font-size: 10.2px;
+    }
+
+    .p-word.alt {
+      color: #b91c1c;
+    }
+
+    .u17-bottom {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 5px;
+    }
+
+    /* Unit 18 */
+    .u18-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 6px;
+    }
+
+    .tense-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9.6px;
+    }
+
+    .tense-table th,
+    .tense-table td {
+      border: 1px solid #ddd6fe;
+      padding: 2.5px 5px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .tense-table th {
+      background: #ede9fe;
+      color: #4c1d95;
+      font-weight: 800;
+      font-size: 9.7px;
+    }
+
+    .tense-pill {
+      display: inline-block;
+      font-weight: 800;
+      color: #4c1d95;
+      background: #f5f3ff;
+      border: 1px solid #c4b5fd;
+      border-radius: 4px;
+      padding: 0.5px 4px;
+      white-space: nowrap;
+    }
+
+    .modal-box {
+      border: 1px solid #c4b5fd;
+      background: #faf5ff;
+      border-radius: 5px;
+      padding: 4px 7px;
+      font-size: 9.7px;
+      line-height: 1.34;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 3px;
+    }
+
+    /* Section 4: Focus Red Box */
+    .focus-red {
+      border: 2.5px solid #dc2626;
+      border-radius: 8px;
+      background: #fef2f2;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(220, 38, 38, 0.12);
+    }
+
+    .focus-red-head {
+      background: #dc2626;
+      color: #ffffff;
+      padding: 4.5px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 900;
+      font-size: 12.6px;
+    }
+
+    .focus-red-head span:last-child {
+      font-size: 10px;
+      font-weight: 700;
+      background: #991b1b;
+      padding: 1.5px 7px;
+      border-radius: 4px;
+    }
+
+    .checklist-body {
+      padding: 5px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .chk-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      background: #ffffff;
+      border: 1px solid #fca5a5;
+      border-left: 4px solid #dc2626;
+      border-radius: 5px;
+      padding: 3.5px 7px;
+      font-size: 10px;
+      line-height: 1.32;
+    }
+
+    .chk-box {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 14px;
+      height: 14px;
+      min-width: 14px;
+      border: 2px solid #dc2626;
+      border-radius: 3px;
+      margin-top: 1px;
+      background: #fff;
+      font-size: 9px;
+      font-weight: 900;
+      color: #dc2626;
+    }
+
+    .chk-title {
+      font-weight: 800;
+      color: #991b1b;
+    }
+
+    .err-del {
+      color: #b91c1c;
+      text-decoration: line-through;
+      background: #fee2e2;
+      padding: 0 3px;
+      border-radius: 3px;
+      font-weight: 600;
+    }
+
+    .ok-fix {
+      color: #065f46;
+      background: #d1fae5;
+      padding: 0 3.5px;
+      border-radius: 3px;
+      font-weight: 800;
+    }
+
+    .kw {
+      color: #b91c1c;
+      font-weight: 800;
+      text-decoration: underline;
+      text-decoration-color: #ef4444;
+      text-underline-offset: 2px;
+    }
+
+    .footer-note {
+      margin-top: auto;
+      font-size: 9.2px;
+      color: #475569;
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid #cbd5e1;
+      padding-top: 3px;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        width: auto;
+        max-height: none;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>📄 <b>W16 (12/16 三) Grammar 3｜U16＋U17＋U18 考前總檢核表</b>（1 張 A4 直式・含 W14 實戰 10 秒防呆）</div>
+    <button onclick="window.print()">🖨️ 列印這 1 張 A4</button>
+  </div>
+
+  <main class="page">
+    <!-- Header -->
+    <header class="header">
+      <div>
+        <div class="header-title">🚨 W16 (12/16 三) Grammar 3｜U16＋U17＋U18 考前總檢核表</div>
+        <div class="header-sub">Oxford Discover Grammar 3 期末範圍（p.80–93）｜搭配 Rex W14 (65.5/70) 實戰避雷，10 秒掃完再交卷</div>
+      </div>
+      <div class="check-strip">
+        <span>□ U16</span>
+        <span>□ U17</span>
+        <span>□ U18</span>
+        <span>□ 10 秒防呆</span>
+      </div>
+    </header>
+
+    <!-- 區塊 1：Unit 16 -->
+    <section class="sec-card u16-card">
+      <div class="sec-head">
+        <span>📘 區塊 1｜Unit 16：情緒形容詞＋介系詞 &amp; so / because 造句速查（p.80–83）</span>
+        <span>鐵則：介系詞後遇動詞必改 V-ing（worried about eating）</span>
+      </div>
+      <div class="sec-body">
+        <div class="colloc-grid">
+          <div class="colloc-item hot">
+            <b>curious about</b> <span class="tag-no">非 of</span><br/>
+            對…感到好奇（❌ curious of）
+          </div>
+          <div class="colloc-item hot">
+            <b>disappointed with</b> <span class="tag-no">非 by/of</span><br/>
+            對成績/事物失望（也可 in 人）
+          </div>
+          <div class="colloc-item">
+            <b>surprised by / at</b> <span class="tag-no">非 of</span><br/>
+            對…感到驚訝（課本主考 by）
+          </div>
+          <div class="colloc-item">
+            <b>happy with / about</b><br/>
+            with 對具體物滿意｜about 對某事開心
+          </div>
+          <div class="colloc-item">
+            <b>proud of</b><br/>
+            為…感到驕傲（+ 名詞 / V-ing）
+          </div>
+          <div class="colloc-item">
+            <b>worried about</b> <span class="tag-no">非 with</span><br/>
+            擔心…（worried about burning）
+          </div>
+          <div class="colloc-item">
+            <b>interested in</b> <span class="tag-no">非 about</span><br/>
+            對…感興趣（interested in cooking）
+          </div>
+          <div class="colloc-item">
+            <b>afraid of</b><br/>
+            害怕…（afraid of eating；另 allergic <b>to</b>）
+          </div>
+        </div>
+        <div class="formula-row">
+          <div class="formula-box blue-tint">
+            <b>📝 3C 造句雙公式（原因 vs 結果）：</b>
+            ① <b>... + because + <span class="kw">主 + 動</span></b>（例：<i>was worried about the test <b>because it was</b> hard.</i> ❌ 漏動詞 <i>because it hard</i>）<br/>
+            ② <b>... + , so + <span class="kw">主 + 動</span></b>（例：<i>My parents were happy with my score<b>, so they bought</b> me a dog.</i>｜❌ <i>played happy</i> ➔ ✔ <i>played happily</i>）
+          </div>
+          <div class="formula-box">
+            <b>👤 評價人的特質固定句型：</b><br/>
+            <b>It is / was + 形容詞 + <span class="kw">of</span> + 受格 + to V</b><br/>
+            ✔ <i>It was nice/silly <b>of</b> Grandma / me <b>to</b>...</i>（❌ with / for）<br/>
+            <span style="color:#475569;">補：擅長 <b>good at</b>｜聞名 <b>famous for</b>｜充滿 <b>full of</b></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊 2：Unit 17 -->
+    <section class="sec-card u17-card">
+      <div class="sec-head">
+        <span>🧭 區塊 2｜Unit 17：祈使句 &amp; 10 大動態介系詞速查（p.85–88）</span>
+        <span>5 組對比方向圖解＋動態動詞不可少</span>
+      </div>
+      <div class="sec-body">
+        <div class="prep10-grid">
+          <div class="prep-pair">
+            <div class="p-line"><span class="p-word">into</span><span>➔📦 進內部</span></div>
+            <div class="p-line"><span class="p-word alt">out of</span><span>📦➔ 出外部</span></div>
+          </div>
+          <div class="prep-pair">
+            <div class="p-line"><span class="p-word">up</span><span>↗ 沿坡/階往上</span></div>
+            <div class="p-line"><span class="p-word alt">down</span><span>↘ 沿坡/階往下</span></div>
+          </div>
+          <div class="prep-pair">
+            <div class="p-line"><span class="p-word">over</span><span>↷ 正上方跨/覆蓋</span></div>
+            <div class="p-line"><span class="p-word alt">under</span><span>◡ 正下方穿/躲</span></div>
+          </div>
+          <div class="prep-pair">
+            <div class="p-line"><span class="p-word">from</span><span>●➔ 起點/來源</span></div>
+            <div class="p-line"><span class="p-word alt">to</span><span>➔◎ 到達終點</span></div>
+          </div>
+          <div class="prep-pair">
+            <div class="p-line"><span class="p-word">around</span><span>⭕ 繞外圍不濕</span></div>
+            <div class="p-line"><span class="p-word alt">through</span><span>💦 內部貫穿</span></div>
+          </div>
+        </div>
+        <div class="u17-bottom">
+          <div class="formula-box" style="background:#f0fdf4; border-color:#86efac;">
+            <b>📢 祈使句 3 鐵則：</b>
+            ① 肯定 <b>原形V</b>（<i><b>Go</b> into a building.</i> ❌ <i>Going / To go</i>）<br/>
+            ② 否定 <b>Don't + 原形V</b>（<i><b>Don't drive</b> through water.</i> ❌ <i>Not run / Don't driving</i>）<br/>
+            ③ <b>Please</b>：放句首免逗號（<i>Please stay.</i>）；放句尾<b>必加逗號</b>（<i>Stay there<b>, please.</b></i>）
+          </div>
+          <div class="formula-box">
+            <b>📝 3C 造句公式（動態介系詞＋原因）：</b><br/>
+            <b>&lt;subj&gt; + &lt;<span class="kw">動作動詞</span> + 動態介系詞&gt; + &lt;noun&gt; + &lt;reason&gt;</b><br/>
+            ✔ <i>The cat <b>jumps into</b> the box because it's hiding there.</i><br/>
+            ⚠️ 禁寫靜態 <i>is into</i>！須配 <i>jumps / runs / flies / is going</i>；指路必寫 <b>from A to B</b>。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊 3：Unit 18 -->
+    <section class="sec-card u18-card">
+      <div class="sec-head">
+        <span>⏱️ 區塊 3｜Unit 18：四大時態訊號口訣 &amp; want / need / have to（p.89–93）</span>
+        <span>看時間訊號選時態｜助動詞出現必還原原形動詞</span>
+      </div>
+      <div class="sec-body">
+        <div class="u18-grid">
+          <table class="tense-table">
+            <thead>
+              <tr>
+                <th style="width:24%;">四大時態</th>
+                <th style="width:36%;">一句話訊號口訣</th>
+                <th style="width:40%;">句型骨架 ＆ 問句實例</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tense-pill">現在簡單式</span></td>
+                <td><b>every... / always</b> ➔ 習慣真理</td>
+                <td><b>V / V-s(es)</b>｜<i><b>Does</b> she <b>run</b> every morning?</i></td>
+              </tr>
+              <tr>
+                <td><span class="tense-pill">現在進行式</span></td>
+                <td><b>now / at the moment</b> ➔ 此刻正在</td>
+                <td><b>am/is/are + V-ing</b>｜<i><b>Are</b> they <b>packing</b> now?</i></td>
+              </tr>
+              <tr>
+                <td><span class="tense-pill">過去簡單式</span></td>
+                <td><b>yesterday / last... / ago</b> ➔ 已結束</td>
+                <td><b>V-ed / 不規則</b>｜<i><b>Did</b> he <b>go</b> last Friday?</i></td>
+              </tr>
+              <tr>
+                <td><span class="tense-pill">過去進行式</span></td>
+                <td><b>at 3 o'clock yesterday</b> ➔ 過去某刻持續</td>
+                <td><b>was/were + V-ing</b>｜<i><b>Were</b> you <b>riding</b> at 3?</i></td>
+              </tr>
+              <tr>
+                <td colspan="3" style="background:#f5f3ff; color:#4c1d95;">
+                  <b>⚡ 複合句口訣：</b>長背景 <b>was/were + V-ing</b> ＋ <b>when</b> ＋ 短打斷 <b>過去簡單式</b>（<i>Did it <b>start</b> to snow when you <b>were skiing</b>?</i>）
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="modal-box">
+            <div>
+              <b>🎯 want to（想要）vs need / have to（必須）</b><br/>
+              • <b>want to + 原V</b>：個人意願（非必要，<i>I want to take photos.</i>）<br/>
+              • <b>need to / have to + 原V</b>：必要／規定（<i>You have to wear a vest.</i>）
+            </div>
+            <div>
+              <b>🔄 三單與過去式變化：</b><br/>
+              • 現在三單：<b>wants to / needs to / <span class="kw">has to</span></b>（<i>Your body has to...</i>）<br/>
+              • 過去式：<b>wanted to / needed to / <span class="kw">had to</span></b>（<i>I had to wear...</i>）
+            </div>
+            <div style="background:#ede9fe; padding:3px 5px; border-radius:4px;">
+              <b>🔑 助動詞還原公式：</b><b>does / did / don't / doesn't / didn't + <span class="kw">原形V</span></b><br/>
+              ✔ <i>doesn't want to / didn't need to / Did you have to...?</i><br/>
+              ❌ 禁寫 <i>didn't had to</i> / <i>haven't to</i> / <i>Did he went?</i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊 4：全頁焦點紅框 交卷前 10 秒 5 大防呆檢查清單 -->
+    <section class="focus-red">
+      <div class="focus-red-head">
+        <span>🚨 區塊 4｜Rex W14 (65.5/70) 實戰血淚：交卷前 10 秒 5 大防呆檢查清單</span>
+        <span>筆停下來先打勾，直接救回 4.5 分！</span>
+      </div>
+      <div class="checklist-body">
+        <div class="chk-row">
+          <span class="chk-box"></span>
+          <div>
+            <span class="chk-title">1. 單複數 was/were・is/are・代名詞一致：</span>
+            <code>sister / cat / friend</code> 單數配 <b>was</b>；<code>students</code> 複數配 <b>are</b>；<code>spaceship</code> 用 <b>it</b> 不用 <b>they</b>。<br/>
+            W14 錯例：<span class="err-del">The cat / sister / friend were</span> ➔ <span class="ok-fix">was</span> ｜ <span class="err-del">The students is</span> ➔ <span class="ok-fix">are</span> ｜ <span class="err-del">The spaceship... they needs</span> ➔ <span class="ok-fix">it needs</span>
+          </div>
+        </div>
+
+        <div class="chk-row">
+          <span class="chk-box"></span>
+          <div>
+            <span class="chk-title">2. 動態介系詞前一定要有「動作動詞」：</span>
+            <code>into / out of / through / around</code> 表位移，不可寫靜態 <code>is into</code>，必須寫 <b>jumps / runs / is going into</b>！<br/>
+            W14 錯例：<span class="err-del">The cat is into the box</span> ➔ <span class="ok-fix">The cat jumps into the box</span>（或 <span class="ok-fix">is going into</span>；<code>students run out of</code>）
+          </div>
+        </div>
+
+        <div class="chk-row">
+          <span class="chk-box"></span>
+          <div>
+            <span class="chk-title">3. want / need / have 後一定要有「to + 原形動詞」：</span>
+            不可漏掉不定詞 <code>to</code>，也不可受提綱名詞片語誘導而漏掉動作動詞！<br/>
+            W14 錯例：<span class="err-del">needs go other side</span> ➔ <span class="ok-fix">needs to go to the other side</span> ｜ <span class="err-del">want you back to school</span> ➔ <span class="ok-fix">want you to come back to school</span>（✔ <i>want you to get better</i>）
+          </div>
+        </div>
+
+        <div class="chk-row">
+          <span class="chk-box"></span>
+          <div>
+            <span class="chk-title">4. 介系詞固定搭配與過去式／形近字拼寫：</span>
+            搭配靠鐵則不亂猜；不規則過去式與拼字寫完馬上檢查尾音與母音！<br/>
+            W14 錯例：<span class="err-del">curious of</span> ➔ <span class="ok-fix">curious about</span> ｜ <span class="err-del">disappointed by</span> ➔ <span class="ok-fix">disappointed with</span> ｜ <span class="err-del">bough</span> ➔ <span class="ok-fix">bought</span> ｜ <span class="err-del">fall</span> ➔ <span class="ok-fix">fell</span> ｜ <span class="err-del">get</span> ➔ <span class="ok-fix">got</span> ｜ <span class="err-del">coast</span> ➔ <span class="ok-fix">cast</span>
+          </div>
+        </div>
+
+        <div class="chk-row">
+          <span class="chk-box"></span>
+          <div>
+            <span class="chk-title">5. 否定與疑問一定要請出助動詞 do / does / did：</span>
+            一般動詞否定不可直接寫 <code>not + V</code>；助動詞一出現，後面動詞全部還原為<b>原形動詞</b>！<br/>
+            W14 錯例：<span class="err-del">I hope your ankle not hurt too much.</span> ➔ <span class="ok-fix">does not hurt</span> ｜ ✔ <span class="ok-fix">Did he go</span>（❌ went）｜ ✔ <span class="ok-fix">didn't have to</span>（❌ didn't had to）
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <span>Oxford Discover Grammar 3｜W16 (12/16 三) U16–U18 考前總檢核表（A4 單頁）</span>
+      <span>10 秒口訣：<b>① 單複數 ② 動作V ③ to原V ④ 搭配拼寫 ⑤ do/does/did 原V</b></span>
+    </footer>
+  </main>
+</body>
+</html>

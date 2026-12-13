@@ -1,15 +1,16 @@
 # 教材與題庫資產清冊 (source_manifest.log)
 
 ⚡ 0. 當下狀態快照 (TL;DR Current Snapshot)
-- **最後更新**：2026-11-28
-- **總資產狀態**：**Phase 13 已完成並通過 `verify_phase_1/2/3/13.js` 驗收（`MIDTERM_DATABASE` 23 單元、`ENGLISH_DATA` 46 單元 / 745 單字 / 107 文法 / 179 段落 / 1,899 題庫，`WEEK12_ALL=177`、`WEEK13_ALL=109`、`WEEK14_ALL=145`，全庫 1,899 題渲染 0 錯誤與聽寫零洩漏）**。
-- **本周必考清單 (Week 14 Quiz, 12/02 三, \*EL-3C)**：
-  1. `OD3_U17`: Oxford Discover 3 U17 *My Journey with Captain Magellan* — `[✅ Phase 13 模組化]` (`od3_17`, 20 字彙 **100% 唯讀對齊 Spelling Bee `d3_u17`** / 4 文法卡 / 3 段落 / 8 抓錯 / **36 題**：20 零洩漏聽寫 + 9 選擇 + 7 手寫 / 14 `visualBlock`)
-  2. `ODG3_U17`: Oxford Discover Grammar 3 U17 *Staying Safe* — `[✅ Phase 13 模組化]` (`gra3_17`, 12 字彙含 10 動態介系詞 / 3 文法卡 / 3 段落 / 8 抓錯 / **34 題**：6 聽寫 + 18 選擇 + 10 手寫 / 17 `visualBlock`)
-  3. `ODG3_U16`: Oxford Discover Grammar 3 U16 *Food Facts* — `[✅ W12+W13+W14 三週共用]` (`gra3_16`, 12 字彙保留不變 / 4 文法卡 / 3 段落 / 13 抓錯 / **39 題**：新增 3 題 U16×U17 跨單元介系詞＆祈使句辨析 / 20 `visualBlock`)
-  4. `WR3_U07`: Write Right 3 U7 *Hope You Feel Better* — `[✅ Phase 13 模組化]` (`wr3_7`, 14 字彙含 8 傷病過去式 / 4 文法卡 / 3 段落 / 10 抓錯 / **36 題**：10 聽寫 + 14 選擇 + 12 手寫含 3 大綱慰問卡＆2 短文改錯 / 15 `visualBlock`)
-- **補抽圖檔與參考對齊**：從 `Write right 3_05_08.pdf` 補抽 `wr3_u5_pdf_p23.png` (p.60) & `wr3_u5_pdf_p24.png` (p.61)；跨專案 `C:\@植善課業\AI\Tiger_spelling Bee_6 年級` 全程唯讀未改動。
-- **Next Actions**：待使用者確認後合併 `feat/w14-4d-sprint` 並推至 GitHub，或排程補完 `OD3 U13~U15` 與期中舊書 4D 升級。
+- **最後更新**：2026-12-13
+- **總資產狀態**：**Phase 14 已完成並通過 `verify_phase_1/2/3/14.js` 驗收（`MIDTERM_DATABASE` 25 單元、`ENGLISH_DATA` 46 單元 / 737 單字 / 109 文法 / 177 段落 / 1,887 題庫，`WEEK12_ALL=183`、`WEEK13_ALL=115`、`WEEK14_ALL=157`、`WEEK16_ALL=121`、`TEA_QUIZ_REVIEW=182/90`，全庫 1,887 題渲染 0 錯誤與聽寫零洩漏）**。
+- **本周必考清單 (Week 16 Quiz, 12/16 三, \*EL-3C)**：
+  1. `RWW6_U11_12`: Reading with Writing 6 (Units 11 & 12 : Spelling) — `[🔗 外連至 Tiger Spelling Bee 6]` (`https://ddd8836203.github.io/tiger_spelling_bee_6/`)
+  2. `ODG3_U18`: Oxford Discover Grammar 3 U18 *Exciting Expeditions* — `[✅ Phase 14 新建]` (`gra3_18`, 12 字彙 / 4 文法卡 / 3 段落 / 12 抓錯 / **36 題**：6 聽寫 + 16 選擇 + 14 手寫含四大時態與 3C 造句 / 25 `visualBlock`)
+  3. `ODG3_U17`: Oxford Discover Grammar 3 U17 *Staying Safe* — `[✅ Phase 14 W16 校正升級]` (`gra3_17`, 12 字彙 / 3 文法卡 / 3 段落 / 11 抓錯 / **40 題**：新增 6 題 W14 Part B 同款動態介系詞提示詞造句 + 3 抓錯 / 23 `visualBlock`)
+  4. `ODG3_U16`: Oxford Discover Grammar 3 U16 *Food Facts* — `[✅ W12+W13+W14+W16 四週共用]` (`gra3_16`, 12 字彙保留不變 / 4 文法卡 / 3 段落 / 16 抓錯 / **45 題**：新增 6 題 W14 Part C 同款 `... + so ...` 造句 + 3 抓錯 / 26 `visualBlock`)
+  5. `tea_w14`: Week 14 真卷 Grammar 3 閉環 (`65.5/70`) — `[✅ Phase 14 新建]` (Part B+C **8 題**重測 + **14 題** Part B/C/D 共通文法抓錯 + 2 篇診斷，0 題 Spelling)
+- **補抽圖檔與考前 A4**：從 `Oxford Discover Grammar 3.pdf` 補抽 `odg3_pdf_p082.png` (p.92) & `odg3_pdf_p083.png` (p.93)；轉檔 `IMG_4480/4481.jpg`；產出 `ODG3_U18_考前重點整理_A4.html` 與 `ODG3_W16_U16_U17_U18_考前總檢核表_A4.html`。
+- **Next Actions**：待使用者確認後合併 `feat/w16-grammar3-sprint` 至 `main` 並推至 GitHub。
 
 ---
 
@@ -21,6 +22,7 @@
 - [#MAN-5] Phase 9~10 全庫 368 道聽寫零洩漏檢核與跨題富化資產清冊：完成 `odg3_u16`/`od3_u16`/`rww6_u09`/`space_ch06`/`wr3_u06` 遮罩、`TEA_QUIZ_REVIEW` 中文例句與三態標籤淨化及 `RWW6_U06/U08` 行號引用原文補齊。
 - [#MAN-6] Phase 12 (2026-11-22) Week 12 真卷數位化、`RWW6_U06` 段落盲聽與 W12/W13 模擬考全面校正清冊：產出 `IMG_4385/4386.jpg`、四層 MD、`tea_w12.js`、`rww6_u06.js` 與升級版 `odg3_u16`/`wr3_u06`/`space_ch06`（`WEEK12_ALL=174`, `WEEK13_ALL=106`）。
 - [#MAN-7] Phase 13 (2026-11-28) Week 14 四單元資產、WR3 p.60–61 補抽圖與 `OD3_U17` 20 字唯讀對齊清冊：補抽 `wr3_u5_pdf_p23~24.png`，新建 `od3_u17.js` / `odg3_u17.js` / `wr3_u07.js` 與雙層 MD，升級 `odg3_u16.js` 至 39 題（`WEEK14_ALL=145`）。
+- [#MAN-8] Phase 14 (2026-12-13) Week 16 Grammar 3 三單元、ODG3 p.92–93 補抽圖、W14 真卷文法閉環與 2 份單頁 A4 重點整理清冊：補抽 `odg3_pdf_p082~083.png`、轉檔 `IMG_4480/4481.jpg`，新建 `odg3_u18.js` (36 題) 與 `tea_w14.js` (8 重測 / 14 抓錯)，升級 `odg3_u17.js` (40 題) & `odg3_u16.js` (45 題) 並產出兩份單頁 A4 HTML。
 
 ---
 
@@ -112,3 +114,17 @@
   - `odg3_u16.js` (`ODG3_U16`, `gra3_16`, `book_id: 'gra3'`, `is_week12: true, is_week13: true, is_week14: true`)：保留既有 12 字彙與 36 題，增補 3 題 U16 情緒介系詞 × U17 動態介系詞/祈使句辨析（總計 **39 題** / 20 `visualBlock`）。
   - `wr3_u07.js` (`WR3_U07`, `wr3_7`, `book_id: 'wr3'`, `is_week14: true`)：14 字彙（8 大傷病不規則/規則過去式＋賀卡高頻詞）、3 段落、4 文法卡、10 抓錯、**36 題**（10 聽寫 + 14 選擇 + 12 手寫含 3 大綱慰問卡＆2 短文改錯 / 15 `visualBlock`）。
 - **編譯總量 (`v2.6.0-week14-4d`)**：`MIDTERM_DATABASE` 23 單元（`WEEK12_ALL=177`, `WEEK13_ALL=109`, `WEEK14_ALL=145`, `TEA_QUIZ_REVIEW=174/76`）；`ENGLISH_DATA` 46 單元 / 745 單字 / 107 文法 / 179 段落 / **1,899** 題庫。
+
+---
+
+### [#MAN-8] 八、Phase 14 (2026-12-13) Week 16 Grammar 3 資產、ODG3 p.92–93 補抽圖、W14 真卷文法與 A4 考前整理清冊
+- **補抽原圖與真卷轉檔**：
+  - `02_Oxford_Discover_Grammar_3/images/odg3_pdf_p082.png` (課本 p.92, 1487×2016) & `odg3_pdf_p083.png` (課本 p.93 Module 9 Review, 1487×2026)，以 macOS Swift + PDFKit 2.5x 補抽完成。
+  - `六年級上/考券/六年級上_考券/preview_jpg/IMG_4480.jpg` (Page 29) & `IMG_4481.jpg` (Page 30)，以 `sips` 轉檔完成；新建四層分離 `考券_六上_Week14_Page29.md` / `Page30.md`（65.5/70）並更新 `00_Overview_歷史考券.md`。
+- **Week 16 Grammar 3 模組與 W14 真卷清冊**：
+  - `odg3_u18.js` (`ODG3_U18`, `gra3_18`, `is_week16: true`) + `Unit_18_Exciting_Expeditions.md`：12 字彙、3 段落、4 文法卡、12 抓錯、**36 題**（6 零洩漏聽寫 + 16 選擇 + 14 手寫含四大時態與 3C 預判造句 / 25 `visualBlock`）。
+  - `odg3_u17.js` (`ODG3_U17`, `gra3_17`, `is_week14: true, is_week16: true`)：保留既有 12 字彙與 34 題，增補 6 題 W14 Part B 同款動態介系詞造句 + 3 抓錯（總計 **40 題** / 11 抓錯 / 23 `visualBlock`）。
+  - `odg3_u16.js` (`ODG3_U16`, `gra3_16`, `is_week12/13/14/16: true`)：保留既有 12 字彙與 39 題，增補 6 題 W14 Part C 同款 `... + so ...` 造句 + 3 抓錯（總計 **45 題** / 16 抓錯 / 26 `visualBlock`）。
+  - `data/exams/tea_w14.js`：只收 Grammar 3（Part B 4 + Part C 4 = **8 題**重測）+ **14 題** Part B/C/D 共通文法抓錯 + 2 篇診斷（0 題 Spelling）。
+- **單頁 A4 考前重點整理**：`02_Oxford_Discover_Grammar_3/ODG3_U18_考前重點整理_A4.html` 與 `ODG3_W16_U16_U17_U18_考前總檢核表_A4.html`。
+- **編譯總量 (`v2.7.0-week16-4d`)**：`MIDTERM_DATABASE` 25 單元（`WEEK12_ALL=183`, `WEEK13_ALL=115`, `WEEK14_ALL=157`, `WEEK16_ALL=121`, `TEA_QUIZ_REVIEW=182/90`）；`ENGLISH_DATA` 46 單元 / 737 單字 / 109 文法 / 177 段落 / **1,887** 題庫。

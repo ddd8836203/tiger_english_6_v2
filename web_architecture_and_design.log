@@ -1,10 +1,10 @@
 # 六年級英語特訓網頁 — 詳細設計架構、目標與設計原因 (web_architecture_and_design.log)
 
 ⚡ 0. 當下狀態快照 (TL;DR Current Snapshot)
-- **最後更新**：2026-11-30
-- **架構版本**：Zero-Build Vanilla SPA (`v2.6.0-week14-4d` — **Phase 13 Week 14 四科衝刺 ＋ `PrintQRCore v1.0.0` A4 保序真實 QR／`#print-type-seg` 題型級聯／`checkDeepLinkOnLoad()` 保序開考 ＋ `ai_export_core.js` 與 4D 視覺圖解**)
-- **前端核心檔案**：`index.html` (`?v=20261130_1`), `style.css`, `app.js`, `ai_export_core.js`, `print_qr_core.js`, `english_data.js`, `midterm_data.js`, `build_exam_bank.js`, `data/units/*.js`, `data/exams/tea_w12.js`
-- **設計鐵律提醒**：保留雙速 TTS 防抖 cancel、顯式三態自評計分（翻牌與選選項皆不自動計分，僅點擊 `[data-rate]` 寫入）、零鍵盤打字 Mistake Buster、純淨英文例句 TTS 清洗 (`extractCleanEnglishForSpeech`)、聽寫（含 6 個 `look` 片語動詞完整 `________` 遮罩）與 `passage_dictation` 翻牌前雙層零洩漏防護、Topbar 與 `@media print` 嚴格鎖定 `--text-scale: 1`、Firebase + LocalStorage 雙向同步。
+- **最後更新**：2026-12-13
+- **架構版本**：Zero-Build Vanilla SPA (`v2.7.0-week16-4d` — **Phase 14 Week 16 Grammar 3 三單元衝刺（`ODG3_U18` 新建＋`U16/U17` 校正＋`tea_w14` 真卷閉環）＋ `SPRINT_WEEKS` 四週切換 (`eng_sprint_week_v3`) 與外部 Spelling Bee 連結卡 ＋ `PrintQRCore v1.0.0` & `ai_export_core.js`**)
+- **前端核心檔案**：`index.html` (`?v=20261213_p14`), `style.css`, `app.js`, `ai_export_core.js`, `print_qr_core.js`, `english_data.js`, `midterm_data.js`, `build_exam_bank.js`, `data/units/*.js`, `data/exams/tea_w12.js`, `data/exams/tea_w14.js`
+- **設計鐵律提醒**：保留雙速 TTS 防抖 cancel、顯式三態自評計分（翻牌與選選項皆不自動計分，僅點擊 `[data-rate]` 寫入）、零鍵盤打字 Mistake Buster、純淨英文例句 TTS 清洗 (`extractCleanEnglishForSpeech`)、聽寫（含 6 個 `look` 片語動詞完整 `________` 遮罩）與 `passage_dictation` 翻牌前雙層零洩漏防護、外部衝刺卡 `su.externalUrl` 僅作 `<a target="_blank">` 不查內部題庫、Topbar 與 `@media print` 嚴格鎖定 `--text-scale: 1`、Firebase + LocalStorage 雙向同步。
 
 ---
 
@@ -22,6 +22,7 @@
 - [#SPEC-AI-EXPORT] 統一「匯出給 AI（Gemini Canvas 4D 互動網頁）」與做法 B+ `*_logs` 時間紀錄規格：透過共用核心 `ai_export_core.js` 支援時間區間篩選、逐題勾選、自動分卷/整份切換與雲端 `$key` 按需拉取。
 - [#SPEC-7] Phase 13 Week 14 四科衝刺、三週切換 (`eng_sprint_week_v2`) 與 `gra3_*` 識別對齊架構：`SPRINT_WEEKS` 首位預設 `'w14'` 並支援 `week14_all`（145 題），確立 `Oxford Discover Grammar 3` 全站統一 `book_id: 'gra3'`／`unit_id: 'gra3_17'`，並以 `is_week12/13/14` 三旗標嚴格隔離各週題數。
 - [#SPEC-PRINT-QR] A4 列印 `PrintQRCore v1.0.0` 保序真實 QR、`#print-type-seg` 題型級聯與 `checkDeepLinkOnLoad()` 規格：由 `renderDynamicExamSections()` 回傳 `printedIds` 產出壓縮保序 QR（本機 fallback 至公開網址），並支援 `printSelectionIds` 鎖定與換一批重抽（`?v=20261130_1`）。
+- [#SPEC-8] Phase 14 Week 16 Grammar 3 三單元衝刺、四週切換 (`eng_sprint_week_v3`)、Spelling 外連卡與 `tea_w14` 閉環架構：`SPRINT_WEEKS` 首位預設 `'w16'`（`WEEK16_ALL=121` 題）、支援 `su.externalUrl` 渲染 `.w12-chip-external` 直連外部 Spelling Bee、實作 `mergeTeaW14IntoReview` 冪等合併 W14 真卷文法題，並更新資源版號至 `?v=20261213_p14`。
 
 ---
 
@@ -452,3 +453,17 @@
   - 揚棄原本直接編碼 `window.location.href` 的假 QR，改由 `PrintQRCore.buildPrintQrUrl()` 依 `printedIds` 組裝含 `q_idx` 壓縮索引之 URL；於本機（`file:` / `localhost` / `127.0.0.1`）環境自動 fallback 至 `https://ddd8836203.github.io/tiger_english_6_v2/`。
 - **Deep Link 保序開考**：頁面載入主流程呼叫 `checkDeepLinkOnLoad()`，透過 `PrintQRCore.resolveOrderedItemsFromParams(window.location.search, allBank)` 還原掃碼題單並依紙本實印順序直接啟動核對測驗。
 - **側欄 `#print-type-seg` 級聯與 `printSelectionIds` 鎖定**：A4 出卷側欄新增 `#print-type-seg` 題型級聯切換（由 `PrintQRCore.computeCascadeCounts()` 即時計算題數上限）、支援「換一批題目」重抽，並以 `state.printSelectionIds` 鎖定同批出題集合與順序，切換檢視模式不重洗。
+
+---
+
+================================================================================
+### [#SPEC-8] 十七、Phase 14 Week 16 Grammar 3 衝刺、Spelling 外連卡與 `tea_w14` 閉環架構 (2026-12-13 新增)
+================================================================================
+
+### 17.1 四週膠囊切換 (`eng_sprint_week_v3`) 與外部連結卡 (`.w12-chip-external`)
+- `GLOBAL_KEYS.sprintWeek` 升版為 `'eng_sprint_week_v3'`（預設 `'w16'`），`SPRINT_WEEKS` 依序註冊 `w16` → `w14` → `w13` → `w12`。
+- `sprintUnitCardsHtml` 支援單元物件選填 `externalUrl`：當 `su.externalUrl` 存在時，渲染為 `<a class="w12-chip w12-chip-external" href="..." target="_blank" rel="noopener noreferrer" data-external-sprint-link="spelling">`，完全繞過內部 `getQuizzesForUnit()` 與 `[data-open-w12-unit]` 路由，直接導向 `https://ddd8836203.github.io/tiger_spelling_bee_6/`；`style.css` 新增 `.w12-chip-external` 維持 4 欄卡片齊平高度與外連識別樣式。
+
+### 17.2 `is_week16` 隔離編譯與 `mergeTeaW14IntoReview` 冪等合併 (`v2.7.0-week16-4d`)
+- `build_exam_bank.js` 擴充至 10 單元（納編 `ODG3_U18` `gra3_18`），透過獨立布林旗標 `is_week16` 單獨組裝 `WEEK16_ALL`（121 題：U18 36 題 + U17 40 題 + U16 45 題），不污染 `WEEK12_ALL` 既有 71 字與 `WEEK13_ALL`/`WEEK14_ALL` 字彙數。
+- 新增 `mergeTeaW14IntoReview(teaReview, teaW14)`：編譯前先過濾 `week !== 'W14'` 與 `TEA_W14_*` / `MB_TEA_W14_*` / `Week 14 真卷` 舊紀錄，再冪等合併 `data/exams/tea_w14.js`（8 題 Grammar 3 重測 + 14 題共通文法抓錯 + 2 篇診斷）；同步於 `app.js` 補齊 `week16_all`、`tea_w14` 路由與 `WEEK16_UNIT_IDS` 徽章，並將 `index.html` 6 項靜態資源版號更新為 `?v=20261213_p14`。

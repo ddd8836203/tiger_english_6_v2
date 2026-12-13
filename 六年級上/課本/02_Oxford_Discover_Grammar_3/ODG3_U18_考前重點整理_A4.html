@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grammar 3｜Unit 18：Exciting Expeditions 考前重點整理（1 張 A4）</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 7.5mm 10mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      color: #1e293b;
+      background: #e2e8f0;
+      line-height: 1.34;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 12px auto 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 15px;
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 8px;
+      font-size: 13.5px;
+    }
+
+    .toolbar button {
+      background: #059669;
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .toolbar button:hover {
+      background: #047857;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto 20px;
+      background: #ffffff;
+      padding: 6.5mm 9mm;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.14);
+      display: flex;
+      flex-direction: column;
+      gap: 4.5px;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px solid #047857;
+      padding-bottom: 4px;
+      gap: 6px;
+    }
+
+    .header-title {
+      font-size: 15.2px;
+      font-weight: 800;
+      color: #065f46;
+      white-space: nowrap;
+    }
+
+    .header-sub {
+      font-size: 9.8px;
+      color: #475569;
+      margin-top: 1px;
+    }
+
+    .check-strip {
+      display: flex;
+      gap: 6px;
+      font-size: 9.8px;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f1f5f9;
+      padding: 3.5px 7px;
+      border-radius: 6px;
+      border: 1.5px solid #cbd5e1;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .card {
+      border: 1.8px solid #cbd5e1;
+      border-radius: 7px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .card-header {
+      padding: 3.5px 9px;
+      font-weight: 800;
+      font-size: 11.8px;
+      background: #1e293b;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .card-header.teal {
+      background: #065f46;
+    }
+
+    .card-header span:last-child {
+      font-size: 10px;
+      font-weight: 500;
+      color: #cbd5e1;
+    }
+
+    .gram-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10px;
+    }
+
+    .gram-table th,
+    .gram-table td {
+      border: 1px solid #cbd5e1;
+      padding: 2.8px 5px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .gram-table th {
+      background: #f1f5f9;
+      font-weight: 800;
+      color: #0f172a;
+      font-size: 10.5px;
+    }
+
+    .badge {
+      display: inline-block;
+      text-align: center;
+      font-weight: 800;
+      font-size: 10.2px;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: #d1fae5;
+      color: #065f46;
+      border: 1px solid #6ee7b7;
+      white-space: nowrap;
+    }
+
+    .badge.blue {
+      background: #dbeafe;
+      color: #1e3a8a;
+      border-color: #93c5fd;
+    }
+
+    .badge.amber {
+      background: #fef3c7;
+      color: #92400e;
+      border-color: #fcd34d;
+    }
+
+    .badge.purple {
+      background: #ede9fe;
+      color: #5b21b6;
+      border-color: #c4b5fd;
+    }
+
+    .badge.red {
+      background: #fee2e2;
+      color: #991b1b;
+      border-color: #fca5a5;
+    }
+
+    .kw {
+      text-decoration: underline;
+      text-decoration-color: #ef4444;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 2px;
+      font-weight: 800;
+      color: #991b1b;
+    }
+
+    .red-hl {
+      background: #fee2e2;
+      color: #991b1b;
+      font-weight: 800;
+      padding: 0 3px;
+      border-radius: 3px;
+      border: 1px solid #fca5a5;
+    }
+
+    .blue-hl {
+      color: #1d4ed8;
+      font-weight: 700;
+    }
+
+    .interrupt-strip {
+      background: #eff6ff;
+      border-top: 1.5px solid #93c5fd;
+      padding: 4px 9px;
+      font-size: 10.3px;
+      line-height: 1.36;
+      color: #1e293b;
+    }
+
+    .interrupt-formula {
+      display: inline-block;
+      background: #1e3a8a;
+      color: #fff;
+      font-weight: 800;
+      font-size: 10.2px;
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-right: 5px;
+    }
+
+    .compare-bar {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 6px;
+      padding: 5px 8px 4px;
+      background: #f8fafc;
+      border-bottom: 1px solid #cbd5e1;
+    }
+
+    .compare-pill {
+      border: 1.5px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 4px 7px;
+      font-size: 10.2px;
+      background: #fff;
+    }
+
+    .compare-pill.opt {
+      border-color: #93c5fd;
+      background: #f0f9ff;
+    }
+
+    .compare-pill.must {
+      border-color: #6ee7b7;
+      background: #ecfdf5;
+    }
+
+    .aux-alert {
+      background: #fef2f2;
+      border-top: 1.5px solid #fca5a5;
+      padding: 3.5px 9px;
+      font-size: 10.2px;
+      color: #7f1d1d;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.02fr 0.98fr;
+      gap: 6px;
+    }
+
+    .sub-card {
+      border: 1.5px solid #cbd5e1;
+      border-radius: 7px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .sub-card-h {
+      background: #f1f5f9;
+      border-bottom: 1.5px solid #cbd5e1;
+      padding: 4px 9px;
+      font-size: 11.4px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .sub-card-b {
+      padding: 4px 8px;
+      font-size: 9.8px;
+      line-height: 1.32;
+    }
+
+    .phase-row {
+      margin-bottom: 3.5px;
+      padding-bottom: 3px;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+
+    .phase-row:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .phase-tag {
+      display: inline-block;
+      font-size: 9.6px;
+      font-weight: 800;
+      padding: 0.5px 5px;
+      border-radius: 4px;
+      background: #e0f2fe;
+      color: #0369a1;
+      margin-right: 4px;
+    }
+
+    .phase-tag.green {
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    .slot-box {
+      background: #fffbeb;
+      border: 1px dashed #f59e0b;
+      border-radius: 5px;
+      padding: 3.5px 7px;
+      margin-bottom: 4px;
+      font-weight: 800;
+      color: #92400e;
+      font-size: 10.2px;
+      text-align: center;
+    }
+
+    .exam-bar {
+      background: #fef2f2;
+      border: 1.8px solid #ef4444;
+      border-radius: 7px;
+      padding: 4px 8px;
+    }
+
+    .exam-bar-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #991b1b;
+      margin-bottom: 3px;
+    }
+
+    .trap-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 10px;
+      font-size: 10px;
+      line-height: 1.35;
+      color: #1e293b;
+    }
+
+    .trap-item {
+      background: #fff;
+      border: 1px solid #fecaca;
+      border-radius: 5px;
+      padding: 3.5px 7px;
+    }
+
+    .footer-note {
+      margin-top: auto;
+      font-size: 9.3px;
+      color: #64748b;
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 2.5px;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>📄 <b>Grammar 3｜Unit 18 重點整理</b>（1 張 A4 直式・四大時態對照＋want/need/have to＋W14 實戰防錯）</div>
+    <button onclick="window.print()">🖨️ 列印 / 存成 1 頁 PDF</button>
+  </div>
+
+  <main class="page">
+    <header class="header">
+      <div>
+        <div class="header-title">Grammar 3｜Unit 18：Exciting Expeditions 考前重點整理</div>
+        <div class="header-sub">課本 p.89–93（含 Module 9 Review）｜四大時態時間軸、半情態動詞與助動詞還原鐵則</div>
+      </div>
+      <div class="check-strip">
+        <span>□ 時態訊號</span>
+        <span>□ want/need/have to</span>
+        <span>□ 助動詞還原</span>
+      </div>
+    </header>
+
+    <!-- Block 1: 4 Present & Past Tenses + when Interruption Formula -->
+    <section class="card">
+      <div class="card-header">
+        <span>⏱️ 區塊 1｜四大時態總對照表（Present &amp; Past Tenses，p.90 核心必考）</span>
+        <span>先抓「時間訊號詞」，再套「助動詞＋原形 / be + V-ing」公式</span>
+      </div>
+      <table class="gram-table">
+        <thead>
+          <tr>
+            <th style="width:16%;">時態名稱</th>
+            <th style="width:20%;">核心用法</th>
+            <th style="width:21%;">必考時間訊號詞</th>
+            <th style="width:20%;">肯定／疑問句公式</th>
+            <th style="width:23%;">課本高頻例句（p.90）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="badge">Simple Present</span><br/><small>現在簡單式</small></td>
+            <td>習慣動作、規律重複、一般真理與永久狀態</td>
+            <td><span class="kw">every morning / usually</span><br/>every Monday / every winter</td>
+            <td>S + V / V-s(es)<br/><b>Do / Does + S + V(原)?</b></td>
+            <td>I <b>go</b> to the gym every Monday.<br/><b>Does</b> she <b>run</b> every morning?</td>
+          </tr>
+          <tr>
+            <td><span class="badge blue">Present Continuous</span><br/><small>現在進行式</small></td>
+            <td>說話當下此刻正在發生的動作</td>
+            <td><span class="kw">at the moment / now</span><br/>right now</td>
+            <td>S + am / is / are + V-ing<br/><b>Am / Is / Are + S + V-ing?</b></td>
+            <td>We<b>'re training</b> at the moment.<br/><b>Are</b> they <b>packing</b> at the moment?</td>
+          </tr>
+          <tr>
+            <td><span class="badge amber">Simple Past</span><br/><small>過去簡單式</small></td>
+            <td>過去已結束的動作；或<b>打斷</b>持續動作的短動作</td>
+            <td><span class="kw">yesterday / last Friday</span><br/>last year / two months ago</td>
+            <td>S + V-ed / 不規則過去式<br/><b>Did + S + V(原)?</b></td>
+            <td>She <b>joined</b> a group last year.<br/><b>Did</b> he <b>go</b> to the gym last Friday?</td>
+          </tr>
+          <tr>
+            <td><span class="badge purple">Past Continuous</span><br/><small>過去進行式</small></td>
+            <td>過去特定時刻正在進行；或被打斷的<b>長背景動作</b></td>
+            <td><span class="kw">at 3:00 yesterday / when...</span><br/>at five o'clock</td>
+            <td>S + was / were + V-ing<br/><b>Was / Were + S + V-ing?</b></td>
+            <td><b>Were</b> you <b>riding</b> at 3:00 yesterday?<br/>I <b>was doing</b> homework at 5:00.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="interrupt-strip">
+        <span class="interrupt-formula">when 長短動作打斷公式</span>
+        <b>Was / Were + V-ing（長背景持續動作）</b> + <b>when</b> + <b>V-ed / 不規則（短打斷動作）</b>
+        ｜✔ <b>Were they climbing</b> a mountain <span class="kw">when</span> they <b>found</b> the cave?（爬山＝長、發現＝短）
+        ｜✔ <b>Did it start</b> to snow <span class="kw">when</span> you <b>were skiing</b>?（下雪＝短打斷、滑雪＝長背景）
+      </div>
+    </section>
+
+    <!-- Block 2: want to vs need to / have to -->
+    <section class="card">
+      <div class="card-header teal">
+        <span>⚖️ 區塊 2｜want to vs need to / have to 核心比較與時態變化（p.89, 91, 93）</span>
+        <span>區分「個人想要」vs「客觀必須」，並鎖死助動詞後還原原形</span>
+      </div>
+      <div class="compare-bar">
+        <div class="compare-pill opt">
+          <span class="badge blue">want to + 原V</span> <b>非必要・個人想要</b>（不做也沒關係，Not necessary）<br/>
+          ✔ I <b>want to</b> climb a mountain. / Ji-Min <b>wants to</b> take photos.
+        </div>
+        <div class="compare-pill must">
+          <span class="badge">need to / have to + 原V</span> <b>必要・必須／規定</b>（不做不行，Necessary / Important）<br/>
+          ✔ You <b>need to</b> have equipment. / You <b>have to</b> have a good team.
+          <span style="color:#991b1b;">（⚠ 否定語意：<b>don't need to</b> 不必 ≠ <b>don't want to</b> 不想！）</span>
+        </div>
+      </div>
+      <table class="gram-table">
+        <thead>
+          <tr>
+            <th style="width:13%;">句型</th>
+            <th style="width:18%;">現在式（一般）</th>
+            <th style="width:20%;">現在式（單三 he/she/it）</th>
+            <th style="width:17%;">過去式肯定</th>
+            <th style="width:32%;">否定與疑問句（助動詞一出現，後面強制還原原形！）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>want to</b></td>
+            <td>want to + 原V</td>
+            <td><b>wants to</b> + 原V</td>
+            <td><b>wanted to</b> + 原V</td>
+            <td>don't / doesn't / didn't <b>want to</b> + 原V ｜ Do / Does / Did + S + <b>want to</b>?</td>
+          </tr>
+          <tr>
+            <td><b>need to</b></td>
+            <td>need to + 原V</td>
+            <td><b>needs to</b> + 原V</td>
+            <td><b>needed to</b> + 原V</td>
+            <td>don't / doesn't / didn't <b>need to</b> + 原V ｜ Do / Does / Did + S + <b>need to</b>?</td>
+          </tr>
+          <tr>
+            <td><b>have to</b></td>
+            <td>have to + 原V</td>
+            <td><span class="blue-hl">has to</span> + 原V（Your body <b>has to</b>...）</td>
+            <td><span class="blue-hl">had to</span> + 原V（I <b>had to</b> work.）</td>
+            <td><span class="red-hl">didn't have to</span> / doesn't <b>have to</b> ｜ <span class="red-hl">Do you have to...</span> / Did S <b>have to</b>?</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="aux-alert">
+        🔴 <b>還原鐵則（考場必看）：</b>只要出現 <b>do / does / did / don't / doesn't / didn't</b>，後面只能接原形 <b>have to / need to / want to</b>！嚴禁寫成 <i>*haven't to</i>、<i>*didn't had to</i> 或 <i>*Does she has to?</i>
+      </div>
+    </section>
+
+    <!-- Block 3: Practice Phrases & 3C Sentence Slot -->
+    <section class="two-col">
+      <div class="sub-card">
+        <div class="sub-card-h">⛵ 區塊 3A｜p.92–93 課本實戰句型與高分搭配（Sailing &amp; Camping &amp; Review）</div>
+        <div class="sub-card-b">
+          <div class="phase-row">
+            <span class="phase-tag">Sailing 帆船 p.92</span>
+            <b>必備（Yes, you do.）：</b><b>wear a life vest</b>（穿救生衣）、<b>be able to swim</b>、<b>bring a compass</b>（帶指北針）、<b>make sure the boat is safe</b>、listen to instructions。<br/>
+            <b>非必要（No, you don't.）：</b>bring a camera、be able to surf、wear sunglasses。
+          </div>
+          <div class="phase-row">
+            <span class="phase-tag green">Camping 露營 p.92</span>
+            <b>必備：</b>wear warm clothes、have a tent、take a <b>first-aid kit</b>（急救箱）、take a <b>flashlight</b>（手電筒）。<br/>
+            <b>非必要：</b>cook food on a fire、play the guitar。
+          </div>
+          <div class="phase-row">
+            <span class="phase-tag">Module 9 總複習 p.93</span>
+            <b>Last year（過去）：</b><b>wanted to</b> relax / <b>had to</b> wear sun lotion / <b>didn't need to</b> take warm clothes.<br/>
+            <b>This year（現在）：</b>Dad <b>doesn't want to</b> relax / <b>wants to</b> ski / We <b>don't need to</b> take shorts. / Zoo：<b>have to</b> be quiet &amp; keep food away from animals. / Storm：<b>need to</b> find a safe place &amp; get <b>into</b> a car.
+          </div>
+        </div>
+      </div>
+
+      <div class="sub-card">
+        <div class="sub-card-h">✍️ 區塊 3B｜3C 預判造句槽（黃金長句結構與高分模板）</div>
+        <div class="sub-card-b">
+          <div class="slot-box">&lt;subject&gt; + &lt;want / need / have to + 原V&gt; + ... + because / so + ...</div>
+          <div class="phase-row">
+            <b>① 帆船安全（have to + because）：</b><br/>
+            You <b>have to wear a life vest</b> when you go sailing <span class="kw">because</span> it keeps you safe.
+          </div>
+          <div class="phase-row">
+            <b>② 露營裝備（need to + because）：</b><br/>
+            We <b>need to take a flashlight</b> and a <b>first-aid kit</b> <span class="kw">because</span> it gets dark at night.
+          </div>
+          <div class="phase-row">
+            <b>③ 過去因果（wanted to + so + had to）：</b><br/>
+            Jordan <b>wanted to climb</b> Mount Everest, <span class="kw">so</span> he <b>had to</b> work hard to get fit.
+          </div>
+          <div class="phase-row">
+            <b>④ 否定不必（don't need to + because）：</b><br/>
+            You <b>don't need to bring</b> sandwiches <span class="kw">because</span> there is a cafeteria at the zoo.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Block 4: High-Frequency Error Traps (Rex W14 Diagnostics) -->
+    <section class="exam-bar">
+      <div class="exam-bar-title">🚨 區塊 4｜高頻陷阱紅燈區（對照 Rex W14 真卷實戰病灶 — 考前最後 1 分鐘掃描！）</div>
+      <div class="trap-grid">
+        <div class="trap-item">
+          <b>① <code>needs go</code> 漏 <code>to</code>（忘記不定詞＋原V）：</b><br/>
+          ❌ He <i>needs go</i> home. / <i>had to wore</i><br/>
+          ✔ He <b>needs <span class="kw">to</span> go</b> home. / <b>had <span class="kw">to</span> wear</b>（<i>to</i> 不可省，後接原V）
+        </div>
+        <div class="trap-item">
+          <b>② <code>didn't had to</code> 未還原（雙重過去式）：</b><br/>
+          ❌ We <i>didn't had to</i> go. / <i>Did he went?</i><br/>
+          ✔ We <b>didn't <span class="kw">have</span> to</b> go. / <b>Did he <span class="kw">go</span>?</b>（助動詞後一律原形）
+        </div>
+        <div class="trap-item">
+          <b>③ <code>ankle not hurt</code> 漏助動詞 <code>does not</code>：</b><br/>
+          ❌ My ankle <i>not hurt</i>. / She <i>not needs to</i> run.<br/>
+          ✔ My ankle <b><span class="kw">does not</span> (doesn't) hurt</b>. / She <b><span class="kw">doesn't</span> need to</b> run.
+        </div>
+        <div class="trap-item">
+          <b>④ <code>at the moment</code> 錯用過去式（未看訊號詞）：</b><br/>
+          ❌ They <i>packed</i> at the moment. / <i>Are</i> they ski every winter?<br/>
+          ✔ They <b><span class="kw">are packing</span></b> at the moment. / <b><span class="kw">Do</span></b> they ski every winter?
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <span>Oxford Discover Grammar 3｜Unit 18 考前速效單（A4 單面・對齊 W16 期末考衝刺）</span>
+      <span>口訣速檢：看訊號詞定時態 → 寫 want/need/have 必加 to → 見 do/does/did/don't/doesn't/didn't 立刻還原原形</span>
+    </footer>
+  </main>
+</body>
+</html>

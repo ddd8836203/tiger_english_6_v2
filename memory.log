@@ -1,10 +1,10 @@
 # 專案執行對話與歷程完整記憶檔 (memory.log)
 
 ⚡ 0. 當下狀態快照 (TL;DR Current Snapshot)
-- **最後更新**：2026-11-30
-- **最新里程碑**：**階段二十九 (`#MEM-29`) 完成 A4 列印 QR 升級與題型級聯 — 接入 `PrintQRCore v1.0.0`、`renderDynamicExamSections()` 依實印順序回傳 `printedIds`、以保序真實 QR（含 `q_idx` 壓縮與本機 fallback 至公開 GitHub Pages）取代原本 `window.location.href` 假 QR、新增 `checkDeepLinkOnLoad()` 保序開考，及 A4 側欄新增 `#print-type-seg` 題型級聯、換一批題目與 `printSelectionIds` 鎖定（`?v=20261130_1`）**。
-- **最近一次上線**：GitHub `https://github.com/ddd8836203/tiger_english_6_v2`（當前位於本機 `feat/w14-4d-sprint`，基準 Tag `pre-w14-4d-sprint`，待使用者確認後合併 `main` 並推送）。
-- **Next Actions**：待使用者確認後執行合併與 `git push`。
+- **最後更新**：2026-12-13
+- **最新里程碑**：**階段三十 (`#MEM-30`) 完成 Phase 14 Week 16 (12/16 三) Grammar 3 三單元總衝刺（`ODG3_U18` 新建 36 題、`ODG3_U17` 40 題、`ODG3_U16` 45 題、`WEEK16_ALL=121`）、`tea_w14.js` W14 真卷文法閉環（8 重測 / 14 抓錯）、首頁四週切換與 Spelling Bee 外連卡 (`https://ddd8836203.github.io/tiger_spelling_bee_6/`) 及 2 份單頁 A4 考前重點整理（`?v=20261213_p14`）**。
+- **最近一次上線**：GitHub `https://github.com/ddd8836203/tiger_english_6_v2`（當前位於本機 `feat/w16-grammar3-sprint`，基準 Tag `pre-w16-grammar3-sprint`，待使用者確認後合併 `main` 並推送）。
+- **Next Actions**：待使用者確認後合併 `feat/w16-grammar3-sprint` 至 `main` 並執行 `git push`。
 
 ---
 
@@ -38,6 +38,7 @@
 - [#MEM-27] 階段二十七 (2026-11-26)：統一 AI 匯出升級與 `?v=20261126_2` — 接入共用核心 `ai_export_core.js` 彈窗模式 (`openExportModal`)、補齊 `g6_english_logs` v2 欄位並保留既有 `/g6_english_users` 與正式帳號零異動。
 - [#MEM-28] 階段二十八 (2026-11-28)：執行 Phase 13 (`PLAN_W14_4D_Sprint` P0~P6) — 補抽 WR3 U7 p.60–61、平行建置 `OD3_U17`（20 字 100% 唯讀對齊 Spelling Bee 且 6 個 `look` 片語零洩漏）、`ODG3_U17`、`WR3_U07` 與升級 `ODG3_U16` (39 題)，上線 W14/W13/W12 三週膠囊 (`WEEK14_ALL=145`, `?v=20261128_p13`) 並通過 `verify_phase_1/2/3/13.js` 與 `1080×680` 實機瀏覽器驗收。
 - [#MEM-29] 階段二十九 (2026-11-30)：A4 列印 QR 升級與題型級聯 — 接入 `PrintQRCore v1.0.0`、`renderDynamicExamSections()` 依實印順序回傳 `printedIds`、以保序真實 QR（含 `q_idx` 壓縮與本機 fallback 至 `https://ddd8836203.github.io/tiger_english_6_v2/`）取代 `window.location.href` 假 QR、新增 `checkDeepLinkOnLoad()` 保序開考，及 A4 側欄新增 `#print-type-seg` 題型級聯、換一批題目與 `printSelectionIds` 鎖定（`?v=20261130_1`）。
+- [#MEM-30] 階段三十 (2026-12-13)：Phase 14 Week 16 (12/16 三) Grammar 3 三單元總衝刺、W14 真卷文法閉環、Spelling Bee 外連與 2 份單頁 A4 重點整理（`WEEK16_ALL=121`, `?v=20261213_p14`）。
 
 ---
 
@@ -635,3 +636,22 @@
 - **A4 側欄題型級聯與題組鎖定**：
   - A4 出卷側欄新增 `#print-type-seg` 題型級聯切換（搭配 `PrintQRCore.computeCascadeCounts()` 動態計算可出題上限）。
   - 新增「換一批題目」重抽與 `state.printSelectionIds` 鎖定機制，切換學生卷／解答卷或調整題型外掛顯示時不會意外洗掉當前已印出的同批試題順序。
+
+---
+
+### [#MEM-30] 30. 階段三十 (2026-12-13)：Phase 14 Week 16 (12/16 三) Grammar 3 三單元總衝刺、W14 真卷文法閉環與 Spelling Bee 外連 (✅ 全數通過 `verify_phase_1/2/3/14.js` + `1080×680` 實機瀏覽器驗收)
+- **先計畫後施工與素材轉檔（P0~P1）**：
+  - 建立 `./plans/PLAN_W16_Grammar3_Sprint.md`，於 `main` 建立還原 Tag `pre-w16-grammar3-sprint` 並切換分支 `feat/w16-grammar3-sprint`。
+  - 以 macOS Swift + PDFKit 補抽 `Oxford Discover Grammar 3.pdf` p.92–93（`odg3_pdf_p082.png`, `odg3_pdf_p083.png`），以 `sips` 將 W14 真卷 `IMG_4480/4481.HEIC` 轉為 `preview_jpg/IMG_4480.jpg`、`IMG_4481.jpg`，新建 `verify_phase_14.js`。
+  - 平行建置 `Unit_18_Exciting_Expeditions.md`（22,902 字元）與 W14 真卷四層分離 `考券_六上_Week14_Page29.md` / `Page30.md`（65.5/70），並更新 `00_Overview_歷史考券.md`。
+- **四路平行建置與校正題庫（P2）**：
+  - **`ODG3_U18` (`data/units/odg3_u18.js`)**：新建 12 單字、4 文法卡、3 段落、12 抓錯、36 題（6 零洩漏聽寫 + 16 選擇 + 14 手寫含四大時態與 3C 造句、25 `visualBlock`）。
+  - **`tea_w14` (`data/exams/tea_w14.js`)**：依使用者指示僅收 Grammar 3（Part B+C 共 8 題重測）+ 14 題 Part B/C/D 共通文法紅筆抓錯 + 2 篇診斷（0 題 Spelling），針對性狙擊單複數 `was/were`、動態介系詞漏動作動詞 (`is into`)、`needs go` 漏 `to`、`not hurt` 漏助動詞與 `curious about` / 過去式。
+  - **`ODG3_U16` (`45` 題 / `16` 抓錯) & `ODG3_U17` (`40` 題 / `11` 抓錯)**：嚴格只增不刪，各新增 6 題 W14 實考同款手寫造句（U16 `... + so ...`、U17 `<subj>+<V+prep>+<noun>+<reason>`）與 3 題專項抓錯。
+- **編譯管線、前端外連卡與兩份單頁 A4 重點整理（P3~P5）**：
+  - `build_exam_bank.js` 連跑 2 次冪等編譯通過（`WEEK16_ALL=121`, `TEA_QUIZ_REVIEW=182/90`, `ENGLISH_DATA=1,887` 題）。
+  - 更新 `app.js`（`SPRINT_WEEKS` 首位預設 `'w16'`、`eng_sprint_week_v3`、支援 `su.externalUrl` 渲染 `.w12-chip-external` 直連 `https://ddd8836203.github.io/tiger_spelling_bee_6/`、`week16_all` & `tea_w14` 路由與徽章）、`style.css` 與 `index.html` (`?v=20261213_p14`)。
+  - 產出 `ODG3_U18_考前重點整理_A4.html` 與 `ODG3_W16_U16_U17_U18_考前總檢核表_A4.html`。
+- **雙軌驗收與實機微調（P6）**：
+  - `verify_phase_1/2/3/14.js` 全數 `0 Failures`（1,887 題渲染 0 錯誤）。
+  - `browser` 子代理於 `1080×680` 實機檢查 Console `0` Error（W16 四卡齊平、Spelling 外連卡屬性正確、W14/W16 切換、U18 `1.30x` 無溢位、`tea_w14` 抓錯互動、W16 A4 出卷真實 QR SVG）；初測抓出 `ODG3_U18_考前重點整理_A4.html` `.page` 高 `1137.5px` 且右緣 `.check-strip` 微裁切，隨即縮窄標題檢查欄與行距後覆測通過（`1122.52px`、無裁切無溢頁，總檢核表實測 `994.88px`）。

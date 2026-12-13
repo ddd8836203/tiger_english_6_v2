@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grammar 3｜Unit 17：Staying Safe 考前重點整理（1 張 A4）</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 7.5mm 10mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      color: #1e293b;
+      background: #e2e8f0;
+      line-height: 1.38;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 12px auto 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 15px;
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 8px;
+      font-size: 13.5px;
+    }
+
+    .toolbar button {
+      background: #059669;
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .toolbar button:hover {
+      background: #047857;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto 20px;
+      background: #ffffff;
+      padding: 7.5mm 10mm;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.14);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px solid #047857;
+      padding-bottom: 5px;
+      gap: 8px;
+    }
+
+    .header-title {
+      font-size: 17.2px;
+      font-weight: 800;
+      color: #065f46;
+      white-space: nowrap;
+    }
+
+    .header-sub {
+      font-size: 10.6px;
+      color: #475569;
+      margin-top: 1.5px;
+    }
+
+    .check-strip {
+      display: flex;
+      gap: 9px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f1f5f9;
+      padding: 4.5px 10px;
+      border-radius: 6px;
+      border: 1.5px solid #cbd5e1;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Imperatives 3 Rules */
+    .rules-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 7px;
+    }
+
+    .rule-box {
+      border: 1.5px solid #6ee7b7;
+      background: #ecfdf5;
+      border-radius: 7px;
+      padding: 6px 9px;
+    }
+
+    .rule-box.warn {
+      border-color: #fca5a5;
+      background: #fef2f2;
+    }
+
+    .rule-title {
+      font-size: 11.8px;
+      font-weight: 800;
+      color: #065f46;
+      margin-bottom: 2.5px;
+    }
+
+    .rule-box.warn .rule-title {
+      color: #991b1b;
+    }
+
+    .rule-text {
+      font-size: 10.8px;
+      line-height: 1.38;
+      color: #1e293b;
+    }
+
+    /* 10 Movement Prepositions Card */
+    .card {
+      border: 2px solid #cbd5e1;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .card-header {
+      padding: 5px 11px;
+      font-weight: 800;
+      font-size: 13px;
+      background: #1e293b;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .card-header span:last-child {
+      font-size: 10.5px;
+      font-weight: 500;
+      color: #cbd5e1;
+    }
+
+    .move-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10.9px;
+    }
+
+    .move-table th,
+    .move-table td {
+      border: 1px solid #cbd5e1;
+      padding: 4px 7px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .move-table th {
+      background: #f1f5f9;
+      font-weight: 800;
+      color: #0f172a;
+      font-size: 11.1px;
+    }
+
+    .badge {
+      display: inline-block;
+      min-width: 54px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 11.4px;
+      padding: 1.5px 6px;
+      border-radius: 5px;
+      background: #d1fae5;
+      color: #065f46;
+      border: 1px solid #6ee7b7;
+    }
+
+    .badge.blue {
+      background: #dbeafe;
+      color: #1e3a8a;
+      border-color: #93c5fd;
+    }
+
+    .badge.red {
+      background: #fee2e2;
+      color: #991b1b;
+      border-color: #fca5a5;
+    }
+
+    .kw {
+      text-decoration: underline;
+      text-decoration-color: #ef4444;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 2px;
+      font-weight: 700;
+      color: #991b1b;
+    }
+
+    /* Middle 2 columns: Hurricane essence + Map Directions */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 7px;
+    }
+
+    .sub-card {
+      border: 1.5px solid #cbd5e1;
+      border-radius: 7px;
+      overflow: hidden;
+    }
+
+    .sub-card-h {
+      background: #f1f5f9;
+      border-bottom: 1.5px solid #cbd5e1;
+      padding: 4.5px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .sub-card-b {
+      padding: 6px 10px;
+      font-size: 10.8px;
+      line-height: 1.42;
+    }
+
+    .phase-row {
+      margin-bottom: 4px;
+      padding-bottom: 3.5px;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+
+    .phase-row:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .phase-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 0.5px 5px;
+      border-radius: 4px;
+      background: #e0f2fe;
+      color: #0369a1;
+      margin-right: 4px;
+    }
+
+    .exam-bar {
+      background: #fffbeb;
+      border: 1.5px solid #f59e0b;
+      border-radius: 7px;
+      padding: 6px 10px;
+    }
+
+    .exam-bar-title {
+      font-size: 11.8px;
+      font-weight: 800;
+      color: #92400e;
+      margin-bottom: 2.5px;
+    }
+
+    .exam-bar-text {
+      font-size: 10.9px;
+      line-height: 1.42;
+      color: #1e293b;
+    }
+
+    .footer-note {
+      margin-top: auto;
+      font-size: 9.5px;
+      color: #64748b;
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 3px;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>📄 <b>Grammar 3｜Unit 17 重點整理</b>（1 張 A4 直式・祈使句鐵則＋10 動態介系詞＋防災與指路考點）</div>
+    <button onclick="window.print()">🖨️ 列印這 1 張 A4</button>
+  </div>
+
+  <main class="page">
+    <header class="header">
+      <div>
+        <div class="header-title">Grammar 3｜Unit 17：Staying Safe（祈使句 ＋ 動態方向介系詞）</div>
+        <div class="header-sub">課本 p.85–88　｜　不考背課文，必考「祈使句原形／Don't」、「10 大移動介系詞辨析」與「地圖指路造句」</div>
+      </div>
+      <div class="check-strip">
+        <span>□ 祈使句 3 鐵則</span>
+        <span>□ 10 介系詞圖解</span>
+        <span>□ 指路句型會寫</span>
+      </div>
+    </header>
+
+    <!-- Imperatives 3 Golden Rules -->
+    <section class="rules-grid">
+      <div class="rule-box">
+        <div class="rule-title">🔑 規則 1：肯定祈使句＝原形動詞開頭</div>
+        <div class="rule-text">
+          省略主詞 <i>You</i>，句首直接用<b>原形動詞</b>（不可加 -s、-ing 或 to）：<br/>
+          ✔ <b>Go</b> into a building.<br/>
+          ✔ <b>Take off</b> your boots!<br/>
+          （❌ <b>Going</b> into... / <b>To stay</b> there）
+        </div>
+      </div>
+      <div class="rule-box warn">
+        <div class="rule-title">🔑 規則 2：否定祈使句＝Don't + 原形</div>
+        <div class="rule-text">
+          叫別人「不要做某事」一律用 <b>Don't + 原形V</b>：<br/>
+          ✔ <b>Don't drive</b> through flooding water.<br/>
+          ✔ <b>Don't run</b> in the hallway!<br/>
+          （❌ <b>Not</b> run! / Please <b>doesn't</b> move! / Don't <b>driving</b>）
+        </div>
+      </div>
+      <div class="rule-box">
+        <div class="rule-title">🔑 規則 3：Please 位置與逗點</div>
+        <div class="rule-text">
+          <b>放句首（不加逗號）</b>：<br/>
+          ✔ <b>Please</b> stay there. / <b>Please</b> don't move.<br/>
+          <b>放句尾（前面必加逗號 , ）</b>：<br/>
+          ✔ Stay there<b>, please</b>. / Don't move<b>, please</b>.
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 Movement Prepositions Table -->
+    <section class="card">
+      <div class="card-header">
+        <span>🧭 Unit 17 十大動態方向介系詞配對圖解表（p.87 核心必考辨析）</span>
+        <span>5 組反義／對比記憶，看圖選填零失誤</span>
+      </div>
+      <table class="move-table">
+        <thead>
+          <tr>
+            <th style="width:14%;">對比組別</th>
+            <th style="width:12%;">介系詞</th>
+            <th style="width:32%;">空間軌跡與圖解核心語意</th>
+            <th style="width:42%;">課本必考例句（p.85, 87）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="2"><b>① 進出空間</b></td>
+            <td><span class="badge">into</span></td>
+            <td>由外部進入內部（➔📦）</td>
+            <td>He's going <span class="kw">into</span> the building. / Bring furniture <b>into</b> the house.</td>
+          </tr>
+          <tr>
+            <td><span class="badge red">out of</span></td>
+            <td>由內部移動到外部（📦➔）</td>
+            <td>She's coming <span class="kw">out of</span> the building. / Get <b>out of</b> the area.</td>
+          </tr>
+          <tr>
+            <td rowspan="2"><b>② 上下高度</b></td>
+            <td><span class="badge">up</span></td>
+            <td>沿階梯／山坡往上（↗）</td>
+            <td>He's going <span class="kw">up</span> the hill. / Go <b>up</b> the steps. / <b>up</b> to a higher place.</td>
+          </tr>
+          <tr>
+            <td><span class="badge red">down</span></td>
+            <td>沿階梯／山坡往下（↘）</td>
+            <td>She's going <span class="kw">down</span> the hill. / Go <b>down</b> the steps.</td>
+          </tr>
+          <tr>
+            <td rowspan="2"><b>③ 上方 vs 下方</b></td>
+            <td><span class="badge blue">over</span></td>
+            <td>從正上方跨越／覆蓋表面（↷）</td>
+            <td>He's walking <span class="kw">over</span> the bridge. / Put boards <b>over</b> your windows.</td>
+          </tr>
+          <tr>
+            <td><span class="badge red">under</span></td>
+            <td>從正下方穿過／位於下方（◡）</td>
+            <td>She's walking <span class="kw">under</span> the bridge. / Don't walk <b>under</b> damaged trees.</td>
+          </tr>
+          <tr>
+            <td rowspan="2"><b>④ 起點 vs 終點</b></td>
+            <td><span class="badge blue">from</span></td>
+            <td>起點出發／物品來源（從……）</td>
+            <td>Get money <span class="kw">from</span> the bank. / Get <span class="kw">from</span> the police station...</td>
+          </tr>
+          <tr>
+            <td><span class="badge">to</span></td>
+            <td>朝向目標／到達終點（到……）</td>
+            <td>...<span class="kw">to</span> the school. / Go <b>to</b> a hurricane shelter.</td>
+          </tr>
+          <tr>
+            <td rowspan="2"><b>⑤ 繞外 vs 貫穿</b></td>
+            <td><span class="badge blue">around</span></td>
+            <td>沿外圍繞開（鞋子不濕 ⭕）</td>
+            <td>She's walking <span class="kw">around</span> the water.（繞過水窪邊緣走）</td>
+          </tr>
+          <tr>
+            <td><span class="badge red">through</span></td>
+            <td>從內部貫穿通過（踩進水里 💦）</td>
+            <td>He's walking <span class="kw">through</span> the water. / Walk <b>through</b> the park.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Middle 2 Columns: Hurricane Text Key Points + Map Directions -->
+    <section class="two-col">
+      <div class="sub-card">
+        <div class="sub-card-h">🌀 課文精要：颶風防災三階段＋p.85 常識改錯</div>
+        <div class="sub-card-b">
+          <div style="font-size:10.3px; color:#475569; margin-bottom:4px;">（不用死背整篇，但 <b>p.85 C 大題考「判斷防災常識＋改對句子」</b>！）</div>
+          <div class="phase-row">
+            <span class="phase-tag">颶風前 Before</span>
+            Bring furniture <b>into</b> the house（❌ out of）；Put boards <b>over</b> your windows（❌ under）；Get money &amp; a first-aid kit <b>from</b> the bank/supermarket.
+          </div>
+          <div class="phase-row">
+            <span class="phase-tag">颶風中 During</span>
+            Go <b>into</b> a building；Go <b>up to a higher place</b>（❌ lower place）；Listen to <b>the radio</b>（❌ CDs）；Get <b>out of</b> the area.
+          </div>
+          <div class="phase-row">
+            <span class="phase-tag">颶風後 After</span>
+            <b>Don't</b> drive <b>through</b> flooding water；<b>Don't</b> walk <b>under</b> damaged trees, buildings, or bridges.
+          </div>
+        </div>
+      </div>
+
+      <div class="sub-card">
+        <div class="sub-card-h">🗺️ p.88 緊急避難地圖指路公式（考填空與造句！）</div>
+        <div class="sub-card-b">
+          <div class="phase-row">
+            <b>必背問法：</b>How do you get <span class="kw">from</span> A <span class="kw">to</span> B?<br/>
+            （❌ 不可寫成 get <b>to</b> the police station to the school）
+          </div>
+          <div class="phase-row">
+            <b>課本示範路線（警察局 ➔ 學校）：</b><br/>
+            Go <b>up</b> the steps. → Walk <b>through</b> the park. → Go <b>along</b> the road. → Go <b>over</b> the bridge.
+          </div>
+          <div class="phase-row">
+            <b>高頻指路動詞片語：</b>Walk <b>up / down</b> the road past the school（經過學校）、Go <b>out of</b> the school、Turn left / right.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exam Traps -->
+    <section class="exam-bar">
+      <div class="exam-bar-title">⚡ 3C Quiz 考場五大失分地雷區（考前最後 1 分鐘掃描！）</div>
+      <div class="exam-bar-text">
+        <b>① 祈使句動詞跑掉</b>：無論肯定或 <b>Don't</b> 後面一律<b>原形動詞</b>（❌ <i>Don't driving</i> / ❌ <i>Not touch!</i> / ❌ <i>Please to stay</i>）。<br/>
+        <b>② 漏掉 Please 句尾逗號</b>：<i>Stay there<b>,</b> please.</i> 放句尾時前面沒逗號會被扣標點分！<br/>
+        <b>③ around vs. through 空間搞混</b>：繞過水窪／障礙物不沾濕用 <b>around</b>；穿過公園內部／積水／隧道用 <b>through</b>。<br/>
+        <b>④ over vs. under 物理意義相反</b>：橋上走、窗上釘木板用 <b>over</b>；橋下穿、躲開危樓下方用 <b>under</b>。<br/>
+        <b>⑤ from A to B 寫成 to A to B</b>：從起點 A 到終點 B，第一個介系詞必用 <b>from</b>。
+      </div>
+    </section>
+
+    <footer class="footer-note">
+      <span>Oxford Discover Grammar 3｜Unit 17 考前速效單（A4 單面）</span>
+      <span>建議搭配：看 p.87 圖片遮住空格練習口頭說出 8 句（into / out of / up / down / around / through / over / under）</span>
+    </footer>
+  </main>
+</body>
+</html>
