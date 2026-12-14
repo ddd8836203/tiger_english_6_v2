@@ -329,6 +329,8 @@ function main() {
     { re: /WEEK16_UNIT_IDS/, label: 'WEEK16_UNIT_IDS defined' },
     { re: /unitId\s*===\s*'week16_all'/, label: "handles unitId === 'week16_all'" },
     { re: /tea_w14:\s*'W14'/, label: "wMap maps tea_w14 -> 'W14'" },
+    { re: /studySheets:\s*\[/, label: 'SPRINT_WEEKS includes studySheets' },
+    { re: /function openStudySheetsModal\(/, label: 'openStudySheetsModal defined' },
   ];
   for (const chk of appChecks) {
     if (chk.re.test(appSrc)) pass(chk.label);
@@ -420,12 +422,12 @@ function main() {
 
   const indexHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   for (const asset of [
-    'style.css?v=20261213_p14',
-    'english_data.js?v=20261213_p14',
-    'midterm_data.js?v=20261213_p14',
-    'ai_export_core.js?v=20261213_p14',
-    'print_qr_core.js?v=20261213_p14',
-    'app.js?v=20261213_p14',
+    'style.css?v=20261214_2',
+    'english_data.js?v=20261214_2',
+    'midterm_data.js?v=20261214_2',
+    'ai_export_core.js?v=20261214_2',
+    'print_qr_core.js?v=20261214_2',
+    'app.js?v=20261214_2',
   ]) {
     if (indexHtml.includes(asset)) pass(`index.html includes ${asset}`);
     else fail(`index.html missing ${asset}`);

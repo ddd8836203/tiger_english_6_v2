@@ -1375,6 +1375,33 @@
       mockBtnLabel: '🚀 Grammar 3 三合一模擬大考',
       reviewUnitId: 'tea_w14',
       reviewBtnLabel: '📄 W14 真卷文法抓錯 (65.5/70)',
+      studySheetsBtnLabel: '📑 考前重點速查',
+      studySheets: [
+        {
+          id: 'w16_checklist',
+          label: '🔥 W16 總檢核表 (10秒防呆)',
+          title: 'W16 Grammar 3｜U16＋U17＋U18 考前總檢核表',
+          url: '六年級上/課本/02_Oxford_Discover_Grammar_3/ODG3_W16_U16_U17_U18_考前總檢核表_A4.html'
+        },
+        {
+          id: 'u18',
+          label: '📘 Unit 18 重點',
+          title: 'Grammar 3｜Unit 18：Exciting Expeditions 重點整理',
+          url: '六年級上/課本/02_Oxford_Discover_Grammar_3/ODG3_U18_考前重點整理_A4.html'
+        },
+        {
+          id: 'u17',
+          label: '📘 Unit 17 重點',
+          title: 'Grammar 3｜Unit 17：Staying Safe 重點整理',
+          url: '六年級上/課本/02_Oxford_Discover_Grammar_3/ODG3_U17_考前重點整理_A4.html'
+        },
+        {
+          id: 'u16',
+          label: '📘 Unit 16 重點',
+          title: 'Grammar 3｜Unit 16：Food Facts 重點整理',
+          url: '六年級上/課本/02_Oxford_Discover_Grammar_3/ODG3_U16_考前重點整理_A4.html'
+        }
+      ],
       units: [
         {
           externalUrl: 'https://ddd8836203.github.io/tiger_spelling_bee_6/',
@@ -1398,6 +1425,21 @@
       mockBtnLabel: '🚀 四合一模擬大考',
       reviewUnitId: 'tea_w14',
       reviewBtnLabel: '📄 W14 真卷回顧 & 抓錯 (65.5/70)',
+      studySheetsBtnLabel: '📑 U16/U17 重點整理',
+      studySheets: [
+        {
+          id: 'u17',
+          label: '📘 Unit 17 重點',
+          title: 'Grammar 3｜Unit 17：Staying Safe 重點整理',
+          url: '六年級上/課本/02_Oxford_Discover_Grammar_3/ODG3_U17_考前重點整理_A4.html'
+        },
+        {
+          id: 'u16',
+          label: '📘 Unit 16 重點',
+          title: 'Grammar 3｜Unit 16：Food Facts 重點整理',
+          url: '六年級上/課本/02_Oxford_Discover_Grammar_3/ODG3_U16_考前重點整理_A4.html'
+        }
+      ],
       units: [
         { bookId: 'od3', unitId: 'od3_17', icon: '📚', bookName: 'Oxford Discover 3', title: 'Unit 17：Spelling 20字 & Look 片語' },
         { bookId: 'gra3', unitId: 'gra3_17', icon: '📘', bookName: 'Oxford Discover Grammar 3', title: 'Unit 17：祈使句 & 動態介系詞' },
@@ -2167,6 +2209,9 @@
               ${activeWeek.reviewUnitId ? `
                 <button class="btn btn-ghost btn-sm sprint-review-btn" id="btn-launch-sprint-review">${escapeHtml(activeWeek.reviewBtnLabel)}</button>
               ` : ''}
+              ${Array.isArray(activeWeek.studySheets) && activeWeek.studySheets.length > 0 ? `
+                <button type="button" class="btn btn-ghost btn-sm sprint-sheets-btn" id="btn-launch-sprint-sheets" title="線上速查或列印本週考前重點整理">${escapeHtml(activeWeek.studySheetsBtnLabel || '📑 考前重點速查')}</button>
+              ` : ''}
             </div>
           </div>
           <div class="w12-grid">
@@ -2279,6 +2324,16 @@
         state.currentSubtab = 'mistake';
         state.view = 'unit_hub';
         render();
+      };
+    }
+
+    const sprintSheetsBtn = document.getElementById('btn-launch-sprint-sheets');
+    if (sprintSheetsBtn) {
+      sprintSheetsBtn.onclick = () => {
+        const aw = getActiveSprintWeek();
+        if (Array.isArray(aw.studySheets) && aw.studySheets.length > 0) {
+          openStudySheetsModal(aw.studySheets, 0);
+        }
       };
     }
 
@@ -4892,7 +4947,10 @@
       closeFontControlPopover();
     });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeFontControlPopover();
+      if (e.key === 'Escape') {
+        closeFontControlPopover();
+        closeStudySheetsModal();
+      }
     });
 
     const errBtn = document.getElementById('nav-errors');
@@ -4919,6 +4977,96 @@
     // 開啟網頁自動背景與雲端 Firebase 同步最新進度
     syncFromCloud(state.currentUser, false).catch(() => {});
   });
+
+  function closeStudySheetsModal() {
+    const modal = document.getElementById('studySheetsModal');
+    if (modal) modal.style.display = 'none';
+  }
+
+  function openStudySheetsModal(sheets, initialIdx = 0) {
+    if (!Array.isArray(sheets) || sheets.length === 0) return;
+    let modal = document.getElementById('studySheetsModal');
+    if (!modal) {
+      modal = document.createElement('div');
+      modal.id = 'studySheetsModal';
+      modal.className = 'modal-overlay no-print';
+      modal.style.display = 'none';
+      modal.innerHTML = `
+        <div class="modal-card study-sheets-modal-card" role="dialog" aria-modal="true" aria-label="考前重點整理速查">
+          <div class="study-sheets-header">
+            <div class="study-sheets-title-wrap">
+              <h3 id="studySheetsModalTitle">📑 考前重點整理（免紙隨時看）</h3>
+              <span class="study-sheets-sub">外出可用手機/iPad 直接查閱，有印表機也可一鍵印出單頁 A4</span>
+            </div>
+            <div class="study-sheets-actions">
+              <button type="button" class="btn btn-sm btn-primary" id="studySheetPrintBtn">🖨️ 列印這份</button>
+              <a class="btn btn-sm btn-ghost" id="studySheetOpenTabLink" href="#" target="_blank" rel="noopener noreferrer">↗ 獨立全頁</a>
+              <button type="button" class="btn-close" id="studySheetCloseBtn" aria-label="關閉">✕</button>
+            </div>
+          </div>
+          <div class="study-sheet-tabs" id="studySheetTabs" role="tablist" aria-label="重點整理切換"></div>
+          <iframe id="studySheetFrame" class="study-sheet-frame" title="考前重點整理"></iframe>
+        </div>
+      `;
+      document.body.appendChild(modal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeStudySheetsModal();
+      });
+      modal.querySelector('#studySheetCloseBtn').onclick = closeStudySheetsModal;
+    }
+
+    const tabsEl = modal.querySelector('#studySheetTabs');
+    const frameEl = modal.querySelector('#studySheetFrame');
+    const openLinkEl = modal.querySelector('#studySheetOpenTabLink');
+    const titleEl = modal.querySelector('#studySheetsModalTitle');
+    const printBtn = modal.querySelector('#studySheetPrintBtn');
+
+    let activeIdx = Math.max(0, Math.min(initialIdx, sheets.length - 1));
+    const selectSheet = (idx) => {
+      activeIdx = idx;
+      const sheet = sheets[idx];
+      const fullUrl = encodeURI(sheet.url);
+      const embedUrl = fullUrl + (fullUrl.includes('?') ? '&' : '?') + 'embed=1';
+      if (titleEl) titleEl.textContent = `📑 ${sheet.title || sheet.label}`;
+      if (openLinkEl) openLinkEl.href = fullUrl;
+      if (frameEl) frameEl.src = embedUrl;
+      tabsEl.querySelectorAll('.study-sheet-tab').forEach((btn, bIdx) => {
+        const isOn = bIdx === idx;
+        btn.classList.toggle('active', isOn);
+        btn.setAttribute('aria-selected', isOn ? 'true' : 'false');
+      });
+    };
+
+    tabsEl.innerHTML = sheets.map((s, idx) => `
+      <button type="button" class="study-sheet-tab ${idx === activeIdx ? 'active' : ''}" data-sheet-idx="${idx}" role="tab" aria-selected="${idx === activeIdx ? 'true' : 'false'}">
+        ${escapeHtml(s.label)}
+      </button>
+    `).join('');
+
+    tabsEl.querySelectorAll('.study-sheet-tab').forEach(btn => {
+      btn.onclick = () => {
+        const idx = Number(btn.getAttribute('data-sheet-idx')) || 0;
+        selectSheet(idx);
+      };
+    });
+
+    if (printBtn) {
+      printBtn.onclick = () => {
+        const sheet = sheets[activeIdx];
+        try {
+          if (frameEl && frameEl.contentWindow) {
+            frameEl.contentWindow.focus();
+            frameEl.contentWindow.print();
+            return;
+          }
+        } catch (err) {}
+        if (sheet && sheet.url) window.open(encodeURI(sheet.url), '_blank', 'noopener,noreferrer');
+      };
+    }
+
+    selectSheet(activeIdx);
+    modal.style.display = 'flex';
+  }
 
   window.App = { state, render, USERS, loadState, saveState, switchUser, resetTestUser, pushToCloud, syncFromCloud, pushAnswerLog, speakText, getBooksList, getUnitsForBook, setFontScale, stepFontScale, setReadingLayout, toggleWarmPaper };
 })();

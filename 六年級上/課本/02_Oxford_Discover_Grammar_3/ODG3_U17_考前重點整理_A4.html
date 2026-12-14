@@ -298,6 +298,59 @@
       padding-top: 3px;
     }
 
+    body.is-embed .toolbar {
+      display: none !important;
+    }
+    body.is-embed .page {
+      margin: 0 auto;
+      box-shadow: none;
+    }
+
+    @media screen and (max-width: 760px) {
+      .toolbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        margin: 0 0 8px;
+        border-radius: 0;
+      }
+      .page {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 12px 10px;
+        box-shadow: none;
+        gap: 8px;
+      }
+      .header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .header-title {
+        white-space: normal;
+        font-size: 16px;
+      }
+      .check-strip {
+        flex-wrap: wrap;
+        white-space: normal;
+        width: 100%;
+      }
+      .rules-grid,
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+      .prep-table,
+      .gram-table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+      .footer-note {
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+    }
+
     @media print {
       body {
         background: #fff;
@@ -496,5 +549,6 @@
       <span>建議搭配：看 p.87 圖片遮住空格練習口頭說出 8 句（into / out of / up / down / around / through / over / under）</span>
     </footer>
   </main>
+  <script>if (new URLSearchParams(location.search).get('embed') === '1') document.body.classList.add('is-embed');</script>
 </body>
 </html>
