@@ -78,7 +78,7 @@
       unitId: 'tea_all',
       count: 20,
       answerMode: 'student',       // 'student' | 'teacher' | 'contrast'
-      typeFilter: 'ALL'            // 'ALL' | 'vocab' | 'passage' | 'handwrite' | 'choice'
+      typeFilter: 'ALL'            // 'ALL' | 'vocab' | 'passage' | 'handwrite' | 'choice' | string[]
     },
     printSelectionIds: null
   };
@@ -4076,18 +4076,28 @@
   function renderPrintTypeFilterSeg(cascade) {
     const segEl = document.getElementById('print-type-seg');
     if (!segEl || !cascade) return;
+    const activeBatches = cascade.activeBatches || cascade.activeBatch || 'ALL';
     segEl.innerHTML = PRINT_TYPE_FILTER_DEFS.map(def => {
       const cnt = (cascade.batchCounts && cascade.batchCounts[def.id]) || 0;
-      const isActive = cascade.activeBatch === def.id;
+      const isActive = (window.PrintQRCore && typeof window.PrintQRCore.isSelectionActive === 'function')
+        ? window.PrintQRCore.isSelectionActive(activeBatches, def.id)
+        : (activeBatches === def.id);
       const isDisabled = def.id !== 'ALL' && cnt === 0;
-      return `<button type="button" class="chip ${isActive ? 'on' : ''}" data-type-filter="${def.id}" ${isDisabled ? 'disabled' : ''}>${escapeHtml(def.label)} <small>(${cnt})</small></button>`;
+      return `<button type="button" class="chip ${isActive ? 'on' : ''}" data-type-filter="${def.id}" aria-pressed="${isActive ? 'true' : 'false'}" ${isDisabled ? 'disabled' : ''}>${escapeHtml(def.label)} <small>(${cnt})</small></button>`;
     }).join('');
     segEl.querySelectorAll('[data-type-filter]').forEach(btn => {
       btn.onclick = () => {
         if (btn.disabled) return;
-        const nextFilter = btn.getAttribute('data-type-filter') || 'ALL';
-        if (state.printConfig.typeFilter === nextFilter) return;
-        state.printConfig.typeFilter = nextFilter;
+        const clickedId = btn.getAttribute('data-type-filter') || 'ALL';
+        const nextList = (window.PrintQRCore && typeof window.PrintQRCore.toggleMultiSelection === 'function')
+          ? window.PrintQRCore.toggleMultiSelection(
+              activeBatches,
+              clickedId,
+              PRINT_TYPE_FILTER_DEFS,
+              cascade.batchCounts
+            )
+          : [clickedId];
+        state.printConfig.typeFilter = nextList.length === 1 ? nextList[0] : nextList;
         state.printSelectionIds = null;
         renderA4PaperContent(document.getElementById('print-sheet-paper'));
       };
@@ -4227,6 +4237,16 @@
     const maxHand = opts.maxHand ?? 12;
     const maxChoice = opts.maxChoice ?? 12;
     const typeFilter = opts.typeFilter || 'ALL';
+    const isAllTypes = Array.isArray(typeFilter)
+      ? (typeFilter.length === 0 || typeFilter.includes('ALL'))
+      : (!typeFilter || typeFilter === 'ALL');
+    const matchesType = (id) => {
+      if (isAllTypes) return true;
+      if (window.PrintQRCore && typeof window.PrintQRCore.isSelectionActive === 'function') {
+        return window.PrintQRCore.isSelectionActive(typeFilter, id);
+      }
+      return Array.isArray(typeFilter) ? typeFilter.includes(id) : typeFilter === id;
+    };
     const extraVocabs = Array.isArray(opts.extraVocabs) ? opts.extraVocabs : [];
 
     const pListen = quizzes.filter(q => matchQuizType(q, 'vocab') && q.type !== 'passage_dictation');
@@ -4258,10 +4278,10 @@
       });
     }
 
-    const shownDict = (typeFilter === 'ALL' || typeFilter === 'vocab') ? dictItems.slice(0, maxDict) : [];
-    const shownPass = (typeFilter === 'ALL' || typeFilter === 'passage') ? pPassageDict.slice(0, maxPass) : [];
-    const shownHand = (typeFilter === 'ALL' || typeFilter === 'handwrite') ? pHand.slice(0, maxHand) : [];
-    const shownChoice = (typeFilter === 'ALL' || typeFilter === 'choice') ? pChoice.slice(0, maxChoice) : [];
+    const shownDict = matchesType('vocab') ? dictItems.slice(0, maxDict) : [];
+    const shownPass = matchesType('passage') ? pPassageDict.slice(0, maxPass) : [];
+    const shownHand = matchesType('handwrite') ? pHand.slice(0, maxHand) : [];
+    const shownChoice = matchesType('choice') ? pChoice.slice(0, maxChoice) : [];
 
     const printedIds = [];
     const seenPrinted = new Set();
@@ -4457,10 +4477,11 @@
           basePool: ctx.basePool,
           pool: ctx.basePool,
           batchCounts: { ALL: ctx.basePool.length },
-          activeBatch: 'ALL'
+          activeBatch: 'ALL',
+          activeBatches: ['ALL']
         };
 
-    if (cascade.activeBatch !== state.printConfig.typeFilter) {
+    if (JSON.stringify(cascade.activeBatch) !== JSON.stringify(state.printConfig.typeFilter)) {
       state.printConfig.typeFilter = cascade.activeBatch;
       state.printSelectionIds = null;
     }
@@ -4539,6 +4560,20 @@
       subtitle = `命題範圍：${ctx.activeWeek.title} 動態抽換（${actualCount} 題） ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`;
     } else if (type !== 'unit_custom') {
       subtitle = `動態抽選 ${actualCount} 題（設定 ${maxCount} 題） ｜ 命題日期：${today} ${(isTeacher || isContrast) ? '【解答與錯因對照版】' : '【學生紙筆作答版】'}`;
+    }
+    const activeBatches = Array.isArray(cascade.activeBatches)
+      ? cascade.activeBatches
+      : (cascade.activeBatch && cascade.activeBatch !== 'ALL' ? [cascade.activeBatch] : ['ALL']);
+    if (!activeBatches.includes('ALL')) {
+      const typeLabels = activeBatches
+        .map(id => {
+          const def = PRINT_TYPE_FILTER_DEFS.find(d => d.id === id);
+          return def ? def.label : id;
+        })
+        .filter(Boolean);
+      if (typeLabels.length > 0) {
+        subtitle += ` ｜ 題型：${typeLabels.join(' ＋ ')}`;
+      }
     }
     const qrUrl = (window.PrintQRCore && typeof window.PrintQRCore.buildPrintQrUrl === 'function')
       ? window.PrintQRCore.buildPrintQrUrl({

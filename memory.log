@@ -1,8 +1,8 @@
 # 專案執行對話與歷程完整記憶檔 (memory.log)
 
 ⚡ 0. 當下狀態快照 (TL;DR Current Snapshot)
-- **最後更新**：2026-12-13
-- **最新里程碑**：**階段三十 (`#MEM-30`) 完成 Phase 14 Week 16 (12/16 三) Grammar 3 三單元總衝刺（`ODG3_U18` 新建 36 題、`ODG3_U17` 40 題、`ODG3_U16` 45 題、`WEEK16_ALL=121`）、`tea_w14.js` W14 真卷文法閉環（8 重測 / 14 抓錯）、首頁四週切換與 Spelling Bee 外連卡 (`https://ddd8836203.github.io/tiger_spelling_bee_6/`) 及 2 份單頁 A4 考前重點整理（`?v=20261213_p14`）**。
+- **最後更新**：2026-12-16
+- **最新里程碑**：**階段三十一 (`#MEM-31`) 升級 `PrintQRCore v1.1.0`（SHA-256 `c324144a74cad6f6a518d30ae8ac785f23a67b731943fb7afecc55870fa6aba8`）、A4 出卷 `typeFilter` 四題型複選聯集、副標題 `＋` 串接標籤，並同步 `index.html` 與 `verify_phase_14.js` 版號至 `?v=20261216_1`**（前序已完成 Phase 14 Week 16 Grammar 3 三單元總衝刺）。
 - **最近一次上線**：GitHub `https://github.com/ddd8836203/tiger_english_6_v2`（當前位於本機 `feat/w16-grammar3-sprint`，基準 Tag `pre-w16-grammar3-sprint`，待使用者確認後合併 `main` 並推送）。
 - **Next Actions**：待使用者確認後合併 `feat/w16-grammar3-sprint` 至 `main` 並執行 `git push`。
 
@@ -39,6 +39,7 @@
 - [#MEM-28] 階段二十八 (2026-11-28)：執行 Phase 13 (`PLAN_W14_4D_Sprint` P0~P6) — 補抽 WR3 U7 p.60–61、平行建置 `OD3_U17`（20 字 100% 唯讀對齊 Spelling Bee 且 6 個 `look` 片語零洩漏）、`ODG3_U17`、`WR3_U07` 與升級 `ODG3_U16` (39 題)，上線 W14/W13/W12 三週膠囊 (`WEEK14_ALL=145`, `?v=20261128_p13`) 並通過 `verify_phase_1/2/3/13.js` 與 `1080×680` 實機瀏覽器驗收。
 - [#MEM-29] 階段二十九 (2026-11-30)：A4 列印 QR 升級與題型級聯 — 接入 `PrintQRCore v1.0.0`、`renderDynamicExamSections()` 依實印順序回傳 `printedIds`、以保序真實 QR（含 `q_idx` 壓縮與本機 fallback 至 `https://ddd8836203.github.io/tiger_english_6_v2/`）取代 `window.location.href` 假 QR、新增 `checkDeepLinkOnLoad()` 保序開考，及 A4 側欄新增 `#print-type-seg` 題型級聯、換一批題目與 `printSelectionIds` 鎖定（`?v=20261130_1`）。
 - [#MEM-30] 階段三十 (2026-12-13)：Phase 14 Week 16 (12/16 三) Grammar 3 三單元總衝刺、W14 真卷文法閉環、Spelling Bee 外連與 2 份單頁 A4 重點整理（`WEEK16_ALL=121`, `?v=20261213_p14`）。
+- [#MEM-31] 階段三十一 (2026-12-16)：升級 `PrintQRCore v1.1.0`（SHA-256 `c324144a74cad6f6a518d30ae8ac785f23a67b731943fb7afecc55870fa6aba8`）、A4 出卷 `typeFilter` 四題型複選聯集、副標題 `＋` 串接標籤與 `verify_phase_14.js` 版號同步（`?v=20261216_1`）。
 
 ---
 
@@ -655,3 +656,10 @@
 - **雙軌驗收與實機微調（P6）**：
   - `verify_phase_1/2/3/14.js` 全數 `0 Failures`（1,887 題渲染 0 錯誤）。
   - `browser` 子代理於 `1080×680` 實機檢查 Console `0` Error（W16 四卡齊平、Spelling 外連卡屬性正確、W14/W16 切換、U18 `1.30x` 無溢位、`tea_w14` 抓錯互動、W16 A4 出卷真實 QR SVG）；初測抓出 `ODG3_U18_考前重點整理_A4.html` `.page` 高 `1137.5px` 且右緣 `.check-strip` 微裁切，隨即縮窄標題檢查欄與行距後覆測通過（`1122.52px`、無裁切無溢頁，總檢核表實測 `994.88px`）。
+
+---
+
+### [#MEM-31] 31. 階段三十一 (2026-12-16)：`PrintQRCore v1.1.0` 與 A4 出卷 `typeFilter` 四題型複選聯集升級 (`?v=20261216_1`)
+- **升級共用核心 (`print_qr_core.js`)**：更新至 `PrintQRCore v1.1.0`（SHA-256 `c324144a74cad6f6a518d30ae8ac785f23a67b731943fb7afecc55870fa6aba8`），導入 `isSelectionActive()`、`toggleMultiSelection()` 與多選版 `computeCascadeCounts()`。
+- **A4 出卷 `typeFilter` 四題型複選聯集與副標題**：`app.js` 擴充 `state.printConfig.typeFilter` 支援 `'ALL'` 或 `'vocab'` / `'passage'` / `'handwrite'` / `'choice'` 四題型陣列複選取聯集，並於出卷副標題使用 `＋` 串接多選標籤（`typeLabels.join(' ＋ ')`）。
+- **防快取與驗證腳本同步**：`index.html` 6 項靜態資源及 `verify_phase_14.js` 版號斷言同步推進至 `?v=20261216_1`。

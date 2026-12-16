@@ -422,12 +422,12 @@ function main() {
 
   const indexHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   for (const asset of [
-    'style.css?v=20261214_2',
-    'english_data.js?v=20261214_2',
-    'midterm_data.js?v=20261214_2',
-    'ai_export_core.js?v=20261214_2',
-    'print_qr_core.js?v=20261214_2',
-    'app.js?v=20261214_2',
+    'style.css?v=20261216_1',
+    'english_data.js?v=20261216_1',
+    'midterm_data.js?v=20261216_1',
+    'ai_export_core.js?v=20261216_1',
+    'print_qr_core.js?v=20261216_1',
+    'app.js?v=20261216_1',
   ]) {
     if (indexHtml.includes(asset)) pass(`index.html includes ${asset}`);
     else fail(`index.html missing ${asset}`);
