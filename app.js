@@ -52,6 +52,7 @@
     quizDualMode: 'paper',         // 'paper' | 'interactive' | 'voice'
     sessionAnswers: [],            // { qId, result: 'ok'|'slow'|'bad', time }
     drawerOpen: false,
+    boardSortMode: (window.BoardSortCore ? BoardSortCore.loadMode('g6_english_board_sort', 'id') : 'id'),
 
     // 神探點詞抓錯執行期狀態
     mistakeIndex: 0,
@@ -1302,7 +1303,7 @@
       id: 'tea_midterm',
       name: '🏆 岱崙美語 3C Quiz 歷史考券',
       shortName: '岱崙歷史考券',
-      desc: 'Week 2~12 實戰小考 1:1 復原重測、紅黑對照與 Week 12 / 13 / 14 全週次大模考',
+      desc: 'Week 2~16 實戰小考 1:1 復原重測、紅黑對照與 Week 12 / 13 / 14 / 16 全週次大模考',
       hue: 45,
       isMidterm: true,
       category: '岱崙週考'
@@ -1373,8 +1374,8 @@
       subtitle: '涵蓋 Oxford Discover Grammar 3 (Unit 18 四大時態與 want/need/have to · Unit 17 動態介系詞造句 · Unit 16 情緒介系詞 so/because)；Reading with Writing 6 (Units 11–12) Spelling 請點首張卡片直達專屬單字網。',
       mockUnitId: 'week16_all',
       mockBtnLabel: '🚀 Grammar 3 三合一模擬大考',
-      reviewUnitId: 'tea_w14',
-      reviewBtnLabel: '📄 W14 真卷文法抓錯 (65.5/70)',
+      reviewUnitId: 'tea_w16',
+      reviewBtnLabel: '📄 W16 真卷重寫 & 抓錯 (42/68)',
       studySheetsBtnLabel: '📑 考前重點速查',
       studySheets: [
         {
@@ -1516,6 +1517,16 @@
       const w12Count = (w12Unit && w12Unit.quizzes) ? w12Unit.quizzes.length : 183;
       return [
         {
+          id: 'tea_w16',
+          bookId: 'tea_midterm',
+          title: '📄 Week 16 真卷 (42/68, 61%)：U11–12 單字聽寫 + Grammar 3 全卷重寫',
+          desc: 'Reading with Writing 6 (Units 11 & 12 單字聽寫 16 題) + Oxford Discover Grammar 3 (Unit 16 造句 4 題 + Unit 17 動態介系詞 4 題 + Unit 18 時態與 want/need/have to 5 題，共 29 題 1:1 還原重測) + 16 道紅筆抓錯',
+          week: 'W16',
+          badge: '🔥 Week 16 真卷重寫',
+          is_midterm: true,
+          is_week16: true
+        },
+        {
           id: 'week16_all',
           bookId: 'tea_midterm',
           title: '🚨 Week 16 (12/16 三) Grammar 3 三合一總複習模擬考',
@@ -1576,7 +1587,7 @@
         {
           id: 'tea_all',
           bookId: 'tea_midterm',
-          title: '🎲 Week 2~14 全週次綜合全真大模考',
+          title: '🎲 Week 2~16 全週次綜合全真大模考',
           desc: '收錄歷週 3C 考券全部原卷重測題、神探抓錯與真卷範文精讀',
           week: 'ALL',
           badge: '全真模考',
@@ -1742,6 +1753,32 @@
       if (unitId === 'tea_w7') return window.ENGLISH_DATA.vocabulary.filter(v => v.unit_id === 'gra3_15');
       if (unitId === 'tea_w12') return window.ENGLISH_DATA.vocabulary.filter(v => ['gra3_16', 'rd6_6', 'wr3_6'].includes(v.unit_id));
       if (unitId === 'tea_w14') return window.ENGLISH_DATA.vocabulary.filter(v => ['gra3_16', 'gra3_17'].includes(v.unit_id));
+      if (unitId === 'tea_w16') {
+        const tea = getMidtermDataUnit('TEA_QUIZ_REVIEW');
+        const seenW = new Set();
+        const out = [];
+        if (tea && Array.isArray(tea.quizzes)) {
+          tea.quizzes
+            .filter(q => q && q.week === 'W16' && q.type === 'spelling_listen' && q.vocab_card)
+            .forEach(q => {
+              const key = String(q.vocab_card.word || q.answer || '').toLowerCase().trim();
+              if (key && !seenW.has(key)) {
+                seenW.add(key);
+                out.push({ ...q.vocab_card, book_id: 'rw6', unit_id: 'tea_w16' });
+              }
+            });
+        }
+        window.ENGLISH_DATA.vocabulary
+          .filter(v => ['gra3_16', 'gra3_17', 'gra3_18'].includes(v.unit_id))
+          .forEach(v => {
+            const key = String(v.word || '').toLowerCase().trim();
+            if (key && !seenW.has(key)) {
+              seenW.add(key);
+              out.push(v);
+            }
+          });
+        return out;
+      }
       return window.ENGLISH_DATA.vocabulary.filter(v => v.is_midterm || v.unit_id.startsWith('gra3_1') || v.unit_id.startsWith('rw6_'));
     }
     return window.ENGLISH_DATA.vocabulary.filter(v => v.unit_id === unitId || (bookId && v.book_id === bookId && v.unit_id === unitId));
@@ -1770,6 +1807,7 @@
       if (unitId === 'tea_w7') return window.ENGLISH_DATA.grammar.filter(g => g.unit_id === 'gra3_13' || g.unit_id === 'gra3_14' || g.unit_id === 'gra3_15');
       if (unitId === 'tea_w12') return window.ENGLISH_DATA.grammar.filter(g => ['gra3_16', 'rd6_6', 'wr3_6'].includes(g.unit_id));
       if (unitId === 'tea_w14') return window.ENGLISH_DATA.grammar.filter(g => ['gra3_16', 'gra3_17'].includes(g.unit_id));
+      if (unitId === 'tea_w16') return window.ENGLISH_DATA.grammar.filter(g => ['gra3_16', 'gra3_17', 'gra3_18'].includes(g.unit_id));
       return window.ENGLISH_DATA.grammar.filter(g => g.unit_id.startsWith('gra3_1'));
     }
     return window.ENGLISH_DATA.grammar.filter(g => g.unit_id === unitId || (bookId && g.book_id === bookId && g.unit_id === unitId));
@@ -1801,7 +1839,8 @@
       else if (unitId === 'tea_w7') rawList = [];
       else if (unitId === 'tea_w12') rawList = tea.passages.filter(p => String(p.section_title || '').includes('Week 12'));
       else if (unitId === 'tea_w14') rawList = tea.passages.filter(p => String(p.section_title || '').includes('Week 14'));
-      else rawList = tea.passages.filter((p, idx) => idx === 0 || idx === 2 || idx === 3 || String(p.section_title || '').includes('Week 12') || String(p.section_title || '').includes('Week 14'));
+      else if (unitId === 'tea_w16') rawList = tea.passages.filter(p => String(p.section_title || '').includes('Week 16'));
+      else rawList = tea.passages.filter((p, idx) => idx === 0 || idx === 2 || idx === 3 || String(p.section_title || '').includes('Week 12') || String(p.section_title || '').includes('Week 14') || String(p.section_title || '').includes('Week 16'));
 
       return rawList.map((p, idx) => ({
         sequence: p.sequence || (idx + 1),
@@ -1865,7 +1904,7 @@
       const tea = getMidtermDataUnit('TEA_QUIZ_REVIEW');
       if (!tea || !tea.mistake_buster) return [];
       if (unitId === 'tea_all') return tea.mistake_buster;
-      const wMap = { tea_w2: 'W2', tea_w4: 'W4', tea_w5: 'W5', tea_w6: 'W6', tea_w7: 'W7', tea_w12: 'W12', tea_w14: 'W14' };
+      const wMap = { tea_w2: 'W2', tea_w4: 'W4', tea_w5: 'W5', tea_w6: 'W6', tea_w7: 'W7', tea_w12: 'W12', tea_w14: 'W14', tea_w16: 'W16' };
       const targetWeek = wMap[unitId];
       if (targetWeek) {
         const targetW0 = targetWeek.length === 2 ? 'W0' + targetWeek.slice(1) : targetWeek;
@@ -1922,7 +1961,7 @@
       const tea = getMidtermDataUnit('TEA_QUIZ_REVIEW');
       if (!tea || !tea.quizzes) return [];
       if (unitId === 'tea_all') return tea.quizzes;
-      const wMap = { tea_w2: 'W2', tea_w4: 'W4', tea_w5: 'W5', tea_w6: 'W6', tea_w7: 'W7', tea_w12: 'W12', tea_w14: 'W14' };
+      const wMap = { tea_w2: 'W2', tea_w4: 'W4', tea_w5: 'W5', tea_w6: 'W6', tea_w7: 'W7', tea_w12: 'W12', tea_w14: 'W14', tea_w16: 'W16' };
       const targetWeek = wMap[unitId];
       if (targetWeek) {
         return tea.quizzes.filter(q => {
@@ -2463,7 +2502,8 @@
         state.currentBookId = bId;
         state.printConfig.bookId = bId;
         state.printConfig.unitId = uId;
-        state.printConfig.printType = (bId === 'tea_midterm' && uId.startsWith('tea_')) ? 'quiz_original' : 'unit_custom';
+        state.printConfig.typeFilter = 'ALL';
+        state.printConfig.printType = (bId === 'tea_midterm' && uId === 'tea_all') ? 'quiz_original' : 'unit_custom';
         state.view = 'print';
         render();
       };
@@ -2635,7 +2675,8 @@
     document.getElementById('btn-quick-print-launch').onclick = () => {
       state.printConfig.bookId = bookId;
       state.printConfig.unitId = unitId;
-      state.printConfig.printType = (bookId === 'tea_midterm' && unitId.startsWith('tea_')) ? 'quiz_original' : 'unit_custom';
+      state.printConfig.typeFilter = 'ALL';
+      state.printConfig.printType = (bookId === 'tea_midterm' && unitId === 'tea_all') ? 'quiz_original' : 'unit_custom';
       state.view = 'print';
       render();
     };
@@ -3244,6 +3285,17 @@
   // ==========================================================================
   // 10. 雙軌測驗核心引擎 (Dual Quiz Engine - 支援題型過濾與 QR 保序直開)
   // ==========================================================================
+  function getBoardSortOpts() {
+    return {
+      getStats: q => ({
+        ok: (state.successCounts && state.successCounts[q.id]) || 0,
+        err: (state.errorCounts && state.errorCounts[q.id]) || 0,
+        slow: 0
+      }),
+      getId: q => q.id
+    };
+  }
+
   function startQuizSession(mode, bookId = null, unitId = null, tier = 'all', filterType = 'all', explicitQuestions = null) {
     state.quizMode = mode;
     state.quizIndex = 0;
@@ -3278,6 +3330,11 @@
       return;
     }
 
+    if (window.BoardSortCore) {
+      const attached = BoardSortCore.attachOrigNo(state.quizQuestions, { force: true });
+      state.quizQuestions = BoardSortCore.sortItems(attached, state.boardSortMode, getBoardSortOpts());
+    }
+
     state.view = 'quiz';
     render();
   }
@@ -3305,12 +3362,14 @@
       else if (net <= -2) heatClass = 'heat-ok-heavy';
       else if (net <= -1) heatClass = 'heat-ok-light';
 
+      const origNo = item._origNo || (idx + 1);
       const isCur = idx === state.quizIndex;
+      const btnTitle = `第 ${origNo} 題（對 ${ok} 次 / 錯 ${bad} 次）`;
       return `
-        <button type="button" class="drawer-q-btn ${heatClass} ${isCur ? 'current' : ''}" data-jump-idx="${idx}">
+        <button type="button" class="drawer-q-btn ${heatClass} ${isCur ? 'current' : ''}" data-jump-idx="${idx}" title="${escapeHtml(btnTitle)}">
           ${ok > 0 ? `<span class="q-badge-ok">${ok}</span>` : ''}
           ${bad > 0 ? `<span class="q-badge-bad">${bad}</span>` : ''}
-          <span class="q-num-center">${idx + 1}</span>
+          <span class="q-num-center">${origNo}</span>
         </button>
       `;
     }).join('');
@@ -3501,6 +3560,7 @@
               </div>
               <button class="btn-close-drawer" id="btn-close-drawer">✕</button>
             </div>
+            ${window.BoardSortCore ? BoardSortCore.renderToolbarHtml(state.boardSortMode) : ''}
             <div class="drawer-q-grid">
               ${drawerGridHtml}
             </div>
@@ -3761,6 +3821,22 @@
         scrollPageToTop();
       };
     });
+
+    const drawerEl = container.querySelector('.quiz-grid-drawer');
+    if (drawerEl && window.BoardSortCore) {
+      BoardSortCore.bindToolbar(drawerEl, (mode) => {
+        const curQ = state.quizQuestions[state.quizIndex];
+        const curId = curQ ? curQ.id : null;
+        state.boardSortMode = mode;
+        BoardSortCore.saveMode('g6_english_board_sort', mode);
+        const res = BoardSortCore.reorderAndTrack(state.quizQuestions, mode, curId, getBoardSortOpts());
+        state.quizQuestions = res.list;
+        state.quizIndex = res.newIndex;
+        state.drawerOpen = true;
+        renderActiveQuizView(container);
+        showToast(BoardSortCore.getModeToast(mode));
+      });
+    }
 
     // 盲聽題自動報題
     if (isListenMode && q.answer) {
@@ -4334,23 +4410,52 @@
       ` : ''}
 
       ${shownHand.length > 0 ? `
-        <div style="font-weight:900; margin:7mm 0 3mm; border-bottom:1.5px solid #000; padding-bottom:1mm;">
+        <div class="print-section-head" style="font-weight:900; margin:7mm 0 3mm; border-bottom:1.5px solid #000; padding-bottom:1mm;">
           Part II. Grammar & Writing 手寫造句與改寫實戰 (${shownHand.length} 題)
         </div>
         <div>
-          ${shownHand.map((q, i) => {
-            const trap = showTraps ? getTrapHintText(q) : '';
-            return `
-              <div class="pq" style="margin-bottom:4mm;">
-                ${q.sentence_form ? `<div style="font-size:10pt; color:#475569; margin-bottom:1mm;">Formula: <code>${escapeHtml(q.sentence_form)}</code></div>` : ''}
-                <div><strong>${i + 1}.</strong> ${escapeHtml(q.question)}</div>
-                ${showAns
-                  ? `<div style="color:#dc2626; font-weight:bold; margin-top:1.5mm;">正解：${escapeHtml(q.answer)}</div>`
-                  : `<div style="height:22px; border-bottom:1px solid #333; margin-top:3mm;"></div>`}
-                ${trap ? `<div style="font-size:9.5pt; color:#475569; margin-top:1mm;">⚠️ ${escapeHtml(trap)}</div>` : ''}
-              </div>
-            `;
-          }).join('')}
+          ${(() => {
+            let lastPartKey = null;
+            let partItemNo = 0;
+            return shownHand.map((q, i) => {
+              const trap = showTraps ? getTrapHintText(q) : '';
+              const partKey = q.part_title || q.part || '';
+              let partBannerHtml = '';
+              if (opts.groupHandByPart && partKey && partKey !== lastPartKey) {
+                lastPartKey = partKey;
+                partItemNo = 0;
+                const bankList = Array.isArray(q.word_bank)
+                  ? q.word_bank.filter(Boolean)
+                  : (typeof q.word_bank === 'string' && q.word_bank.trim()
+                      ? q.word_bank.split(/[\/｜|,]/).map(s => s.trim()).filter(Boolean)
+                      : []);
+                partBannerHtml = `
+                  <div class="print-part-box">
+                    <div class="print-part-title">${escapeHtml(partKey)}</div>
+                    ${q.part_instructions ? `<div class="print-part-inst">${escapeHtml(q.part_instructions)}</div>` : ''}
+                    ${q.sentence_form ? `<div class="print-part-form"><b>Sentence form:</b> <code>${escapeHtml(q.sentence_form)}</code></div>` : ''}
+                    ${bankList.length > 0 ? `<div class="print-word-bank"><b>Word Bank：</b>${bankList.map(w => `<span class="print-wb-chip">${escapeHtml(w)}</span>`).join('')}</div>` : ''}
+                  </div>
+                `;
+              }
+              partItemNo++;
+              const displayNo = (opts.groupHandByPart && partKey) ? partItemNo : (i + 1);
+              const showInlineForm = !(opts.groupHandByPart && partKey) && q.sentence_form;
+              const writeLinesHtml = showAns
+                ? `<div style="color:#dc2626; font-weight:bold; margin-top:1.5mm;">正解：${escapeHtml(q.answer)}</div>`
+                : (opts.twoLinesForRewrite
+                    ? `<div class="print-write-line"></div><div class="print-write-line"></div>`
+                    : `<div style="height:22px; border-bottom:1px solid #333; margin-top:3mm;"></div>`);
+              return `${partBannerHtml}
+                <div class="pq print-hand-item" style="margin-bottom:4mm;">
+                  ${showInlineForm ? `<div style="font-size:10pt; color:#475569; margin-bottom:1mm;">Formula: <code>${escapeHtml(q.sentence_form)}</code></div>` : ''}
+                  <div><strong>${displayNo}.</strong> ${escapeHtml(q.question)}</div>
+                  ${writeLinesHtml}
+                  ${trap ? `<div style="font-size:9.5pt; color:#475569; margin-top:1mm;">⚠️ ${escapeHtml(trap)}</div>` : ''}
+                </div>
+              `;
+            }).join('');
+          })()}
         </div>
       ` : ''}
 
@@ -4401,8 +4506,11 @@
       const uMeta = uList.find(u => u.id === state.printConfig.unitId) || uList[0];
       basePool = uMeta ? getQuizzesForUnit(bMeta.id, uMeta.id) : [];
       extraVocabs = uMeta ? getVocabsForUnit(bMeta.id, uMeta.id) : [];
+      const isExactExam = (bMeta.id === 'tea_midterm' && uMeta && /^tea_w\d+$/.test(String(uMeta.id || '')));
       title = `${bMeta.shortName} — ${uMeta ? uMeta.title : '單元實戰卷'}`;
-      subtitle = `命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'} ｜ 仿 3C 實戰手寫架構`;
+      subtitle = isExactExam
+        ? `共 ${basePool.length} 題 1:1 原卷重寫 ｜ 掃描右上 QR 可聽寫發音與 4D 對答 ｜ 命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'}`
+        : `命題日期：${today} ${isTeacher ? '【教師解答版】' : '【學生紙筆作答版】'} ｜ 仿 3C 實戰手寫架構`;
     } else if (type === 'errorbook') {
       const errIds = normalizeErrorBookList(state.errorBook);
       basePool = errIds.map(id => qMap.get(id)).filter(Boolean);
@@ -4530,6 +4638,12 @@
       extraVocabs = state._printSpellingVocabs;
     }
 
+    const isExactRealExam = (
+      type === 'unit_custom' &&
+      state.printConfig.bookId === 'tea_midterm' &&
+      /^tea_w\d+$/.test(String(state.printConfig.unitId || ''))
+    );
+
     const sectionMeta = ctx.emptyNotice
       ? {
           html: `<div style="margin:12mm 0; padding:8mm; border:1.5px dashed #94a3b8; border-radius:8px; text-align:center; color:#475569; font-weight:700;">${escapeHtml(ctx.emptyNotice)}</div>`,
@@ -4541,10 +4655,12 @@
           showTraps: isContrast,
           typeFilter: cascade.activeBatch,
           returnMeta: true,
-          maxDict: type === 'unit_custom' ? 20 : maxCount,
-          maxPass: type === 'unit_custom' ? 3 : Math.min(4, maxCount),
-          maxHand: type === 'unit_custom' ? 12 : maxCount,
-          maxChoice: type === 'unit_custom' ? 12 : maxCount,
+          maxDict: isExactRealExam ? Math.max(40, selectedQuizzes.length) : (type === 'unit_custom' ? 20 : maxCount),
+          maxPass: isExactRealExam ? Math.max(10, selectedQuizzes.length) : (type === 'unit_custom' ? 3 : Math.min(4, maxCount)),
+          maxHand: isExactRealExam ? Math.max(25, selectedQuizzes.length) : (type === 'unit_custom' ? 12 : maxCount),
+          maxChoice: isExactRealExam ? Math.max(25, selectedQuizzes.length) : (type === 'unit_custom' ? 12 : maxCount),
+          groupHandByPart: isExactRealExam,
+          twoLinesForRewrite: isExactRealExam,
           extraVocabs,
           fillWithExtraVocabs: ctx.fillWithExtraVocabs
         });

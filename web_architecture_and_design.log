@@ -1,10 +1,10 @@
 # 六年級英語特訓網頁 — 詳細設計架構、目標與設計原因 (web_architecture_and_design.log)
 
 ⚡ 0. 當下狀態快照 (TL;DR Current Snapshot)
-- **最後更新**：2026-12-16
-- **架構版本**：Zero-Build Vanilla SPA (`v2.7.0-week16-4d` — **Phase 14 Week 16 Grammar 3 三單元衝刺＋ `SPRINT_WEEKS` 四週切換 (`eng_sprint_week_v3`) 與外部 Spelling Bee 連結卡 ＋ `PrintQRCore v1.1.0`（A4 `typeFilter` 四題型複選聯集＋副標題 `＋` 串接標籤）& `ai_export_core.js`**)
-- **前端核心檔案**：`index.html` (`?v=20261216_1`), `style.css`, `app.js`, `ai_export_core.js`, `print_qr_core.js`, `english_data.js`, `midterm_data.js`, `build_exam_bank.js`, `data/units/*.js`, `data/exams/tea_w12.js`, `data/exams/tea_w14.js`
-- **設計鐵律提醒**：保留雙速 TTS 防抖 cancel、顯式三態自評計分（翻牌與選選項皆不自動計分，僅點擊 `[data-rate]` 寫入）、零鍵盤打字 Mistake Buster、純淨英文例句 TTS 清洗 (`extractCleanEnglishForSpeech`)、聽寫（含 6 個 `look` 片語動詞完整 `________` 遮罩）與 `passage_dictation` 翻牌前雙層零洩漏防護、外部衝刺卡 `su.externalUrl` 僅作 `<a target="_blank">` 不查內部題庫、Topbar 與 `@media print` 嚴格鎖定 `--text-scale: 1`、Firebase + LocalStorage 雙向同步。
+- **最後更新**：2026-12-20
+- **架構版本**：Zero-Build Vanilla SPA (`v2.7.0-week16-4d` — **Phase 14 Week 16 Grammar 3 三單元衝刺＋ `SPRINT_WEEKS` 四週切換 (`eng_sprint_week_v3`) 與外部 Spelling Bee 連結卡 ＋ `PrintQRCore v1.1.0` & `ai_export_core.js` ＋ `BoardSortCore v1.0.0` 熱力題盤三態排序＋佇列連動**)
+- **前端核心檔案**：`index.html` (`?v=20261220_1`), `style.css`, `app.js`, `ai_export_core.js`, `print_qr_core.js`, `board_sort_core.js`, `english_data.js`, `midterm_data.js`, `build_exam_bank.js`, `data/units/*.js`, `data/exams/tea_w12.js`, `data/exams/tea_w14.js`
+- **設計鐵律提醒**：保留雙速 TTS 防抖 cancel、顯式三態自評計分（翻牌與選選項皆不自動計分，僅點擊 `[data-rate]` 寫入）、零鍵盤打字 Mistake Buster、純淨英文例句 TTS 清洗 (`extractCleanEnglishForSpeech`)、聽寫（含 6 個 `look` 片語動詞完整 `________` 遮罩）與 `passage_dictation` 翻牌前雙層零洩漏防護、外部衝刺卡 `su.externalUrl` 僅作 `<a target="_blank">` 不查內部題庫、`BoardSortCore v1.0.0`（`g6_english_board_sort`、抽屜排序＋`_origNo`＋佇列重排）、Topbar 與 `@media print` 嚴格鎖定 `--text-scale: 1`、Firebase + LocalStorage 雙向同步。
 
 ---
 
@@ -24,6 +24,7 @@
 - [#SPEC-PRINT-QR] A4 列印 `PrintQRCore v1.0.0` 保序真實 QR、`#print-type-seg` 題型級聯與 `checkDeepLinkOnLoad()` 規格：由 `renderDynamicExamSections()` 回傳 `printedIds` 產出壓縮保序 QR（本機 fallback 至公開網址），並支援 `printSelectionIds` 鎖定與換一批重抽（`?v=20261130_1`）。
 - [#SPEC-8] Phase 14 Week 16 Grammar 3 三單元衝刺、四週切換 (`eng_sprint_week_v3`)、Spelling 外連卡與 `tea_w14` 閉環架構：`SPRINT_WEEKS` 首位預設 `'w16'`（`WEEK16_ALL=121` 題）、支援 `su.externalUrl` 渲染 `.w12-chip-external` 直連外部 Spelling Bee、實作 `mergeTeaW14IntoReview` 冪等合併 W14 真卷文法題，並更新資源版號至 `?v=20261213_p14`。
 - [#SPEC-9] `PrintQRCore v1.1.0` 升級與 A4 出卷 `typeFilter` 四題型複選聯集架構（2026-12-16）：升級 `print_qr_core.js`（SHA-256 `c324144a74cad6f6a518d30ae8ac785f23a67b731943fb7afecc55870fa6aba8`），支援四題型複選聯集、副標題 `＋` 串接標籤，並同步 `index.html` 與 `verify_phase_14.js` 版號為 `?v=20261216_1`。
+- [#SPEC-BOARD-SORT] `BoardSortCore v1.0.0` 熱力題盤三態排序＋佇列連動架構（2026-12-20）：掛載 `shared_board_sort/board_sort_core.js`（SHA-256 `db16bff9b9c5`、key `g6_english_board_sort`），實作抽屜排序＋`_origNo`＋佇列重排與 `verify_phase_14.js` `?v=20261220_1` 版號同步。
 
 ---
 
@@ -477,3 +478,12 @@
 - **核心升級與指紋**：`print_qr_core.js` 升級至 `PrintQRCore v1.1.0`（SHA-256 `c324144a74cad6f6a518d30ae8ac785f23a67b731943fb7afecc55870fa6aba8`），透過 `isSelectionActive`、`toggleMultiSelection` 與 `computeCascadeCounts` 統一管理多選狀態與題數統計。
 - **A4 出卷 `typeFilter` 四題型複選聯集與副標題**：`app.js` 將 `state.printConfig.typeFilter` 擴充支援字串或陣列 (`'ALL' | 'vocab' | 'passage' | 'handwrite' | 'choice' | string[]`)，多選時於 `renderDynamicExamSections()` 以聯集納入各選中題型，並於列印副標題使用 `typeLabels.join(' ＋ ')` 串接題型標籤。
 - **防快取與測試同步**：`index.html` 6 項靜態資源（`style.css`、`english_data.js`、`midterm_data.js`、`ai_export_core.js`、`print_qr_core.js`、`app.js`）與 `verify_phase_14.js` 同步更新至 `?v=20261216_1`。
+
+---
+
+================================================================================
+### [#SPEC-BOARD-SORT] 十九、`BoardSortCore v1.0.0` 熱力題盤三態排序＋佇列連動架構 (2026-12-20 新增)
+================================================================================
+- **共用核心與指紋**：導入 `BoardSortCore v1.0.0`（共通核心 `shared_board_sort/board_sort_core.js`，SHA-256 `db16bff9b9c5`），LocalStorage 排序狀態鍵固定為 `g6_english_board_sort`。
+- **抽屜排序、`_origNo` 保留與佇列重排**：熱力題盤抽屜支援三態排序切換，每題保留原始題號 `_origNo` 顯示與索引參照，同時觸發作答佇列依新排序同步重排。
+- **版號與測試同步**：前端資源版號與 `verify_phase_14.js` 斷言同步更新至 `?v=20261220_1`。
