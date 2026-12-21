@@ -377,12 +377,12 @@ function main() {
 
   const indexHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   for (const asset of [
-    'style.css?v=20261130_1',
+    'style.css?v=20261221_1',
     'english_data.js?v=20261130_1',
     'midterm_data.js?v=20261130_1',
     'ai_export_core.js?v=20261130_1',
-    'print_qr_core.js?v=20261130_1',
-    'app.js?v=20261130_1',
+    'print_qr_core.js?v=20261221_1',
+    'app.js?v=20261221_1',
   ]) {
     if (indexHtml.includes(asset)) pass(`index.html includes ${asset}`);
     else fail(`index.html missing ${asset}`);

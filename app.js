@@ -52,6 +52,7 @@
     quizDualMode: 'paper',         // 'paper' | 'interactive' | 'voice'
     sessionAnswers: [],            // { qId, result: 'ok'|'slow'|'bad', time }
     drawerOpen: false,
+    quizPreserveOrder: false,
     boardSortMode: (window.BoardSortCore ? BoardSortCore.loadMode('g6_english_board_sort', 'id') : 'id'),
 
     // 神探點詞抓錯執行期狀態
@@ -3296,12 +3297,13 @@
     };
   }
 
-  function startQuizSession(mode, bookId = null, unitId = null, tier = 'all', filterType = 'all', explicitQuestions = null) {
+  function startQuizSession(mode, bookId = null, unitId = null, tier = 'all', filterType = 'all', explicitQuestions = null, opts = { preserveOrder: false }) {
     state.quizMode = mode;
     state.quizIndex = 0;
     state.sessionAnswers = [];
     state.drawerOpen = false;
     state.currentQuizFilter = filterType;
+    state.quizPreserveOrder = !!(opts && opts.preserveOrder);
 
     const isErr = (qid) => state.errorBook.some(e => getErrorId(e) === qid);
 
@@ -3332,7 +3334,9 @@
 
     if (window.BoardSortCore) {
       const attached = BoardSortCore.attachOrigNo(state.quizQuestions, { force: true });
-      state.quizQuestions = BoardSortCore.sortItems(attached, state.boardSortMode, getBoardSortOpts());
+      state.quizQuestions = state.quizPreserveOrder
+        ? attached
+        : BoardSortCore.sortItems(attached, state.boardSortMode, getBoardSortOpts());
     }
 
     state.view = 'quiz';
@@ -3560,7 +3564,9 @@
               </div>
               <button class="btn-close-drawer" id="btn-close-drawer">✕</button>
             </div>
-            ${window.BoardSortCore ? BoardSortCore.renderToolbarHtml(state.boardSortMode) : ''}
+            ${state.quizPreserveOrder
+              ? '<div class="bsc-locked-note">📌 掃碼對答案模式：已鎖定紙本原題號順序</div>'
+              : (window.BoardSortCore ? BoardSortCore.renderToolbarHtml(state.boardSortMode) : '')}
             <div class="drawer-q-grid">
               ${drawerGridHtml}
             </div>
@@ -3823,7 +3829,7 @@
     });
 
     const drawerEl = container.querySelector('.quiz-grid-drawer');
-    if (drawerEl && window.BoardSortCore) {
+    if (drawerEl && window.BoardSortCore && !state.quizPreserveOrder) {
       BoardSortCore.bindToolbar(drawerEl, (mode) => {
         const curQ = state.quizQuestions[state.quizIndex];
         const curId = curQ ? curQ.id : null;
@@ -5049,7 +5055,7 @@
         window.history.replaceState({}, document.title, window.location.pathname);
       } catch (e) {}
       const targetMode = (resolved.modeParam === 'error_book') ? 'error_book' : 'qr_sheet';
-      startQuizSession(targetMode, null, null, 'all', 'all', resolved.items);
+      startQuizSession(targetMode, null, null, 'all', 'all', resolved.items, { preserveOrder: true });
       showToast(`📲 已載入 QR 考卷共 ${resolved.items.length} 題，開始線上對答！`);
       return true;
     }
