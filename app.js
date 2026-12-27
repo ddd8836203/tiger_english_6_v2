@@ -35,7 +35,7 @@
     fullHistory: [],
     currentSubtab: 'reading',      // 'reading' | 'mistake' | 'quiz' | 'braingym'
     ttsSpeed: 1.0,                 // 1.0 | 0.8
-    sprintWeek: 'w16',             // 'w16' | 'w14' | 'w13' | 'w12' (首頁小考衝刺週次切換)
+    sprintWeek: 'w18',             // 'w18' | 'w16' | 'w14' | 'w13' | 'w12' (首頁小考衝刺週次切換)
     fontScale: '1.15',             // '1' | '1.15' | '1.3' | '1.45'
     readingLayout: 'split',        // 'split' (樣式 A 雙欄) | 'focus' (樣式 B 單欄逐句)
     warmPaper: false,              // 護眼暖紙底開關
@@ -104,7 +104,7 @@
     fontScale: 'tiger6_eng_font_scale',
     readingLayout: 'tiger6_eng_reading_layout',
     warmPaper: 'tiger6_eng_warm_paper',
-    sprintWeek: 'eng_sprint_week_v3'
+    sprintWeek: 'eng_sprint_week_v4'
   };
 
 
@@ -864,16 +864,16 @@
       state.readingLayout = (savedLayout === 'focus' || savedLayout === 'split') ? savedLayout : 'split';
       state.warmPaper = localStorage.getItem(GLOBAL_KEYS.warmPaper) === '1';
       const savedWeek = localStorage.getItem(GLOBAL_KEYS.sprintWeek);
-      if (savedWeek === 'w12' || savedWeek === 'w13' || savedWeek === 'w14' || savedWeek === 'w16') {
+      if (savedWeek === 'w12' || savedWeek === 'w13' || savedWeek === 'w14' || savedWeek === 'w16' || savedWeek === 'w18') {
         state.sprintWeek = savedWeek;
       } else {
-        state.sprintWeek = 'w16';
+        state.sprintWeek = 'w18';
       }
     } catch (e) {
       state.fontScale = '1.15';
       state.readingLayout = 'split';
       state.warmPaper = false;
-      state.sprintWeek = 'w16';
+      state.sprintWeek = 'w18';
     }
     applyDisplayPreferences();
   }
@@ -1624,9 +1624,53 @@
   // 小考週次衝刺註冊表 (未來新增 W17+ 僅需於此擴充)
   const SPRINT_WEEKS = [
     {
+      id: 'w18',
+      shortLabel: '🚨 W18 (12/30)',
+      badgeLabel: '🚨 下週三 12/30 (W18) *EL-3C 小考總衝刺',
+      title: 'Week 18 必考四大範圍（Grammar 3 U16–17＋Write Right 3 U8＋Spelling 外連）',
+      subtitle: '涵蓋 Reading with Writing 6 (Units 9–12) Spelling 外連特訓、Oxford Discover Grammar 3 (Unit 16 情緒介系詞 & Unit 17 動態介系詞，含 W16 真卷失分狙擊強化) 與 Write Right 3 (Unit 8 食譜步驟寫作與短文改錯)。',
+      mockUnitId: 'week18_all',
+      mockBtnLabel: '🚀 三科合一模擬大考',
+      reviewUnitId: 'tea_w16',
+      reviewBtnLabel: '📄 回顧 W16 真卷 U16/U17 弱點 (42/68)',
+      studySheetsBtnLabel: '📑 考前重點速查',
+      studySheets: [
+        {
+          id: 'wr3_u8',
+          label: '🍝 Write Right 3 U8 食譜背誦 & 改錯',
+          title: 'Write Right 3｜Unit 8：How to Make Spaghetti 重點整理（第 2 面即 U8）',
+          url: '六年級上/課本/04_Write_Right_3/WR3_U7_U8_背誦與考前重點_A4正反兩面.html'
+        },
+        {
+          id: 'u17',
+          label: '📘 Grammar 3 U17 重點',
+          title: 'Grammar 3｜Unit 17：Staying Safe 重點整理',
+          url: '六年級上/課本/02_Oxford_Discover_Grammar_3/ODG3_U17_考前重點整理_A4.html'
+        },
+        {
+          id: 'u16',
+          label: '📘 Grammar 3 U16 重點',
+          title: 'Grammar 3｜Unit 16：Food Facts 重點整理',
+          url: '六年級上/課本/02_Oxford_Discover_Grammar_3/ODG3_U16_考前重點整理_A4.html'
+        }
+      ],
+      units: [
+        {
+          externalUrl: 'https://ddd8836203.github.io/tiger_spelling_bee_6/',
+          icon: '🔤',
+          bookName: 'Reading with Writing 6 (Spelling)',
+          title: 'Units 9–12：前往 Spelling Bee 特訓 ↗',
+          subtitle: '另開新分頁前往 Tiger Spelling Bee 6 專屬練習網 ↗'
+        },
+        { bookId: 'gra3', unitId: 'gra3_16', icon: '📘', bookName: 'Oxford Discover Grammar 3', title: 'Unit 16：情緒介系詞 so / because（W16 狙擊強化）' },
+        { bookId: 'gra3', unitId: 'gra3_17', icon: '📘', bookName: 'Oxford Discover Grammar 3', title: 'Unit 17：動態介系詞四提示詞造句（W16 狙擊強化）' },
+        { bookId: 'wr3', unitId: 'wr3_8', icon: '🍝', bookName: 'Write Right 3', title: 'Unit 8：食譜步驟寫作 & 短文改錯' }
+      ]
+    },
+    {
       id: 'w16',
-      shortLabel: '🚨 W16 (12/16)',
-      badgeLabel: '🚨 下週三 12/16 (W16) *EL-3C 小考 Grammar 3 總衝刺',
+      shortLabel: '✅ W16 (12/16)',
+      badgeLabel: '✅ 第 16 週 12/16 (W16) *EL-3C 已考複習 & 真卷檢討',
       title: 'Week 16 必考四大範圍（Grammar 3 全攻克＋Spelling 外連）',
       subtitle: '涵蓋 Oxford Discover Grammar 3 (Unit 18 四大時態與 want/need/have to · Unit 17 動態介系詞造句 · Unit 16 情緒介系詞 so/because)；Reading with Writing 6 (Units 11–12) Spelling 請點首張卡片直達專屬單字網。',
       mockUnitId: 'week16_all',
@@ -1764,15 +1808,27 @@
   // 取得某課本下的單元列表 (Units List，涵蓋全書所有單元)
   function getUnitsForBook(bookId) {
     if (bookId === 'tea_midterm') {
+      const w18Unit = getMidtermDataUnit('WEEK18_ALL');
       const w16Unit = getMidtermDataUnit('WEEK16_ALL');
       const w14Unit = getMidtermDataUnit('WEEK14_ALL');
       const w13Unit = getMidtermDataUnit('WEEK13_ALL');
       const w12Unit = getMidtermDataUnit('WEEK12_ALL');
-      const w16Count = (w16Unit && w16Unit.quizzes) ? w16Unit.quizzes.length : 121;
-      const w14Count = (w14Unit && w14Unit.quizzes) ? w14Unit.quizzes.length : 157;
-      const w13Count = (w13Unit && w13Unit.quizzes) ? w13Unit.quizzes.length : 115;
-      const w12Count = (w12Unit && w12Unit.quizzes) ? w12Unit.quizzes.length : 183;
+      const w18Count = (w18Unit && w18Unit.quizzes) ? w18Unit.quizzes.length : 131;
+      const w16Count = (w16Unit && w16Unit.quizzes) ? w16Unit.quizzes.length : 131;
+      const w14Count = (w14Unit && w14Unit.quizzes) ? w14Unit.quizzes.length : 167;
+      const w13Count = (w13Unit && w13Unit.quizzes) ? w13Unit.quizzes.length : 120;
+      const w12Count = (w12Unit && w12Unit.quizzes) ? w12Unit.quizzes.length : 188;
       return [
+        {
+          id: 'week18_all',
+          bookId: 'tea_midterm',
+          title: '🚨 Week 18 (12/30 三) Grammar 3 U16–17＋Write Right 3 U8 三合一總複習模擬考',
+          desc: `Oxford Discover Grammar 3 (Unit 16 情緒介系詞 + Unit 17 動態介系詞，含 W16 狙擊強化) + Write Right 3 (Unit 8 食譜寫作與短文改錯)（共 ${w18Count} 題 KET-4D 實戰題）`,
+          week: 'W18',
+          badge: '🚨 Week 18 必考',
+          is_midterm: true,
+          is_week18: true
+        },
         {
           id: 'tea_w16',
           bookId: 'tea_midterm',
@@ -1786,10 +1842,10 @@
         {
           id: 'week16_all',
           bookId: 'tea_midterm',
-          title: '🚨 Week 16 (12/16 三) Grammar 3 三合一總複習模擬考',
+          title: '✅ Week 16 (12/16 三) Grammar 3 三合一總複習模擬考',
           desc: `Oxford Discover Grammar 3 (Unit 18 四大時態與 want/need/have to + Unit 17 動態介系詞 + Unit 16 情緒介系詞)（共 ${w16Count} 題 KET-4D 實戰題）`,
           week: 'W16',
-          badge: '🚨 Week 16 必考',
+          badge: '✅ Week 16 已考',
           is_midterm: true,
           is_week16: true
         },
@@ -1907,19 +1963,27 @@
     const WEEK13_UNIT_IDS = ['rw6_6', 'gra3_16', 'wr3_6'];
     const WEEK14_UNIT_IDS = ['od3_17', 'gra3_17', 'gra3_16', 'wr3_7'];
     const WEEK16_UNIT_IDS = ['gra3_18', 'gra3_17', 'gra3_16'];
+    const WEEK18_UNIT_IDS = ['gra3_16', 'gra3_17', 'wr3_8'];
     return list.map(u => {
       const isWeek12 = !!(u.is_week12 || WEEK12_UNIT_IDS.includes(u.unit_id));
       const isWeek13 = !!(u.is_week13 || WEEK13_UNIT_IDS.includes(u.unit_id));
       const isWeek14 = !!(u.is_week14 || WEEK14_UNIT_IDS.includes(u.unit_id));
       const isWeek16 = !!(u.is_week16 || WEEK16_UNIT_IDS.includes(u.unit_id));
-      let badge = isWeek16 ? '🚨 Week 16 必考' : (isWeek14 ? '✅ Week 14 已考' : (isWeek13 ? '✅ Week 13 已考' : (isWeek12 ? '✅ Week 12 必考' : (u.is_midterm ? '🔥 期中核心' : '📚 實力精熟'))));
+      const isWeek18 = !!(u.is_week18 || WEEK18_UNIT_IDS.includes(u.unit_id));
+      let badge = isWeek18 ? '🚨 Week 18 必考' : (isWeek16 ? '✅ Week 16 已考' : (isWeek14 ? '✅ Week 14 已考' : (isWeek13 ? '✅ Week 13 已考' : (isWeek12 ? '✅ Week 12 必考' : (u.is_midterm ? '🔥 期中核心' : '📚 實力精熟')))));
       const uNumMatch = u.unit_id.match(/_(\d+)$/);
-      if (isWeek16 && isWeek14 && isWeek12) {
-        badge = '🚨 Week 12–16 必考';
+      if (isWeek18 && isWeek16 && isWeek12) {
+        badge = '🚨 Week 12–18 必考';
+      } else if (isWeek18 && isWeek16) {
+        badge = '🚨 Week 16 & 18 必考';
+      } else if (isWeek18) {
+        badge = '🚨 Week 18 必考';
+      } else if (isWeek16 && isWeek14 && isWeek12) {
+        badge = '✅ Week 12–16 已考';
       } else if (isWeek16 && isWeek14) {
-        badge = '🚨 Week 14 & 16 必考';
+        badge = '✅ Week 14 & 16 已考';
       } else if (isWeek16) {
-        badge = '🚨 Week 16 必考';
+        badge = '✅ Week 16 已考';
       } else if (isWeek14 && isWeek13 && isWeek12) {
         badge = '✅ Week 12–14 必考';
       } else if (isWeek14) {
@@ -1946,7 +2010,8 @@
         is_week12: isWeek12,
         is_week13: isWeek13,
         is_week14: isWeek14,
-        is_week16: isWeek16
+        is_week16: isWeek16,
+        is_week18: isWeek18
       };
     });
   }
@@ -1990,6 +2055,9 @@
   // 取得某單元之單字庫清單 (7 大錨點單字卡)
   function getVocabsForUnit(bookId, unitId) {
     if (!window.ENGLISH_DATA || !window.ENGLISH_DATA.vocabulary) return [];
+    if (unitId === 'week18_all') {
+      return window.ENGLISH_DATA.vocabulary.filter(v => v.is_week18 || ['gra3_16', 'gra3_17', 'wr3_8'].includes(v.unit_id));
+    }
     if (unitId === 'week16_all') {
       return window.ENGLISH_DATA.vocabulary.filter(v => v.is_week16 || ['gra3_18', 'gra3_17', 'gra3_16'].includes(v.unit_id));
     }
@@ -2044,6 +2112,9 @@
   // 取得某單元之文法焦點清單
   function getGrammarForUnit(bookId, unitId) {
     if (!window.ENGLISH_DATA || !window.ENGLISH_DATA.grammar) return [];
+    if (unitId === 'week18_all') {
+      return window.ENGLISH_DATA.grammar.filter(g => g.is_week18 || ['gra3_16', 'gra3_17', 'wr3_8'].includes(g.unit_id));
+    }
     if (unitId === 'week16_all') {
       return window.ENGLISH_DATA.grammar.filter(g => g.is_week16 || ['gra3_18', 'gra3_17', 'gra3_16'].includes(g.unit_id));
     }
@@ -2072,8 +2143,8 @@
 
   // 取得某單元之課文清單 (優先取完整課文，若來自 MIDTERM_DATABASE 則自動組合句子)
   function getPassagesForUnit(bookId, unitId) {
-    if (unitId === 'week16_all' || unitId === 'week14_all' || unitId === 'week13_all' || unitId === 'week12_all') {
-      const targetId = unitId === 'week16_all' ? 'WEEK16_ALL' : (unitId === 'week14_all' ? 'WEEK14_ALL' : (unitId === 'week13_all' ? 'WEEK13_ALL' : 'WEEK12_ALL'));
+    if (unitId === 'week18_all' || unitId === 'week16_all' || unitId === 'week14_all' || unitId === 'week13_all' || unitId === 'week12_all') {
+      const targetId = unitId === 'week18_all' ? 'WEEK18_ALL' : (unitId === 'week16_all' ? 'WEEK16_ALL' : (unitId === 'week14_all' ? 'WEEK14_ALL' : (unitId === 'week13_all' ? 'WEEK13_ALL' : 'WEEK12_ALL')));
       const comp = getMidtermDataUnit(targetId);
       if (!comp || !comp.passages) return [];
       return comp.passages.map((p, idx) => ({
@@ -2141,6 +2212,10 @@
   }
 
   function getMistakesForUnit(bookId, unitId) {
+    if (unitId === 'week18_all') {
+      const w18 = getMidtermDataUnit('WEEK18_ALL');
+      return (w18 && w18.mistake_buster) ? w18.mistake_buster : [];
+    }
     if (unitId === 'week16_all') {
       const w16 = getMidtermDataUnit('WEEK16_ALL');
       return (w16 && w16.mistake_buster) ? w16.mistake_buster : [];
@@ -2182,6 +2257,14 @@
 
   // 取得某單元之測驗題庫清單 (支援全題庫 + 考券真題)
   function getQuizzesForUnit(bookId, unitId) {
+    if (unitId === 'week18_all') {
+      const w18 = getMidtermDataUnit('WEEK18_ALL');
+      if (w18 && w18.quizzes && w18.quizzes.length > 0) return w18.quizzes;
+      if (window.ENGLISH_DATA && window.ENGLISH_DATA.quizzes) {
+        return window.ENGLISH_DATA.quizzes.filter(q => q.is_week18 || ['gra3_16', 'gra3_17', 'wr3_8'].includes(q.unit_id));
+      }
+      return [];
+    }
     if (unitId === 'week16_all') {
       const w16 = getMidtermDataUnit('WEEK16_ALL');
       if (w16 && w16.quizzes && w16.quizzes.length > 0) return w16.quizzes;
@@ -4794,8 +4877,9 @@
       const w13 = getQuizzesForUnit('tea_midterm', 'week13_all');
       const w14 = getQuizzesForUnit('tea_midterm', 'week14_all');
       const w16 = getQuizzesForUnit('tea_midterm', 'week16_all');
+      const w18 = getQuizzesForUnit('tea_midterm', 'week18_all');
       const seen = new Set();
-      [...teaReview, ...w12, ...w13, ...w14, ...w16].forEach(q => {
+      [...teaReview, ...w12, ...w13, ...w14, ...w16, ...w18].forEach(q => {
         if (q && (!q.id || !seen.has(q.id))) {
           if (q.id) seen.add(q.id);
           basePool.push(q);

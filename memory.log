@@ -1,11 +1,11 @@
 # 專案執行對話與歷程完整記憶檔 (memory.log)
 
 ⚡ 0. 當下狀態快照 (TL;DR Current Snapshot)
-- **最後更新**：2026-12-20
-- **最新里程碑**：**階段三十二 (`#MEM-32`) 上線 `BoardSortCore v1.0.0`（`shared_board_sort/board_sort_core.js`，SHA-256 `db16bff9b9c5`，key `g6_english_board_sort`）熱力題盤三態排序＋佇列連動（抽屜排序＋`_origNo`＋佇列重排），並同步 `verify_phase_14.js` 與靜態資源版號至 `?v=20261220_1`**（前序已完成 `PrintQRCore v1.1.0` 與 Phase 14 Week 16 Grammar 3 三單元總衝刺）。
-- **嚴禁回退清單**：不可回退 `BoardSortCore v1.0.0`（`g6_english_board_sort`）、抽屜排序＋`_origNo`＋佇列重排、`verify_phase_14.js` `?v=20261220_1` 版號斷言同步、`PrintQRCore v1.1.0` 及 `eng_sprint_week_v3`。
-- **最近一次上線**：GitHub `https://github.com/ddd8836203/tiger_english_6_v2`（當前位於本機 `feat/w16-grammar3-sprint`，基準 Tag `pre-w16-grammar3-sprint`，待使用者確認後合併 `main` 並推送）。
-- **Next Actions**：待使用者確認後合併 `feat/w16-grammar3-sprint` 至 `main` 並執行 `git push`。
+- **最後更新**：2026-12-27
+- **最新里程碑**：**階段三十五 (`#MEM-35`) Phase 16 完成 Week 18 (12/30 三) 衝刺膠囊、新建 `WR3_U08` (36 題)、W16 狙擊強化 `ODG3_U16` (50 題) & `ODG3_U17` (45 題)、`WEEK18_ALL=131` 與 `eng_sprint_week_v4` (`?v=20261227_w18`)**。
+- **嚴禁回退清單**：不可回退 `BoardSortCore v1.0.0`（`g6_english_board_sort`）、`PrintQRCore v1.2.0`（保留 `Part I~III` 與 `printedIds`）、掃碼保序鎖（`quizPreserveOrder: true`、`.bsc-locked-note`）、`MistakeSyncCore v1.0.0` (`?v=20261227_1`)、`tea_w16` 單週真卷 `unit_custom` 1:1 列印路由、`WEEK12_ALL` 71 單字不變量及 `eng_sprint_week_v4` (`w18 -> w16 -> w14 -> w13 -> w12`)。
+- **最近一次上線**：GitHub `https://github.com/ddd8836203/tiger_english_6_v2`（當前位於本機 `main`，還原 Tag `pre-w18-sprint`，未執行 `git push`）。
+- **Next Actions**：待使用者開啟 Chrome 遠端偵錯補做 `1080×680` / `390×844` 實機瀏覽器驗收後，確認執行 `git push`。
 
 ---
 
@@ -42,6 +42,9 @@
 - [#MEM-30] 階段三十 (2026-12-13)：Phase 14 Week 16 (12/16 三) Grammar 3 三單元總衝刺、W14 真卷文法閉環、Spelling Bee 外連與 2 份單頁 A4 重點整理（`WEEK16_ALL=121`, `?v=20261213_p14`）。
 - [#MEM-31] 階段三十一 (2026-12-16)：升級 `PrintQRCore v1.1.0`（SHA-256 `c324144a74cad6f6a518d30ae8ac785f23a67b731943fb7afecc55870fa6aba8`）、A4 出卷 `typeFilter` 四題型複選聯集、副標題 `＋` 串接標籤與 `verify_phase_14.js` 版號同步（`?v=20261216_1`）。
 - [#MEM-32] 階段三十二 (2026-12-20)：上線 `BoardSortCore v1.0.0`（`shared_board_sort/board_sort_core.js`，SHA-256 `db16bff9b9c5`，key `g6_english_board_sort`）熱力題盤三態排序＋佇列連動、抽屜排序＋`_origNo`＋佇列重排，並同步 `verify_phase_14.js` 與版號至 `?v=20261220_1`。
+- [#MEM-33] 階段三十三 (2026-12-20)：Phase 15 Week 16 真卷 (`IMG_4508/4509`, `42/68 = 61%`) 1:1 還原重寫 (`tea_w16`) 與單週真卷 A4 完整分段列印上線（`?v=20261220_2`）。
+- [#MEM-34] 階段三十四 (2026-12-21)：Phase B 完成 `PrintQRCore v1.2.0` 同步（保留既有 `Part I~III` 與 `printedIds`）與 `BoardSortCore` 掃碼保序鎖（`quizPreserveOrder: true`、`.bsc-locked-note` 不覆寫 `g6_english_board_sort`、`?v=20261221_1`）。
+- [#MEM-35] 階段三十五 (2026-12-27)：Phase 16 完成 Week 18 (12/30 三) 衝刺膠囊（`eng_sprint_week_v4`）、新建 `WR3_U08` (36 題 / 14 字 / 12 抓錯)、W16 狙擊強化 `ODG3_U16` (50 題 / 19 抓錯) & `ODG3_U17` (45 題 / 14 抓錯)、`WEEK18_ALL=131` 與 `verify_phase_1/2/3/15/16.js` 全 PASS（`?v=20261227_w18`，未 push）。
 
 ---
 
@@ -673,3 +676,36 @@
 - **抽屜排序、`_origNo` 與佇列重排**：於熱力題盤抽屜實作三態排序，保留每題原始題號 `_origNo` 並同步重排作答佇列，確保切換排序模式後題序與作答流程一致。
 - **防快取與驗證同步**：資源防快取版號推進至 `?v=20261220_1`，同步更新 `verify_phase_14.js` 版號斷言。
 - **嚴禁回退項**：不得移除 `BoardSortCore v1.0.0`（`g6_english_board_sort`）、抽屜排序與 `_origNo` 保留、佇列重排連動或破壞 `verify_phase_14.js` 版號同步。
+
+---
+
+### [#MEM-33] 33. 階段三十三 (2026-12-20)：Phase 15 Week 16 真卷 (`IMG_4508/4509`, `42/68 = 61%`) 數位化與 1:1 A4 完整列印 (`?v=20261220_2`)
+- **考卷與資料**：轉正 `IMG_4508.jpg` (Page 33) & `IMG_4509.jpg` (Page 34)，產出四層分離 MD 與更新 `00_Overview_歷史考券.md`（16 頁）；新建 `data/exams/tea_w16.js`（Part A 16 聽寫零洩漏 + Part B 4 + Part C 4 + Part D 5 = 29 題，16 關抓錯 `MB_TEA_W16_*`，2 篇示範解答與診斷），經 `build_exam_bank.js` 冪等併入 `TEA_QUIZ_REVIEW`（211 題 / 106 抓錯）。
+- **前台與列印修復**：於 `app.js` 新增 `tea_w16` 單元卡並將 `SPRINT_WEEKS` (`w16`) 的 `reviewUnitId` 指向 `tea_w16`；修正單週真卷 `tea_w*` 點擊 `🖨️ 印卷` 一律走 `unit_custom`（重置 `typeFilter='ALL'`）且不截斷題數，搭配 `groupHandByPart`／`twoLinesForRewrite` 與 `style.css` 的 `.print-part-box`／`.print-word-bank`／`.print-write-line`，1:1 輸出 29 題＋3 段標題＋2 個 Word Bank＋26 條手寫線＋真實 QR Code。
+- **驗證與收尾**：`verify_phase_1/2/3/14/15.js` 全數 `0 failure(s)`；`browser` 子代理於 `1280×800` 驗證 Console `0` Error、29 題學生版無洩漏、教師解答版紅字完整與 QR SVG 正常渲染；已停用臨時伺服器並清除 `./temp/`。
+- **嚴禁回退項**：不得破壞單週真卷 `unit_custom` 1:1 列印路由、`tea_w16` 聽寫零洩漏或覆蓋既有 `board_sort_core.js` 未提交修改。
+
+---
+
+### [#MEM-34] 34. 階段三十四 (2026-12-21)：Phase B `PrintQRCore v1.2.0` 同步與 `BoardSortCore` 掃碼保序鎖 (`?v=20261221_1`)
+- **列印同步與版面保留**：完成 `PrintQRCore v1.2.0` 同步更新，完整保留既有 `Part I~III` 分段列印版面與 `printedIds` 實印順序收集機制；靜態資源防快取版號推進至 `?v=20261221_1`。
+- **`BoardSortCore` 掃碼保序鎖**：掃碼（Deep Link 保序開考）進入測驗時啟用 `quizPreserveOrder: true` 鎖定實印題序，並顯示 `.bsc-locked-note` 鎖序提示，嚴格不覆寫既有 `localStorage['g6_english_board_sort']`。
+- **驗收與註記**：`verify_phase_1.js`、`verify_phase_2.js`、`verify_phase_3.js`、`verify_phase_14.js`、`verify_print_phase_b.js --only=eng6` 及 Chrome `test1` 實機驗證全數 PASS；註記 `verify_phase_13.js` 5 項舊斷言失敗屬 W16 既有漂移，本階段未觸碰任何 W16 進行中檔案。
+
+- [#MEM-20261227-SYNC] 導入 `MistakeSyncCore v1.0.0` 根治跨裝置錯題復活與污染（`verify_all_mistake_sync.js` 14/14 PASS，未 push）。
+
+### [#MEM-20261227-SYNC] 全體系錯題雲端同步根治結案 (2026-12-27)
+- 依 `/Users/shun/AI/plans/PLAN_sync_unification.md` 完成 `MistakeSyncCore v1.0.0`（SHA-256 `8a9ddd092a3f`，`?v=20261227_1`）導入與四重防污染守衛。
+- 摘要：接入 `mistake_sync_core.js?v=20261227_1`，修正 `saveState(autoPushCloud, preservedUpdatedAt)` 時間戳保真（杜絕開啟網頁即洗寫 `Date.now()` 倒灌），並改用 `mistakeState` 墓碑 CRDT。（保留所有 W16 未提交工作檔）
+- 驗證：`verify_core.js` 16/16、`verify_all_mistake_sync.js` 14/14 PASS；本機瀏覽器 `test1` 抽驗 Console 0 Error 且真實雲端 `g6_science_users/test1` 自動升級保真 `updatedAt`。
+
+---
+
+### [#MEM-35] 35. 階段三十五 (2026-12-27)：Phase 16 Week 18 (12/30 三) 衝刺膠囊、WR3 U8 建置與 Grammar 3 U16–17 W16 弱點強化 (`?v=20261227_w18`)
+- **素材與雙層 MD**：建立還原 Tag `pre-w18-sprint`（保留工作區既有 Phase 15 `tea_w16` 未提交檔案）；用 macOS Swift + PDFKit 從 `Write right 3_05_08.pdf` 抽出 `wr3_u5_pdf_p25~32.png`（p.62–69），目視核對無誤後撰寫 `Unit_08_How_to_Make_Spaghetti.md`。
+- **三路平行模組**：
+  - `data/units/wr3_u08.js` (`WR3_U08`, `wr3_8`, `is_week18: true`)：36 題（10 零洩漏聽寫 + 14 選擇 + 12 手寫）/ 14 字彙 / 4 文法卡 / 3 段落 / 12 抓錯 / 18 `visualBlock`。
+  - `data/units/odg3_u16.js` (`is_week18: true`)：只增不刪（`vocab` 鎖定 12），追加 5 題 W16 Part B 狙擊題 + 3 抓錯 → 50 題 / 19 抓錯。
+  - `data/units/odg3_u17.js` (`is_week18: true`)：只增不刪（`vocab` 鎖定 12），追加 5 題 W16 Part C 狙擊題 + 3 抓錯 → 45 題 / 14 抓錯。
+- **編譯與前台**：`build_exam_bank.js` 連跑 2 次冪等一致（`WEEK18_ALL=131`, `WEEK12_ALL=188` [71 字彙], `ENGLISH_DATA=1,933` 題）；`app.js` 首位新增 `w18` 預設膠囊（`eng_sprint_week_v4`、`w16` 降標為 `✅ W16 (12/16)`、Spelling Bee 外連、直掛 3 份既有 A4 重點單），`index.html` 推進 `?v=20261227_w18`。
+- **驗證紀錄**：`verify_phase_1/2/3/15/16.js` 全數 `0 failure(s)`（1,933 題 helper 渲染 0 錯）。實機瀏覽器驗收因 `chrome_devtools` MCP 讀取 `DevToolsActivePort` 遭遇 `EPERM: operation not permitted`，暫未完成雙解析度目視截圖，待使用者開啟 Chrome 遠端偵錯後補測。

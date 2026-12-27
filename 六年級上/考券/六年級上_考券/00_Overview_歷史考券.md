@@ -1,13 +1,13 @@
 # 國小六年級上學期 英語歷史考券總綱與數位化清冊 (00_Overview_歷史考券.md)
-建立日期：2026-10-19（最後更新：2026-12-13，納入 Week 14 雙頁真卷）
-資料來源：岱崙美語 (Tiger English Academy) 3C Quiz 歷史實體考卷（共 14 頁實拍圖）
+建立日期：2026-10-19（最後更新：2026-12-20，納入 Week 16 雙頁真卷）
+資料來源：岱崙美語 (Tiger English Academy) 3C Quiz 歷史實體考卷（共 16 頁實拍圖）
 受測學生：Rex
 數位化規範：四層筆跡嚴格分離架構 (Four-Layer Decoupled Architecture)
 
 ================================================================================
 目錄導覽 (Overview Index)
 ================================================================================
-一、14 頁考券全景清查與跳轉索引
+一、16 頁考券全景清查與跳轉索引
 二、四層筆跡分離標準定義 (Four Layers Standard)
 三、學生歷史成績與失分盲點總矩陣 (Error Diagnostics Matrix)
 四、後續教研應用：AI 針對性測驗出題與錯題狙擊器 (Mistake Buster)
@@ -15,7 +15,7 @@
 
 ---
 
-## 一、14 頁考券全景清查與跳轉索引
+## 一、16 頁考券全景清查與跳轉索引
 
 | 週次 | 頁碼 | 原始影像檔 | 考查教材與大題板塊 | 學生得分 | 得分率 | 獨立四層分離 MD 檔案連結 |
 |:---:|:---:|:---:|:---|:---:|:---:|:---|
@@ -33,6 +33,8 @@
 | **Week 12** | Page 26 | `IMG_4386.HEIC` / `.jpg` | Write Right 3 U6 歷史人物提綱傳記寫作 (Leonardo da Vinci; 全卷 38/46) | 18 / 20 | **90.0%** | [考券_六上_Week12_Page26.md](file:///c:/@植善課業/AI/英語學習網頁/六年級上/考券/六年級上_考券/考券_六上_Week12_Page26.md) |
 | **Week 14** | Page 29 | `IMG_4480.HEIC` / `.jpg` | Discover 3 U17 單字聽寫 (18題, 18/18) + Grammar 3 U17 移動介系詞造句 (4題, 15.5/16) | 33.5 / 34 | **98.5%** | [考券_六上_Week14_Page29.md](file:///Users/shun/AI/英語學習網頁/六年級上/考券/六年級上_考券/考券_六上_Week14_Page29.md) |
 | **Week 14** | Page 30 | `IMG_4481.HEIC` / `.jpg` | Grammar 3 U16 形容詞介系詞+so造句 (4題, 14/16) + Write Right 3 U7 慰問卡寫作 (18/20; 全卷 65.5/70, Bonus +5) | 32 / 36 | 88.9% | [考券_六上_Week14_Page30.md](file:///Users/shun/AI/英語學習網頁/六年級上/考券/六年級上_考券/考券_六上_Week14_Page30.md) |
+| **Week 16** | Page 33 | `IMG_4508.HEIC` / `.jpg` | RWW6 U11&12 單字聽寫 (16題, 10/16) + Grammar 3 U16 形容詞介系詞+because/so造句 (4題, 10/16) | 20 / 32 | **62.5%** | [考券_六上_Week16_Page33.md](file:///Users/shun/AI/英語學習網頁/六年級上/考券/六年級上_考券/考券_六上_Week16_Page33.md) |
+| **Week 16** | Page 34 | `IMG_4509.HEIC` / `.jpg` | Grammar 3 U17 移動介系詞造句 (4題, 6/16) + Grammar 3 U18 want/need/have to 造句 (5題, 16/20; 全卷 42/68, 61%) | 22 / 36 | **61.1%** | [考券_六上_Week16_Page34.md](file:///Users/shun/AI/英語學習網頁/六年級上/考券/六年級上_考券/考券_六上_Week16_Page34.md) |
 
 ---
 
@@ -79,6 +81,11 @@
    - **位移介系詞誤搭靜態 `be` 動詞 (`ENG_STATIC_BE_FOR_MOVEMENT`)**：寫出 `The cat is into the box`，忘記移動介系詞須配合動態動詞（`jumps into`）。
    - **不定詞 `to` 與助動詞 `does` 遺漏 (`ENG_INFINITIVE_TO_OMISSION` / `ENG_DO_SUPPORT_OMISSION`)**：受提綱精簡字誘導，漏寫 `needs to go to the other side` 之 `to` 與 `to the`、`want you to come back` 之 `to come`，以及一般動詞否定句 `ankle not hurt` 漏補 `does`（應 `does not hurt`）。
    - **介系詞搭配與形音近拼寫 (`ENG_PREP_COLLOCATION` / `TRAP_SPELLING_*`)**：誤寫 `disappointed by`（應 `with`）、`curious of`（應 `about`）；拼字誤換 `heal`（應 `hail`）、`dophin`（應 `dolphin`）、`coast`（應 `cast`）、`bough`（應 `bought`）；另慰問卡稱謂未審題誤寫 `Hi Gary!`（題幹對象為 `Edward`）。
+7. **Week 16 高風險失分警示群組（Page 33–34 實卷診斷，42/68 = 61%）**：
+   - **RWW6 Units 11–12 單字拼寫崩盤 (`10/16`)**：錯拼 `Amzon Jungal`（`Amazon jungle`）、`pirimide`（`pyramid`）、`Aantartica`（`Antarctica`）、`cotra`（`culture`）、`carency`（`currency`）、`nathinol park`（`national park`）、`ditermind`（`determined`）；另 #14 寫出形音近錯字 `button`（應為 `bottom`）。
+   - **Grammar 3 U17 移動介系詞大失分 (`6/16`)**：第 1–4 題反覆出現漏用指定提示詞（`get away`、`open door`、`escape`）、第三人稱單數漏 `-s`（`The bird fly`、`My grandma turn`、`she drive`）以及因果句語意矛盾（`turn back home from her home`）。
+   - **Grammar 3 U16 形容詞介系詞與因果連接詞 (`10/16`)**：寫出 `kind at you`（應 `nice of you`）、`worred by`（應 `worried about` 且漏原因子句）、`An astronomers ares`（複數禁 `An` 且應 `are`）、`because/so` 邏輯倒置。
+   - **Grammar 3 U18 時態一致與不可數／搭配詞 (`16/20`)**：主句過去式而從屬子句忘記同步轉過去式（`had to ... tell` → `told`、`wanted ... he want` → `wanted`）；不可數 `work` 誤配 `many`（應 `a lot of work`）；`write homework` 搭配錯誤（應 `do homework`）；`teacher` 漏 `a`（`techer`）。
 
 ---
 

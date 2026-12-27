@@ -1,16 +1,15 @@
 # 教材與題庫資產清冊 (source_manifest.log)
 
 ⚡ 0. 當下狀態快照 (TL;DR Current Snapshot)
-- **最後更新**：2026-12-13
-- **總資產狀態**：**Phase 14 已完成並通過 `verify_phase_1/2/3/14.js` 驗收（`MIDTERM_DATABASE` 25 單元、`ENGLISH_DATA` 46 單元 / 737 單字 / 109 文法 / 177 段落 / 1,887 題庫，`WEEK12_ALL=183`、`WEEK13_ALL=115`、`WEEK14_ALL=157`、`WEEK16_ALL=121`、`TEA_QUIZ_REVIEW=182/90`，全庫 1,887 題渲染 0 錯誤與聽寫零洩漏）**。
-- **本周必考清單 (Week 16 Quiz, 12/16 三, \*EL-3C)**：
-  1. `RWW6_U11_12`: Reading with Writing 6 (Units 11 & 12 : Spelling) — `[🔗 外連至 Tiger Spelling Bee 6]` (`https://ddd8836203.github.io/tiger_spelling_bee_6/`)
-  2. `ODG3_U18`: Oxford Discover Grammar 3 U18 *Exciting Expeditions* — `[✅ Phase 14 新建]` (`gra3_18`, 12 字彙 / 4 文法卡 / 3 段落 / 12 抓錯 / **36 題**：6 聽寫 + 16 選擇 + 14 手寫含四大時態與 3C 造句 / 25 `visualBlock`)
-  3. `ODG3_U17`: Oxford Discover Grammar 3 U17 *Staying Safe* — `[✅ Phase 14 W16 校正升級]` (`gra3_17`, 12 字彙 / 3 文法卡 / 3 段落 / 11 抓錯 / **40 題**：新增 6 題 W14 Part B 同款動態介系詞提示詞造句 + 3 抓錯 / 23 `visualBlock`)
-  4. `ODG3_U16`: Oxford Discover Grammar 3 U16 *Food Facts* — `[✅ W12+W13+W14+W16 四週共用]` (`gra3_16`, 12 字彙保留不變 / 4 文法卡 / 3 段落 / 16 抓錯 / **45 題**：新增 6 題 W14 Part C 同款 `... + so ...` 造句 + 3 抓錯 / 26 `visualBlock`)
-  5. `tea_w14`: Week 14 真卷 Grammar 3 閉環 (`65.5/70`) — `[✅ Phase 14 新建]` (Part B+C **8 題**重測 + **14 題** Part B/C/D 共通文法抓錯 + 2 篇診斷，0 題 Spelling)
-- **補抽圖檔與考前 A4**：從 `Oxford Discover Grammar 3.pdf` 補抽 `odg3_pdf_p082.png` (p.92) & `odg3_pdf_p083.png` (p.93)；轉檔 `IMG_4480/4481.jpg`；產出 `ODG3_U18_考前重點整理_A4.html` 與 `ODG3_W16_U16_U17_U18_考前總檢核表_A4.html`。
-- **Next Actions**：待使用者確認後合併 `feat/w16-grammar3-sprint` 至 `main` 並推至 GitHub。
+- **最後更新**：2026-12-27
+- **總資產狀態**：**Phase 16 Week 18 整合完成並通過 `verify_phase_1/2/3/15/16.js`（`MIDTERM_DATABASE` 27 單元、`ENGLISH_DATA` 47 單元 / 751 單字 / 113 文法 / 180 段落 / 1,933 題庫，`WEEK12_ALL=188` [71 單字], `WEEK13_ALL=120`, `WEEK14_ALL=167`, `WEEK16_ALL=131`, `WEEK18_ALL=131`, `TEA_QUIZ_REVIEW=211/106`，全庫聽寫零洩漏）**。
+- **本周必考清單 (Week 18 Quiz, 12/30 三, \*EL-3C)**：
+  1. `RWW6_U09_12`: Reading with Writing 6 (Units 9–12 : Spelling) — `[🔗 外連至 Tiger Spelling Bee 6]` (`https://ddd8836203.github.io/tiger_spelling_bee_6/`)
+  2. `ODG3_U16`: Oxford Discover Grammar 3 U16 *Food Facts* — `[✅ W16 弱點狙擊強化]` (`gra3_16`, 12 字彙鎖定 / 4 文法卡 / 3 段落 / 19 抓錯 / **50 題** / 31 `visualBlock`)
+  3. `ODG3_U17`: Oxford Discover Grammar 3 U17 *Staying Safe* — `[✅ W16 弱點狙擊強化]` (`gra3_17`, 12 字彙鎖定 / 3 文法卡 / 3 段落 / 14 抓錯 / **45 題** / 28 `visualBlock`)
+  4. `WR3_U08`: Write Right 3 U8 *How to Make Spaghetti* (p.62–69) — `[✅ Phase 16 新建]` (`wr3_8`, 14 字彙 / 4 文法卡 / 3 段落 / 12 抓錯 / **36 題**：10 聽寫 + 14 選擇 + 12 手寫 / 18 `visualBlock`)
+- **補抽圖檔與既有 A4**：從 `Write right 3_05_08.pdf` 抽出 `wr3_u5_pdf_p25.png` ~ `wr3_u5_pdf_p32.png`（課本 p.62–69）；`studySheets` 直掛 `WR3_U7_U8_背誦與考前重點_A4正反兩面.html`、`ODG3_U17_考前重點整理_A4.html`、`ODG3_U16_考前重點整理_A4.html`。
+- **Next Actions**：使用者開啟 Chrome 遠端偵錯補做實機驗收後，確認推送 `main`。
 
 ---
 
@@ -23,6 +22,8 @@
 - [#MAN-6] Phase 12 (2026-11-22) Week 12 真卷數位化、`RWW6_U06` 段落盲聽與 W12/W13 模擬考全面校正清冊：產出 `IMG_4385/4386.jpg`、四層 MD、`tea_w12.js`、`rww6_u06.js` 與升級版 `odg3_u16`/`wr3_u06`/`space_ch06`（`WEEK12_ALL=174`, `WEEK13_ALL=106`）。
 - [#MAN-7] Phase 13 (2026-11-28) Week 14 四單元資產、WR3 p.60–61 補抽圖與 `OD3_U17` 20 字唯讀對齊清冊：補抽 `wr3_u5_pdf_p23~24.png`，新建 `od3_u17.js` / `odg3_u17.js` / `wr3_u07.js` 與雙層 MD，升級 `odg3_u16.js` 至 39 題（`WEEK14_ALL=145`）。
 - [#MAN-8] Phase 14 (2026-12-13) Week 16 Grammar 3 三單元、ODG3 p.92–93 補抽圖、W14 真卷文法閉環與 2 份單頁 A4 重點整理清冊：補抽 `odg3_pdf_p082~083.png`、轉檔 `IMG_4480/4481.jpg`，新建 `odg3_u18.js` (36 題) 與 `tea_w14.js` (8 重測 / 14 抓錯)，升級 `odg3_u17.js` (40 題) & `odg3_u16.js` (45 題) 並產出兩份單頁 A4 HTML。
+- [#MAN-9] Phase 15 (2026-12-20) Week 16 真卷 Page 33–34 (`IMG_4508/4509`, `42/68`) 數位化資產清冊：轉正兩張 3024×4032 JPEG，產出四層分離 `考券_六上_Week16_Page33.md` / `Page34.md`、`data/exams/tea_w16.js`（29 題 / 16 抓錯 / 2 篇診斷）並更新 `00_Overview_歷史考券.md`（共 16 頁）。
+- [#MAN-10] Phase 16 (2026-12-27) Week 18 WR3 U8 全套抽圖、雙層 MD 與 U16/U17 弱點強化清冊：抽出 `wr3_u5_pdf_p25~32.png` (p.62–69)，新建 `Unit_08_How_to_Make_Spaghetti.md` 與 `data/units/wr3_u08.js` (36Q/14V/12MB)，強化 `odg3_u16.js` (50Q/19MB) 與 `odg3_u17.js` (45Q/14MB)（`WEEK18_ALL=131`, 全庫 1,933 題）。
 
 ---
 
@@ -128,3 +129,20 @@
   - `data/exams/tea_w14.js`：只收 Grammar 3（Part B 4 + Part C 4 = **8 題**重測）+ **14 題** Part B/C/D 共通文法抓錯 + 2 篇診斷（0 題 Spelling）。
 - **單頁 A4 考前重點整理**：`02_Oxford_Discover_Grammar_3/ODG3_U18_考前重點整理_A4.html` 與 `ODG3_W16_U16_U17_U18_考前總檢核表_A4.html`。
 - **編譯總量 (`v2.7.0-week16-4d`)**：`MIDTERM_DATABASE` 25 單元（`WEEK12_ALL=183`, `WEEK13_ALL=115`, `WEEK14_ALL=157`, `WEEK16_ALL=121`, `TEA_QUIZ_REVIEW=182/90`）；`ENGLISH_DATA` 46 單元 / 737 單字 / 109 文法 / 177 段落 / **1,887** 題庫。
+
+---
+
+### [#MAN-9] 九、Phase 15 (2026-12-20) Week 16 真卷 Page 33–34 (`42/68`) 資產清冊
+- **實卷影像轉正**：`六年級上/考券/六年級上_考券/preview_jpg/IMG_4508.jpg` (Page 33, 3024×4032) & `IMG_4509.jpg` (Page 34, 3024×4032)。
+- **四層分離 MD**：`考券_六上_Week16_Page33.md` (Part A 10/16 + Part B 10/16) 與 `考券_六上_Week16_Page34.md` (Part C 6/16 + Part D 16/20)，更新 `00_Overview_歷史考券.md` 至 16 頁。
+- **模組資料**：`data/exams/tea_w16.js`（16 零洩漏 `spelling_listen` + 4 Part B + 4 Part C + 5 Part D = **29 題**，16 關紅筆抓錯 `MB_TEA_W16_*`，2 篇示範解答與失分診斷），冪等併入 `TEA_QUIZ_REVIEW`（總計 **211 題 / 106 抓錯**）。
+
+---
+
+### [#MAN-10] 十、Phase 16 (2026-12-27) Week 18 資產清冊（WR3 U8 ＋ ODG3 U16/U17 狙擊強化）
+- **補抽原圖**：從 `Write right 3_05_08.pdf`（共 42 頁）以 Swift + PDFKit 抽出 `04_Write_Right_3/images/wr3_u5_pdf_p25.png` ~ `wr3_u5_pdf_p32.png`（對應課本 p.62–69，每張 1.8MB–2.7MB）。
+- **雙層 MD 與單元模組**：
+  - `04_Write_Right_3/Unit_08_How_to_Make_Spaghetti.md` + `data/units/wr3_u08.js` (`WR3_U08`, `wr3_8`, `is_week18: true`)：14 字彙、3 段落、4 文法卡、12 抓錯、**36 題**（10 零洩漏聽寫 + 14 選擇 + 12 手寫 / 18 `visualBlock`）。
+  - `data/units/odg3_u16.js` (`is_week18: true`)：保留 12 字彙與既有 45 題 / 16 抓錯，追加 5 題 W16 Part B 狙擊題 + 3 抓錯 → **50 題 / 19 抓錯 / 31 `visualBlock`**。
+  - `data/units/odg3_u17.js` (`is_week18: true`)：保留 12 字彙與既有 40 題 / 11 抓錯，追加 5 題 W16 Part C 狙擊題 + 3 抓錯 → **45 題 / 14 抓錯 / 28 `visualBlock`**。
+- **編譯總量 (`v2.8.0-week18-4d`)**：`MIDTERM_DATABASE` 27 單元（`WEEK12_ALL=188` [71 字彙], `WEEK13_ALL=120`, `WEEK14_ALL=167`, `WEEK16_ALL=131`, `WEEK18_ALL=131`, `TEA_QUIZ_REVIEW=211/106`）；`ENGLISH_DATA` 47 單元 / 751 單字 / 113 文法 / 180 段落 / **1,933** 題庫。

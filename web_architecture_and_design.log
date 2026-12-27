@@ -1,10 +1,10 @@
 # 六年級英語特訓網頁 — 詳細設計架構、目標與設計原因 (web_architecture_and_design.log)
 
 ⚡ 0. 當下狀態快照 (TL;DR Current Snapshot)
-- **最後更新**：2026-12-20
-- **架構版本**：Zero-Build Vanilla SPA (`v2.7.0-week16-4d` — **Phase 14 Week 16 Grammar 3 三單元衝刺＋ `SPRINT_WEEKS` 四週切換 (`eng_sprint_week_v3`) 與外部 Spelling Bee 連結卡 ＋ `PrintQRCore v1.1.0` & `ai_export_core.js` ＋ `BoardSortCore v1.0.0` 熱力題盤三態排序＋佇列連動**)
-- **前端核心檔案**：`index.html` (`?v=20261220_1`), `style.css`, `app.js`, `ai_export_core.js`, `print_qr_core.js`, `board_sort_core.js`, `english_data.js`, `midterm_data.js`, `build_exam_bank.js`, `data/units/*.js`, `data/exams/tea_w12.js`, `data/exams/tea_w14.js`
-- **設計鐵律提醒**：保留雙速 TTS 防抖 cancel、顯式三態自評計分（翻牌與選選項皆不自動計分，僅點擊 `[data-rate]` 寫入）、零鍵盤打字 Mistake Buster、純淨英文例句 TTS 清洗 (`extractCleanEnglishForSpeech`)、聽寫（含 6 個 `look` 片語動詞完整 `________` 遮罩）與 `passage_dictation` 翻牌前雙層零洩漏防護、外部衝刺卡 `su.externalUrl` 僅作 `<a target="_blank">` 不查內部題庫、`BoardSortCore v1.0.0`（`g6_english_board_sort`、抽屜排序＋`_origNo`＋佇列重排）、Topbar 與 `@media print` 嚴格鎖定 `--text-scale: 1`、Firebase + LocalStorage 雙向同步。
+- **最後更新**：2026-12-27
+- **架構版本**：Zero-Build Vanilla SPA (`v2.8.0-week18-4d` — **Week 18 五週切換 (`eng_sprint_week_v4`) ＋ `WR3_U08` ＋ `ODG3_U16/U17` W16 狙擊強化 ＋ `PrintQRCore v1.2.0` ＋ `BoardSortCore v1.0.0` ＋ `MistakeSyncCore v1.0.0`**)
+- **前端核心檔案**：`index.html` (`?v=20261227_w18` on `english_data.js`, `midterm_data.js`, `app.js`), `style.css` (`?v=20261221_1`), `ai_export_core.js` (`?v=20261216_1`), `print_qr_core.js` (`?v=20261221_1`), `board_sort_core.js` (`?v=20261220_1`), `mistake_sync_core.js` (`?v=20261227_1`), `build_exam_bank.js`, `data/units/*.js` (11 單元), `data/exams/tea_w12.js`, `data/exams/tea_w14.js`, `data/exams/tea_w16.js`
+- **設計鐵律提醒**：保留雙速 TTS 防抖 cancel、顯式三態自評計分（翻牌與選選項皆不自動計分，僅點擊 `[data-rate]` 寫入）、零鍵盤打字 Mistake Buster、純淨英文例句 TTS 清洗 (`extractCleanEnglishForSpeech`)、聽寫（含 6 個 `look` 片語動詞完整 `________` 遮罩）與 `passage_dictation` 翻牌前雙層零洩漏防護、外部衝刺卡 `su.externalUrl` 僅作 `<a target="_blank">` 不查內部題庫、`BoardSortCore v1.0.0`（`g6_english_board_sort`、抽屜排序＋`_origNo`＋佇列重排）、Phase B `PrintQRCore v1.2.0`（保留既有 `Part I~III` 與 `printedIds`）＋ `BoardSortCore` 掃碼保序鎖（`quizPreserveOrder: true`、`.bsc-locked-note` 不覆寫 `g6_english_board_sort`）、Topbar 與 `@media print` 嚴格鎖定 `--text-scale: 1`、Firebase + LocalStorage 雙向同步。
 
 ---
 
@@ -25,6 +25,9 @@
 - [#SPEC-8] Phase 14 Week 16 Grammar 3 三單元衝刺、四週切換 (`eng_sprint_week_v3`)、Spelling 外連卡與 `tea_w14` 閉環架構：`SPRINT_WEEKS` 首位預設 `'w16'`（`WEEK16_ALL=121` 題）、支援 `su.externalUrl` 渲染 `.w12-chip-external` 直連外部 Spelling Bee、實作 `mergeTeaW14IntoReview` 冪等合併 W14 真卷文法題，並更新資源版號至 `?v=20261213_p14`。
 - [#SPEC-9] `PrintQRCore v1.1.0` 升級與 A4 出卷 `typeFilter` 四題型複選聯集架構（2026-12-16）：升級 `print_qr_core.js`（SHA-256 `c324144a74cad6f6a518d30ae8ac785f23a67b731943fb7afecc55870fa6aba8`），支援四題型複選聯集、副標題 `＋` 串接標籤，並同步 `index.html` 與 `verify_phase_14.js` 版號為 `?v=20261216_1`。
 - [#SPEC-BOARD-SORT] `BoardSortCore v1.0.0` 熱力題盤三態排序＋佇列連動架構（2026-12-20）：掛載 `shared_board_sort/board_sort_core.js`（SHA-256 `db16bff9b9c5`、key `g6_english_board_sort`），實作抽屜排序＋`_origNo`＋佇列重排與 `verify_phase_14.js` `?v=20261220_1` 版號同步。
+- [#SPEC-10] Phase 15 `tea_w16` 真卷重寫與單週真卷 1:1 A4 分段列印架構（2026-12-20）：新增 `mergeTeaW16IntoReview` 冪等併入 29 題 / 16 抓錯，將單週真卷印卷路由統一改為 `unit_custom`（`typeFilter='ALL'`）並支援 `groupHandByPart`／`twoLinesForRewrite` 與 `.print-part-box`／`.print-word-bank` 防跨頁樣式。
+- [#SPEC-PRINT-LAYOUT-V1_2] Phase B `PrintQRCore v1.2.0` 同步與 `BoardSortCore` 掃碼保序鎖（2026-12-21）：同步 `PrintQRCore v1.2.0` 並保留既有 `Part I~III` 與 `printedIds`，掃碼開考啟用 `quizPreserveOrder: true` 與 `.bsc-locked-note` 鎖序提示且不覆寫 `g6_english_board_sort`（`?v=20261221_1`）。
+- [#SPEC-11] Phase 16 Week 18 五週切換 (`eng_sprint_week_v4`)、`WEEK18_ALL` 聚合與 `WR3_U08` 整合（2026-12-27）：`SPRINT_WEEKS` 首位預設 `'w18'`（`w18 -> w16 -> w14 -> w13 -> w12`）、`build_exam_bank.js` 新增 `WEEK18_EXTRA_SPECS` / `buildCompositeWeek18` / `is_week18` 全表傳播，`studySheets` 直掛 3 份既有 A4 HTML（`?v=20261227_w18`）。
 
 ---
 
@@ -487,3 +490,35 @@
 - **共用核心與指紋**：導入 `BoardSortCore v1.0.0`（共通核心 `shared_board_sort/board_sort_core.js`，SHA-256 `db16bff9b9c5`），LocalStorage 排序狀態鍵固定為 `g6_english_board_sort`。
 - **抽屜排序、`_origNo` 保留與佇列重排**：熱力題盤抽屜支援三態排序切換，每題保留原始題號 `_origNo` 顯示與索引參照，同時觸發作答佇列依新排序同步重排。
 - **版號與測試同步**：前端資源版號與 `verify_phase_14.js` 斷言同步更新至 `?v=20261220_1`。
+
+---
+
+================================================================================
+### [#SPEC-10] 二十、Phase 15 `tea_w16` 真卷重寫與單週真卷 1:1 A4 分段列印架構 (2026-12-20 新增)
+================================================================================
+- **資料合併**：`build_exam_bank.js` 新增 `mergeTeaW16IntoReview(teaReview, teaW16)`，冪等併入 `data/exams/tea_w16.js`（29 題 / 16 關紅筆抓錯 / 2 篇診斷）至 `TEA_QUIZ_REVIEW`（211 題 / 106 抓錯）。
+- **單週真卷 1:1 列印路由與排版**：`app.js` 將 `tea_w*` 單週真卷點擊 `🖨️ 印卷` 改走 `unit_custom`（重置 `typeFilter='ALL'`），`renderA4PaperContent()` 偵測 `isExactRealExam` 後不截斷題數並啟用 `groupHandByPart` 與 `twoLinesForRewrite`，搭配 `style.css` 的 `.print-part-box`、`.print-word-bank`、`.print-write-line` 與 `@media print` `break-inside: avoid` 完整輸出 29 題＋3 段標題＋2 個 Word Bank＋26 條手寫線＋真實 QR Code。
+- **快取同步**：`style.css`、`english_data.js`、`midterm_data.js`、`app.js` 與 `verify_phase_14.js` 同步推進至 `?v=20261220_2`。
+
+---
+
+================================================================================
+### [#SPEC-PRINT-LAYOUT-V1_2] 二十一、Phase B `PrintQRCore v1.2.0` 同步與 `BoardSortCore` 掃碼保序鎖 (2026-12-21 新增)
+================================================================================
+- **列印核心與版面保留**：同步更新至 `PrintQRCore v1.2.0`，完整保留既有 `Part I~III` 分段列印排版與 `printedIds` 實印順序收集邏輯。
+- **掃碼保序鎖 (`quizPreserveOrder` + `.bsc-locked-note`)**：由 QR Code Deep Link 進入作答時啟用 `quizPreserveOrder: true`，鎖定題盤／作答佇列為紙本實印題序並顯示 `.bsc-locked-note` 鎖序提示，且不覆寫既有 `localStorage['g6_english_board_sort']`。
+- **版號與驗證**：靜態資源推進至 `?v=20261221_1`；`verify_phase_1,2,3,14.js`、`verify_print_phase_b.js --only=eng6` 與 Chrome `test1` 實機皆 PASS（`verify_phase_13.js` 5 項舊斷言為 W16 既有漂移，未觸碰 W16 進行中檔案）。
+
+- [#SPEC-MISTAKE-SYNC] `MistakeSyncCore v1.0.0` 逐題版本化墓碑 CRDT 與四重防污染守衛（2026-12-27，SHA-256 `8a9ddd092a3f`，`?v=20261227_1`）。
+
+### [#SPEC-MISTAKE-SYNC] `MistakeSyncCore v1.0.0` 錯題雲端同步與防污染規格 (2026-12-27)
+- **共用核心**：`mistake_sync_core.js`（Master: `/Users/shun/AI/shared_mistake_sync/mistake_sync_core.js`，SHA-256 `8a9ddd092a3f`，版號 `?v=20261227_1`）。
+- **演算法**：逐題版本化墓碑 CRDT `mistakeState: { [id]: { v, in: 0|1, ts } }`（永不 delete 鍵，自動推導回寫 `errorBook` 向下相容；計數表 `Math.max` 合併；Legacy Day-1 舊電腦快取自動以雲端 `errorBook` 為準且不反推歷史 `errorCounts`）。
+- **四重防污染守衛**：① `isSnapshotEmpty` 空本機禁覆蓋雲端（正式學員永久鎖死）、② `syncBeforePush` 先 `GET` 合併再 `PUT`、③ Firebase 空陣列 `undefined` 容錯、④ `updatedAt` 嚴格保真不覆寫 `Date.now()`。
+- **本站專屬異動**：接入 `mistake_sync_core.js?v=20261227_1`，修正 `saveState(autoPushCloud, preservedUpdatedAt)` 時間戳保真（杜絕開啟網頁即洗寫 `Date.now()` 倒灌），並改用 `mistakeState` 墓碑 CRDT。（保留所有 W16 未提交工作檔）
+
+---
+
+### [#SPEC-11] 二十二、Phase 16 Week 18 五週切換、`WEEK18_ALL` 聚合與 `WR3_U08` 整合 (2026-12-27 新增)
+- **資料與編譯**：`build_exam_bank.js` 擴充至 11 個模組化單元（新增 `WEEK18_EXTRA_SPECS` 含 `data/units/wr3_u08.js`），於 `normalizeUnit`、`nextMidterm` 及 `ed.*` 完整傳播 `is_week18`，新增 `buildCompositeWeek18()` 產出 `WEEK18_ALL`（131 題 / 38 單字），並維持 `WEEK12_ALL` 單字數精確為 71。
+- **前端與快取**：`GLOBAL_KEYS.sprintWeek` 升版為 `'eng_sprint_week_v4'`（預設 `'w18'`）；`SPRINT_WEEKS` 依序為 `w18 -> w16 -> w14 -> w13 -> w12`（`w16` 降為 `✅ W16 (12/16)`）；新增 `WEEK18_UNIT_IDS`、`week18_all` 路由、`buildPrintPaperContext` 納入 `w18` 及 `studySheets` 直掛 3 份既有 A4 HTML；`index.html` 中 `english_data.js`、`midterm_data.js`、`app.js` 推進至 `?v=20261227_w18`。

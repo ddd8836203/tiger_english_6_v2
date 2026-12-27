@@ -1,42 +1,48 @@
 /**
- * 六年級英語特訓系統 — 全域資料層 (v2.7.0 Week 16 Grammar 3 KET-4D 整合版)
+ * 六年級英語特訓系統 — 全域資料層 (v2.8.0 Week 18 KET-4D 整合版)
  * 包含：7大記憶錨點單字卡、100% 課本完整原文、KET-4D 四維詳解、D4 視覺圖解與段落盲聽
  */
 const ENGLISH_DATA = {
   "metadata": {
-    "version": "2.7.0-week16-4d",
-    "generated_at": "2026-12-13",
+    "version": "2.8.0-week18-4d",
+    "generated_at": "2026-12-27",
     "total_books": 7,
-    "total_units": 46,
-    "total_vocab": 737,
-    "total_grammar": 109,
-    "total_reading": 177,
-    "total_quizzes": 1887,
-    "week12_quizzes": 183,
-    "week13_quizzes": 115,
+    "total_units": 47,
+    "total_vocab": 751,
+    "total_grammar": 113,
+    "total_reading": 180,
+    "total_quizzes": 1933,
+    "week12_quizzes": 188,
+    "week13_quizzes": 120,
     "week14_modules": [
       "od3_17",
       "gra3_17",
       "gra3_16",
       "wr3_7"
     ],
-    "week14_quizzes": 157,
+    "week14_quizzes": 167,
     "week16_modules": [
       "gra3_18",
       "gra3_17",
       "gra3_16"
     ],
-    "week16_quizzes": 121
+    "week16_quizzes": 131,
+    "week18_modules": [
+      "gra3_16",
+      "gra3_17",
+      "wr3_8"
+    ],
+    "week18_quizzes": 131
   },
   "books": [
     {
       "book_id": "gra3",
-      "book_name": "📘 Oxford Discover Grammar 3 (含 Week 16 U18 · U17 · U16 & U13~U15)",
+      "book_name": "📘 Oxford Discover Grammar 3 (含 Week 18 U16–U17 · Week 16 U18 & U13~U15)",
       "is_midterm": true
     },
     {
       "book_id": "wr3",
-      "book_name": "📝 Write Right Level 3 (含 Week 14 U7 · Week 12–13 U6 & U4~U5)",
+      "book_name": "📝 Write Right Level 3 (含 Week 18 U8 · Week 14 U7 · Week 12–13 U6 & U4~U5)",
       "is_midterm": true
     },
     {
@@ -339,6 +345,7 @@ const ENGLISH_DATA = {
       "is_week13": true,
       "is_week14": true,
       "is_week16": true,
+      "is_week18": true,
       "midterm_unit_id": "ODG3_U16",
       "page_images": [
         "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p070.png",
@@ -357,6 +364,7 @@ const ENGLISH_DATA = {
       "is_week13": false,
       "is_week14": false,
       "is_week16": false,
+      "is_week18": false,
       "midterm_unit_id": "OD3_U16",
       "page_images": [
         "六年級上/課本/01_Oxford_Discover_3/images/od3_p156.jpg",
@@ -379,6 +387,7 @@ const ENGLISH_DATA = {
       "is_week13": false,
       "is_week14": false,
       "is_week16": false,
+      "is_week18": false,
       "midterm_unit_id": "RWW6_U09",
       "page_images": [
         "六年級上/課本/03_Reading_with_Writing_6/images/rww6_u710_pdf_p15.png",
@@ -399,6 +408,7 @@ const ENGLISH_DATA = {
       "is_week13": false,
       "is_week14": false,
       "is_week16": false,
+      "is_week18": false,
       "midterm_unit_id": "SPACE_CH06",
       "page_images": [
         "六年級上/課本/05_Read_and_Discover_6_Space/images/space_pdf_p24.png",
@@ -419,6 +429,7 @@ const ENGLISH_DATA = {
       "is_week13": true,
       "is_week14": false,
       "is_week16": false,
+      "is_week18": false,
       "midterm_unit_id": "WR3_U06",
       "page_images": [
         "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p09.png",
@@ -441,6 +452,7 @@ const ENGLISH_DATA = {
       "is_week13": true,
       "is_week14": false,
       "is_week16": false,
+      "is_week18": false,
       "midterm_unit_id": "RWW6_U06",
       "page_images": [
         "六年級上/課本/03_Reading_with_Writing_6/images/rww6_u36_pdf_p21.png",
@@ -459,6 +471,7 @@ const ENGLISH_DATA = {
       "is_week13": false,
       "is_week14": true,
       "is_week16": false,
+      "is_week18": false,
       "midterm_unit_id": "OD3_U17",
       "page_images": [
         "六年級上/課本/01_Oxford_Discover_3/images/od3_p168.jpg",
@@ -481,6 +494,7 @@ const ENGLISH_DATA = {
       "is_week13": false,
       "is_week14": true,
       "is_week16": true,
+      "is_week18": true,
       "midterm_unit_id": "ODG3_U17",
       "page_images": [
         "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p075.png",
@@ -499,6 +513,7 @@ const ENGLISH_DATA = {
       "is_week13": false,
       "is_week14": true,
       "is_week16": false,
+      "is_week18": false,
       "midterm_unit_id": "WR3_U07",
       "page_images": [
         "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p17.png",
@@ -521,6 +536,7 @@ const ENGLISH_DATA = {
       "is_week13": false,
       "is_week14": false,
       "is_week16": true,
+      "is_week18": false,
       "midterm_unit_id": "ODG3_U18",
       "page_images": [
         "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p079.png",
@@ -528,6 +544,29 @@ const ENGLISH_DATA = {
         "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p081.png",
         "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p082.png",
         "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p083.png"
+      ]
+    },
+    {
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "unit_title": "🍝 Week 18 · Unit 08: How to Make Spaghetti",
+      "big_question": "How do we write clear, accurate recipe instructions using sequence words, imperatives, and While/When clauses?",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "midterm_unit_id": "WR3_U08",
+      "page_images": [
+        "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p25.png",
+        "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p26.png",
+        "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p27.png",
+        "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p28.png",
+        "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p29.png",
+        "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p30.png",
+        "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p31.png",
+        "六年級上/課本/04_Write_Right_3/images/wr3_u5_pdf_p32.png"
       ]
     }
   ],
@@ -2340,7 +2379,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "book_id": "gra3",
@@ -2412,7 +2452,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "book_id": "gra3",
@@ -2510,7 +2551,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "book_id": "od3",
@@ -2618,7 +2660,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "od3",
@@ -2734,7 +2777,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "od3",
@@ -2804,7 +2848,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "rw6",
@@ -2854,7 +2899,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "rw6",
@@ -2954,7 +3000,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "rw6",
@@ -3020,7 +3067,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "rd6",
@@ -3092,7 +3140,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "rd6",
@@ -3160,7 +3209,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "rd6",
@@ -3236,7 +3286,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "rd6",
@@ -3300,7 +3351,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "wr3",
@@ -3376,7 +3428,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "wr3",
@@ -3442,7 +3495,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "wr3",
@@ -3508,7 +3562,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "wr3",
@@ -3574,7 +3629,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "rw6",
@@ -3628,7 +3684,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "rw6",
@@ -3674,7 +3731,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "rw6",
@@ -3720,7 +3778,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "rw6",
@@ -3762,7 +3821,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "rw6",
@@ -3812,7 +3872,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "od3",
@@ -3870,7 +3931,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "od3",
@@ -3924,7 +3986,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "od3",
@@ -3974,7 +4037,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "gra3",
@@ -4052,7 +4116,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "book_id": "gra3",
@@ -4120,7 +4185,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "book_id": "gra3",
@@ -4174,7 +4240,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "book_id": "wr3",
@@ -4256,7 +4323,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "wr3",
@@ -4318,7 +4386,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "wr3",
@@ -4372,7 +4441,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "book_id": "gra3",
@@ -4446,7 +4516,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "book_id": "gra3",
@@ -4514,7 +4585,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "book_id": "gra3",
@@ -4570,7 +4642,201 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
+    },
+    {
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "sequence": 1,
+      "section_title": "How to Make Spaghetti (Model Text: serves 4 people)",
+      "eng": "How to Make Spaghetti (serves 4 people). Ingredients: 1 large onion, 2 cloves of garlic, 1/2 kilogram of ground beef, 600 grams of tomato sauce, 1/2 kilogram of pasta noodles, 1 teaspoon of salt. Directions: First, chop the onion and garlic. Then, stir-fry the chopped onion and garlic in a frying pan. Next, put the onion, garlic and ground beef in a pot with the tomato sauce. Stir the sauce and let it simmer. While the sauce is simmering, put the pasta noodles in a pot of boiling water. When the noodles get soft, place them on a dish. Finally, pour the sauce on the noodles and serve.",
+      "chi": "如何製作義大利麵（四人份）。食材：1 顆大洋蔥、2 瓣大蒜、半公斤牛絞肉、600 公克番茄醬、半公斤義大利麵條、1 茶匙鹽。做法：首先，把洋蔥和大蒜切碎。接著，在平底鍋裡快炒切碎的洋蔥和大蒜。再來，把洋蔥、大蒜和牛絞肉連同番茄醬放進鍋裡。攪拌醬汁並讓它小火慢燉。當醬汁正在慢燉時，把義大利麵條放進一鍋滾水裡。當麵條變軟時，把它們盛放到盤子上。最後，把醬汁淋在麵條上即可上桌。",
+      "sentences": [
+        {
+          "en": "How to Make Spaghetti (serves 4 people).",
+          "zh": "如何製作義大利麵（四人份）。"
+        },
+        {
+          "en": "Ingredients: 1 large onion, 2 cloves of garlic, 1/2 kilogram of ground beef, 600 grams of tomato sauce, 1/2 kilogram of pasta noodles, 1 teaspoon of salt.",
+          "zh": "食材：1 顆大洋蔥、2 瓣大蒜、半公斤牛絞肉、600 公克番茄醬、半公斤義大利麵條、1 茶匙鹽。"
+        },
+        {
+          "en": "First, chop the onion and garlic.",
+          "zh": "首先，把洋蔥和大蒜切碎。"
+        },
+        {
+          "en": "Then, stir-fry the chopped onion and garlic in a frying pan.",
+          "zh": "接著，在平底鍋裡快炒切碎的洋蔥和大蒜。"
+        },
+        {
+          "en": "Next, put the onion, garlic and ground beef in a pot with the tomato sauce.",
+          "zh": "再來，把洋蔥、大蒜和牛絞肉連同番茄醬放進鍋裡。"
+        },
+        {
+          "en": "Stir the sauce and let it simmer.",
+          "zh": "攪拌醬汁並讓它小火慢燉。"
+        },
+        {
+          "en": "While the sauce is simmering, put the pasta noodles in a pot of boiling water.",
+          "zh": "當醬汁正在慢燉時，把義大利麵條放進一鍋滾水裡。"
+        },
+        {
+          "en": "When the noodles get soft, place them on a dish.",
+          "zh": "當麵條變軟時，把它們盛放到盤子上。"
+        },
+        {
+          "en": "Finally, pour the sauce on the noodles and serve.",
+          "zh": "最後，把醬汁淋在麵條上即可上桌。"
+        }
+      ],
+      "key_sentences": [
+        {
+          "sentence": "Then, stir-fry the chopped onion and garlic in a frying pan.",
+          "tag": "⭐ Week 18 核心考點",
+          "note": "過去分詞當形容詞：`chopped` 修飾已被切碎的洋蔥和大蒜，不可誤寫成原形 `chop`。",
+          "point": "過去分詞當形容詞：`chopped` 修飾已被切碎的洋蔥和大蒜，不可誤寫成原形 `chop`。"
+        },
+        {
+          "sentence": "Stir the sauce and let it simmer.",
+          "tag": "⭐ Week 18 核心考點",
+          "note": "使役動詞句型：`let + 受詞 + 原形動詞`，不可寫成 `let it simmering`。",
+          "point": "使役動詞句型：`let + 受詞 + 原形動詞`，不可寫成 `let it simmering`。"
+        },
+        {
+          "sentence": "While the sauce is simmering, put the pasta noodles in a pot of boiling water.",
+          "tag": "⭐ Week 18 核心考點",
+          "note": "`While + 主詞 + is/are + V-ing, 祈使句` 表同時進行；「放進鍋裡」介系詞用 `in a pot`。",
+          "point": "`While + 主詞 + is/are + V-ing, 祈使句` 表同時進行；「放進鍋裡」介系詞用 `in a pot`。"
+        },
+        {
+          "sentence": "When the noodles get soft, place them on a dish.",
+          "tag": "⭐ Week 18 核心考點",
+          "note": "`When + 主詞 + 現在式動詞` 表示條件時間點（不可誤用 `At`）；盛盤用 `on a dish`。",
+          "point": "`When + 主詞 + 現在式動詞` 表示條件時間點（不可誤用 `At`）；盛盤用 `on a dish`。"
+        }
+      ],
+      "exp_eng": "",
+      "exp_chi": "",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "sequence": 2,
+      "section_title": "How to Make Egg Fried Rice (Recipe Model)",
+      "eng": "How to Make Egg Fried Rice (serves 4 people). Ingredients: 1 onion, 1/2 carrot, 1 green pepper, 80 grams of ham, 2 eggs, 4 cups of cooked rice, 4 tablespoons of oil, 1 tablespoon of salt. Directions: First, chop the onion, carrot, green pepper and ham. Then, heat the frying pan and add some oil to the pan. When the oil is hot, crack in the eggs. Stir quickly to scramble the eggs. Next, add the vegetables and the ham. Then, stir-fry them for a few minutes. Finally, put in the rice and sprinkle some salt. Then, stir thoroughly. Place the egg fried rice on a dish and serve.",
+      "chi": "如何製作蛋炒飯（四人份）。食材：1 顆洋蔥、半條紅蘿蔔、1 顆青椒、80 公克火腿、2 顆雞蛋、4 杯熟白飯、4 大匙油、1 大匙鹽。做法：首先，把洋蔥、紅蘿蔔、青椒和火腿切碎。接著，將平底鍋加熱並倒進一些油。當油熱了以後，打入雞蛋。快速攪拌把蛋炒散。再來，加入蔬菜和火腿。接著，將它們快炒幾分鐘。最後，放入白飯並撒上一些鹽。接著，徹底攪拌均勻。把蛋炒飯盛到盤子上即可上桌。",
+      "sentences": [
+        {
+          "en": "How to Make Egg Fried Rice (serves 4 people).",
+          "zh": "如何製作蛋炒飯（四人份）。"
+        },
+        {
+          "en": "Ingredients: 1 onion, 1/2 carrot, 1 green pepper, 80 grams of ham, 2 eggs, 4 cups of cooked rice, 4 tablespoons of oil, 1 tablespoon of salt.",
+          "zh": "食材：1 顆洋蔥、半條紅蘿蔔、1 顆青椒、80 公克火腿、2 顆雞蛋、4 杯熟白飯、4 大匙油、1 大匙鹽。"
+        },
+        {
+          "en": "First, chop the onion, carrot, green pepper and ham.",
+          "zh": "首先，把洋蔥、紅蘿蔔、青椒和火腿切碎。"
+        },
+        {
+          "en": "Then, heat the frying pan and add some oil to the pan.",
+          "zh": "接著，將平底鍋加熱並倒進一些油。"
+        },
+        {
+          "en": "When the oil is hot, crack in the eggs. Stir quickly to scramble the eggs.",
+          "zh": "當油熱了以後，打入雞蛋。快速攪拌把蛋炒散。"
+        },
+        {
+          "en": "Next, add the vegetables and the ham. Then, stir-fry them for a few minutes.",
+          "zh": "再來，加入蔬菜和火腿。接著，將它們快炒幾分鐘。"
+        },
+        {
+          "en": "Finally, put in the rice and sprinkle some salt. Then, stir thoroughly.",
+          "zh": "最後，放入白飯並撒上一些鹽。接著，徹底攪拌均勻。"
+        },
+        {
+          "en": "Place the egg fried rice on a dish and serve.",
+          "zh": "把蛋炒飯盛到盤子上即可上桌。"
+        }
+      ],
+      "key_sentences": [
+        {
+          "sentence": "When the oil is hot, crack in the eggs. Stir quickly to scramble the eggs.",
+          "tag": "⭐ Week 18 核心考點",
+          "note": "時間條件句與祈使句結合：先用 `When` 說明時機，再用原形動詞 `Stir` 指導滑炒雞蛋 (`scramble`)。",
+          "point": "時間條件句與祈使句結合：先用 `When` 說明時機，再用原形動詞 `Stir` 指導滑炒雞蛋 (`scramble`)。"
+        },
+        {
+          "sentence": "Finally, put in the rice and sprinkle some salt. Then, stir thoroughly.",
+          "tag": "⭐ Week 18 核心考點",
+          "note": "收尾調味料動作：`sprinkle some salt`（撒鹽）與副詞 `thoroughly`（徹底地）修飾動詞 `stir`。",
+          "point": "收尾調味料動作：`sprinkle some salt`（撒鹽）與副詞 `thoroughly`（徹底地）修飾動詞 `stir`。"
+        }
+      ],
+      "exp_eng": "",
+      "exp_chi": "",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "sequence": 3,
+      "section_title": "Recipe Writing & Proofreading Model (Boiled Eggs & Ham Sandwich)",
+      "eng": "How to boil eggs: First, boil water in a pot. Next, place the eggs in the boiling water. Then, let the eggs boil for 10 minutes. Finally, take the eggs out of the water. How to make a ham sandwich: First, slice some tomatoes and ham. Next, spread butter on a piece of bread. Then, put tomatoes, lettuce and ham on the bread. Finally, place another piece of bread on top. Key proofreading rules: use chopped for cut onions, use in a pot instead of for a pot, use let it simmer with a base verb, and use When instead of At for time clauses.",
+      "chi": "如何煮水煮蛋：首先，在鍋子裡把水煮沸。接著，把雞蛋放進滾水裡。再來，讓雞蛋煮 10 分鐘。最後，把雞蛋從水裡拿出來。如何製作火腿三明治：首先，將一些番茄和火腿切片。接著，在一片麵包上塗抹奶油。再來，把番茄、美生菜和火腿放到麵包上。最後，把另一片麵包放到最上面。關鍵校對規則：切好的洋蔥要用過去分詞 `chopped`、放進鍋裡用 `in a pot` 而非 `for a pot`、`let it simmer` 後接原形動詞、時間子句開頭用 `When` 而非 `At`。",
+      "sentences": [
+        {
+          "en": "First, boil water in a pot. Next, place the eggs in the boiling water.",
+          "zh": "首先，在鍋子裡把水煮沸。接著，把雞蛋放進滾水裡。"
+        },
+        {
+          "en": "Then, let the eggs boil for 10 minutes. Finally, take the eggs out of the water.",
+          "zh": "再來，讓雞蛋煮 10 分鐘。最後，把雞蛋從水裡拿出來。"
+        },
+        {
+          "en": "First, slice some tomatoes and ham. Next, spread butter on a piece of bread.",
+          "zh": "首先，將一些番茄和火腿切片。接著，在一片麵包上塗抹奶油。"
+        },
+        {
+          "en": "Then, put tomatoes, lettuce and ham on the bread. Finally, place another piece of bread on top.",
+          "zh": "再來，把番茄、美生菜和火腿放到麵包上。最後，把另一片麵包放到最上面。"
+        },
+        {
+          "en": "Key proofreading rules: use chopped for cut onions, use in a pot instead of for a pot, use let it simmer with a base verb, and use When instead of At for time clauses.",
+          "zh": "關鍵校對規則：切好的洋蔥要用 `chopped`、放進鍋裡用 `in a pot`、`let it simmer` 用原形動詞、時間子句開頭用 `When` 而非 `At`。"
+        }
+      ],
+      "key_sentences": [
+        {
+          "sentence": "Then, let the eggs boil for 10 minutes. Finally, take the eggs out of the water.",
+          "tag": "⭐ Week 18 核心考點",
+          "note": "使役動詞 `let + 受詞 + 原形動詞` (`let the eggs boil`) 與片語介系詞 `out of`（從……裡面取出）。",
+          "point": "使役動詞 `let + 受詞 + 原形動詞` (`let the eggs boil`) 與片語介系詞 `out of`（從……裡面取出）。"
+        },
+        {
+          "sentence": "Next, spread butter on a piece of bread.",
+          "tag": "⭐ Week 18 核心考點",
+          "note": "麵包片數計量詞 `a piece of bread` 與塗抹介系詞 `spread ... on ...`。",
+          "point": "麵包片數計量詞 `a piece of bread` 與塗抹介系詞 `spread ... on ...`。"
+        }
+      ],
+      "exp_eng": "",
+      "exp_chi": "",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
     }
   ],
   "vocabulary": [
@@ -14693,7 +14959,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w12_gra3_16_2",
@@ -14716,7 +14983,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w12_gra3_16_3",
@@ -14739,7 +15007,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w12_gra3_16_4",
@@ -14762,7 +15031,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w12_gra3_16_5",
@@ -14785,7 +15055,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w12_gra3_16_6",
@@ -14808,7 +15079,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w12_gra3_16_7",
@@ -14831,7 +15103,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w12_gra3_16_8",
@@ -14854,7 +15127,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w12_gra3_16_9",
@@ -14877,7 +15151,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w12_gra3_16_10",
@@ -14900,7 +15175,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w12_gra3_16_11",
@@ -14923,7 +15199,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w12_gra3_16_12",
@@ -14946,7 +15223,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w12_od3_16_1",
@@ -14969,7 +15247,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_2",
@@ -14992,7 +15271,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_3",
@@ -15015,7 +15295,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_4",
@@ -15038,7 +15319,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_5",
@@ -15061,7 +15343,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_6",
@@ -15084,7 +15367,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_7",
@@ -15107,7 +15391,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_8",
@@ -15130,7 +15415,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_9",
@@ -15153,7 +15439,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_10",
@@ -15176,7 +15463,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_11",
@@ -15199,7 +15487,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_12",
@@ -15222,7 +15511,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_13",
@@ -15245,7 +15535,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_14",
@@ -15268,7 +15559,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_15",
@@ -15291,7 +15583,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_16",
@@ -15314,7 +15607,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_od3_16_17",
@@ -15337,7 +15631,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_1",
@@ -15360,7 +15655,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_2",
@@ -15383,7 +15679,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_3",
@@ -15406,7 +15703,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_4",
@@ -15429,7 +15727,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_5",
@@ -15452,7 +15751,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_6",
@@ -15475,7 +15775,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_7",
@@ -15498,7 +15799,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_8",
@@ -15521,7 +15823,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_9",
@@ -15544,7 +15847,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_10",
@@ -15567,7 +15871,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_11",
@@ -15590,7 +15895,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_12",
@@ -15613,7 +15919,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_13",
@@ -15636,7 +15943,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rw6_9_14",
@@ -15659,7 +15967,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_1",
@@ -15682,7 +15991,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_2",
@@ -15705,7 +16015,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_3",
@@ -15728,7 +16039,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_4",
@@ -15751,7 +16063,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_5",
@@ -15774,7 +16087,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_6",
@@ -15797,7 +16111,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_7",
@@ -15820,7 +16135,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_8",
@@ -15843,7 +16159,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_9",
@@ -15866,7 +16183,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_10",
@@ -15889,7 +16207,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_11",
@@ -15912,7 +16231,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_12",
@@ -15935,7 +16255,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_13",
@@ -15958,7 +16279,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_rd6_6_14",
@@ -15981,7 +16303,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_1",
@@ -16004,7 +16327,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_2",
@@ -16027,7 +16351,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_3",
@@ -16050,7 +16375,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_4",
@@ -16073,7 +16399,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_5",
@@ -16096,7 +16423,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_6",
@@ -16119,7 +16447,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_7",
@@ -16142,7 +16471,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_8",
@@ -16165,7 +16495,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_9",
@@ -16188,7 +16519,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_10",
@@ -16211,7 +16543,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_11",
@@ -16234,7 +16567,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_12",
@@ -16257,7 +16591,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_13",
@@ -16280,7 +16615,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w12_wr3_6_14",
@@ -16303,7 +16639,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_1",
@@ -16326,7 +16663,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_2",
@@ -16349,7 +16687,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_3",
@@ -16372,7 +16711,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_4",
@@ -16395,7 +16735,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_5",
@@ -16418,7 +16759,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_6",
@@ -16441,7 +16783,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_7",
@@ -16464,7 +16807,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_8",
@@ -16487,7 +16831,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_9",
@@ -16510,7 +16855,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_10",
@@ -16533,7 +16879,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_11",
@@ -16556,7 +16903,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_12",
@@ -16579,7 +16927,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_13",
@@ -16602,7 +16951,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w13_rw6_6_14",
@@ -16625,7 +16975,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_1",
@@ -16648,7 +16999,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_2",
@@ -16671,7 +17023,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_3",
@@ -16694,7 +17047,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_4",
@@ -16717,7 +17071,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_5",
@@ -16740,7 +17095,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_6",
@@ -16763,7 +17119,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_7",
@@ -16786,7 +17143,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_8",
@@ -16809,7 +17167,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_9",
@@ -16832,7 +17191,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_10",
@@ -16855,7 +17215,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_11",
@@ -16878,7 +17239,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_12",
@@ -16901,7 +17263,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_13",
@@ -16924,7 +17287,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_14",
@@ -16947,7 +17311,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_15",
@@ -16970,7 +17335,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_16",
@@ -16993,7 +17359,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_17",
@@ -17016,7 +17383,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_18",
@@ -17039,7 +17407,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_19",
@@ -17062,7 +17431,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_od3_17_20",
@@ -17085,7 +17455,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_gra3_17_1",
@@ -17108,7 +17479,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w14_gra3_17_2",
@@ -17131,7 +17503,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w14_gra3_17_3",
@@ -17154,7 +17527,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w14_gra3_17_4",
@@ -17177,7 +17551,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w14_gra3_17_5",
@@ -17200,7 +17575,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w14_gra3_17_6",
@@ -17223,7 +17599,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w14_gra3_17_7",
@@ -17246,7 +17623,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w14_gra3_17_8",
@@ -17269,7 +17647,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w14_gra3_17_9",
@@ -17292,7 +17671,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w14_gra3_17_10",
@@ -17315,7 +17695,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w14_gra3_17_11",
@@ -17338,7 +17719,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w14_gra3_17_12",
@@ -17361,7 +17743,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "voc_w14_wr3_7_1",
@@ -17384,7 +17767,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_2",
@@ -17407,7 +17791,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_3",
@@ -17430,7 +17815,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_4",
@@ -17453,7 +17839,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_5",
@@ -17476,7 +17863,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_6",
@@ -17499,7 +17887,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_7",
@@ -17522,7 +17911,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_8",
@@ -17545,7 +17935,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_9",
@@ -17568,7 +17959,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_10",
@@ -17591,7 +17983,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_11",
@@ -17614,7 +18007,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_12",
@@ -17637,7 +18031,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_13",
@@ -17660,7 +18055,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w14_wr3_7_14",
@@ -17683,7 +18079,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "voc_w16_gra3_18_1",
@@ -17706,7 +18103,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "voc_w16_gra3_18_2",
@@ -17729,7 +18127,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "voc_w16_gra3_18_3",
@@ -17752,7 +18151,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "voc_w16_gra3_18_4",
@@ -17775,7 +18175,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "voc_w16_gra3_18_5",
@@ -17798,7 +18199,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "voc_w16_gra3_18_6",
@@ -17821,7 +18223,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "voc_w16_gra3_18_7",
@@ -17844,7 +18247,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "voc_w16_gra3_18_8",
@@ -17867,7 +18271,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "voc_w16_gra3_18_9",
@@ -17890,7 +18295,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "voc_w16_gra3_18_10",
@@ -17913,7 +18319,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "voc_w16_gra3_18_11",
@@ -17936,7 +18343,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "voc_w16_gra3_18_12",
@@ -17959,7 +18367,344 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
+    },
+    {
+      "id": "voc_w18_wr3_8_1",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "chop",
+      "ipa": "/tʃɑːp/",
+      "pos": "動詞 (Verb)",
+      "chi": "切碎；剁碎",
+      "breakdown": "單音節短母音 o 結構：ch- + -op；過去式與過去分詞須重複字尾 p ➔ chopped",
+      "trick": "擬聲記憶：菜刀「恰！恰！」(chop! chop!) 落在砧板上把洋蔥切得碎碎的！",
+      "scene": "廚師拿著主廚刀在木頭砧板上快速將洋蔥和大蒜剁成細碎小丁。",
+      "collocation": "chop the onion, chop garlic, the chopped onion",
+      "img": "🔪",
+      "context_eng": "First, chop the onion and garlic.",
+      "context_chi": "首先，把洋蔥和大蒜切碎。",
+      "chant": "Chop, chop, chop the onion small; do not drop the garlic ball!",
+      "compare": "chop (切碎／剁成小塊，如洋蔥) vs slice (切成薄片，如番茄、火腿)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_2",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "stir-fry",
+      "ipa": "/ˈstɜːr fraɪ/",
+      "pos": "動詞 (Verb)",
+      "chi": "快炒；大火翻炒",
+      "breakdown": "複合動詞：stir（攪拌）+ - + fry（煎炸）➔ 邊攪拌邊煎就是「快炒」",
+      "trick": "把「攪拌 (stir)」和「油煎 (fry)」用連字號綁在一起，就是中式與義式料理常見的大火快炒！",
+      "scene": "在冒著熱氣的平底鍋裡拿鍋鏟快速翻炒切碎的洋蔥和大蒜。",
+      "collocation": "stir-fry the chopped onion, stir-fry in a frying pan, stir-fry vegetables",
+      "img": "🍳",
+      "context_eng": "Then, stir-fry the chopped onion and garlic in a frying pan.",
+      "context_chi": "接著，在平底鍋裡快炒切碎的洋蔥和大蒜。",
+      "chant": "Heat the pan and stir-fry fast, make the tasty flavor last!",
+      "compare": "stir-fry (少量油大火快炒) vs fry (一般煎炸) vs stir (純攪拌)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_3",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "simmer",
+      "ipa": "/ˈsɪm.ər/",
+      "pos": "動詞 (Verb)",
+      "chi": "小火慢燉；微沸",
+      "breakdown": "雙音節字：sim- + -mer（雙寫 m 唸短母音 /ɪ/，字尾 -er 唸 /ər/）",
+      "trick": "諧音「細悶」-> 煮番茄肉醬要用小火「細細悶煮」才不會燒焦！",
+      "scene": "深鍋裡的番茄肉醬在微火上冒著溫和的小氣泡緩緩燉煮。",
+      "collocation": "let it simmer, while the sauce is simmering, simmer the soup",
+      "img": "🍲",
+      "context_eng": "Stir the sauce and let it simmer.",
+      "context_chi": "攪拌醬汁並讓它小火慢燉。",
+      "chant": "Stir the sauce and turn heat low, let it simmer nice and slow!",
+      "compare": "simmer (小火慢燉、微冒小泡) vs boil (大火煮沸、劇烈滾泡)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_4",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "boil",
+      "ipa": "/bɔɪl/",
+      "pos": "動詞 (Verb)",
+      "chi": "水煮；煮沸",
+      "breakdown": "雙母音 oi 拼讀：b- + -oil（與 oil「油」同尾音）",
+      "trick": "聯想 `oil`（油）加熱會滾燙，前面加上 `b`（bubble 氣泡）就是「煮沸冒泡」！",
+      "scene": "深鍋裡的清水達到攝氏一百度，冒出大量翻滾的白色氣泡準備下麵。",
+      "collocation": "boil water in a pot, a pot of boiling water, let the eggs boil",
+      "img": "♨️",
+      "context_eng": "While the sauce is simmering, put the pasta noodles in a pot of boiling water.",
+      "context_chi": "當醬汁正在慢燉時，把義大利麵條放進一鍋滾水裡。",
+      "chant": "Boil the water hot and high, watch the bubbles dance and fly!",
+      "compare": "boiling water (正在滾沸的熱水) vs boiled eggs (已經煮熟的水煮蛋)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_5",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "pour",
+      "ipa": "/pɔːr/",
+      "pos": "動詞 (Verb)",
+      "chi": "倒；傾注；淋上",
+      "breakdown": "單音節字：p- + -our（此處 -our 發長母音 /ɔːr/，與 four 同韻）",
+      "trick": "和數字 `four`（4）發音押韻！想像一口氣把醬汁「傾倒」在 4 盤義大利麵上！",
+      "scene": "用湯匙把濃郁的番茄肉醬緩緩淋在熱騰騰的義大利麵條上。",
+      "collocation": "pour the sauce on the noodles, pour the milk into the glass",
+      "img": "🫗",
+      "context_eng": "Finally, pour the sauce on the noodles and serve.",
+      "context_chi": "最後，把醬汁淋在麵條上即可上桌。",
+      "chant": "Pour the sauce upon the plate, dinner smells so warm and great!",
+      "compare": "pour ... on (把醬淋在食物表面上) vs pour ... into (把水或牛奶倒進杯碗容器裡)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_6",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "slice",
+      "ipa": "/slaɪs/",
+      "pos": "動詞／名詞 (Verb / Noun)",
+      "chi": "切成薄片；（食物的）薄片",
+      "breakdown": "長母音 i_e 規則：sl- + -ice（與 ice 押韻）",
+      "trick": "聯想 `ice`（冰）或 `nice`：用刀滑過 (`sl-`) 把火腿和番茄切出一片片薄而漂亮的 (`nice`) 片狀！",
+      "scene": "把紅通通的牛番茄和粉紅色火腿整齊切成一片片做三明治的薄片。",
+      "collocation": "slice some tomatoes and ham, a slice of bread, slice the cheese",
+      "img": "🍅",
+      "context_eng": "First, slice some tomatoes and ham.",
+      "context_chi": "首先，將一些番茄和火腿切片。",
+      "chant": "Slice the ham and slice it thin, put the tasty filling in!",
+      "compare": "slice (切成扁平薄片，如火腿、麵包) vs chop (剁成碎丁，如洋蔥、大蒜)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_7",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "peel",
+      "ipa": "/piːl/",
+      "pos": "動詞／名詞 (Verb / Noun)",
+      "chi": "削皮；剝皮；果皮",
+      "breakdown": "長母音 ee 規則：p- + -eel（與 feel 同韻）",
+      "trick": "發音像中文「皮兒」拉長音！把馬鈴薯或水果的「皮兒」削掉就是 `peel`！",
+      "scene": "手拿削皮器把褐色馬鈴薯外皮一長條一長條削下來。",
+      "collocation": "peel the potato, peel the fruit, peel a banana",
+      "img": "🥔",
+      "context_eng": "While the pudding is cooling, peel the fruit.",
+      "context_chi": "當布丁正在放涼時，把水果削皮。",
+      "chant": "Peel the skin before you bite, make the fruit look clean and bright!",
+      "compare": "peel (剝／削掉外皮) vs chop (把去皮後的食材切碎)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_8",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "spread",
+      "ipa": "/spred/",
+      "pos": "動詞 (Verb)",
+      "chi": "塗抹；抹開；鋪展",
+      "breakdown": "三子音開頭 spr- + -ead（注意此處 ea 發短母音 /e/，與 bread 同韻！）",
+      "trick": "和 `bread`（麵包）長得一樣、尾音完全押韻！要把「塗抹 (`spread`)」跟「麵包 (`bread`)」配成對！",
+      "scene": "拿著奶油抹刀把金黃色奶油均勻抹在一片白吐司表面上。",
+      "collocation": "spread butter on a piece of bread, spread jam on toast",
+      "img": "🧈",
+      "context_eng": "Next, spread butter on a piece of bread.",
+      "context_chi": "接著，在一片麵包上塗抹奶油。",
+      "chant": "Spread the butter on the bread, make a sandwich nicely made!",
+      "compare": "spread (把軟質醬料均勻塗抹開) vs sprinkle (把粉狀或顆粒狀調味料撒上去)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_9",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "scramble",
+      "ipa": "/ˈskræm.bəl/",
+      "pos": "動詞 (Verb)",
+      "chi": "炒散（蛋）；快速攪散",
+      "breakdown": "三子音開頭 scr- + -am- + -ble（字尾 -ble 唸 /bəl/）",
+      "trick": "把蛋打進熱鍋後「十秒趕快攪亂 (`scram-ble`)」，不然蛋就會煎成整片荷包蛋囉！",
+      "scene": "熱平底鍋裡打入兩顆蛋，用鍋鏟快速劃圈拌炒成鬆軟的金黃色炒碎蛋。",
+      "collocation": "scramble the eggs, scrambled eggs",
+      "img": "🥚",
+      "context_eng": "While the frying pan is heating up, scramble the eggs.",
+      "context_chi": "當平底鍋正在加熱時，把蛋攪散炒好。",
+      "chant": "Crack the eggs and stir them quick, scramble well so they stay thick!",
+      "compare": "scramble the eggs (拌炒成散蛋) vs boil the eggs (整顆帶殼水煮蛋)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_10",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "sprinkle",
+      "ipa": "/ˈsprɪŋ.kəl/",
+      "pos": "動詞 (Verb)",
+      "chi": "撒；灑上（粉末或小顆粒）",
+      "breakdown": "三子音開頭 spr- + -in- + -kle（字尾 -kle 唸 /kəl/）",
+      "trick": "聯想 `spring`（春天細雨）或 `twinkle`（一閃一閃亮晶晶）：鹽巴像小星星一樣細細灑在炒飯上！",
+      "scene": "廚師拿著鹽罐輕輕搖晃，讓白色細鹽像雪花般均勻撒在蛋炒飯上。",
+      "collocation": "sprinkle some salt, sprinkle cheese on pasta, sprinkle pepper",
+      "img": "🧂",
+      "context_eng": "Finally, put in the rice and sprinkle some salt.",
+      "context_chi": "最後，放入白飯並撒上一些鹽。",
+      "chant": "Sprinkle salt and sprinkle light, make the fried rice taste just right!",
+      "compare": "sprinkle (撒鹽、糖粉等細粒) vs pour (傾倒醬汁、牛奶等液體)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_11",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "ingredient",
+      "ipa": "/ɪnˈɡriː.di.ənt/",
+      "pos": "名詞 (Noun)",
+      "chi": "食材；原料；成分",
+      "breakdown": "字首 in-（進入）+ gred（走進鍋中）+ -ient（名詞字尾）➔ 放進料理中的所有材料",
+      "trick": "拆音節記：`in-gre-di-ent`（印-格瑞-迪-恩特），食譜開頭標題永遠是全大寫的 `INGREDIENTS`！",
+      "scene": "料理台上擺滿洋蔥、大蒜、牛絞肉、番茄醬、義大利麵與鹽等烹飪必備材料。",
+      "collocation": "fresh ingredients, list the ingredients, mix the ingredients",
+      "img": "🧺",
+      "context_eng": "What ingredients do we need to make spaghetti for four people?",
+      "context_chi": "做四人份的義大利麵需要哪些食材？",
+      "chant": "Check the list before you cook, every ingredient from the book!",
+      "compare": "ingredients (食譜食材清單) vs directions (食譜做法步驟)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_12",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "clove",
+      "ipa": "/kloʊv/",
+      "pos": "名詞 (Noun)",
+      "chi": "（大蒜的）一瓣",
+      "breakdown": "長母音 o_e 規則：cl- + -ove（與 stove「爐子」押韻）",
+      "trick": "聯想 `love`（愛）前面加個 `c`，或跟 `stove`（爐灶）押韻：上爐灶炒菜前先剝兩「瓣 (`cloves`)」大蒜！",
+      "scene": "整顆白色蒜球旁邊剝下來的兩小瓣飽滿大蒜。",
+      "collocation": "2 cloves of garlic, a clove of garlic",
+      "img": "🧄",
+      "context_eng": "For this spaghetti recipe, you need 2 cloves of garlic.",
+      "context_chi": "這份義大利麵食譜需要兩瓣大蒜。",
+      "chant": "One clove, two cloves of garlic white, chop them up before tonight!",
+      "compare": "a clove of garlic (一瓣大蒜) vs a head of garlic (一整顆大蒜)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_13",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "teaspoon",
+      "ipa": "/ˈtiː.spuːn/",
+      "pos": "名詞 (Noun)",
+      "chi": "茶匙（計量小匙）",
+      "breakdown": "複合名詞：tea（茶）+ spoon（湯匙）➔ 攪拌紅茶用的小茶匙",
+      "trick": "喝「茶 (`tea`)」用的「小湯匙 (`spoon`)」，比吃飯喝湯的「大湯匙 (`tablespoon`)」小很多喔！",
+      "scene": "小巧的金屬量匙盛著滿滿一平匙雪白的細鹽準備調味。",
+      "collocation": "1 teaspoon of salt, 2 teaspoons of sugar",
+      "img": "🥄",
+      "context_eng": "Add 1 teaspoon of salt to the spaghetti sauce.",
+      "context_chi": "在義大利麵醬汁裡加入一茶匙的鹽。",
+      "chant": "A teaspoon of salt is small and neat, a tablespoon makes the pan complete!",
+      "compare": "teaspoon (茶匙，約 5 ml，量少許鹽) vs tablespoon (大湯匙，約 15 ml，量油或醬)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "voc_w18_wr3_8_14",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "word": "thoroughly",
+      "ipa": "/ˈθɜːr.oʊ.li/",
+      "pos": "副詞 (Adverb)",
+      "chi": "徹底地；完全地；均勻地",
+      "breakdown": "thorough（徹底的，注意 -ough 唸 /oʊ/）+ -ly（副詞字尾）",
+      "trick": "比 `through`（穿過）多了一個 `o`！想像炒飯翻炒得「徹底透徹 (`thorough-ly`)」，每一粒米都沾到鹽巴和蛋香！",
+      "scene": "炒鍋裡的金黃蛋炒飯與蔬菜、火腿、鹽巴被翻炒得每一口都均勻入味。",
+      "collocation": "stir thoroughly, mix thoroughly, wash thoroughly",
+      "img": "✨",
+      "context_eng": "Finally, put in the rice and sprinkle some salt. Then, stir thoroughly.",
+      "context_chi": "最後，放入白飯並撒上一些鹽。接著，徹底攪拌均勻。",
+      "chant": "Stir it thoroughly left and right, every grain of rice tastes bright!",
+      "compare": "thoroughly (徹底地／均勻地，副詞修飾動詞 stir) vs quickly (快速地)",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
     }
   ],
   "grammar": [
@@ -19116,7 +19861,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "odg3_u16_g02",
@@ -19203,7 +19949,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "odg3_u16_g03",
@@ -19309,7 +20056,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "odg3_u16_g04",
@@ -19386,7 +20134,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "OD3_U16_G1",
@@ -19469,7 +20218,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "OD3_U16_G2",
@@ -19548,7 +20298,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "OD3_U16_G3",
@@ -19622,7 +20373,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "RWW6_U09_G1",
@@ -19706,7 +20458,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "RWW6_U09_G2",
@@ -19781,7 +20534,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "RWW6_U09_G3",
@@ -19861,7 +20615,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "space_ch06_g01",
@@ -19932,7 +20687,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "space_ch06_g02",
@@ -20004,7 +20760,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "space_ch06_g03",
@@ -20076,7 +20833,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "WR3_U06_G01",
@@ -20158,7 +20916,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "WR3_U06_G02",
@@ -20241,7 +21000,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "WR3_U06_G03",
@@ -20323,7 +21083,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "WR3_U06_G04",
@@ -20408,7 +21169,8 @@ const ENGLISH_DATA = {
       "is_week12": true,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "RWW6_U06_G1",
@@ -20487,7 +21249,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "RWW6_U06_G2",
@@ -20561,7 +21324,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "RWW6_U06_G3",
@@ -20636,7 +21400,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "OD3_U17_G1",
@@ -20715,7 +21480,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "OD3_U17_G2",
@@ -20782,7 +21548,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "OD3_U17_G3",
@@ -20851,7 +21618,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "OD3_U17_G4",
@@ -20904,7 +21672,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "odg3_u17_g01",
@@ -20990,7 +21759,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "odg3_u17_g02",
@@ -21077,7 +21847,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "odg3_u17_g03",
@@ -21142,7 +21913,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "WR3_U07_G01",
@@ -21217,7 +21989,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "WR3_U07_G02",
@@ -21299,7 +22072,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "WR3_U07_G03",
@@ -21376,7 +22150,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "WR3_U07_G04",
@@ -21448,7 +22223,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": true,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "odg3_u18_g01",
@@ -21538,7 +22314,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "odg3_u18_g02",
@@ -21600,7 +22377,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "odg3_u18_g03",
@@ -21674,7 +22452,8 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
     },
     {
       "id": "odg3_u18_g04",
@@ -21749,7 +22528,257 @@ const ENGLISH_DATA = {
       "is_week12": false,
       "is_week13": false,
       "is_week14": false,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": false
+    },
+    {
+      "id": "WR3_U08_G01",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "rule_title": "食譜結構與順序轉折詞＋祈使句 (Sequence Transitions & Imperatives)",
+      "eng_exp": "Recipes follow three clear sections: Title (with servings), Ingredients (quantities + measurement units), and Directions. Every direction step uses a sequence transition word (Beginning: first, at first, first of all, to begin with, in the first place, for one thing; Middle: next, then, later on, afterward; Ending: finally) followed by an imperative verb in its base form.",
+      "chi_exp": "食譜寫作分為三大標準區塊：(1) Title & Servings（菜名與份量，如 `serves 4 people`）；(2) Ingredients（數量／單位詞 + 食材，注意 `2 cloves of garlic`、`4 tablespoons of oil` 等單位詞複數）；(3) Directions（做法步驟）。每個步驟皆以「順序轉折詞」引導「原形動詞開頭的祈使句」，絕對不加主詞 `you`，也不可把開頭動作動詞加上 `-s`、`-ed` 或 `-ing`。",
+      "formula": "[Sequence Word], + [Base Verb] + [Object] + ([Prepositional Phrase]).",
+      "intro": "寫英文食譜時，最核心的骨架就是「開頭→過程→結尾」的順序轉折詞，搭配原形動詞祈使句直接下達料理指令。",
+      "categories": [
+        {
+          "label": "1. Beginning（開頭起手式）",
+          "items": [
+            "first / at first / first of all",
+            "to begin with / in the first place / for one thing"
+          ],
+          "note": "用於步驟 1 或說明最首要的準備工作（如 First, chop the onion and garlic.）。"
+        },
+        {
+          "label": "2. Middle（接續過程）",
+          "items": [
+            "next / then",
+            "later on / afterward"
+          ],
+          "note": "依序連接中間烹煮步驟，逗號後接原形動詞。"
+        },
+        {
+          "label": "3. Ending（最終收尾）",
+          "items": [
+            "finally"
+          ],
+          "note": "用於最後一個淋醬、擺盤與上桌動作（Finally, pour the sauce on the noodles and serve.）。"
+        }
+      ],
+      "pitfalls": [
+        {
+          "wrong": "First, chops the onion and garlic. / First, you chopped the onion.",
+          "right": "First, chop the onion and garlic.",
+          "tip": "食譜步驟必須使用「原形動詞祈使句」，不可加三單 -s 或改成過去式 -ed！"
+        },
+        {
+          "wrong": "2 clove of garlic / 4 tablespoon of oil",
+          "right": "2 cloves of garlic / 4 tablespoons of oil",
+          "tip": "食材清單數量大於 1 時，單位詞 clove、gram、kilogram、cup、tablespoon 都必須加 s！"
+        }
+      ],
+      "examples": [
+        {
+          "en": "First, chop the onion and garlic.",
+          "zh": "首先，把洋蔥和大蒜切碎。（開頭順序詞＋原形動詞祈使句）",
+          "highlight": "First, chop"
+        },
+        {
+          "en": "Then, stir-fry the chopped onion and garlic in a frying pan.",
+          "zh": "接著，在平底鍋裡快炒切碎的洋蔥和大蒜。",
+          "highlight": "Then, stir-fry"
+        },
+        {
+          "en": "Finally, pour the sauce on the noodles and serve.",
+          "zh": "最後，把醬汁淋在麵條上即可上桌。",
+          "highlight": "Finally, pour"
+        }
+      ],
+      "trap": "容易在步驟句中誤加主詞 `you` 或將祈使句動詞改為 `-ing`／過去式，或漏掉單位詞複數 `s`（如 `2 clove of garlic`）。",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "WR3_U08_G02",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "rule_title": "分詞當形容詞 (chopped vs boiling) 與料理精準介系詞",
+      "eng_exp": "Use a past participle (V-pp) as an adjective to describe an ingredient that has already received an action (the chopped onion, boiled eggs), and a present participle (V-ing) for an ongoing state (boiling water). Use exact kitchen prepositions: put ... in a pot, place ... on a dish, pour ... on the noodles, spread ... on bread, take ... out of the water.",
+      "chi_exp": "食譜中有兩大高頻改錯重點：(1) **分詞當形容詞**：已經「被切碎」的洋蔥是被動完成狀態，須用過去分詞 `the chopped onion`（不可寫原形 `the chop onion`）；「正在滾沸的」水是進行狀態，須用現在分詞 `boiling water`。(2) **料理容器介系詞**：放進深鍋裡用 `in a pot`（不可寫 `for a pot`）；盛放在盤子上或吐司上用 `on a dish` / `on a piece of bread`；把醬汁淋在麵條上用 `pour the sauce on the noodles`；從水中取出用 `take ... out of the water`。",
+      "formula": "the + [V-pp (chopped)] + Noun | put/boil ... in a pot | place/pour ... on a dish/noodles",
+      "intro": "課本短文改錯最愛考「把 `chopped` 漏掉變成 `chop`」以及「把 `in a pot` 寫成 `for a pot`」，看到食材狀態與容器名詞要立刻警覺！",
+      "categories": [
+        {
+          "label": "1. 分詞形容詞（完成被動 vs 進行狀態）",
+          "items": [
+            "the chopped onion and garlic（切好的洋蔥大蒜）",
+            "a pot of boiling water（一鍋正在滾的水）",
+            "cooked rice / scrambled eggs（煮好的飯／炒散的蛋）"
+          ],
+          "note": "修飾「已經被切、被煮熟」的食材一律用過去分詞 V-pp。"
+        },
+        {
+          "label": "2. 廚房容器與方向介系詞",
+          "items": [
+            "put ... in a pot / in a frying pan（放進深鍋／平底鍋內）",
+            "place ... on a dish / spread ... on bread（盛在盤上／塗在麵包上）",
+            "pour the sauce on the noodles / take ... out of the water（淋在麵上／從水中取出）"
+          ],
+          "note": "切記：鍋子內部空間用 `in`，盤子與麵包表面用 `on`，取出用 `out of`。"
+        }
+      ],
+      "pitfalls": [
+        {
+          "wrong": "Stir-fry the chop onion and garlic.",
+          "right": "Stir-fry the chopped onion and garlic.",
+          "tip": "chop 是動詞，不能直接修飾名詞 onion，必須改成過去分詞形容詞 chopped（注意雙寫 p）。"
+        },
+        {
+          "wrong": "Put the onion and garlic for a pot.",
+          "right": "Put the onion and garlic in a pot.",
+          "tip": "放進容器內部空間要用介系詞 in（或 into），不可誤用表示目的的 for！"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Stir-fry the chopped onion and garlic in a frying pan.",
+          "zh": "在平底鍋裡快炒切碎的洋蔥和大蒜。",
+          "highlight": "chopped"
+        },
+        {
+          "en": "Put the onion, garlic and ground beef in a pot with the tomato sauce.",
+          "zh": "把洋蔥、大蒜和牛絞肉連同番茄醬放進鍋裡。",
+          "highlight": "in a pot"
+        },
+        {
+          "en": "Finally, take the eggs out of the water.",
+          "zh": "最後，把雞蛋從水裡拿出來。",
+          "highlight": "out of"
+        }
+      ],
+      "trap": "拼寫 `chopped` 時常忘記重複字尾 `p` 寫成 `choped`；盛盤子容易誤用 `in a dish`（課本標準用法為 `place them on a dish`）。",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "WR3_U08_G03",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "rule_title": "使役動詞 let 句型 (let + 受詞 + 原形動詞)",
+      "eng_exp": "The causative verb \"let\" (meaning to allow something to happen during cooking, such as simmering or boiling) takes an object followed directly by a bare infinitive (base verb), without \"to\" and without \"-ing\".",
+      "chi_exp": "料理時常用「讓食材慢燉／水煮幾分鐘」，必須使用使役動詞句型 `let + 受詞 + 原形動詞`。例如 `let it simmer`（讓醬汁小火慢燉）或 `let the eggs boil for 10 minutes`（讓雞蛋煮十分鐘）。受詞後方的動作動詞一律維持**原形**，絕對不可以加上 `-ing`、`to` 或 `-s`。",
+      "formula": "let + [Object (it / the eggs)] + [Base Verb (simmer / boil)] + (for + Time)",
+      "intro": "看到 `let` 後面有人或食物受詞時，第三格動詞務必保持乾乾淨淨的「原形動詞」，這是段考改錯必拿分題！",
+      "categories": [
+        {
+          "label": "課本核心例句拆解",
+          "items": [
+            "let + it (the sauce) + simmer",
+            "let + the eggs + boil + for 10 minutes"
+          ],
+          "note": "不論前面受詞是單數 `it` 還是複數 `the eggs`，後面動詞都只接原形！"
+        }
+      ],
+      "pitfalls": [
+        {
+          "wrong": "Stir the sauce and let it simmering.",
+          "right": "Stir the sauce and let it simmer.",
+          "tip": "使役動詞 let 後面不可接 V-ing（simmering），必須改回原形動詞 simmer！"
+        },
+        {
+          "wrong": "Then, let the eggs to boil for 10 minutes.",
+          "right": "Then, let the eggs boil for 10 minutes.",
+          "tip": "let 後面直接接原形動詞，絕對不可多加不定詞 to！"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Stir the sauce and let it simmer.",
+          "zh": "攪拌醬汁並讓它小火慢燉。",
+          "highlight": "let it simmer"
+        },
+        {
+          "en": "Then, let the eggs boil for 10 minutes.",
+          "zh": "再來，讓雞蛋煮 10 分鐘。",
+          "highlight": "let the eggs boil"
+        }
+      ],
+      "trap": "受到中文「讓它正在燉」或前面 `While ... is simmering` 干擾，誤將 `let it simmer` 寫成 `let it simmering` 或 `let it simmers`。",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
+    },
+    {
+      "id": "WR3_U08_G04",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "rule_title": "時間連接詞 While + is V-ing 與 When + V(s) 合併句型",
+      "eng_exp": "Use \"While + Subject + is/are + V-ing, [Imperative]\" to connect two actions happening simultaneously during cooking. Use \"When + Subject + simple present verb, [Imperative]\" to specify a condition or exact moment to perform the next step. Never use the preposition \"At\" as a conjunction.",
+      "chi_exp": "本單元兩大時間副詞子句句型必須精準區分：(1) **`While` 同時進行句**：用來合併「一邊燉／煮、一邊備料」的兩個動作，公式為 `While + 主詞 + is/are + V-ing, 原形祈使句.`（例如原句 `The water boils. Chop the vegetables.` 合併時須把 `boils` 轉成進行式 `is boiling`）；(2) **`When` 時機條件句**：用來表達「當……變軟／熱了的時候」，公式為 `When + 主詞 + 現在式動詞, 原形祈使句.`（絕對不可用介系詞 `At` 代替連接詞 `When`）。",
+      "formula": "While + S + is/are + V-ing, [Imperative].  |  When + S + V(s), [Imperative].",
+      "intro": "合併兩句食譜動作時，只要用 `While`，第一句的現在式動詞就必須變身成 `is/are + V-ing`；而表達「當……時」要用連接詞 `When`，絕不能用介系詞 `At`！",
+      "categories": [
+        {
+          "label": "1. While + 進行式 (一邊……一邊……)",
+          "items": [
+            "The sauce simmers. -> While the sauce is simmering, ...",
+            "The water boils. -> While the water is boiling, ...",
+            "The frying pan heats up. -> While the frying pan is heating up, ..."
+          ],
+          "note": "注意主詞單數配 `is`，複數配 `are`；句中逗號不可漏，後方接原形動詞祈使句。"
+        },
+        {
+          "label": "2. When + 現在式 (當……達成狀態時)",
+          "items": [
+            "When the noodles get soft, place them on a dish.",
+            "When the oil is hot, crack in the eggs."
+          ],
+          "note": "noodles 是複數配原形 `get`；oil 不可數配 `is`。"
+        }
+      ],
+      "pitfalls": [
+        {
+          "wrong": "While the water boils, chop the vegetables.",
+          "right": "While the water is boiling, chop the vegetables.",
+          "tip": "課本 While 句型合併規範要求後方搭配現在進行式 is/are + V-ing，不可保留簡單現在式 boils！"
+        },
+        {
+          "wrong": "At the noodles get soft, place them on a dish.",
+          "right": "When the noodles get soft, place them on a dish.",
+          "tip": "At 是介系詞，後面只能接名詞或時間點（如 at 7:00），連接完整主詞＋動詞子句必須用連接詞 When！"
+        }
+      ],
+      "examples": [
+        {
+          "en": "While the sauce is simmering, put the pasta noodles in a pot of boiling water.",
+          "zh": "當醬汁正在慢燉時，把義大利麵條放進一鍋滾水裡。",
+          "highlight": "While the sauce is simmering,"
+        },
+        {
+          "en": "While the frying pan is heating up, scramble the eggs.",
+          "zh": "當平底鍋正在加熱時，把蛋攪散炒好。",
+          "highlight": "While the frying pan is heating up,"
+        },
+        {
+          "en": "When the noodles get soft, place them on a dish.",
+          "zh": "當麵條變軟時，把它們盛放到盤子上。",
+          "highlight": "When the noodles get soft,"
+        }
+      ],
+      "trap": "改寫 `The pudding cools.` 時漏掉 `is` 直接寫成 `While the pudding cooling`，或把 `cool` 誤加雙寫，或將子句開頭錯寫為 `At`。",
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true
     }
   ],
   "quizzes": [
@@ -46288,7 +47317,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "我姊姊對烹飪國際各國美食非常感興趣。",
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_02",
@@ -46349,7 +47379,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "媽媽很擔心零食裡面吃進太多化學添加物。",
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_03",
@@ -46410,7 +47441,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "我對這些乾巴巴的餅乾感到很失望，因為它們毫無風味。",
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_04",
@@ -46471,7 +47503,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "我們對果汁裡面竟然含有那麼多糖分感到非常驚訝。",
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_05",
@@ -46532,7 +47565,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "在購買麥片之前，你可以先檢查成分清單。",
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_06",
@@ -46593,7 +47627,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "許多父母盡量避免購買含有有害化學物質的食品。",
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_07",
@@ -46648,7 +47683,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_08",
@@ -46704,7 +47740,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_09",
@@ -46760,7 +47797,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_10",
@@ -46816,7 +47854,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_11",
@@ -46894,7 +47933,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_12",
@@ -46938,7 +47978,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_13",
@@ -46982,7 +48023,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_14",
@@ -47060,7 +48102,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_15",
@@ -47104,7 +48147,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_16",
@@ -47148,7 +48192,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_17",
@@ -47243,7 +48288,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_18",
@@ -47324,7 +48370,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_19",
@@ -47420,7 +48467,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_20",
@@ -47507,7 +48555,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_21",
@@ -47588,7 +48637,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_22",
@@ -47670,7 +48720,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_23",
@@ -47712,7 +48763,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_24",
@@ -47754,7 +48806,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_25",
@@ -47796,7 +48849,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_26",
@@ -47838,7 +48892,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_27",
@@ -47915,7 +48970,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_28",
@@ -47965,7 +49021,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_29",
@@ -48061,7 +49118,8 @@ const ENGLISH_DATA = {
         "examVariations": "考卷常考五格公式造句、錯題抓漏（補出 because 子句中的 be 動詞）及看圖寫句。"
       },
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_30",
@@ -48152,7 +49210,8 @@ const ENGLISH_DATA = {
         "examVariations": "常見於 W12/W13 真卷造句題、錯題訂正及單複數名詞辨析題。"
       },
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_31",
@@ -48238,7 +49297,8 @@ const ENGLISH_DATA = {
         "examVariations": "常考於介系詞選填、how to + V 不定詞結構改錯及閱讀測驗詞義辨析。"
       },
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_32",
@@ -48334,7 +49394,8 @@ const ENGLISH_DATA = {
         "examVariations": "常與 Write Right 傳記寫作跨單元連動：介紹歷史人物以哪項成就聞名（was famous for his paintings）。"
       },
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_33",
@@ -48441,7 +49502,8 @@ const ENGLISH_DATA = {
         "examVariations": "常與 good at 並列出現在對比對話填空、造句與改錯題中。"
       },
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_34",
@@ -48537,7 +49599,8 @@ const ENGLISH_DATA = {
         "examVariations": "常出現於食品安全閱讀寫作題、介系詞與動名詞雙空填充題及短文改錯題。"
       },
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_35",
@@ -48619,7 +49682,8 @@ const ENGLISH_DATA = {
         "examVariations": "屬於 L7-10 綜合素養寫作題型，常同時檢核介系詞、時態一致性與存在句 there be。"
       },
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w12_odg3_u16_36",
@@ -48705,7 +49769,8 @@ const ENGLISH_DATA = {
         "examVariations": "大考極常將 good at（擅長）、good for（有益）與 good of（人品好）放在同一題組進行介系詞辨析。"
       },
       "is_week14": true,
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u16_37",
@@ -48808,7 +49873,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "afraid of（害怕某事）與 worried about（擔憂某事）介系詞不同；U17 的 into（進入裡面）與 out of（走出外面）則構成空間反義組。",
         "examVariations": "Week 14 期末衝刺高頻將 U16 固定介系詞與 U17 方向介系詞合併出在單題雙空克漏字中。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u16_38",
@@ -48897,7 +49963,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "否定祈使句 Don't walk through...（直接命令禁止）vs 動名詞主詞 Walking through flooding water is dangerous（陳述事實，動詞用單數 is）。",
         "examVariations": "常考於颱風防災海報填空、Don't 與 Doesn't 祈使句辨析及 U16 介系詞綜合選填。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u16_39",
@@ -48990,7 +50057,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "U16 的介系詞（interested in / afraid of / good at / famous for / different from）緊接在形容詞後並要求名詞或 V-ing；U17 的動態介系詞（into / through / over / around）緊接在動作動詞後表示移動路線。",
         "examVariations": "常見於 Week 14 期末綜合造句、安全指示海報改寫及看圖合併句子題。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w16_odg3_u16_40",
@@ -49096,7 +50164,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "curious about（對...感到好奇，接名詞或 V-ing）vs curious to know/see（好奇想知道／想看，接不定詞 to V）；不可寫 *curious of。",
         "examVariations": "常出現在 Week 14/16 句型改寫 Part C、錯題改錯（修正 *were 與 *curious of）及克漏字介系詞選填。"
-      }
+      },
+      "is_week18": true
     },
     {
       "id": "q_w16_odg3_u16_41",
@@ -49202,7 +50271,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "surprised by＋名詞（被某事驚訝，強調觸發驚訝的原因/事物）vs surprised at＋人或事（對...感到意外，兩者在部分語境可互換，但本單元課文主推 surprised by）。",
         "examVariations": "常考單複數主詞混出（The student vs The students）與不規則過去式動詞（ran / bought / saw）在 so 子句的應用。"
-      }
+      },
+      "is_week18": true
     },
     {
       "id": "q_w16_odg3_u16_42",
@@ -49303,7 +50373,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "disappointed with＋事物/結果（對某件東西或分數失望）vs disappointed in＋人（對某人的品行或表現感到失望，如 disappointed in him）。",
         "examVariations": "Week 14/16 期末考極高頻考出 [my best friend / disappointed] 或 [the coach / disappointed] 測試單數 was 與 with/in 的區別。"
-      }
+      },
+      "is_week18": true
     },
     {
       "id": "q_w16_odg3_u16_43",
@@ -49409,7 +50480,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "worried about（形容詞狀態：感到擔憂，前配 be 動詞）vs worry about（一般動詞動作：為...擔憂，如 Don't worry about the rain，不可寫 *are worry about）。",
         "examVariations": "常與 be + worry（漏寫 -ed 變成 *are worry about）或時態切換（are vs were）一起考在改錯與造句大題。"
-      }
+      },
+      "is_week18": true
     },
     {
       "id": "q_w16_odg3_u16_44",
@@ -49510,7 +50582,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "afraid of＋名詞/V-ing（害怕某事物或某動作發生）vs afraid to＋原形動詞（不敢做某個動作，如 afraid to go out alone）。",
         "examVariations": "常與 afraid of V-ing、第三人稱單數動詞變化（always walks / sleeps）合併測驗於改錯與句子造寫。"
-      }
+      },
+      "is_week18": true
     },
     {
       "id": "q_w16_odg3_u16_45",
@@ -49602,6 +50675,520 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "be proud of＋名詞/代名詞/V-ing（形容詞片語：對...感到驕傲）vs take pride in＋名詞/V-ing（名詞片語：以...自豪），兩者介系詞不同（of vs in）。",
         "examVariations": "常見於 Week 14/16 Part C 結果句造寫，常同時測驗 proud of 搭配與 bought / brought / gave 等不規則過去式拼寫。"
+      },
+      "is_week18": true
+    },
+    {
+      "id": "q_w18_odg3_u16_46",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "question_tag": "W16 Part B 精準補漏：It's nice/kind of you ＋ so 結果連接詞",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W18_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_PREP_COLLOCATION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "It is very kind _____ you to share your notes with me, _____ I will buy a small gift for you after class.",
+      "options": [
+        "of / so",
+        "at / because",
+        "of / because",
+        "for / so"
+      ],
+      "answer": "of / so",
+      "explanation": {
+        "point": "W16 Part B 真錯校準：讚美對方品格固定搭配 nice / kind of you ＋ 結果子句連接詞 so",
+        "examPurpose": "針對 Week 16 Part B 第 1 題失分熱點設計，同時檢核「讚美某人好心」必須用 of（而非 at），以及後半句「買禮物回饋」屬於結果，必須用 so（而非 because）。",
+        "correctReason": "形容人善良親切的虛主詞句型固定為 It is nice/kind of you to + V；後半句「因此我下課後會買個小禮物送你」為前面善舉帶來的結果，連接詞應選表結果的 so。",
+        "note": "區分口訣：nice / kind of you（評價「人的性格」用 of）；good / important for you（評價「事對人的影響」才用 for）。",
+        "trap": "Week 16 真卷實測曾出現 *kind at you, because... 雙重失誤：不僅把 of 誤寫為 at，還誤用 because 接結果句。",
+        "distractorAnalysis": {
+          "at / because": "雙重陷阱！讚美對方品格不用 kind at you（應為 kind of you），且後半句「買禮物」是善意帶來的結果，應配 so 而非 because。",
+          "of / because": "第一空 kind of you 正確，但邏輯顛倒：「買禮物送你」並非對方好心幫忙的原因，而是之後產生的回饋結果，不可用 because。",
+          "for / so": "第二空結果連接詞 so 正確，但「你人真好」評價的是人的品格而非事情的益處，形容詞 kind / nice 後對人必須用 of you，不可用 for you。"
+        },
+        "steps": [
+          "① 先看第一空：kind _____ you（讚美某人本身很親切/善良）➔ 固定配 of",
+          "② 再判讀前後邏輯：「你借我筆記（因）➔ 我買禮物謝謝你（果）」",
+          "③ 引導結果子句的連接詞 ➔ 必選 so（because 後面只能放原因）"
+        ],
+        "insight": "💡 稱讚人用 nice/kind OF you；「前面原因、後面結果」中間一律用 , so 串接！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 W16 Part B 第一題修復五格句構槽",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 虛主詞＋be",
+                "text": "It is",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 品格形容詞＋介系詞",
+                "text": "kind of you",
+                "accent": "warn"
+              },
+              {
+                "role": "3. 善意動作",
+                "text": "to share your notes,",
+                "accent": "pri"
+              },
+              {
+                "role": "4. 因果轉折詞",
+                "text": ", so",
+                "accent": "ok"
+              },
+              {
+                "role": "5. 回饋結果子句",
+                "text": "I will buy a gift for you.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 第 2 格鎖定 OF you（禁寫 at），第 4 格鎖定 , so（禁寫 because）！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "nice of you to ... , so ...",
+          "sweet of you to ... , so ..."
+        ],
+        "grammarCompare": "It is kind of you to help me（評價「你」很親切，用 of）vs It is helpful for you to take notes（評價「做筆記這件事」對你有益，用 for）。",
+        "examVariations": "段考常將 kind/nice of you 與 good/important for you 混合出題，並搭配 because 與 so 的因果邏輯互換測驗。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u16_47",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "question_tag": "W16 Part B 邏輯辨析：sorry about + V-ing ＋ so vs because",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 6,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W18_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_POS_CONFUSION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_POS_CONFUSION"
+      ],
+      "question": "I am really sorry _____ breaking your favorite mug, _____ I will buy a new one for you tomorrow.",
+      "options": [
+        "about / so",
+        "about / because",
+        "with / so",
+        "for / because"
+      ],
+      "answer": "about / so",
+      "explanation": {
+        "point": "W16 Part B 因果邏輯與介系詞雙檢核：sorry about + V-ing ＋ , so 補償行動",
+        "examPurpose": "精準對應 Week 16 Part B 第 2 題錯誤模式，檢驗學生能否辨識「道歉之後提出補償做法」必須使用 so，且 sorry 後接動名詞 breaking 時在課本字庫應配 about（或 for）。",
+        "correctReason": "本單元 Word Bank 規範 sorry about + V-ing 表「對做了某事感到抱歉」；後半句「明天買一個新的賠你」是道歉後的補救結果，因此必須用 so 連接，不能用 because。",
+        "note": "介系詞 about 後面若接動作，動詞一律要改為動名詞 V-ing（breaking，不可寫原形 break）。",
+        "trap": "Week 16 真卷實戰曾寫出 I'm sorry about breaking your things, because...，老師紅筆直接劃掉 because 改為 so，因為補償動作是「結果」而不是「原因」。",
+        "distractorAnalysis": {
+          "about / because": "第一空 sorry about 正確，但第二空連接詞邏輯錯誤：「買新馬克杯給你」是弄壞東西後的補償結果，必須用 so 而非原因連接詞 because。",
+          "with / so": "第二空結果連接詞 so 正確，但「對某事感到抱歉」固定用 sorry about 或 sorry for，絕不可受 angry with 干擾寫成 sorry with。",
+          "for / because": "雖然 sorry for breaking 語法亦可成立，但第二空誤用 because 會導致語意變成「我因為明天要買新的所以才道歉」，因果完全錯置！"
+        },
+        "steps": [
+          "① 檢查第一空：sorry _____ breaking（對某件事抱歉）➔ Word Bank 選 about",
+          "② 檢查後半句語意：「我明天買個新的給你」是對「弄破杯子」的補償行動（結果）",
+          "③ 補償結果前必放 , so ➔ 鎖定組合 about / so"
+        ],
+        "insight": "💡 弄壞東西先說 sorry ABOUT + V-ing，緊接著「賠一個新的」要用 , so（結果），千萬別寫成 because！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ sorry about 因果連接詞邏輯紅綠燈對照表",
+          "data": {
+            "headers": [
+              "句尾想表達的意思",
+              "正確連接詞",
+              "例句示範"
+            ],
+            "rows": [
+              [
+                "補償動作／後續結果 ✅",
+                ", so ...",
+                "I'm sorry about breaking it, so I will buy a new one."
+              ],
+              [
+                "解釋當初為什麼會發生（原因）",
+                "because ...",
+                "I'm sorry about breaking it because I was too careless."
+              ],
+              [
+                "常見誤配（語意錯亂）❌",
+                "because + 補償",
+                "I'm sorry about breaking it because I will buy a new one."
+              ]
+            ]
+          },
+          "caption": "📊 先看逗號後面是「補償結果」還是「發生原因」，再決定填 so 還是 because！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "sorry for breaking ... , so ...",
+          "apologize for breaking ... , so ..."
+        ],
+        "grammarCompare": "sorry about / for + 名詞或 V-ing（為做錯的事道歉）vs angry with + 人 / angry about + 事（對某人／某事生氣），兩者介系詞搭配不可混淆。",
+        "examVariations": "常與 because / so 改錯題連袂出現，要求將邏輯衝突的 because + 補償句改為 , so + 補償句。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u16_48",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W16 Part B 原卷第 1 題校準：nice of you ＋ so 結果句",
+      "part_title": "Part B: Adjectives with Prepositions + because / so",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must give a reason or purpose or result:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + because / so ...",
+      "formula_hint": "It's nice of you to + V ..., so + 結果子句（勿用 kind 取代題目指定詞 nice，也勿寫成 at you！）",
+      "tense_hint": "Use the exact adjective 'nice' + preposition 'of' (NOT 'at'), and connect the reward/result with 'so' (NOT 'because')!",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W18_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_PREP_COLLOCATION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "Choose a preposition from the box and write a complete sentence using [nice / you ...] to give a result:",
+      "answer": "It's nice of you to help me, so I will buy a gift for you.",
+      "options": [],
+      "self_check": [
+        "是否確實使用題目指定的形容詞 nice（不可自行換成 *kind 而偏離題幹提示）",
+        "是否寫出正確搭配 nice of you（不可誤受中文「對你好」影響寫成 *nice at you）",
+        "後半句「買禮物回饋」是否使用結果連接詞 , so（不可誤寫成 *because）"
+      ],
+      "explanation": {
+        "point": "W16 Part B 第 1 題完整訂正公式：It's nice of you to help me, so I will buy a gift for you.",
+        "examPurpose": "完全復刻 Week 16 Part B 第 1 題 [nice / you ...] 實戰造句，修補三大扣分點：擅自更換題幹詞（nice→kind）、介系詞誤配（of→at）、以及結果句誤用 because。",
+        "correctReason": "題幹要求使用 nice 與 you，標準禮貌句型為 It's nice of you to + 原形動詞（或 It's nice of you for + V-ing）；表達收到幫助後的回饋行動時，需加上逗號與結果連接詞 so。",
+        "note": "老師紅筆亦接受 It's nice of you for being kind, so I will buy a gift for you.，但以 It's nice of you to help me 最簡潔道地。",
+        "trap": "W16 原卷實作陷阱：寫成 *I can be kind at you, because you are good. —— 既漏掉指定詞 nice、又把 of 錯寫為 at，且後半句因果語意牽強。",
+        "commonTraps": [
+          "忽略題幹指定形容詞與錯用介系詞（ENG_PREP_COLLOCATION）：題目給 [nice / you] 必須保留 nice，且固定搭配是 nice of you，絕不可寫成 *kind at you 或 *nice at you！",
+          "因果連接詞錯置（ENG_CHINGLISH_LITERAL）：「因此我送你禮物／請你喝飲料」屬於結果，必須寫 , so ...，不可誤用 because！"
+        ],
+        "steps": [
+          "① 套用題目指定詞構起頭：It's nice of you to help me",
+          "② 檢查介系詞：nice 後對人品格必配 of（從 Word Bank 勾出 of）",
+          "③ 補上結果子句：, so I will buy a gift for you."
+        ],
+        "insight": "💡 看到 [nice / you ...] 立刻反射寫出「It's nice OF you to ... , so ...」兩段式滿分公式！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 W16 Part B 第 1 題 [nice / you ...] 標準積木公式",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 開頭句構",
+                "text": "It's",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 指定形容詞＋介系詞",
+                "text": "nice of you",
+                "accent": "warn"
+              },
+              {
+                "role": "3. 善舉內容",
+                "text": "to help me,",
+                "accent": "pri"
+              },
+              {
+                "role": "4. 結果連接詞",
+                "text": "so",
+                "accent": "ok"
+              },
+              {
+                "role": "5. 完整結果子句",
+                "text": "I will buy a gift for you.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 寫完立刻圈出 nice、of、so 三個關鍵字，確定沒寫成 kind / at / because！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "It's kind of you to ... , so ...",
+          "It's nice of you for being helpful, so ..."
+        ],
+        "grammarCompare": "It's nice of you to help me（對你助人的品格表示感謝）vs You are good at helping others（單純描述你擅長某項技能，不帶謝意）。",
+        "examVariations": "常在句子寫作題中以 [nice / you ...] 或 [kind / he ...] 出現，考驗學生能否主動切換成 It is + adj + of + 受格。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u16_49",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W16 Part B 原卷第 3 題校準：複數 Astronomers 零冠詞＋are＋excellent at + V-ing",
+      "part_title": "Part B: Adjectives with Prepositions + because / so",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must give a reason or purpose or result:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + because / so ...",
+      "formula_hint": "複數名詞 Astronomers (絕不加 An！) + are (絕不寫 ares！) + excellent at + V-ing + because + 原因子句",
+      "tense_hint": "Plural subject 'Astronomers': NO 'An', use 'are' (NEVER 'ares'), 'excellent AT + V-ing' (NOT 'with'), and add a 'because' reason clause!",
+      "difficulty": "★★★★★",
+      "difficulty_level": 8,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W18_T2",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCode": "ENG_ARTICLE_ERROR",
+      "trapCodes": [
+        "ENG_ARTICLE_ERROR",
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_PREP_COLLOCATION"
+      ],
+      "question": "Choose a preposition from the box and write a complete sentence using [astronomers / excellent] to give a reason:",
+      "answer": "Astronomers are excellent at studying space because they practice every day.",
+      "options": [],
+      "self_check": [
+        "複數主詞 Astronomers 前方是否乾淨無冠詞（絕不可受單數習慣影響多寫 *An astronomers）",
+        "複數現在式 be 動詞是否拼寫為 are（絕不可將 are 誤加上 -s 寫成不存在的 *ares）",
+        "是否正確使用 excellent at + 動名詞 studying（不可誤配成 *excellent with）並附上完整 because 原因子句"
+      ],
+      "explanation": {
+        "point": "W16 Part B 第 3 題高危三合一除錯：複數 Astronomers 零冠詞 ＋ are ＋ excellent at + V-ing ＋ because",
+        "examPurpose": "精準狙擊 Week 16 Part B 第 3 題連環扣分的三個致命文法地雷：複數名詞前誤加冠詞 An、be 動詞誤創拼字 ares、以及擅長技能誤用介系詞 with。",
+        "correctReason": "題幹主詞 astronomers 字尾已有複數 -s，泛指天文學家群體時句首不可加不定冠詞 An，且複數主詞現在式 be 動詞只有 are（沒有 *ares 這種字）；表達「擅長某技能」固定為 excellent at + V-ing，最後用 because 補上每天練習的原因。",
+        "note": "注意時間副詞「每天」當副詞片語放在句尾時要分開寫成 two words：every day（連寫的 everyday 是形容詞，只能放在名詞前如 everyday life）。",
+        "trap": "W16 原卷實測三大連環錯寫：*An astronomers ares excellent with... —— ① 複數加 An、② 自創 *ares、③ excellent 配 with，一題連扣三分！",
+        "commonTraps": [
+          "複數名詞誤加冠詞 An 且自創動詞 *ares（ENG_ARTICLE_ERROR / ENG_UNCOUNTABLE_SVA）：看到字尾 -s 就代表複數，絕對不能加 a/an；英文 be 動詞永遠只有 am / is / are，不存在 *ares！",
+          "擅長搭配介系詞錯誤（ENG_PREP_COLLOCATION）：excellent / good 表「擅長做……」固定用 at + V-ing，不可誤用 with。"
+        ],
+        "steps": [
+          "① 處理主詞與動詞：Astronomers（複數不加 An）＋ are（千萬別加 s！）",
+          "② 鎖定擅長搭配：excellent at studying space（at 後動詞加 -ing）",
+          "③ 串接原因子句：because they practice every day."
+        ],
+        "insight": "💡 複數主詞有 -s 就踢掉 An、be 動詞永遠寫 ARE（沒 ares）、擅長固定配 AT + V-ing！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ W16 Part B 第 3 題三大地雷紅綠燈搶救表",
+          "data": {
+            "headers": [
+              "檢查部位",
+              "W16 真卷連環錯寫 ❌",
+              "滿分標準訂正 ✅"
+            ],
+            "rows": [
+              [
+                "1. 複數主詞冠詞",
+                "An astronomers",
+                "Astronomers（複數泛指禁加 An）"
+              ],
+              [
+                "2. 複數 be 動詞",
+                "ares",
+                "are（be 動詞絕不加 -s）"
+              ],
+              [
+                "3. 擅長介系詞＋V-ing",
+                "excellent with talking",
+                "excellent at studying space"
+              ]
+            ]
+          },
+          "caption": "📊 寫出 astronomers 前先問自己：有 -s 嗎？有就不能加 An，be 動詞寫 are，excellent 配 at！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "great at studying ... because ...",
+          "good at observing ... because ..."
+        ],
+        "grammarCompare": "be excellent at + 名詞/V-ing（在某方面非常優秀）vs be famous for + 名詞/V-ing（因某事而聞名）；every day（每天，副詞）vs everyday（日常的，形容詞）。",
+        "examVariations": "高頻將複數職業名詞（scientists / astronomers / doctors）搭配冠詞陷阱與 good/excellent at + V-ing 合考。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u16_50",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W16 Part B 原卷第 4 題校準：worried 拼字與 about ＋ 必寫 because / so 子句",
+      "part_title": "Part B: Adjectives with Prepositions + because / so",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must give a reason or purpose or result:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + because / so ...",
+      "formula_hint": "The/An astronaut + is + worried (檢查字母 i！) + about (禁寫 by！) + 受詞 + because / so + 完整子句",
+      "tense_hint": "Check spelling of 'worried' (w-o-r-r-i-e-d, NOT 'worred'), use 'about' (NOT 'by'), AND remember to include a 'because' or 'so' clause!",
+      "difficulty": "★★★★★",
+      "difficulty_level": 9,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W18_T2",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCode": "ENG_SPELLING_PHONICS",
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS",
+        "ENG_PREP_COLLOCATION",
+        "ENG_VERB_OMISSION"
+      ],
+      "question": "Choose a preposition from the box and write a complete sentence using [astronaut / worried] to give a reason or result:",
+      "answer": "The astronaut is worried about the space trip because it is his first flight.",
+      "options": [],
+      "self_check": [
+        "是否正確拼寫 w-o-r-r-i-e-d（去 y 加 ied，絕不可漏寫 i 變成 *worred）",
+        "是否正確使用情緒事件搭配 worried about（不可與 surprised by 混淆寫成 *worried by）",
+        "句尾是否確實寫出完整的 because 原因子句或 so 結果子句（不可寫到受詞就提早句點收尾！）"
+      ],
+      "explanation": {
+        "point": "W16 Part B 第 4 題完整修復：worried 正確拼字 ＋ worried about ＋ 完整 because 原因子句",
+        "examPurpose": "完全對標 Week 16 Part B 第 4 題漏寫子句與拼錯字失分案例，強制學生完成三段檢查：y→ied 拼字規則、about 介系詞搭配、以及必寫的 because / so 複句結構。",
+        "correctReason": "worry 變為形容詞 worried 時，字尾「子音 + y」必須去 y 改 i 再加 ed（w-o-r-r-i-e-d）；表示「對未來或未知事物感到擔憂」固定搭配 worried about；最後必須依題目指令補上完整的 because 原因子句（it is his first flight）或 so 結果子句。",
+        "note": "若將主詞改為特指某位太空人可用 The astronaut，泛指一位則用 An astronaut（a- 開頭母音發音配 An）。",
+        "trap": "W16 原卷實測三大失誤同時發生：寫成 *An astronaut is worred by their rocket. —— ① worried 漏掉 i、② about 誤寫為 by、③ 完全忘記寫 because / so 子句！",
+        "commonTraps": [
+          "去 y 加 ied 拼字失誤（ENG_SPELLING_PHONICS）：worry → worried 中間一定有字母 i，漏寫成 *worred 會直接被扣拼字分！",
+          "介系詞錯配與漏寫原因/結果子句（ENG_PREP_COLLOCATION / ENG_VERB_OMISSION）：worried 固定搭 about（不是 by）；Part B 題型一定要有 because / so 後半句才算完整拿分！"
+        ],
+        "steps": [
+          "① 拼寫並配對主詞與形容詞：The astronaut is worried（逐字母確認 w-o-r-r-i-e-d）",
+          "② 圈選擔憂介系詞：about（對旅程擔憂 ➔ worried about the space trip）",
+          "③ 絕對不能忘記後半句：because it is his first flight.（確認有主詞 it ＋ 動詞 is！）"
+        ],
+        "insight": "💡 擔心 worry 變 worried（去 y 加 ied）配 ABOUT，寫完受詞千萬別急著打句點，一定要接 because / so！",
+        "visualBlock": {
+          "kind": "prep_ladder",
+          "title": "🧭 情緒／狀態形容詞與 Word Bank 介系詞搭配階梯",
+          "data": {
+            "levels": [
+              {
+                "prep": "about",
+                "scope": "對事件、任務或未來感到擔憂 / 好奇 / 道歉",
+                "examples": [
+                  "worried about the space trip",
+                  "sorry about breaking it",
+                  "curious about Mars"
+                ],
+                "highlight": true
+              },
+              {
+                "prep": "at",
+                "scope": "對技能或學科表現擅長 / 優異",
+                "examples": [
+                  "excellent at studying space",
+                  "good at math"
+                ],
+                "highlight": false
+              },
+              {
+                "prep": "of",
+                "scope": "稱讚他人品格善良 / 對事物感到害怕或驕傲",
+                "examples": [
+                  "nice of you to help",
+                  "afraid of the dark",
+                  "proud of our team"
+                ],
+                "highlight": false
+              },
+              {
+                "prep": "by",
+                "scope": "被突發事件驚嚇到（注意：worried 不可用 by！）",
+                "examples": [
+                  "surprised by the sudden noise"
+                ],
+                "highlight": false
+              }
+            ]
+          },
+          "caption": "📊 worried 配 about（不配 by），且寫完受詞務必接上 because / so 完整子句！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "nervous about ... because ...",
+          "anxious about ... because ..."
+        ],
+        "grammarCompare": "be worried about + 名詞/V-ing（處於擔心...的狀態）vs worry about + 名詞/V-ing（動詞：擔心...）；驚訝被動感用 surprised by，但擔憂事件用 worried about。",
+        "examVariations": "常與 Part B 造句題合併測驗：提醒學生除了介系詞正確外，必須檢查主詞代名詞單複數一致（The astronaut → he/his，不可單數主詞配複數 *their）。"
       }
     },
     {
@@ -49660,7 +51247,8 @@ const ENGLISH_DATA = {
       "masked_example": "Mrs. Washington saved an extra big slice of pie for a good little ________ she knows.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_02",
@@ -49718,7 +51306,8 @@ const ENGLISH_DATA = {
       "masked_example": "Mrs. Willie Mae Washington dug up orange ________ to bake a warm autumn pie.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_03",
@@ -49776,7 +51365,8 @@ const ENGLISH_DATA = {
       "masked_example": "Mr. Singh carried away a basket full of fresh ________ from the community garden.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_04",
@@ -49834,7 +51424,8 @@ const ENGLISH_DATA = {
       "masked_example": "Standing higher than all the plants and climbing ________ was a giant golden sunflower.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_05",
@@ -49892,7 +51483,8 @@ const ENGLISH_DATA = {
       "masked_example": "Marisol planted her precious seed in the small community ________.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_06",
@@ -49950,7 +51542,8 @@ const ENGLISH_DATA = {
       "masked_example": "A golden ________ shone on the street as cheerful neighbors gathered together.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_07",
@@ -50008,7 +51601,8 @@ const ENGLISH_DATA = {
       "masked_example": "A creative group of ________ wanted to paint a beautiful mural on the brick wall.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_08",
@@ -50066,7 +51660,8 @@ const ENGLISH_DATA = {
       "masked_example": "The neighbors worked side by side to build a warm ________ where everyone helped.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_09",
@@ -50124,7 +51719,8 @@ const ENGLISH_DATA = {
       "masked_example": "A large ________ of smiling people filled the street like on a holiday.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_10",
@@ -50182,7 +51778,8 @@ const ENGLISH_DATA = {
       "masked_example": "Mrs. Anderson pushed her metal ________ along the street.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_11",
@@ -50240,7 +51837,8 @@ const ENGLISH_DATA = {
       "masked_example": "Every morning Marisol went to ________ her little green sprout.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_12",
@@ -50298,7 +51896,8 @@ const ENGLISH_DATA = {
       "masked_example": "Marisol was very ________ about what kind of plant would grow from the seed.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_13",
@@ -50357,7 +51956,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "Washington 太太說萬物皆有盛開之時，也有衰亡之日。",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_14",
@@ -50415,7 +52015,8 @@ const ENGLISH_DATA = {
       "masked_example": "Marisol was too heartbroken to look at the ________ lot where her sunflower had stood.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_15",
@@ -50473,7 +52074,8 @@ const ENGLISH_DATA = {
       "masked_example": "The city allowed neighbors to plant flowers in the ________ lot on the corner.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_16",
@@ -50531,7 +52133,8 @@ const ENGLISH_DATA = {
       "masked_example": "The brave little girl stood ________ when working hard in the soil.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_17",
@@ -50589,7 +52192,8 @@ const ENGLISH_DATA = {
       "masked_example": "When the plant became ________, its yellow petals opened wide in the sun.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_18",
@@ -50632,7 +52236,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_19",
@@ -50675,7 +52280,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_20",
@@ -50718,7 +52324,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_21",
@@ -50761,7 +52368,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_22",
@@ -50804,7 +52412,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_23",
@@ -50845,7 +52454,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_24",
@@ -50886,7 +52496,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_25",
@@ -50927,7 +52538,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_26",
@@ -50968,7 +52580,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_27",
@@ -51009,7 +52622,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_28",
@@ -51050,7 +52664,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_29",
@@ -51091,7 +52706,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_30",
@@ -51132,7 +52748,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_31",
@@ -51173,7 +52790,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_od3_u16_32",
@@ -51214,7 +52832,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_01",
@@ -51273,7 +52892,8 @@ const ENGLISH_DATA = {
       "masked_example": "I don't know how you can be so ________, Nora, after so much time in space.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_02",
@@ -51332,7 +52952,8 @@ const ENGLISH_DATA = {
       "masked_example": "I remember Nora being quiet, but ________ when she was little.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_03",
@@ -51391,7 +53012,8 @@ const ENGLISH_DATA = {
       "masked_example": "Rayyan, you were always so ________, I don't think you can be rude.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_04",
@@ -51450,7 +53072,8 @@ const ENGLISH_DATA = {
       "masked_example": "Their ________ parents left Earth years before with a group of explorers to live on planet Regulus.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_05",
@@ -51510,7 +53133,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "他的雙胞胎妹妹諾拉心裡明白，拉揚感到緊張時就會說個不停。",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_06",
@@ -51570,7 +53194,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "抱歉，我不是故意沒禮貌，但我記不得妳了。",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_07",
@@ -51630,7 +53255,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "是的，我是拉揚，這是諾拉。她比較害羞。",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_08",
@@ -51689,7 +53315,8 @@ const ENGLISH_DATA = {
       "masked_example": "Nora just smiled and looked ________ as she recognized cousin Irdina.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_09",
@@ -51748,7 +53375,8 @@ const ENGLISH_DATA = {
       "masked_example": "If you're more ________, you probably like to play team sports like soccer or basketball.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_10",
@@ -51808,7 +53436,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "如果你比較安靜，你可能會偏好網球或高爾夫球等個人運動。",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_11",
@@ -51868,7 +53497,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "你通常是神情嚴肅還是總是笑口常開？你會如何描述自己？",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_12",
@@ -51927,7 +53557,8 @@ const ENGLISH_DATA = {
       "masked_example": "The ________ make sure they have crafts to do and games to play at the family reunion.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_13",
@@ -51986,7 +53617,8 @@ const ENGLISH_DATA = {
       "masked_example": "Tennis and golf are examples of ________ sports that you can play on your own.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_14",
@@ -52046,7 +53678,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "整個早晨他在太空梭上幾乎滔滔不絕地跟每個人說話。",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_15",
@@ -52090,7 +53723,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_16",
@@ -52134,7 +53768,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_17",
@@ -52178,7 +53813,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_18",
@@ -52222,7 +53858,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_19",
@@ -52266,7 +53903,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_20",
@@ -52310,7 +53948,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_21",
@@ -52354,7 +53993,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_22",
@@ -52398,7 +54038,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_23",
@@ -52440,7 +54081,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_24",
@@ -52482,7 +54124,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_25",
@@ -52524,7 +54167,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_26",
@@ -52566,7 +54210,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_27",
@@ -52608,7 +54253,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_28",
@@ -52650,7 +54296,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_29",
@@ -52692,7 +54339,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_30",
@@ -52734,7 +54382,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_31",
@@ -52776,7 +54425,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_rww6_u09_32",
@@ -52818,7 +54468,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_01",
@@ -52876,7 +54527,8 @@ const ENGLISH_DATA = {
       "masked_example": "Early astronomers thought they saw lines on Mars and believed they were great ________ built by aliens.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_02",
@@ -52934,7 +54586,8 @@ const ENGLISH_DATA = {
       "masked_example": "People wrote stories and made exciting movies about aliens from Mars called ________ visiting Earth.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_03",
@@ -52992,7 +54645,8 @@ const ENGLISH_DATA = {
       "masked_example": "________ are simple living things on Earth, and they can live even inside solid rocks.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_04",
@@ -53050,7 +54704,8 @@ const ENGLISH_DATA = {
       "masked_example": "Scientists think that there might be liquid water in the soil or even in ________ rivers on Mars.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_05",
@@ -53108,7 +54763,8 @@ const ENGLISH_DATA = {
       "masked_example": "When scientists look for life on other planets, they always look for places that have ________ water.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_06",
@@ -53166,7 +54822,8 @@ const ENGLISH_DATA = {
       "masked_example": "Saturn's largest moon, Titan, is the only moon in our solar system with a thick ________.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_07",
@@ -53224,7 +54881,8 @@ const ENGLISH_DATA = {
       "masked_example": "The rivers, lakes, and clouds on Saturn's moon Titan are made of chemicals called ________.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_08",
@@ -53282,7 +54940,8 @@ const ENGLISH_DATA = {
       "masked_example": "In science fiction stories, ________ are intelligent living things visiting us from another world.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_09",
@@ -53340,7 +54999,8 @@ const ENGLISH_DATA = {
       "masked_example": "Sometimes people see unusual flying objects in the sky called ________, but they are usually weather balloons.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_10",
@@ -53398,7 +55058,8 @@ const ENGLISH_DATA = {
       "masked_example": "Early astronomers could only ________ aliens building cities and canals across the red planet.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_11",
@@ -53456,7 +55117,8 @@ const ENGLISH_DATA = {
       "masked_example": "An ________ uses powerful optical and space telescopes to observe distant stars and planets.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_12",
@@ -53514,7 +55176,8 @@ const ENGLISH_DATA = {
       "masked_example": "Scientists believe there are billions of galaxies and millions of Earth-like planets in the ________.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_13",
@@ -53572,7 +55235,8 @@ const ENGLISH_DATA = {
       "masked_example": "Our solar system is just a tiny part of a massive spiral system of stars called the Milky Way ________.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_14",
@@ -53630,7 +55294,8 @@ const ENGLISH_DATA = {
       "masked_example": "Some people thought the glowing lights were alien ________, but they were actually high-altitude balloons.",
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_15",
@@ -53702,7 +55367,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_16",
@@ -53745,7 +55411,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_17",
@@ -53808,7 +55475,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_18",
@@ -53875,7 +55543,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_19",
@@ -53918,7 +55587,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_20",
@@ -53961,7 +55631,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_21",
@@ -54033,7 +55704,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_22",
@@ -54100,7 +55772,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_23",
@@ -54170,7 +55843,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_24",
@@ -54240,7 +55914,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_25",
@@ -54281,7 +55956,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_26",
@@ -54322,7 +55998,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_27",
@@ -54387,7 +56064,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_28",
@@ -54428,7 +56106,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_29",
@@ -54469,7 +56148,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_30",
@@ -54530,7 +56210,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_31",
@@ -54571,7 +56252,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_32",
@@ -54612,7 +56294,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_33",
@@ -54690,7 +56373,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_34",
@@ -54779,7 +56463,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_35",
@@ -54861,7 +56546,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_36",
@@ -54943,7 +56629,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_space_ch06_37",
@@ -55026,7 +56713,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": false,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_01",
@@ -55085,7 +56773,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "湯瑪斯·愛迪生是一位來自美國的發明家。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_02",
@@ -55144,7 +56833,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "沃夫岡·阿瑪迪斯·莫札特是一位來自奧地利的作曲家。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_03",
@@ -55203,7 +56893,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "艾薩克·牛頓是一位來自英國的科學家。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_04",
@@ -55262,7 +56953,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "莫罕達斯·甘地是一位來自印度的政治領袖。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_05",
@@ -55321,7 +57013,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "哲學家是教導人們生命意義的人。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_06",
@@ -55380,7 +57073,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "我最欽佩的人是湯瑪斯·愛迪生。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_07",
@@ -55439,7 +57133,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "艾薩克·牛頓做出了許多重要的科學發現。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_08",
@@ -55498,7 +57193,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "他最著名的音樂作品是《第五號交響曲》。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_09",
@@ -55557,7 +57253,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "他最著名的功績是協助印度贏得自由與獨立。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_10",
@@ -55616,7 +57313,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "海倫·凱勒克服了自身的身體障礙，並激勵了全世界。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_11",
@@ -55675,7 +57373,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "多虧了牛頓，我們才能更深入理解地心引力。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_12",
@@ -55734,7 +57433,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "貝多芬創作了著名的《第五號交響曲》。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_13",
@@ -55793,7 +57493,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "他之所以成功，是因為他從未放棄過自己的夢想。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_14",
@@ -55852,7 +57553,8 @@ const ENGLISH_DATA = {
       "masked_example_chi": "因果轉折詞能展現因果影響並將不同觀點合乎邏輯地串聯起來。",
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_15",
@@ -55944,7 +57646,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_16",
@@ -56036,7 +57739,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_17",
@@ -56118,7 +57822,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_18",
@@ -56211,7 +57916,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_19",
@@ -56293,7 +57999,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_20",
@@ -56371,7 +58078,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_21",
@@ -56453,7 +58161,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_22",
@@ -56544,7 +58253,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_23",
@@ -56587,7 +58297,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_24",
@@ -56664,7 +58375,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_25",
@@ -56753,7 +58465,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_26",
@@ -56838,7 +58551,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_27",
@@ -56927,7 +58641,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_28",
@@ -57012,7 +58727,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_29",
@@ -57053,7 +58769,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_30",
@@ -57094,7 +58811,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_31",
@@ -57135,7 +58853,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w12_wr3_u06_32",
@@ -57176,7 +58895,8 @@ const ENGLISH_DATA = {
       },
       "is_week13": true,
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_wr3_u06_33",
@@ -57270,7 +58990,8 @@ const ENGLISH_DATA = {
         "examVariations": "換角仿寫：將 Outline 換成 Galileo Galilei from Italy，同樣檢查 from Italy 不加 the 與 made/was 過去式。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_wr3_u06_34",
@@ -57350,7 +59071,8 @@ const ENGLISH_DATA = {
         "examVariations": "句型擴充：寫作時可額外加入 He was one of the greatest scientists in history. 強化主體段評價。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_wr3_u06_35",
@@ -57445,7 +59167,8 @@ const ENGLISH_DATA = {
         "examVariations": "轉折詞替換：結論句首的 For these reasons, 可換寫為 Therefore, 或 As a result,。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_wr3_u06_36",
@@ -57540,7 +59263,8 @@ const ENGLISH_DATA = {
         "examVariations": "出題預判：老師常把上週學生寫作卷最常錯的 12–14 個句子拼成一篇短文作為次週 Proofreading 考題。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_wr3_u06_37",
@@ -57621,7 +59345,8 @@ const ENGLISH_DATA = {
         "examVariations": "考前口訣測驗：比較 \"an artist from Italy\" 與 \"an inventor from the United States\" 的兩處冠詞規則。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_01",
@@ -57742,7 +59467,8 @@ const ENGLISH_DATA = {
         "examVariations": "3C Dictation 教師不唸任何標點符號，須靠停頓判斷逗號、雙引號與驚嘆號。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_02",
@@ -57851,7 +59577,8 @@ const ENGLISH_DATA = {
         "examVariations": "3C 聽寫常單獨抽考此段作為括號標點與關係子句盲聽評量。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_03",
@@ -57932,7 +59659,8 @@ const ENGLISH_DATA = {
         "examVariations": "除聽寫外，第 4 句常改編為閱讀測驗勝負判斷選擇題或問答簡答題。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_04",
@@ -58007,7 +59735,8 @@ const ENGLISH_DATA = {
         "examVariations": "此段常與第 3 段合併進行整頁總複習盲聽，並衍生空間介系詞填空題。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_05",
@@ -58136,7 +59865,8 @@ const ENGLISH_DATA = {
         "examVariations": "比照 Week 5 Page 7 考券，老師常挑選連續兩段全文進行 25 分高比重聽寫測驗。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_06",
@@ -58204,7 +59934,8 @@ const ENGLISH_DATA = {
         "examVariations": "聽寫測驗、圖片配對題及手寫短文改錯高頻必考字。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_07",
@@ -58272,7 +60003,8 @@ const ENGLISH_DATA = {
         "examVariations": "句子改錯題與聽寫題必考此字的複數變化形式。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_08",
@@ -58340,7 +60072,8 @@ const ENGLISH_DATA = {
         "examVariations": "任何本課段落聽寫必出現至少 2 次的核心高頻長單字。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_09",
@@ -58408,7 +60141,8 @@ const ENGLISH_DATA = {
         "examVariations": "克漏字常搭配 Figure 1 (control flag) 與 Figure 2 (control card) 複合出題。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_10",
@@ -58476,7 +60210,8 @@ const ENGLISH_DATA = {
         "examVariations": "Context Clues 單選題常考 corner = a place where two roads meet。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_11",
@@ -58545,7 +60280,8 @@ const ENGLISH_DATA = {
         "examVariations": "克漏字常與 forest 作同義替換，或考單複數名詞辨析。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_12",
@@ -58613,7 +60349,8 @@ const ENGLISH_DATA = {
         "examVariations": "Get Ready 必考是非題與閱讀理解策略題主關鍵字。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_13",
@@ -58681,7 +60418,8 @@ const ENGLISH_DATA = {
         "examVariations": "第 3 與第 4 段雙段共現高頻詞，亦是勝負陷阱題核心關鍵字。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_14",
@@ -58750,7 +60488,8 @@ const ENGLISH_DATA = {
         "examVariations": "Get Ready 與 Context Clues 常考此片語與 on the other side 同義配對。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_15",
@@ -58819,7 +60558,8 @@ const ENGLISH_DATA = {
         "examVariations": "空間位置配對題與短文聽寫必考三字片語。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_16",
@@ -58888,7 +60628,8 @@ const ENGLISH_DATA = {
         "examVariations": "地形介系詞四選一與第 4 段聽寫高頻必考片語。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_17",
@@ -58957,7 +60698,8 @@ const ENGLISH_DATA = {
         "examVariations": "第 4 段段落聽寫與地形片語配對常考項目。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_18",
@@ -59013,7 +60755,8 @@ const ENGLISH_DATA = {
         "examVariations": "課本是非題常改寫成 You must finish first to win an orienteering event. (False!)"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_19",
@@ -59096,7 +60839,8 @@ const ENGLISH_DATA = {
         "examVariations": "段考素養情境題常加入具體站號（如 missed Control #7）考勝負判斷。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_20",
@@ -59195,7 +60939,8 @@ const ENGLISH_DATA = {
         "examVariations": "3C Reading Comprehension 常出 2~3 分簡答題：Explain why the first runner didn't win."
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_21",
@@ -59251,7 +60996,8 @@ const ENGLISH_DATA = {
         "examVariations": "Get Ready 是非題原題：A visual gives the same information that is in a text. (False)"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_22",
@@ -59341,7 +61087,8 @@ const ENGLISH_DATA = {
         "examVariations": "亦常結合 Treasure Hunt 短文插圖（盒子寫 COOKIES）考「如何知道寶藏是餅乾」。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_23",
@@ -59397,7 +61144,8 @@ const ENGLISH_DATA = {
         "examVariations": "KET / Flyers 閱讀理解極愛在圖文配對題中將關鍵答案放在插圖招牌或盒子標籤上。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_24",
@@ -59454,7 +61202,8 @@ const ENGLISH_DATA = {
         "examVariations": "Context Clues 亦常考 across the street from = on the other side。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_25",
@@ -59556,7 +61305,8 @@ const ENGLISH_DATA = {
         "examVariations": "三格連動填空題是私立中學入學考與 3C 段考最愛出的綜合文法題型。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_26",
@@ -59650,7 +61400,8 @@ const ENGLISH_DATA = {
         "examVariations": "Topic 3 Check & Write 寫作實戰（步驟說明文或尋寶指南）常須運用此類並列動作句。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_27",
@@ -59731,7 +61482,8 @@ const ENGLISH_DATA = {
         "examVariations": "國一銜接必考「, which vs. , that」辨析單選題與改錯題。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_28",
@@ -59788,7 +61540,8 @@ const ENGLISH_DATA = {
         "examVariations": "升私中與國一先修高頻魔王選擇題（4 句找正確句）。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_29",
@@ -59879,7 +61632,8 @@ const ENGLISH_DATA = {
         "examVariations": "3C 考券 Sentence Combining 大題常考兩句合併為關係子句。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_30",
@@ -59935,7 +61689,8 @@ const ENGLISH_DATA = {
         "examVariations": "課本 Understand Part D Context Clues 第 1 題自足式改編題。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_31",
@@ -59991,7 +61746,8 @@ const ENGLISH_DATA = {
         "examVariations": "課本 Understand Part D Context Clues 第 2 題自足式改編題。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_32",
@@ -60076,7 +61832,8 @@ const ENGLISH_DATA = {
         "examVariations": "亦可用於檢查 \"Treasure Hunt\" 引述語句點：\"...walk east for 50 steps.\""
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w13_rww6_u06_33",
@@ -60176,7 +61933,8 @@ const ENGLISH_DATA = {
         "examVariations": "Write Right / RWW6 Topic 3 寫作實戰必考「設計三步尋寶指示」。"
       },
       "is_week14": false,
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_01",
@@ -60254,7 +62012,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "cloud (單數可數名詞) ➔ clouds (複數) ➔ cloudy (形容詞：多雲的)。",
         "examVariations": "天氣分類題：clouds 屬於 Weather 類別，不屬於 Landforms。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_02",
@@ -60332,7 +62091,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "fog (名詞，不可數：There is heavy fog.) vs. foggy (形容詞，須雙寫 g：It is foggy.)。",
         "examVariations": "字詞轉換題：fog → foggy（與 sun → sunny 同為短母音單子音字尾雙寫規則）。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_03",
@@ -60410,7 +62170,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "health (不可數名詞：Good health is important.) vs. healthy (形容詞：Stay healthy.)。",
         "examVariations": "反義詞定義題：This is the opposite of sick. ➔ healthy。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_04",
@@ -60488,7 +62249,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "journey 複數直接加 s（journeys），不可改成 journies。",
         "examVariations": "語境定義題：It has a beginning and an end, and it can be short or long. ➔ journey。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_05",
@@ -60566,7 +62328,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "look after 為不可分片語：look after him (O) / look him after (X)。",
         "examVariations": "同義替換題：She takes care of her pet. = She looks after her pet."
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_06",
@@ -60644,7 +62407,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "look for (尋找的過程) vs. find (已經找到的結果)。",
         "examVariations": "時態題：I looked for my keys everywhere, and finally I found them."
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_07",
@@ -60723,7 +62487,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "look through (翻閱整份資料；透過窗戶看) vs. look for (尋找單一失物)。",
         "examVariations": "拼寫辨析：through (穿過) vs. though (雖然) vs. thought (思考/想法)。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_08",
@@ -60801,7 +62566,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "river（流動的長形水道）vs. lake（四周受陸地包圍的靜止湖泊）。",
         "examVariations": "地形分類題：river 屬於 Landforms 地形類別。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_09",
@@ -60879,7 +62645,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "storm (名詞：a big storm) vs. stormy (形容詞：stormy weather)。",
         "examVariations": "衍生複合詞：thunderstorm (雷雨)、sandstorm (沙塵暴)、snowstorm (暴風雪)。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_10",
@@ -60957,7 +62724,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "waterfall (天然瀑布，水往下掉) vs. fountain (人造噴泉，水往上噴)。",
         "examVariations": "構詞家族：waterfall（瀑布）、rainfall（降雨）、snowfall（降雪）。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_11",
@@ -61035,7 +62803,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "coast（大範圍的海岸地帶）vs. beach（可踩沙戲水的沙灘）vs. shore（河湖海岸邊）。",
         "examVariations": "形容詞衍生：coastal（沿海的，如 coastal cities）。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_12",
@@ -61113,7 +62882,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "hail (名詞：There was hail. / 動詞：It hailed yesterday.)。",
         "examVariations": "天氣家族排序：rain（雨）→ sleet（雨夾雪）→ snow（雪）→ hail（固體冰雹）。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_13",
@@ -61224,7 +62994,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "island (普通名詞「島嶼」，s 不發音) vs. Iceland (專有名詞「冰島」，c 要發 /s/ 音)。",
         "examVariations": "介系詞用法：live on an island / on the island of Mactan（在島上用 on）。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_14",
@@ -61331,7 +63102,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "a flash of lightning (不可數名詞需借用量詞 flash)，常與 thunder (雷聲) 成對出現。",
         "examVariations": "三胞胎辨析：lightning (閃電) vs. lighting (燈光) vs. lightening (變輕)。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_15",
@@ -61410,7 +63182,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "look around（可單獨結束於句尾：Go up and look around.）也可後接地點名詞。",
         "examVariations": "英英釋義題：Means to look in all directions. ➔ look around。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_16",
@@ -61488,7 +63261,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "look out（動詞片語，兩字分開）vs. lookout（名詞「瞭望台」，兩字連寫）。",
         "examVariations": "介系詞補充：Look out for falling rocks!（小心落石！）"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_17",
@@ -61566,7 +63340,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "look up the word = look the word up（名詞可放中間或後面）；look it up（代名詞只能放中間）。",
         "examVariations": "課文延伸：I really looked up to Captain Magellan.（我非常敬仰麥哲倫船長。）"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_18",
@@ -61644,7 +63419,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "sail (v. 航行 / n. 帆) ➔ sailor (n. 水手，字尾為 -or 而非 -er)。",
         "examVariations": "課本定義題：You always need wind to do this. ➔ sail。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_19",
@@ -61761,7 +63537,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "strait（天然形成、狹窄的水道）vs. canal（人工開鑿的運河）。",
         "examVariations": "課本定義題：Ships sail through this from one ocean to another. ➔ strait。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_20",
@@ -61840,7 +63617,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "It is windy today.（用形容詞）vs. There is a strong wind today.（用名詞）。",
         "examVariations": "天氣形容詞家族：wind → windy、cloud → cloudy、fog → foggy（須雙寫 g）。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_21",
@@ -61895,7 +63673,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "strait（狹窄天然水道）vs. island（四周環海的陸地）vs. coast（陸海交界線）。",
         "examVariations": "課文配對題：Ships sail through this from one ocean to another. ➔ strait。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_22",
@@ -61995,7 +63774,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "up / down 表垂直方向移動；around 表繞行外圍；through 表貫穿中空空間。",
         "examVariations": "動線連貫題：get out of bed ➔ into the kitchen ➔ down the stairs ➔ through the box ➔ up the ladder ➔ around the pole。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_23",
@@ -62107,7 +63887,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "look around（朝四周看）vs. look up to（敬仰崇拜某人，如 Juan looked up to Magellan）。",
         "examVariations": "課文細節題：What does Juan do when he goes up to the deck? (He looks around.)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_24",
@@ -62196,7 +63977,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "look up + 資訊名詞 vs. look for + 遺失物 vs. look after + 人/寵物。",
         "examVariations": "代名詞測試：look the word up = look it up（可分），但 look after him（不可分）。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_25",
@@ -62272,7 +64054,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "Please come inside before it rains. = Before it rains, please come inside.（逗號注意）",
         "examVariations": "時間對調考題：The plant grew faster after I gave it water every day."
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_26",
@@ -62352,7 +64135,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "Before + 2nd, 1st. ⟷ After + 1st, 2nd.（句首有逗號，句中無逗號）。",
         "examVariations": "歷屆閱讀理解與排序綜合必考「選出時間順序正確的句子」。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_27",
@@ -62437,7 +64221,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "across the ocean（橫跨大洋）、down the coast（沿海岸南下）、through the strait（穿過海峽）、around Africa（繞過非洲）。",
         "examVariations": "閱讀理解圖表排序題（Number the sentences 1–5）。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_28",
@@ -62492,7 +64277,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "historical fiction（歷史記實小說：真實歷史事件 + 虛構人物 Juan 的第一人稱日記視角）。",
         "examVariations": "Open-book 素養簡答題：How many men started the journey, and how many came home?"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_29",
@@ -62577,7 +64363,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "Congratulations on + V-ing / N vs. Great job on + N（兩者皆搭配介系詞 on）。",
         "examVariations": "手寫造句或改錯題：Great job on your math test! Thank you!"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_30",
@@ -62658,7 +64445,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "I brushed my teeth before I went to bed.（句中無逗號）vs. Before I went to bed, I brushed my teeth.（句首有逗號）。",
         "examVariations": "同義轉換寫作：用 after 重新改寫含 before 的句子。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_31",
@@ -62748,7 +64536,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "After I studied hard, I took the test.（句首有逗號）vs. I took the test after I studied hard.（句中無逗號）。",
         "examVariations": "課本 Writing Study 進階改寫題（Before ↔ After 雙向互換）。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_32",
@@ -62812,7 +64601,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "will + 原形動詞 (will look after) vs. 現在簡單式三單 (she looks after)。",
         "examVariations": "延伸改寫：I need to check this word in the dictionary. ➔ I need to look up this word in the dictionary."
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_33",
@@ -62906,7 +64696,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "現在簡單式敘述日常動線（gets, goes, climbs）vs. 過去式敘述歷史航海（got, went, climbed）。",
         "examVariations": "常見手寫題：請用 down, through, around 寫出一句校園指路句。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_34",
@@ -62999,7 +64790,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "there is / was no + 名詞（存在句「沒有…」）vs. it has / had no（不可用來表示天氣環境存在）。",
         "examVariations": "延伸簡答：What does Juan mean when he writes 'The ocean looks like glass'? (There is no wind and no waves.)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_35",
@@ -63063,7 +64855,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "look up + 單字（查閱）vs. look up to + 人（敬仰崇拜某位人物）。",
         "examVariations": "人物推論題：Why did Juan say 'I am now 13 years old'? (Because he left at 10 and the journey took 3 years.)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_od3_u17_36",
@@ -63127,7 +64920,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "on winning (介系詞 + 動名詞) vs. proud of you (形容詞 + 介系詞 + 受格代名詞)。",
         "examVariations": "口說情境對話補全：A: Congratulations on winning the contest! ➔ B: Thank you!"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_odg3_u17_01",
@@ -63188,7 +64982,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Stay inside a strong building during a dangerous ________.",
       "masked_example_chi": "在危險的颶風期間，請待在堅固的建築物室內。",
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_02",
@@ -63249,7 +65044,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Where can you go in an ________? Find the hospital and police station on the map.",
       "masked_example_chi": "緊急狀況發生時你可以去哪裡？在地圖上找出醫院和警察局。",
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_03",
@@ -63310,7 +65106,8 @@ const ENGLISH_DATA = {
       "target_pos": "介系詞 (Preposition)",
       "masked_example": "Don't drive ________ flooding water after a hurricane.",
       "masked_example_chi": "颶風過後切勿開車穿越淹水路段。",
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_04",
@@ -63371,7 +65168,8 @@ const ENGLISH_DATA = {
       "target_pos": "介系詞 (Preposition)",
       "masked_example": "She is walking ________ the puddle so her shoes stay dry.",
       "masked_example_chi": "她正繞著水窪外圍走，好讓鞋子保持乾燥。",
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_05",
@@ -63432,7 +65230,8 @@ const ENGLISH_DATA = {
       "target_pos": "介系詞 (Preposition)",
       "masked_example": "Never walk ________ damaged trees or bridges after a hurricane.",
       "masked_example_chi": "颶風過後絕對不要走在受損的樹木或橋樑下方。",
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_06",
@@ -63493,7 +65292,8 @@ const ENGLISH_DATA = {
       "target_pos": "介系詞 (Preposition)",
       "masked_example": "Bring garden furniture ________ the house before the hurricane arrives.",
       "masked_example_chi": "在颶風來臨前，把花園家具搬進屋子裡。",
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_07",
@@ -63580,7 +65380,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "肯定祈使句（Go into...）使用原形動詞；若改寫為動名詞主詞（Going into a building is safe.）才用 V-ing。",
         "examVariations": "題型常見於逗號後祈使句動詞型態選擇、防災海報填空及句子改寫。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_08",
@@ -63637,7 +65438,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "bring ... into the house（從外往內拿進來）vs take ... out of the house（從內往外拿出去）。",
         "examVariations": "題型常與看圖對比（男進女出建築物）或防災除錯題一起測驗。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_09",
@@ -63693,7 +65495,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "go up to a higher place（往上前往高處）vs go down the hill（下山坡往低處）。",
         "examVariations": "題型常見於爬山圖片對比、避難地圖爬階梯（go up the steps）與防災改錯題。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_10",
@@ -63779,7 +65582,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "Don't drive（日常口語與海報最常用）與 Do not drive（較正式嚴肅書面警告）文法皆正確，後方皆接原形動詞。",
         "examVariations": "題型常見於文法四選一、錯題改錯（mistake buster）及句型改寫題。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_11",
@@ -63860,7 +65664,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "肯定與否定祈使句皆適用雙位置原則：Please don't move. ＝ Don't move, please.",
         "examVariations": "段考常考「選出唯一語法與標點正確的句子」或紙筆重組加標點題。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_12",
@@ -63943,7 +65748,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "put a blanket over the bed（把毯子蓋在床上）與 put boards over windows 皆屬 over 的「表面覆蓋」用法。",
         "examVariations": "題型常見於防颱除錯題（將錯誤的 under 改為 over）及情境選擇題。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_13",
@@ -64024,7 +65830,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "walk around the puddle（繞過水窪）vs walk through the park（穿過公園內部小徑）。",
         "examVariations": "題型極常以雙人對照圖或因果句（so ... stay dry）出現在段考選擇題中。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_14",
@@ -64107,7 +65914,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "bridge 搭配 over 指走橋面過河；搭配 under 指從橋孔底下經過。",
         "examVariations": "常見於雙空克漏字與看圖完成句子大題。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_15",
@@ -64164,7 +65972,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "from A to B 既可用於空間移動（from the school to the firehouse），也可用於時間範圍（from 8:00 to 5:00）。",
         "examVariations": "題型常見於地圖對話第一句開頭填空與路線問答寫作。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_16",
@@ -64250,7 +66059,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "go along the road（沿著道路走，維持同一條線）vs walk through the park（穿過一片區域）。",
         "examVariations": "常與反向路線題（從藥局或學校回到警察局）出成題組，測驗介系詞正反轉換。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_17",
@@ -64306,7 +66116,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "go up the steps（由低處上階梯）↔ go down the steps（由高處下階梯）；walk through the park 雙向皆適用。",
         "examVariations": "題型常見於看圖簡答寫作（How do you get from the drugstore to the police station?）。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_18",
@@ -64387,7 +66198,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "cans of food 與 bottles of water 複習了前面單元的量詞搭配結構（Measure Phrases）。",
         "examVariations": "題型常見於閱讀測驗三階段配對、是非題或資訊整理簡答題。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_19",
@@ -64444,7 +66256,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "damaged trees（被破壞的樹木，被動含意用 -ed）與 flooding water（正在淹上來的水，進行含意用 -ing）都是分詞形容詞。",
         "examVariations": "題型常見於 Open-book 閱讀問答題（Explain why...）及單字字義推論題。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_20",
@@ -64535,7 +66348,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "If 條件子句描述現在事實用現在式（tells），主句給予指令用祈使句（follow and leave），兩者是真實條件句黃金組合。",
         "examVariations": "屬於 L7-10 跨句型結合考點，常出現在條件句與祈使句混合克漏字中。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_21",
@@ -64592,7 +66406,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "walk under damaged trees（樹還立著，危險在頭頂下方）vs walk around fallen branches（樹枝已掉地上，危險在腳邊障礙）。",
         "examVariations": "常出現於跨情境進階克漏字，測驗學生是否真正讀懂名詞狀態而非死背固定搭配。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_22",
@@ -64679,7 +66494,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "口語與寫作皆可將句首的 Please don't walk... 換為句尾加逗號的 Don't walk..., please.",
         "examVariations": "私中與國小進階段考最愛的壓軸單選題型：四句長相接近，考驗細微文法與拼寫敏銳度。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_23",
@@ -64768,7 +66584,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "若方向改為「從醫院前往消防局」，則必須將 down 反轉為 walk up the road past the school。",
         "examVariations": "題型常與「從醫院到藥局」或「從學校到消防局」連動出現於閱讀寫作問答題。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_24",
@@ -64824,7 +66641,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "follow instructions（遵照指示，instruction 常用複數表多項步驟指示）。",
         "examVariations": "常出現於跨單元防災素養閱讀題，搭配 Explain your answer 問答。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_25",
@@ -64907,7 +66725,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "Don't + V 為一般禁止警告；若語氣更強烈警告「絕對不要」，可用 Never + V（Never drive through flooding water.）。",
         "examVariations": "題型常見於句型轉換（Rewrite in the negative）及海報安全標語書寫。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_26",
@@ -64966,7 +66785,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "「Please don't + V...」與「Don't + V..., please.」語意完全相同，唯獨句尾寫法多一個逗號。",
         "examVariations": "段考手寫常考「改寫並加入 please 至句尾」以檢驗標點符號意識。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_27",
@@ -65033,7 +66853,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "bring ... into（由外拿進屋內）vs take ... out of（由內拿出屋外）；furniture 恆為不可數名詞。",
         "examVariations": "題型常見於填空改寫、看圖寫作與不可數名詞綜合考題。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_28",
@@ -65147,7 +66968,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "go up / climb up 皆可表示上坡，但不可寫 *going up to the hill（直接接 the hill 即可，不需要多加 to）。",
         "examVariations": "題型常見於雙人看圖寫作，可能互換為 into/out of、around/through 或 over/under。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_29",
@@ -65245,7 +67067,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "「Walk through the park」指沿步道由一端穿至另一端；若說「walk around the park」則是繞著公園外圍圍牆走。",
         "examVariations": "題型常見於地圖問路對話填空、方向介系詞選擇與完整段落聽寫。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_30",
@@ -65328,7 +67151,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "Listen to（專心聽）固定搭配介系詞 to，不可寫成 *Listen the radio。",
         "examVariations": "常作為短文改錯 (Proofreading) 與防災規則寫作的熱身題。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_31",
@@ -65387,7 +67211,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "walk up the road（在地圖上往上方/北邊走）vs walk down the road（在地圖上往下方/南邊走）。",
         "examVariations": "題型常見於看地圖寫句子（Write directions）與口語問路對話延伸寫作。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_32",
@@ -65446,7 +67271,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "walk past the school（路過學校，past 是介系詞）vs passed the school（已經經過學校，passed 是過去式動詞）。",
         "examVariations": "屬於課本開放式地圖寫作壓軸題型，亦可改考「從學校到住家的路線說明」。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_33",
@@ -65539,7 +67365,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "同主詞或並列的祈使句可直接用 and 連接「肯定指令 + and + 否定指令」（Stay inside and don't open the door）。",
         "examVariations": "常見於期末手寫提綱造句題，同時檢核動詞補全與動態介系詞搭配。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w14_odg3_u17_34",
@@ -65644,7 +67471,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "Don't drive through water or walk under damaged trees.（兩者皆禁止，否定後用 or）；也可以拆成兩句各用一次 Don't。",
         "examVariations": "對標素養導向小短文寫作（Mini-Guide Writing），常考於期末綜合評量最後一大題。"
       },
-      "is_week16": true
+      "is_week16": true,
+      "is_week18": true
     },
     {
       "id": "q_w16_odg3_u17_35",
@@ -65745,7 +67573,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "The dog jumps over the fence（跳過圍籬上方，有動作）vs The dog is over the fence（只表達靜態位置，不符合題目要求動態動詞）。",
         "examVariations": "對標 3C 實戰考卷 Part B 提綱造句題，常替換動物與障礙物（如 cat / wall、horse / gate）。"
-      }
+      },
+      "is_week18": true
     },
     {
       "id": "q_w16_odg3_u17_36",
@@ -65841,7 +67670,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "The hikers climb up... because they need to...（複數搭配）vs The hiker climbs up... because he/she needs to...（單數搭配）。",
         "examVariations": "常考複數人物名詞主詞替換（如 students / children / firefighters），檢驗雙子句單複數一致。"
-      }
+      },
+      "is_week18": true
     },
     {
       "id": "q_w16_odg3_u17_37",
@@ -65946,7 +67776,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "dive into the ocean（從海面潛進海裡，強調進入邊界）vs swim around the coral（繞著珊瑚游動，強調外圍繞行）。",
         "examVariations": "延伸自 Week 14 真卷 spaceship 題型的海洋版變式，常與 Unit 17 海洋單字（coral / kelp / squid）連動出題。"
-      }
+      },
+      "is_week18": true
     },
     {
       "id": "q_w16_odg3_u17_38",
@@ -66052,7 +67883,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "reach the park（及物動詞直接接地點，不加 to）vs get to the park / go to the park（不及物動詞必須加 to 再接地點）。",
         "examVariations": "完全對應 3C 真卷「train / tunnel / other side」的複數升級變式題。"
-      }
+      },
+      "is_week18": true
     },
     {
       "id": "q_w16_odg3_u17_39",
@@ -66148,7 +67980,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "run into the building（跑進大樓裡）vs run out of the building（跑出大樓外），兩者皆須搭配動作動詞，不可只用 is/are。",
         "examVariations": "常見於防災與社區英雄主題的看圖寫句（Picture Writing）或單句改錯題。"
-      }
+      },
+      "is_week18": true
     },
     {
       "id": "q_w16_odg3_u17_40",
@@ -66254,6 +68087,471 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "The drone flies over the bridge（三單去 y 加 -ies）vs The drones fly over the bridge（複數原形），且 traffic 恆為不可數單數。",
         "examVariations": "屬於 Week 16 衝刺考前壓軸變式題，融合了單複數切換、動態介系詞與不可數名詞綜合判斷。"
+      },
+      "is_week18": true
+    },
+    {
+      "id": "q_w18_odg3_u17_41",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W18_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_CHINGLISH_LITERAL",
+        "ENG_PREP_COLLOCATION"
+      ],
+      "question": "Using the prompt cues [cars / bridge / river / drive], which sentence clearly uses ALL four cues and avoids circular repetition in the reason clause?",
+      "options": [
+        "The cars drive over the bridge because they drive over the river.",
+        "The cars drive over the bridge because they want to cross the river.",
+        "The cars drive under the bridge because they want to cross the bridge.",
+        "The cars drives over the river because they wants to see the bridge."
+      ],
+      "answer": "The cars drive over the bridge because they want to cross the river.",
+      "explanation": {
+        "point": "動態介系詞 over ＋ 消除原因子句同義反覆（cross the river）",
+        "examPurpose": "針對實考高頻盲點：禁止在 because 子句重複主句動作（*drive over the river），必須精準表達「過橋的目的＝渡河」。",
+        "correctReason": "複數主詞 The cars 搭配原形動詞 drive 與介系詞 over the bridge（從橋上方駛過），並在原因子句說明真實目的「because they want to cross the river（為了渡過河流）」，完整涵蓋四個提示詞且主謂一致。",
+        "note": "「從橋上經過」用 drive over the bridge，「渡河／過河」常用動詞 cross the river，兩者搭配才不會在 because 後面鬼打牆。",
+        "trap": "實考最常寫出「The cars drive over the bridge, because they drive over the river.」，原因子句只是換個受詞重複 drive over，並未說明「為什麼要開過橋」。",
+        "distractorAnalysis": {
+          "The cars drive over the bridge because they drive over the river.": "犯了邏輯同義反覆（circular repetition）錯誤，原因子句重複 drive over，沒有交代「想渡河 (want to cross the river)」的目的。",
+          "The cars drive under the bridge because they want to cross the bridge.": "汽車應是在橋上方行駛（over the bridge）而非橋下（under），且漏掉關鍵提示詞 river。",
+          "The cars drives over the river because they wants to see the bridge.": "複數主詞 The cars 與 they 皆不可接三單動詞 drives / wants，雙重主謂不一致。"
+        },
+        "steps": [
+          "① 確認複數主詞與空間方向：The cars drive over the bridge",
+          "② 問自己「為什麼要開上橋？」➔ 為了渡河（want to cross the river）",
+          "③ 檢查四個提示詞 cars / bridge / river / drive 全數精準到位，無重複字眼。"
+        ],
+        "insight": "💡 寫 because 原因子句時，不要把前面的動詞再抄一次！開過橋（drive over the bridge）的目的是「渡河（cross the river）」！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 原因子句「邏輯鬼打牆 vs 目的明確」對照",
+          "data": {
+            "headers": [
+              "常見重複錯寫 ❌",
+              "滿分目的寫法 ✅",
+              "核心修正關鍵"
+            ],
+            "rows": [
+              [
+                "...because they drive over the river.",
+                "...because they want to cross the river.",
+                "改用 want to + 目的動詞 cross，避免重複 drive over"
+              ],
+              [
+                "The cars drives ... they wants",
+                "The cars drive ... they want",
+                "複數主詞與代名詞一律搭配原形動詞"
+              ]
+            ]
+          },
+          "caption": "📊 先檢核動作方向（over the bridge），再檢查原因有沒有真正回答「為什麼」！ "
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Cars drive across the bridge in order to get to the other side of the river.",
+          "Drivers go over the bridge because they need to cross the river."
+        ],
+        "grammarCompare": "drive over the bridge（從橋面上方開過去）vs cross the river（渡過河流，cross 本身是動詞「跨越」，不需再加 over）。",
+        "examVariations": "常出現於看圖或四詞提示造句題，專門抓出只會重複抄寫動詞的學生。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u17_42",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 6,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W18_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Choose the grammatically accurate sentence using ALL four cues [bird / open door / escape / fly] with consistent verb tenses and the right movement preposition:",
+      "options": [
+        "The bird fly out of the house because I open the door.",
+        "The bird flew out of the open door because it wanted to escape.",
+        "The bird flew into the open door because it wants to escape.",
+        "The bird flew under the open door because they wanted to escape."
+      ],
+      "answer": "The bird flew out of the open door because it wanted to escape.",
+      "explanation": {
+        "point": "過去式前後一致（flew ... wanted）＋ out of 動態離開 ＋ 完整使用四個提示詞",
+        "examPurpose": "綜合評量單數主詞三單／過去式動詞變化（fly → flew）、動態介系詞 out of 與原因子句時態一致性。",
+        "correctReason": "主句使用不規則過去式 flew 搭配離開介系詞 out of the open door，原因子句以單數 it 回指 The bird 並維持過去式 wanted to escape；四個提示詞 bird / open door / escape / fly 無一遺漏，時態與單複數完全一致。",
+        "note": "若想用現在習慣動作，亦可寫成 The bird flies out of the open door because it wants to escape.；重點在於兩邊子句時態必須一致。",
+        "trap": "實考極易寫出單數接原形 *The bird fly、漏掉題幹詞彙 escape，或寫成前過去後現在（*flew ... wants）的時態混搭。",
+        "distractorAnalysis": {
+          "The bird fly out of the house because I open the door.": "單數主詞 The bird 不可接原形 fly，且漏用了題幹指定詞彙 open door（名詞片語）與 escape。",
+          "The bird flew into the open door because it wants to escape.": "兩個錯誤：逃跑應飛出門外（out of）而非飛進門（into），且主句過去式 flew 後方接現在式 wants 時態不一致。",
+          "The bird flew under the open door because they wanted to escape.": "鳥是從敞開的門飛出去（out of）而非門底下（under），且單數 The bird 回指代名詞應為 it 而非 they。"
+        },
+        "steps": [
+          "① 決定時態並鎖定兩端動詞：過去式 flew ... wanted（或現在式 flies ... wants）",
+          "② 選出正確空間方向：「從打開的門飛出去逃走」用 out of the open door",
+          "③ 核對單數回指 it 與四個提示詞 bird / open door / escape / fly 全部到位。"
+        ],
+        "insight": "💡 只要有兩個動詞（主句＋because 子句），交卷前一定畫線連起來檢查：兩邊都是過去式（flew ↔ wanted）嗎？",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 雙子句時態同步鎖定軸",
+          "data": {
+            "events": [
+              {
+                "time": "Past (主句)",
+                "label": "The bird flew out of the open door",
+                "highlight": true
+              },
+              {
+                "time": "Past (原因)",
+                "label": "because it wanted to escape.",
+                "highlight": true
+              }
+            ],
+            "rule": "無明確時間轉換詞時，主句與 because 子句時態保持同步（同過去式或同現在式）！"
+          },
+          "caption": "📊 flew 與 wanted 同鎖過去式頻道，才不會拿半對扣分！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The bird flies out of the open door because it wants to escape.",
+          "The bird flew through the open doorway to get away."
+        ],
+        "grammarCompare": "fly → flew（不規則過去式）vs fly → flies（三單現在式，去 y 加 -ies），單數主詞絕對不可接原形 *fly。",
+        "examVariations": "常見於句型改錯與四詞提示重組題，測試不規則過去式與介系詞 out of 的雙重掌握度。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u17_43",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part C: Prepositions of Movement + Reason (W16 Real-Exam Calibration)",
+      "part_instructions": "Choose a preposition from the word bank and write a complete sentence using ALL four given cues [subject / noun / reason / verb]. Check third-person singular -s, tenses, and make sure you use the exact purpose cue!",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + because + <reason / purpose>",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W18_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "Write a complete sentence using ALL four cues [frog / pond / get away / jump] and a preposition from the word bank. Be sure to include \"out of\", add -s for the singular subject, and use the exact purpose cue \"get away\"!",
+      "answer": "The frog jumps out of the pond because it wants to get away.",
+      "options": [],
+      "self_check": [
+        "單數主詞 The frog 是否正確加上三單動詞字尾 -s 寫成 jumps（或過去式 jumped）",
+        "是否選用正確介系詞 out of the pond（從池塘裡面跳出來）",
+        "原因子句是否確實使用題幹指定片語 get away（寫成 because it wants to get away.），而非自行改成 jump more"
+      ],
+      "explanation": {
+        "point": "指定提示詞完整造句：jumps out of the pond ＋ because it wants to get away",
+        "examPurpose": "矯正寫作時「自行代換掉題幹指定目的詞」與「漏加三單 -s」的常見扣分盲點。",
+        "correctReason": "青蛙從池塘裡跳出來是為了逃走，單數主詞 The frog 配三單動詞 jumps 與離開介系詞 out of the pond；原因子句以單數 it 回指 frog，並完整保留指定目的片語 to get away。",
+        "note": "get away 等同於 escape（逃離／離開），題幹既已給定片語，務必直接納入句子中使用，不可任意省略或改寫。",
+        "trap": "實考中許多學生前面都對，卻把原因自行改寫成 *because it wants to jump more，導致遺漏題幹核心詞 get away 而被扣分。",
+        "commonTraps": [
+          "遺漏指定提示詞（ENG_CHINGLISH_LITERAL）：題幹給了 get away，絕不可自創寫成 *jump more 或 *play。",
+          "三單動詞漏 -s（ENG_UNCOUNTABLE_SVA）：The frog 為單數，現在式必須寫 jumps（不可寫 *The frog jump）。"
+        ],
+        "steps": [
+          "① 單數主詞＋三單動作＋離開介系詞：The frog jumps out of the pond",
+          "② 單數回指＋目的動詞：because it wants to",
+          "③ 完整放進指定片語：get away."
+        ],
+        "insight": "💡 寫完句子後拿筆把題幹四個詞 [frog / pond / get away / jump] 逐一劃掉，確認 4 個字全部都出現在答案裡才算過關！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 四提示詞逐格打勾句構槽",
+          "data": {
+            "slots": [
+              {
+                "role": "提示詞 1 (主詞)",
+                "text": "The frog",
+                "accent": "pri"
+              },
+              {
+                "role": "提示詞 4 + 介系詞",
+                "text": "jumps out of",
+                "accent": "ok"
+              },
+              {
+                "role": "提示詞 2 (地點)",
+                "text": "the pond",
+                "accent": "pri"
+              },
+              {
+                "role": "原因連接",
+                "text": "because it wants to",
+                "accent": "warn"
+              },
+              {
+                "role": "提示詞 3 (必用目的)",
+                "text": "get away.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 四個提示詞一個都不能少，寫完立刻用紅筆逐詞核對！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The frog jumped out of the pond because it wanted to get away.",
+          "A frog leaps out of the pond to escape."
+        ],
+        "grammarCompare": "jumps out of（現在式三單搭配 wants to get away）vs jumped out of（過去式搭配 wanted to get away），兩側動詞時態需一致。",
+        "examVariations": "常見於四大題提示造句，批改重點在於是否完整覆蓋所有 cue words。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u17_44",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part C: Prepositions of Movement + Reason (W16 Real-Exam Calibration)",
+      "part_instructions": "Choose a preposition from the word bank and write a complete sentence using ALL four given cues [subject / noun / reason / verb]. Think carefully about your verb tenses (past or present consistency) and spelling!",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + because + <reason / purpose>",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 7,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W18_T2",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Write a complete sentence using ALL four cues [bird / open door / escape / fly] and a preposition from the word bank. Make sure you use \"out of\", include \"open door\" and \"escape\", and keep both clauses in matching tense!",
+      "answer": "The bird flew out of the open door because it wanted to escape.",
+      "options": [],
+      "self_check": [
+        "單數主詞 The bird 的動詞是否正確變化（過去式 flew 配 wanted，或現在式 flies 配 wants），絕不可寫成原形 *The bird fly",
+        "介系詞片語是否完整寫出 out of the open door，不可漏掉 open door",
+        "原因子句是否以單數 it 回指 bird，並正確使用指定動詞 escape（because it wanted to escape.）"
+      ],
+      "explanation": {
+        "point": "單數三單／過去式切換＋四詞齊備：flew out of the open door because it wanted to escape",
+        "examPurpose": "精準擊破「單數主詞誤接原形 *fly」、「遺漏 open door 與 escape 提示詞」以及「前後時態錯亂」三重失分點。",
+        "correctReason": "小鳥從敞開的門飛出去是為了逃脫，若用過去敘事，主句須用不規則過去式 flew 搭配 out of the open door，原因子句以 it 回指並用過去式 wanted to escape；若用現在式則寫 flies ... wants to escape。",
+        "note": "open 在 open door 中當形容詞「敞開的」，不加 -ed（opened door 較少見）；fly 的現在式三單是 flies，過去式則是 flew。",
+        "trap": "實考寫成 *The bird fly out of the house, because I open the door. 一次犯了三錯：單數錯用原形 fly、自換名詞 house 而漏掉 open door、以及遺漏目的動詞 escape。",
+        "commonTraps": [
+          "單數主詞漏變形（ENG_UNCOUNTABLE_SVA）：The bird 絕不可接 *fly，過去式用 flew、現在式三單用 flies（去 y 加 -ies）。",
+          "前後時態不統一（ENG_TENSE_MISMATCH）：不可寫 *The bird flew out of the open door because it wants to escape（過去混現在）。"
+        ],
+        "steps": [
+          "① 主詞與時態一致的動詞：The bird flew（或 flies）",
+          "② 動態離開＋指定名詞片語：out of the open door",
+          "③ 同鎖時態與指定目的詞：because it wanted to escape.（或 wants to escape.）"
+        ],
+        "insight": "💡 寫完句子做雙重掃描：掃描 1 檢查動詞變化（flew ↔ wanted）；掃描 2 檢查四個提示詞 bird / open door / escape / fly 是否全部在句中！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 兩組完全合格的時態對稱寫法 vs 錯寫拆解",
+          "data": {
+            "headers": [
+              "版本／診斷",
+              "主句（動作＋介系詞）",
+              "原因子句（主詞＋目的）"
+            ],
+            "rows": [
+              [
+                "過去敘事滿分版 ✅",
+                "The bird flew out of the open door",
+                "because it wanted to escape."
+              ],
+              [
+                "現在描述滿分版 ✅",
+                "The bird flies out of the open door",
+                "because it wants to escape."
+              ],
+              [
+                "常見扣分錯寫 ❌",
+                "The bird fly out of the house",
+                "because I open the door.（缺 escape）"
+              ]
+            ]
+          },
+          "caption": "📊 過去配過去、現在配現在，並且四個提示詞全數入句就滿分！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The bird flies out of the open door because it wants to escape.",
+          "The bird flew through the open door in order to get away."
+        ],
+        "grammarCompare": "fly → flew（過去式，無三單 -s 問題）vs flies（現在式三單，須去 y 加 -ies），務必與後句 wanted / wants 同步。",
+        "examVariations": "常見於看圖造句與克漏字動詞時態填空，經常搭配 bird / butterfly 等動物飛離動作。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u17_45",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part C: Prepositions of Movement + Reason (W16 Real-Exam Calibration)",
+      "part_instructions": "Choose a preposition from the word bank and write a complete sentence using ALL four given cues [subject / noun / reason / verb]. Check verb tense consistency, preposition \"around\", and logical meaning!",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + because + <reason / purpose>",
+      "difficulty": "★★★★★",
+      "difficulty_level": 8,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W18_T3",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_CHINGLISH_LITERAL",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Write a complete sentence using ALL four cues [grandma / car / back home / turn] and a preposition from the word bank. Use \"around\" for turning the car, keep tenses consistent (e.g., turned ... wanted), and avoid contradictory phrases like \"back home from her home\"!",
+      "answer": "My grandma turned her car around because she wanted to get back home.",
+      "options": [],
+      "self_check": [
+        "單數主詞 My grandma 是否正確使用過去式 turned（搭配 wanted）或三單 turns（搭配 wants），不可寫原形 *turn",
+        "是否使用動態介系詞 around 構成 turn her car around（把車掉頭），且有確實用到 car",
+        "原因子句是否邏輯通順地寫出 because she wanted to get back home.，沒有出現「從她家回她家」的語意矛盾"
+      ],
+      "explanation": {
+        "point": "掉頭片語 turn ... around ＋ 過去式一致 ＋ 消除語意矛盾",
+        "examPurpose": "綜合檢測複合片語 turn one's car around 的語序、單數／過去式動詞變化及英文因果句邏輯合理性。",
+        "correctReason": "奶奶發現忘記東西或走錯路，於是把車掉頭想回家：主句寫 My grandma turned her car around（動詞與過去式時間同步，且受詞 car 放在 turn 與 around 之間最自然），原因子句以代名詞 she 回指 grandma 並維持過去式 wanted to get back home。",
+        "note": "turn around 表示「轉身／掉頭」，加入受詞時通常寫 turn her car around（或 turn around the corner 表示轉過街角）。",
+        "trap": "實考中容易寫出 *My grandma turn back home from her home, because she drive a car.，不僅動詞 turn 與 drive 全漏時態與三單變化，更造成「從自己家轉回自己家」的語意矛盾。",
+        "commonTraps": [
+          "語意邏輯矛盾（ENG_CHINGLISH_LITERAL）：絕不可寫 *turn back home from her home，應改為掉頭（turned her car around）以便回家（wanted to get back home）。",
+          "雙動詞皆漏變形（ENG_TENSE_MISMATCH）：主詞 grandma/she 為單數，過去式須同寫 turned ... wanted，現在式則須同寫 turns ... wants。"
+        ],
+        "steps": [
+          "① 主詞與過去式掉頭片語：My grandma turned her car around",
+          "② 女性單數代名詞＋一致時態：because she wanted to",
+          "③ 納入指定目的詞：get back home."
+        ],
+        "insight": "💡 寫完立刻默唸一遍中文翻譯！如果翻出來變成「從她家回她家」就是邏輯打架，改成「把車掉頭 (turned her car around) 因為想回家」就又順又道地！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 奶奶掉頭回家句：語意與時態除錯總檢",
+          "data": {
+            "headers": [
+              "高頻錯寫 ❌",
+              "滿分道地寫法 ✅",
+              "修正重點說明"
+            ],
+            "rows": [
+              [
+                "My grandma turn back home from her home...",
+                "My grandma turned her car around...",
+                "補上過去式 turned、加入 car 與 around 並消除「從家回家」矛盾"
+              ],
+              [
+                "...because she drive a car.",
+                "...because she wanted to get back home.",
+                "使用指定目的 cue「back home」並鎖定過去式 wanted"
+              ]
+            ]
+          },
+          "caption": "📊 四個提示詞 grandma / car / back home / turn 各自歸位，邏輯與文法一次過關！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "My grandma turns her car around because she wants to go back home.",
+          "Grandma drove her car around the block to return home."
+        ],
+        "grammarCompare": "turn her car around（把車掉頭，around 為副詞／動態介系詞用法）vs turn around the corner（轉過街角），過去式皆為 turned，三單現在式為 turns。",
+        "examVariations": "常見於綜合提示寫作壓軸題，同時考驗動介片語語序、單複數一致性與因果邏輯。"
       }
     },
     {
@@ -66313,7 +68611,8 @@ const ENGLISH_DATA = {
       "target_pos": "動詞 (Verb)",
       "masked_example": "I heard that you ________ your ankle during PE class yesterday.",
       "masked_example_chi": "我聽說你昨天在體育課時扭傷了腳踝。",
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_02",
@@ -66372,7 +68671,8 @@ const ENGLISH_DATA = {
       "target_pos": "動詞 (Verb)",
       "masked_example": "Be careful with hot water so you don't ________ your arm.",
       "masked_example_chi": "拿熱水時要小心，才不會燙傷你的手臂。",
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_03",
@@ -66431,7 +68731,8 @@ const ENGLISH_DATA = {
       "target_pos": "動詞／名詞 (Verb / Noun)",
       "masked_example": "You fell off your bike and ________ your face badly.",
       "masked_example_chi": "你從腳踏車摔下來，把臉撞得嚴重瘀青。",
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_04",
@@ -66490,7 +68791,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "You had an eye ________ and had to wear an eye patch.",
       "masked_example_chi": "你眼睛發炎感染，不得不戴上眼罩。",
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_05",
@@ -66549,7 +68851,8 @@ const ENGLISH_DATA = {
       "target_pos": "形容詞／過去分詞 (Adjective)",
       "masked_example": "I also heard that you were ________ for a few days.",
       "masked_example_chi": "我也聽說你住院住了幾天。",
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_06",
@@ -66608,7 +68911,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞片語 (Noun Phrase)",
       "masked_example": "I heard that you had an ________ and got a rash.",
       "masked_example_chi": "我聽說你產生了過敏反應而且起了紅疹。",
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_07",
@@ -66667,7 +68971,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "Don't forget to write your ________ at the bottom of the card.",
       "masked_example_chi": "別忘了在卡片最下方寫上你的署名。",
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_08",
@@ -66726,7 +69031,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "With a nice card, you can congratulate someone's birthday or ________.",
       "masked_example_chi": "透過一張漂亮的卡片，你可以祝賀某人的生日或週年紀念日。",
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_09",
@@ -66785,7 +69091,8 @@ const ENGLISH_DATA = {
       "target_pos": "名詞 (Noun)",
       "masked_example": "My friends gave me a wonderful card for my ________.",
       "masked_example_chi": "我的朋友們在我的畢業典禮時送了我一張很棒的卡片。",
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_10",
@@ -66844,7 +69151,8 @@ const ENGLISH_DATA = {
       "target_pos": "動詞片語 (Phrasal Verb)",
       "masked_example": "I heard that you ________ during morning assembly.",
       "masked_example_chi": "我聽說你在朝會時昏倒了。",
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_11",
@@ -66933,7 +69241,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "broke 為簡單過去式 (you broke your leg)；broken 為過去分詞或形容詞 (a broken leg)。",
         "examVariations": "改錯題：I heard that you fall down the stairs and breaked your leg. (fall -> fell; breaked -> broke)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_12",
@@ -66983,7 +69292,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "slip -> slipped（短母音雙寫 p）vs bruise -> bruised（字尾有 e 直接加 d）。",
         "examVariations": "同類三態同形考點：cut -> cut（非 cutted）、hit -> hit（非 hitted）。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_13",
@@ -67068,7 +69378,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "an x-ray（母音音素 /ɛ/ 起首）vs a uniform（字母 u 但發子音 /j/ 起首）。",
         "examVariations": "綜合改錯：I heard you had a eye infection and got an cast on your leg. (a -> an; an -> a)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_14",
@@ -67160,7 +69471,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "at Christmas（指聖誕節期數日）vs on Christmas Day（特別指 12 月 25 日當天）。",
         "examVariations": "介系詞改錯：We always send cards to grandparents at New Year's Day. (at -> on)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_15",
@@ -67249,7 +69561,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "直接問句 Why did you leave early? vs 間接問句 I was wondering why you left early.",
         "examVariations": "句型改寫：(be taken to the hospital) -> I was wondering why you were taken to the hospital."
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_16",
@@ -67328,7 +69641,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "You must be + 形容詞 + to V（即將面對某事：excited to travel）vs after V-ing（經歷某事之後：sleepy after staying up）。",
         "examVariations": "情境配對：You must be _______ after hitting your head on the door. (正解：hurting)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_17",
@@ -67407,7 +69721,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "bring + 人 + 物 (bring you your homework) = bring + 物 + to + 人 (bring your homework to you)。",
         "examVariations": "詞組填空：If you want, I can _______ you at the hospital. (正解：visit)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_18",
@@ -67497,7 +69812,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "We all want you to come back (want + 人 + to V) vs I hope you come back soon (hope + that 子句，不用 hope you to)。",
         "examVariations": "動詞變化：We all want you _______ healthy again and _______ to school. (正解：to be / return)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_19",
@@ -67547,7 +69863,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "hit a ball (主動打球) vs were hit by a ball (被球打到；hit 過去分詞同形)。",
         "examVariations": "傷病配對：Because she was hit in the face by a basketball, she _______ a black eye. (正解：got)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_20",
@@ -67597,7 +69914,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "had an allergic reaction（母音音素開頭用 an）vs got a rash（子音開頭用 a）。",
         "examVariations": "生活應對：If you have an allergic reaction, you should go to the nurse's office right away."
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_21",
@@ -67646,7 +69964,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "congratulate someone on + 喜慶事件 vs send best wishes when someone is sick or going away。",
         "examVariations": "情境選答：Which phrase is NOT suitable for a get-well card? -> Congratulations on your wedding!"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_22",
@@ -67695,7 +70014,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "hear from + 人 (從某人那裡聽說／收到消息) vs hear about + 事 (聽說某件事)。",
         "examVariations": "課後簡答題：How did Penny break her leg? -> She fell down the stairs."
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_23",
@@ -67744,7 +70064,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "bring + 人 + 物（從別處帶去給對方）表達貼心主動幫忙。",
         "examVariations": "結構對應題：In a get-well card organizer, \"can bring you comic books\" belongs to the \"My offer\" slot."
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_24",
@@ -67833,7 +70154,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "Closing (簡短結尾祝福：Get well soon! / Best wishes,) vs Signature (親筆署名：Danny / Cindy)。",
         "examVariations": "模板填空：In the card organizer, \"your leg doesn't hurt too much\" goes into the _______ slot. (正解：My hopes)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_25",
@@ -67904,7 +70226,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "go to the nurse's office (過去式 went) vs be taken to the hospital (過去式 were taken)。",
         "examVariations": "課本同源提示：(be crying in pain) -> I was wondering why you were crying in pain."
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_26",
@@ -67956,7 +70279,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "you were in a car accident（狀態用 be 動詞 were）vs you had surgery（動作或醫療處置用 had）。",
         "examVariations": "同組練習：(eat rotten food / and / have surgery) -> I heard that you ate rotten food and had surgery."
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_27",
@@ -68008,7 +70332,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "had to wear（過去必須穿戴，to 後接原形）vs had an x-ray taken（過去去照 X 光）。",
         "examVariations": "改錯練習：She had to wore an eye patch for five days. (wore -> wear)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_28",
@@ -68100,7 +70425,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "visit you at the hospital (在醫院探病) vs come by your house (去你家順道探望)。",
         "examVariations": "單句改寫：(feel better / be healthy again) -> We all want you to feel better and be healthy again."
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_29",
@@ -68152,7 +70478,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "congratulate someone's anniversary (直接受詞) vs send a card for an anniversary (介系詞 for)。",
         "examVariations": "克漏字改錯：We send cards on Christmas and at Mother's Day. (on -> at; at -> on)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_30",
@@ -68237,7 +70564,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "第一段敘事過去式 (broke / fell / were hospitalized) vs 第二段當下感同身受 (must be bored / misses)。",
         "examVariations": "換角寫作：若對象改為 Chris 或 Sam，務必將 Greeting 與 Signature 同步替換，切忌照抄 Penny / Danny。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_31",
@@ -68331,7 +70659,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "bring you your homework (帶作業給你) vs bring you comic books (帶漫畫書給你)。",
         "examVariations": "如果提綱將對象改為 Sam 並給予 sports injury，同樣依此檢查表逐項代換人名與傷病詞彙。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_32",
@@ -68426,7 +70755,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "Your face doesn't hurt (動詞 hurt 表示痛) vs You must be hurting (be + 形容詞 hurting 表示正在劇痛)。",
         "examVariations": "動詞拼寫補充：hit -> hitting（短母音雙寫 t）、slip -> slipped（短母音雙寫 p）。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_33",
@@ -68521,7 +70851,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "did not + 原形動詞 (did not cut) 與 I hope it doesn't hurt (doesn't 後接原形 hurt)。",
         "examVariations": "改錯變體：若將本題主角改為 Chris 或 Sam，同樣檢查上述四大掃描關卡與人名一致性。"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_34",
@@ -68604,7 +70935,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "had to wear（過去必須戴，to 後接原形）vs excited to travel（人感到興奮，用 -ed 形容詞）。",
         "examVariations": "獨立單句改錯：I was wondering why you leaved school early and hurted your ankle. (leaved -> left; hurted -> hurt)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_35",
@@ -68656,7 +70988,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "want you to be healthy（healthy 為形容詞，前須有 be）vs want you to feel better（feel 為感官動詞，直接接比較級）。",
         "examVariations": "單句訓練：(embarrassed / have a stain on your shirt) -> You must be embarrassed to have a stain on your shirt."
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w14_wr3_u07_36",
@@ -68709,7 +71042,8 @@ const ENGLISH_DATA = {
         "grammarCompare": "at Christmas (無 Day) vs on New Year's Day / on Mother's Day / on Valentine's Day (含 Day)。",
         "examVariations": "填空題：I made a card for you _______ Christmas, and I will visit you _______ New Year's Day. (正解：at / on)"
       },
-      "is_week16": false
+      "is_week16": false,
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_01",
@@ -68784,7 +71118,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "expedition 為可數名詞，前面常加冠詞 an（an expedition）或複數 expeditions。",
         "examVariations": "題型常見於聽力拼字、文意字彙與閱讀標題主題判斷。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_02",
@@ -68860,7 +71195,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "equipment 與 information、homework 一樣是不可數名詞，必須搭配 this / some / a piece of。",
         "examVariations": "題型常見於不可數名詞文法選擇、改錯與聽寫拼字。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_03",
@@ -68935,7 +71271,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "backpack 作名詞指背包（a heavy backpack）；若作動詞 backpacked 則指「當背包客徒步旅行」。",
         "examVariations": "題型常見於聽力拼字、登山裝備對話填空與看圖寫句。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_04",
@@ -69010,7 +71347,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "「在自助餐廳裡吃午餐」介系詞常用 in a cafeteria 或 at the cafeteria。",
         "examVariations": "題型常見於對話情境判斷（因有食堂故不需帶三明治）與高難度單字聽寫。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_05",
@@ -69085,7 +71423,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "compass 若要變複數表示兩個以上指南針，因字尾為 s，須加 -es 寫成 compasses。",
         "examVariations": "題型常見於帆船必備物品清單、聽寫拼字與探險裝備配合題。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_06",
@@ -69160,7 +71499,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "打開手電筒是 turn on the flashlight；關掉則是 turn off the flashlight。",
         "examVariations": "題型常見於露營必備清單對話（You have to take a flashlight.）與聽力拼字。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_07",
@@ -69240,7 +71580,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "若主詞換成第三人稱單數 he/she，助動詞須改為 Does（Does she ski every winter?）。",
         "examVariations": "題型常見於四大時態混合疑問句填空與選擇題。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_08",
@@ -69320,7 +71661,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "疑問句形式為 Are they packing for their trip at the moment?，只需將 Are 移至主詞前。",
         "examVariations": "題型常見於看時間副詞選時態及動詞變化填空。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_09",
@@ -69400,7 +71742,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "過去簡單式強調「事實發生並完成」；過去進行式則須有具體鐘點（如 at 5:00）或被打斷情境。",
         "examVariations": "題型常見於句型重組（She joined a climbing group last year.）與平行時態克漏字。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_10",
@@ -69486,7 +71829,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "has to 強調客觀必須；若改寫為否定「不必準備好」，則須借用助動詞變成 doesn't have to be ready。",
         "examVariations": "題型常見於主詞動詞一致性（Your mind / Your body / My dad）配合 has to / needs to / wants to 選擇。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_11",
@@ -69566,7 +71910,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "肯定回答為 Yes, I was.（注意單數第一人稱 I 搭配 was），否定為 No, I wasn't.。",
         "examVariations": "題型常見於時態疑問句動詞變化填空與過去特定時刻情境對比。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_12",
@@ -69642,7 +71987,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "find (找到/發現，過去式 found) 與 found (建立/創辦，原形即 found，過去式 founded) 字形易混需區辨。",
         "examVariations": "題型常見於挖空問句動詞變化、長短動作時態選擇與句子重組。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_13",
@@ -69718,7 +72064,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "start 後方接不定詞 to snow 或動名詞 snowing 兩者皆通（start to snow = start snowing）。",
         "examVariations": "題型常見於高階時態辨析選擇題與括號動詞填空題。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_14",
@@ -69798,7 +72145,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "同類需重複字尾再加 -ing 的本單元核心動詞還有：swim -> swimming、get -> getting。",
         "examVariations": "題型常見於字詞重組（Was he running when you saw him?）與改錯題。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_15",
@@ -69882,7 +72230,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "肯定句中 want to 與 need to 常只是個人 vs 必要差別；否定句中 don't need to（不必）與 don't want to（不想）更是截然不同。",
         "examVariations": "題型常見於 Jae & Ji-Min 動物園對話圈選題與情境克漏字。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_16",
@@ -69957,7 +72306,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "肯定過去必須用 had to；否定過去不必則必須還原助動詞，用 didn't have to（絕不是 *hadn't to）。",
         "examVariations": "題型常見於對比去年 vs 今年度假計畫的克漏字（Module 9 Review Part A）。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_17",
@@ -70042,7 +72392,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "肯定句 He wants to ski 需要加 -s；否定句 He doesn't want to relax 則因 doesn't 出現而拿掉 -s。",
         "examVariations": "題型常見於文章選詞填空、句型改否定以及短文改錯。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_18",
@@ -70121,7 +72472,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "過去疑問句同理：Did you need to take warm clothes last year? 必須使用原形 need。",
         "examVariations": "題型常見於假期對比短文填空、句子改寫及錯誤辨識。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_19",
@@ -70206,7 +72558,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "唯有當動作為「正在進行」時才會出現 Was he going to the gym at 5:00 last Friday?；詢問是否去了健身房一律用 Did he go。",
         "examVariations": "題型常見於私中與六上期末考時態疑問句改寫與單句克漏字。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_20",
@@ -70282,7 +72635,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "對比同樣概念的過去版：Last year Tom went by bus, but at 7:30 yesterday he was riding his bike.",
         "examVariations": "題型常見於小六綜合文法測驗之雙空格時態辨析題。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_21",
@@ -70372,7 +72726,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "Module 9 複習結合 Unit 17 祈使句＋動態介系詞（Don't go out of... / Move away from...）與 Unit 18 半情態動詞（you need to find...）。",
         "examVariations": "題型常見於安全海報克漏字與單字填空（Write one word on each line）。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_22",
@@ -70458,7 +72813,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "注意主詞變化：Both their body and their mind（複數主詞）接 have to；單獨 Your body 或 your mind 則接 has to。",
         "examVariations": "題型常見於閱讀測驗 True/False 判斷與簡答題 Explain your answer。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_23",
@@ -70517,7 +72873,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "若要改寫為疑問句，需拆開縮寫並把 Are 移至句首：Are we training at the moment?",
         "examVariations": "題型常見於段落重組與四大時態基礎句構練習。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_24",
@@ -70576,7 +72933,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "時間片語若移至句首強調（At five o'clock, I was doing...），後方必須加逗號，且五點鐘之寫法較無此必要，通常放句尾。",
         "examVariations": "題型常見於句子重組與看圖寫過去進行式句子。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_25",
@@ -70655,7 +73013,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "肯定回答為 Yes, he was.；否定回答為 No, he wasn't.。",
         "examVariations": "題型常見於複合時態句子重組與看圖問答改寫。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_26",
@@ -70714,7 +73073,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "若把時間詞改為 right now，才變成 Is she running right now?；改為 yesterday 則變成 Did she run yesterday?。",
         "examVariations": "題型常見於時態疑問句動詞填空及看時間詞改寫句子。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_27",
@@ -70792,7 +73152,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "注意單複數對應：主詞若是 he/she 用 Was；主詞若是 they/you/we 必須用 Were。",
         "examVariations": "題型常見於挖空問句填充與雙時態問答寫作。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_28",
@@ -70874,7 +73235,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "while 後方幾乎固定接進行式，when 後方則兩者皆可；因此看清「誰是長動作」比死背連接詞更可靠。",
         "examVariations": "題型常見於小六資優班時態整合填空與雙向句型改寫。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_29",
@@ -70961,7 +73323,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "同理，I had to wear a jacket. 轉否定必為 I didn't have to wear a jacket.。",
         "examVariations": "題型常見於句型轉換（Rewrite in the negative）與助動詞填空。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_30",
@@ -71042,7 +73405,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "若再將此句改成否定，則變回 He doesn't have to make sure...，此時 has 又會還原為 have。",
         "examVariations": "題型常見於主詞替換改寫（Rewrite with 'He' / 'Your body'）與單三除錯。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_31",
@@ -71101,7 +73465,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "be able to 後面也必須接原形動詞（be able to swim），意思與 can 相近，但可接在 have to / need to 後方。",
         "examVariations": "題型常見於選詞框問答造句（Sailing trip / Camping trip safety checklists）。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_32",
@@ -71160,7 +73525,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "若問「你想帶相機嗎？(Do you want to bring a camera?)」才可能答 Yes, I do.；問「有必要嗎？」則答 No, you don't.。",
         "examVariations": "題型常見於露營／帆船物品清單分類討論與簡答書寫。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_33",
@@ -71252,7 +73618,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "英文中 because 與 so 不可同時出現在同一句中（不可寫 *Because Jordan wanted..., so he needed...）。",
         "examVariations": "題型常見於看圖提示詞造句與仿寫課本重點句。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_34",
@@ -71349,7 +73716,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "because 連接兩個完整子句；注意因為前面是肯定或否定一般陳述，通常不在 because 前加逗號。",
         "examVariations": "題型常見於 3C 提示詞造句與動物園規則閱讀問答（Module 9 Review Extra C）。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_35",
@@ -71441,7 +73809,8 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "go + V-ing（從事戶外休閒活動）固定用法還有：go sailing、go skiing、go climbing、go swimming。",
         "examVariations": "題型常見於露營準備對話改寫成完整書寫句與造句練習。"
-      }
+      },
+      "is_week18": false
     },
     {
       "id": "q_w16_odg3_u18_36",
@@ -71529,6 +73898,2563 @@ const ENGLISH_DATA = {
         ],
         "grammarCompare": "比較現在式版：My dad doesn't want to relax on the beach this year because he wants to ski in the snow.",
         "examVariations": "題型常見於小六上學期期末考壓軸提示詞長句寫作與改寫。"
+      },
+      "is_week18": false
+    },
+    {
+      "id": "q_w18_wr3_u08_01",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★☆☆☆☆",
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "Listen to the pronunciation and sentence: \"First, ________ the onion and garlic into very small pieces on the cutting board.\" Spell the target verb for \"切碎；剁碎\".",
+      "masked_example": "First, ________ the onion and garlic into very small pieces on the cutting board.",
+      "masked_example_chi": "首先，把洋蔥和大蒜切碎。",
+      "target_chi": "切碎；剁碎",
+      "target_pos": "動詞 (Verb)",
+      "options": [],
+      "answer": "chop",
+      "vocab_card": {
+        "word": "chop",
+        "ipa": "/tʃɑːp/",
+        "phonetic": "/tʃɑːp/",
+        "syllables": "chop",
+        "pos": "動詞 (Verb)",
+        "chi": "切碎；剁碎",
+        "meaning": "用刀把洋蔥、大蒜或蔬菜切成小塊或碎丁",
+        "breakdown": "單音節短母音 o 結構：ch- + -op；過去式與過去分詞須重複字尾 p ➔ chopped",
+        "trick": "擬聲記憶：菜刀「恰！恰！」(chop! chop!) 落在砧板上把洋蔥切得碎碎的！",
+        "scene": "廚師拿著主廚刀在木頭砧板上快速將洋蔥和大蒜剁成細碎小丁。",
+        "collocation": "chop the onion, chop garlic, the chopped onion",
+        "img": "🔪",
+        "context_eng": "First, chop the onion and garlic.",
+        "example": "First, chop the onion and garlic.",
+        "context_chi": "首先，把洋蔥和大蒜切碎。",
+        "chant": "Chop, chop, chop the onion small; do not drop the garlic ball!",
+        "compare": "chop (切碎／剁成小塊，如洋蔥) vs slice (切成薄片，如番茄、火腿)",
+        "note": "短母音單音節字尾為單子音 p，加 -ed 變過去分詞形容詞時必須雙寫 p 成為 chopped。"
+      },
+      "self_check": [
+        "1. 開頭子音群是否正確拼出 `ch-`（而非 `sh-`）？",
+        "2. 單音節短母音後字尾 `p` 在原形中是否只有一個 `p`？",
+        "3. 當作過去分詞形容詞時，是否記得雙寫 `p` 變成 `chopped`？"
+      ],
+      "explanation": {
+        "point": "chop 為料理核心動詞「切碎；剁碎」，常用於切洋蔥與大蒜。",
+        "examPurpose": "評量學生依據語音與「切丁」語境拼寫料理動詞 chop 的拼字精準度。",
+        "correctReason": "單音節短母音字詞由 ch + o + p 組成，食譜開頭祈使句用原形 chop。",
+        "note": "chop [v.] 切碎；被切碎的形容詞形式為 chopped。",
+        "trap": "容易把開頭 ch- 聽錯寫成 sh- (shop)，或把「切碎 (chop)」和「切片 (slice)」搞混。",
+        "commonTraps": [
+          "開頭氣音混淆：將 ch- 誤拼成 sh- 寫成 shop（商店／購物）。",
+          "原形與過去分詞混淆：在需要原形祈使句的地方誤填 chopped。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "cut up",
+          "dice"
+        ],
+        "grammarCompare": "chop (切成小碎塊，如洋蔥、大蒜) vs slice (切成扁平薄片，如火腿、麵包)。",
+        "examVariations": "改錯填空：Stir-fry the ________ onion and garlic in a frying pan. (正解：chopped)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_02",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★☆☆☆☆",
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "Listen to the pronunciation and sentence: \"While the sauce is heating slowly, put the pasta noodles in a pot of ________ water.\" Or spell the target verb meaning \"小火慢燉；微沸\" in \"Stir the sauce and let it ________.\"",
+      "masked_example": "While the sauce is heating slowly, put the pasta noodles in a pot of ________ water.",
+      "masked_example_chi": "攪拌醬汁並讓它小火慢燉。",
+      "target_chi": "小火慢燉；微沸",
+      "target_pos": "動詞 (Verb)",
+      "options": [],
+      "answer": "simmer",
+      "vocab_card": {
+        "word": "simmer",
+        "ipa": "/ˈsɪm.ər/",
+        "phonetic": "/ˈsɪm.ər/",
+        "syllables": "sim-mer",
+        "pos": "動詞 (Verb)",
+        "chi": "小火慢燉；微沸",
+        "meaning": "用比滾沸更小的微火慢慢燉煮湯汁或醬料，讓味道融合",
+        "breakdown": "雙音節字：sim- + -mer（雙寫 m 唸短母音 /ɪ/，字尾 -er 唸 /ər/）",
+        "trick": "諧音「細悶」-> 煮番茄肉醬要用小火「細細悶煮」才不會燒焦！",
+        "scene": "深鍋裡的番茄肉醬在微火上冒著溫和的小氣泡緩緩燉煮。",
+        "collocation": "let it simmer, while the sauce is simmering, simmer the soup",
+        "img": "🍲",
+        "context_eng": "Stir the sauce and let it simmer.",
+        "example": "Stir the sauce and let it simmer.",
+        "context_chi": "攪拌醬汁並讓它小火慢燉。",
+        "chant": "Stir the sauce and turn heat low, let it simmer nice and slow!",
+        "compare": "simmer (小火慢燉、微冒小泡) vs boil (大火煮沸、劇烈滾泡)",
+        "note": "常考搭配：`let it simmer`（接原形動詞）與 `While the sauce is simmering`（進行式）。"
+      },
+      "self_check": [
+        "1. 中間子音 `m` 是否記得雙寫為 `mm`（`simmer`）？",
+        "2. 字尾是 `-er` 還是誤寫為 `-or` / `-ar`？",
+        "3. 接在 `let it` 後面時是否維持原形不加 `-ing`？"
+      ],
+      "explanation": {
+        "point": "simmer 為料理動詞「小火慢燉」，是本課義大利麵肉醬步驟的必考核心單字。",
+        "examPurpose": "評量學生掌握雙寫子音動詞 simmer 的拼寫與使役動詞原形搭配。",
+        "correctReason": "s-i-m-m-e-r 中間須有兩個 m 維持短母音 /ɪ/，且 let it 後接原形動詞。",
+        "note": "simmer [v.] 小火慢燉；進行式為 simmering（單 m 不需再重複）。",
+        "trap": "極常漏掉其中一個 m 誤拼成 simer，或把字尾 -er 誤寫成 -ar。",
+        "commonTraps": [
+          "子音漏寫：只寫單一個 m 變成 simer，違反短母音拼讀規則。",
+          "字尾母音混淆：受發音 /ər/ 影響誤寫成 simmar 或 simmor。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "cook gently",
+          "stew slowly"
+        ],
+        "grammarCompare": "simmer (微火慢燉) vs boil (大火滾沸)；let it simmer (原形) vs is simmering (進行式)。",
+        "examVariations": "合併改寫：The soup simmers. Prepare the salad. -> While the soup is simmering, prepare the salad."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_03",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★★☆☆☆",
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "Listen to the pronunciation and sentence: \"Then, ________ the chopped onion and garlic quickly in a hot frying pan with a little oil.\" Spell the hyphenated cooking verb for \"快炒；大火翻炒\".",
+      "masked_example": "Then, ________ the chopped onion and garlic quickly in a hot frying pan with a little oil.",
+      "masked_example_chi": "接著，在平底鍋裡快炒切碎的洋蔥和大蒜。",
+      "target_chi": "快炒；大火翻炒",
+      "target_pos": "動詞 (Verb)",
+      "options": [],
+      "answer": "stir-fry",
+      "vocab_card": {
+        "word": "stir-fry",
+        "ipa": "/ˈstɜːr fraɪ/",
+        "phonetic": "/ˈstɜːr fraɪ/",
+        "syllables": "stir-fry",
+        "pos": "動詞 (Verb)",
+        "chi": "快炒；大火翻炒",
+        "meaning": "在熱平底鍋中加入少許油，一邊快速攪動翻炒食材",
+        "breakdown": "複合動詞：stir（攪拌）+ - + fry（煎炸）➔ 邊攪拌邊煎就是「快炒」",
+        "trick": "把「攪拌 (stir)」和「油煎 (fry)」用連字號綁在一起，就是中式與義式料理常見的大火快炒！",
+        "scene": "在冒著熱氣的平底鍋裡拿鍋鏟快速翻炒切碎的洋蔥和大蒜。",
+        "collocation": "stir-fry the chopped onion, stir-fry in a frying pan, stir-fry vegetables",
+        "img": "🍳",
+        "context_eng": "Then, stir-fry the chopped onion and garlic in a frying pan.",
+        "example": "Then, stir-fry the chopped onion and garlic in a frying pan.",
+        "context_chi": "接著，在平底鍋裡快炒切碎的洋蔥和大蒜。",
+        "chant": "Heat the pan and stir-fry fast, make the tasty flavor last!",
+        "compare": "stir-fry (少量油大火快炒) vs fry (一般煎炸) vs stir (純攪拌)",
+        "note": "注意中間有連字號 `-`，在食譜祈使句中須保持原形 `stir-fry`。"
+      },
+      "self_check": [
+        "1. 前半字拼寫是否為 `stir`（`i-r`，而非 `ur` 或 `er`）？",
+        "2. 兩個動詞之間是否有加上連字號 `-`？",
+        "3. 後半字是否正確拼為 `fry`（`y` 結尾）？"
+      ],
+      "explanation": {
+        "point": "stir-fry 是由兩個基本料理動詞組成的連字複合動詞，意指「快炒」。",
+        "examPurpose": "評量學生掌握複合料理動詞的精準拼法與連字號位置。",
+        "correctReason": "s-t-i-r 加上連字號與 f-r-y，缺一不可，且字尾 y 在原形不可改寫。",
+        "note": "stir-fry [v.] 快炒；過去式為 stir-fried。",
+        "trap": "容易忘記連字號寫成 stir fry 或 stirfry，或將前半段錯拼成 ster- / stur-。",
+        "commonTraps": [
+          "漏掉連字號：直接空格寫成 stir fry 或合併成 stirfry。",
+          "母音 r 組合誤拼：受相同發音 /ɜːr/ 影響，誤把 stir 寫成 stur 或 ster。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "saute",
+          "pan-fry quickly"
+        ],
+        "grammarCompare": "stir-fry (用少油快速翻炒) vs deep-fry (用大量熱油炸熟)。",
+        "examVariations": "句型填空：Next, add the vegetables and ________ them for a few minutes. (正解：stir-fry)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_04",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★☆☆☆☆",
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "Listen to the pronunciation and sentence: \"First, heat water in a pot until bubbles rise, and let the eggs ________ for 10 minutes.\" Spell the target verb for \"水煮；煮沸\".",
+      "masked_example": "First, heat water in a pot until bubbles rise, and let the eggs ________ for 10 minutes.",
+      "masked_example_chi": "再來，讓雞蛋煮 10 分鐘。",
+      "target_chi": "水煮；煮沸",
+      "target_pos": "動詞 (Verb)",
+      "options": [],
+      "answer": "boil",
+      "vocab_card": {
+        "word": "boil",
+        "ipa": "/bɔɪl/",
+        "phonetic": "/bɔɪl/",
+        "syllables": "boil",
+        "pos": "動詞 (Verb)",
+        "chi": "水煮；煮沸",
+        "meaning": "加熱液體直到沸騰冒出大量氣泡，或放入滾水中煮熟食物",
+        "breakdown": "雙母音 oi 拼讀：b- + -oil（與 oil「油」同尾音）",
+        "trick": "聯想 `oil`（油）加熱會滾燙，前面加上 `b`（bubble 氣泡）就是「煮沸冒泡」！",
+        "scene": "深鍋裡的清水達到攝氏一百度，冒出大量翻滾的白色氣泡準備下麵。",
+        "collocation": "boil water in a pot, a pot of boiling water, let the eggs boil",
+        "img": "♨️",
+        "context_eng": "While the sauce is simmering, put the pasta noodles in a pot of boiling water.",
+        "example": "While the sauce is simmering, put the pasta noodles in a pot of boiling water.",
+        "context_chi": "當醬汁正在慢燉時，把義大利麵條放進一鍋滾水裡。",
+        "chant": "Boil the water hot and high, watch the bubbles dance and fly!",
+        "compare": "boiling water (正在滾沸的熱水) vs boiled eggs (已經煮熟的水煮蛋)",
+        "note": "現在分詞 `boiling` 修飾「正在滾的水」，過去分詞 `boiled` 修飾「已經煮好的食物」。"
+      },
+      "self_check": [
+        "1. 中間雙母音是否正確拼出 `oi`（而非 `oy` 或 `oo`）？",
+        "2. `let the eggs ________` 後方是否保持原形不加 `to` 或 `-ing`？",
+        "3. 是否能區分 `boiling water`（滾水）與 `boiled eggs`（水煮蛋）？"
+      ],
+      "explanation": {
+        "point": "boil 為「煮沸；水煮」，是水煮蛋與義大利麵下鍋前必用動詞。",
+        "examPurpose": "評量學生拼寫雙母音 oi 單字 boil 並運用於 let + O + V 句型。",
+        "correctReason": "雙母音 /ɔɪ/ 在字中通常拼為 oi（b-o-i-l），字尾則才常見 oy。",
+        "note": "boil [v.] 煮沸；boiling [adj.] 正在滾燙的。",
+        "trap": "容易把字中的 oi 誤寫成 oy (boyl) 或誤拼為 bowl（碗）。",
+        "commonTraps": [
+          "雙母音位置誤判：字中應寫 oi，卻錯用字尾型態 oy 寫成 boyl。",
+          "形音近字混淆：誤寫成發音接近但意思完全不同的 bowl（碗）。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "heat to bubbles",
+          "cook in hot water"
+        ],
+        "grammarCompare": "boiling water (現在分詞＝正在沸騰的水) vs boiled water (過去分詞＝已煮開過的水)。",
+        "examVariations": "選擇填空：Place the eggs in the ________ water. (正解：boiling)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_05",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★★☆☆☆",
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "Listen to the pronunciation and sentence: \"Finally, gently tip the pan to ________ the tomato meat sauce over the warm pasta noodles and serve.\" Spell the target verb for \"倒；傾注；淋上\".",
+      "masked_example": "Finally, gently tip the pan to ________ the tomato meat sauce over the warm pasta noodles and serve.",
+      "masked_example_chi": "最後，把醬汁淋在麵條上即可上桌。",
+      "target_chi": "倒；傾注；淋上",
+      "target_pos": "動詞 (Verb)",
+      "options": [],
+      "answer": "pour",
+      "vocab_card": {
+        "word": "pour",
+        "ipa": "/pɔːr/",
+        "phonetic": "/pɔːr/",
+        "syllables": "pour",
+        "pos": "動詞 (Verb)",
+        "chi": "倒；傾注；淋上",
+        "meaning": "讓液體、醬汁或飲料從容器中傾倒流出來",
+        "breakdown": "單音節字：p- + -our（此處 -our 發長母音 /ɔːr/，與 four 同韻）",
+        "trick": "和數字 `four`（4）發音押韻！想像一口氣把醬汁「傾倒」在 4 盤義大利麵上！",
+        "scene": "用湯匙把濃郁的番茄肉醬緩緩淋在熱騰騰的義大利麵條上。",
+        "collocation": "pour the sauce on the noodles, pour the milk into the glass",
+        "img": "🫗",
+        "context_eng": "Finally, pour the sauce on the noodles and serve.",
+        "example": "Finally, pour the sauce on the noodles and serve.",
+        "context_chi": "最後，把醬汁淋在麵條上即可上桌。",
+        "chant": "Pour the sauce upon the plate, dinner smells so warm and great!",
+        "compare": "pour ... on (把醬淋在食物表面上) vs pour ... into (把水或牛奶倒進杯碗容器裡)",
+        "note": "注意介系詞搭配：淋在麵條上用 `pour the sauce on the noodles`。"
+      },
+      "self_check": [
+        "1. 是否正確拼出長母音組合 `-our`（`p-o-u-r`）？",
+        "2. 沒有跟發音相近的 `poor`（貧窮的）混淆嗎？",
+        "3. 搭配淋在麵條上的介系詞是否使用 `on`？"
+      ],
+      "explanation": {
+        "point": "pour 表示「倒液體或淋醬汁」，是義大利麵最後上桌步驟的核心動詞。",
+        "examPurpose": "評量學生區分同音異字 pour（倒）與 poor（窮）的拼寫能力。",
+        "correctReason": "「傾倒」拼為 p-o-u-r，不可與形容詞 poor（p-o-o-r）混用。",
+        "note": "pour [v.] 倒、淋；常搭配介系詞 on 或 into。",
+        "trap": "同音異字陷阱：極常把 pour 錯拼為 poor，或漏掉字母 u 寫成 por。",
+        "commonTraps": [
+          "同音字混淆：把動作「傾倒 (pour)」誤拼成形容詞「貧窮的 (poor)」。",
+          "母音漏字：只看 /ɔːr/ 音素誤拼為 por 或 pore。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "drizzle",
+          "spoon over"
+        ],
+        "grammarCompare": "pour the sauce on the noodles (淋在食物表面) vs pour the milk into the glass (倒進杯子容器內)。",
+        "examVariations": "選擇題：Finally, ________ the sauce ________ the noodles and serve. (正解：pour / on)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_06",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★★☆☆☆",
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "Listen to the pronunciation and sentence: \"Next, ________ soft yellow butter evenly over a piece of white bread.\" Spell the target verb for \"塗抹；抹開\".",
+      "masked_example": "Next, ________ soft yellow butter evenly over a piece of white bread.",
+      "masked_example_chi": "接著，在一片麵包上塗抹奶油。",
+      "target_chi": "塗抹；抹開",
+      "target_pos": "動詞 (Verb)",
+      "options": [],
+      "answer": "spread",
+      "vocab_card": {
+        "word": "spread",
+        "ipa": "/spred/",
+        "phonetic": "/spred/",
+        "syllables": "spread",
+        "pos": "動詞 (Verb)",
+        "chi": "塗抹；抹開；鋪展",
+        "meaning": "用奶油刀或抹刀把奶油、果醬或花生醬均勻塗在麵包表面",
+        "breakdown": "三子音開頭 spr- + -ead（注意此處 ea 發短母音 /e/，與 bread 同韻！）",
+        "trick": "和 `bread`（麵包）長得一樣、尾音完全押韻！要把「塗抹 (`spread`)」跟「麵包 (`bread`)」配成對！",
+        "scene": "拿著奶油抹刀把金黃色奶油均勻抹在一片白吐司表面上。",
+        "collocation": "spread butter on a piece of bread, spread jam on toast",
+        "img": "🧈",
+        "context_eng": "Next, spread butter on a piece of bread.",
+        "example": "Next, spread butter on a piece of bread.",
+        "context_chi": "接著，在一片麵包上塗抹奶油。",
+        "chant": "Spread the butter on the bread, make a sandwich nicely made!",
+        "compare": "spread (把軟質醬料均勻塗抹開) vs sprinkle (把粉狀或顆粒狀調味料撒上去)",
+        "note": "三態同形不規則動詞：`spread - spread - spread`；搭配介系詞 `on`。"
+      },
+      "self_check": [
+        "1. 開頭三子音群是否完整拼出 `spr-`？",
+        "2. 雖然唸短母音 /e/，拼法是否寫成 `-ead`（與 `bread` 相同）？",
+        "3. 後續介系詞是否使用 `on a piece of bread`？"
+      ],
+      "explanation": {
+        "point": "spread 為「塗抹」，其短母音 /e/ 拼法為特殊組合 ea（與 bread 同族）。",
+        "examPurpose": "評量學生拼寫含三子音群 spr- 與短音 ea 組合的料理動詞 spread。",
+        "correctReason": "s-p-r-e-a-d 中雖然發短音 /e/，但拼寫必須保留字母 a（不可只寫 spred）。",
+        "note": "spread [v.] 塗抹；三態同形（spread - spread - spread）。",
+        "trap": "容易依發音直覺漏掉字母 a 誤寫成 spred，或漏掉開頭的 r 寫成 spead。",
+        "commonTraps": [
+          "短音 ea 漏寫 a：只聽 /spred/ 就直接拼成 spred。",
+          "三子音漏字：在快速拼寫時遺漏字母 r 寫成 spead。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "smear",
+          "coat evenly"
+        ],
+        "grammarCompare": "spread butter on bread (抹奶油在麵包上) vs sprinkle salt on rice (撒鹽在飯上)。",
+        "examVariations": "句子重組：(butter / Next, / on a piece of / spread / bread /.) -> Next, spread butter on a piece of bread."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_07",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "Listen to the pronunciation and sentence: \"While the frying pan is heating up, crack two eggs and ________ them quickly with a spatula.\" Spell the target verb for \"炒散（蛋）；快速攪散\".",
+      "masked_example": "While the frying pan is heating up, crack two eggs and ________ them quickly with a spatula.",
+      "masked_example_chi": "當平底鍋正在加熱時，把蛋攪散炒好。",
+      "target_chi": "炒散（蛋）；快速攪散",
+      "target_pos": "動詞 (Verb)",
+      "options": [],
+      "answer": "scramble",
+      "vocab_card": {
+        "word": "scramble",
+        "ipa": "/ˈskræm.bəl/",
+        "phonetic": "/ˈskræm.bəl/",
+        "syllables": "scram-ble",
+        "pos": "動詞 (Verb)",
+        "chi": "炒散（蛋）；快速攪散",
+        "meaning": "把打入鍋中的蛋液快速攪拌炒成鬆散金黃的炒蛋",
+        "breakdown": "三子音開頭 scr- + -am- + -ble（字尾 -ble 唸 /bəl/）",
+        "trick": "把蛋打進熱鍋後「十秒趕快攪亂 (`scram-ble`)」，不然蛋就會煎成整片荷包蛋囉！",
+        "scene": "熱平底鍋裡打入兩顆蛋，用鍋鏟快速劃圈拌炒成鬆軟的金黃色炒碎蛋。",
+        "collocation": "scramble the eggs, scrambled eggs",
+        "img": "🥚",
+        "context_eng": "While the frying pan is heating up, scramble the eggs.",
+        "example": "While the frying pan is heating up, scramble the eggs.",
+        "context_chi": "當平底鍋正在加熱時，把蛋攪散炒好。",
+        "chant": "Crack the eggs and stir them quick, scramble well so they stay thick!",
+        "compare": "scramble the eggs (拌炒成散蛋) vs boil the eggs (整顆帶殼水煮蛋)",
+        "note": "過去分詞常當形容詞用，美式早餐常見 `scrambled eggs`（炒蛋）。"
+      },
+      "self_check": [
+        "1. 開頭是否寫成 `scr-`（不是 `skr-`）？",
+        "2. 中間鼻音是 `m`（在 `b` 前面用 `m`，不是 `n`）？",
+        "3. 字尾是否拼成 `-ble`（不可漏掉靜音 `e` 或倒裝成 `-bel`）？"
+      ],
+      "explanation": {
+        "point": "scramble 為炒飯與西式早餐常見動詞「炒散雞蛋」。",
+        "examPurpose": "評量學生拼寫三子音群 scr- 與字尾音節 -ble 的拼字精確度。",
+        "correctReason": "s-c-r-a-m-b-l-e 依音節拆成 scram + ble，子音 b 前方鼻音為 m。",
+        "note": "scramble [v.] 炒散；形容詞「炒蛋」為 scrambled eggs。",
+        "trap": "容易將字尾 -ble 誤寫成 -bel 或 -bul，或將開頭 scr- 誤寫為 skr-。",
+        "commonTraps": [
+          "字尾字母倒置：將 -ble 錯寫成 -bel (scrambel)。",
+          "首字母錯判：受到 /skr/ 音影響，用 k 替代 c 寫成 skramble。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "whisk and fry",
+          "stir rapidly"
+        ],
+        "grammarCompare": "scramble the eggs (在鍋中攪散拌炒) vs beat the eggs (打散生蛋液)。",
+        "examVariations": "合併句型：The frying pan heats up. Scramble the eggs. -> While the frying pan is heating up, scramble the eggs."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_08",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "Listen to the pronunciation and sentence: \"Finally, put in the cooked rice and ________ a little salt lightly over the top.\" Spell the target verb for \"撒；灑上\".",
+      "masked_example": "Finally, put in the cooked rice and ________ a little salt lightly over the top.",
+      "masked_example_chi": "最後，放入白飯並撒上一些鹽。",
+      "target_chi": "撒；灑上",
+      "target_pos": "動詞 (Verb)",
+      "options": [],
+      "answer": "sprinkle",
+      "vocab_card": {
+        "word": "sprinkle",
+        "ipa": "/ˈsprɪŋ.kəl/",
+        "phonetic": "/ˈsprɪŋ.kəl/",
+        "syllables": "sprin-kle",
+        "pos": "動詞 (Verb)",
+        "chi": "撒；灑上（粉末或小顆粒）",
+        "meaning": "用手指或調味罐把鹽、胡椒粉、糖粉或起司粉均勻撒在食物上",
+        "breakdown": "三子音開頭 spr- + -in- + -kle（字尾 -kle 唸 /kəl/）",
+        "trick": "聯想 `spring`（春天細雨）或 `twinkle`（一閃一閃亮晶晶）：鹽巴像小星星一樣細細灑在炒飯上！",
+        "scene": "廚師拿著鹽罐輕輕搖晃，讓白色細鹽像雪花般均勻撒在蛋炒飯上。",
+        "collocation": "sprinkle some salt, sprinkle cheese on pasta, sprinkle pepper",
+        "img": "🧂",
+        "context_eng": "Finally, put in the rice and sprinkle some salt.",
+        "example": "Finally, put in the rice and sprinkle some salt.",
+        "context_chi": "最後，放入白飯並撒上一些鹽。",
+        "chant": "Sprinkle salt and sprinkle light, make the fried rice taste just right!",
+        "compare": "sprinkle (撒鹽、糖粉等細粒) vs pour (傾倒醬汁、牛奶等液體)",
+        "note": "注意開頭是 `spr-` 且中間有鼻音 `n`（`sprinkle`），別漏掉 `n`！"
+      },
+      "self_check": [
+        "1. 開頭三子音是否完整寫出 `spr-`？",
+        "2. 中間是否有保留鼻音 `n`（`sprin-`）？",
+        "3. 字尾是否拼為 `-kle`（不可寫成 `-kel` 或 `-cle`）？"
+      ],
+      "explanation": {
+        "point": "sprinkle 為「灑上粉粒狀調味料」（如鹽、起司粉），在蛋炒飯食譜中為關鍵步驟動詞。",
+        "examPurpose": "評量學生掌握多子音字根 sprin- 與字尾 -kle 的精準拼寫。",
+        "correctReason": "s-p-r-i-n-k-l-e 的鼻音 /ŋ/ 由 n 與 k 共同發出，字尾固定為 -kle。",
+        "note": "sprinkle [v.] 撒；常用搭配 sprinkle some salt / cheese。",
+        "trap": "容易漏掉中間字母 n 寫成 sprikle，或將字尾 -kle 誤寫成 -cle 或 -kel。",
+        "commonTraps": [
+          "鼻音漏字：忘記寫字母 n 而拼成 sprikle。",
+          "字尾拼法錯亂：把 -kle 誤拼成 -cle 或 -kal。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "dust",
+          "scatter lightly"
+        ],
+        "grammarCompare": "sprinkle some salt (撒少許固體細粒) vs pour some sauce (倒流質醬汁)。",
+        "examVariations": "詞彙填空：Next, ________ some grated cheese on top of the pizza. (正解：sprinkle)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_09",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS",
+        "ENG_MEASURE_PLURAL"
+      ],
+      "question": "Listen to the pronunciation and sentence: \"To make rich tomato meat sauce, peel and chop two ________ of fresh garlic.\" Spell the plural unit noun for \"（大蒜的）瓣\" (remember to add -s for plural).",
+      "masked_example": "To make rich tomato meat sauce, peel and chop two ________ of fresh garlic.",
+      "masked_example_chi": "這份義大利麵食譜需要兩瓣大蒜。",
+      "target_chi": "（大蒜的）一瓣",
+      "target_pos": "名詞 (Noun)",
+      "options": [],
+      "answer": "cloves",
+      "vocab_card": {
+        "word": "clove",
+        "ipa": "/kloʊv/",
+        "phonetic": "/kloʊv/",
+        "syllables": "clove",
+        "pos": "名詞 (Noun)",
+        "chi": "（大蒜的）一瓣",
+        "meaning": "整顆大蒜剝開後的一小瓣，食譜常用來計算蒜頭用量",
+        "breakdown": "長母音 o_e 規則：cl- + -ove（與 stove「爐子」押韻）",
+        "trick": "聯想 `love`（愛）前面加個 `c`，或跟 `stove`（爐灶）押韻：上爐灶炒菜前先剝兩「瓣 (`cloves`)」大蒜！",
+        "scene": "整顆白色蒜球旁邊剝下來的兩小瓣飽滿大蒜。",
+        "collocation": "2 cloves of garlic, a clove of garlic",
+        "img": "🧄",
+        "context_eng": "For this spaghetti recipe, you need 2 cloves of garlic.",
+        "example": "For this spaghetti recipe, you need 2 cloves of garlic.",
+        "context_chi": "這份義大利麵食譜需要兩瓣大蒜。",
+        "chant": "One clove, two cloves of garlic white, chop them up before tonight!",
+        "compare": "a clove of garlic (一瓣大蒜) vs a head of garlic (一整顆大蒜)",
+        "note": "數量超過 1 時單位詞必須加 `s` 寫成 `2 cloves of garlic`（不可寫成 `2 clove`）。"
+      },
+      "self_check": [
+        "1. 開頭子音是否為 `cl-`？",
+        "2. 因為前面數字是 `2`，字尾是否確實加上複數 `s` 成為 `cloves`？",
+        "3. `garlic` 本身是否維持不可數單數形（不加 `s`）？"
+      ],
+      "explanation": {
+        "point": "大蒜的計量單位為 clove，數量為 2 時必須使用複數形 cloves。",
+        "examPurpose": "評量學生拼寫計量名詞 clove 並依前方數字 2 正確切換為複數形的語法意識。",
+        "correctReason": "c-l-o-v-e-s 中單數為 clove，前有數量 2 時直接加 s 變複數 cloves。",
+        "note": "2 cloves of garlic（兩瓣大蒜）；切勿將 garlic 加 s。",
+        "trap": "最常漏掉複數字尾 s 寫成 2 clove，或誤以為 garlic 也要加 s。",
+        "commonTraps": [
+          "忘記複數變化：看到提示中文只有「瓣」便只寫單數形 clove。",
+          "母音錯拼：受 /oʊ/ 音影響誤拼成 cloaves 或 clowves。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "garlic segments",
+          "pieces of garlic"
+        ],
+        "grammarCompare": "2 cloves of garlic (計量單位加 s，不可數食材 garlic 不加) vs 2 onions (可數食材直接加 s)。",
+        "examVariations": "食材填空：To cook pasta, prepare 2 ________ of garlic and 1 large onion. (正解：cloves)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_10",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "spelling_listen",
+      "category_tag": "listening",
+      "difficulty": "★★★★☆",
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS"
+      ],
+      "question": "Listen to the pronunciation and sentence: \"After putting in the rice and salt, stir everything ________ so every single grain gets coated evenly.\" Spell the target adverb for \"徹底地；完全地；均勻地\".",
+      "masked_example": "After putting in the rice and salt, stir everything ________ so every single grain gets coated evenly.",
+      "masked_example_chi": "最後，放入白飯並撒上一些鹽。接著，徹底攪拌均勻。",
+      "target_chi": "徹底地；完全地；均勻地",
+      "target_pos": "副詞 (Adverb)",
+      "options": [],
+      "answer": "thoroughly",
+      "vocab_card": {
+        "word": "thoroughly",
+        "ipa": "/ˈθɜːr.oʊ.li/",
+        "phonetic": "/ˈθɜːr.oʊ.li/",
+        "syllables": "thor-ough-ly",
+        "pos": "副詞 (Adverb)",
+        "chi": "徹底地；完全地；均勻地",
+        "meaning": "從頭到尾仔細且毫無遺漏地完成某個動作（如拌勻炒飯）",
+        "breakdown": "thorough（徹底的，注意 -ough 唸 /oʊ/）+ -ly（副詞字尾）",
+        "trick": "比 `through`（穿過）多了一個 `o`！想像炒飯翻炒得「徹底透徹 (`thorough-ly`)」，每一粒米都沾到鹽巴和蛋香！",
+        "scene": "炒鍋裡的金黃蛋炒飯與蔬菜、火腿、鹽巴被翻炒得每一口都均勻入味。",
+        "collocation": "stir thoroughly, mix thoroughly, wash thoroughly",
+        "img": "✨",
+        "context_eng": "Finally, put in the rice and sprinkle some salt. Then, stir thoroughly.",
+        "example": "Finally, put in the rice and sprinkle some salt. Then, stir thoroughly.",
+        "context_chi": "最後，放入白飯並撒上一些鹽。接著，徹底攪拌均勻。",
+        "chant": "Stir it thoroughly left and right, every grain of rice tastes bright!",
+        "compare": "thoroughly (徹底地／均勻地，副詞修飾動詞 stir) vs quickly (快速地)",
+        "note": "極易與介系詞 `through`（穿過）混淆拼寫，務必記住 `th-o-r-o-u-g-h-l-y`。"
+      },
+      "self_check": [
+        "1. 開頭是 `thor-`（中間有 `o`！不是 `thr-`）嗎？",
+        "2. 中間是無聲母音組合 `-ough-` 嗎？",
+        "3. 因為用來修飾動詞 `stir`，字尾是否有加上副詞 `-ly`？"
+      ],
+      "explanation": {
+        "point": "thoroughly 是修飾動作動詞 stir 的高階副詞，表示「徹底均勻地」。",
+        "examPurpose": "評量學生攻克最易錯拼字單字 thoroughly（區別 through 與 thorough）的實力。",
+        "correctReason": "副詞由形容詞 thorough（t-h-o-r-o-u-g-h）加字尾 -ly 構成，不可遺漏第一個 o 或結尾 ly。",
+        "note": "thoroughly [adv.] 徹底地；stir thoroughly（徹底拌勻）。",
+        "trap": "最常與介系詞 through 混淆，拼成 throughly（錯字）或漏掉中間靜音 gh。",
+        "commonTraps": [
+          "與 through 混淆：漏掉第一個 o 而錯誤拼寫成 throughly。",
+          "漏掉靜音字母組合：依發音省略 gh 而寫成 thorowly。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "completely",
+          "evenly"
+        ],
+        "grammarCompare": "thorough (形容詞，如 a thorough mix) vs thoroughly (副詞，修飾動詞 stir thoroughly)。",
+        "examVariations": "詞類填空：Wash the fresh vegetables ________ before you chop them. (正解：thoroughly)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_11",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★☆☆☆☆",
+      "trapCodes": [
+        "ENG_POS_CONFUSION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T1",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "question": "Choose the correct word to complete the spaghetti recipe step: \"Then, stir-fry the ________ onion and garlic in a frying pan.\"",
+      "options": [
+        "chopped",
+        "chop",
+        "choping",
+        "to chop"
+      ],
+      "answer": "chopped",
+      "explanation": {
+        "point": "過去分詞當形容詞：已被切碎的洋蔥和大蒜用 `chopped`。",
+        "examPurpose": "評量學生在食譜語境中辨別「被動已完成狀態」必須使用過去分詞形容詞的能力。",
+        "correctReason": "洋蔥與大蒜是「被切碎」的對象，因此修飾名詞 onion and garlic 須用過去分詞 chopped（短母音字尾重複 p）。",
+        "note": "chop -> chopped；chopped onion（切碎的洋蔥）。",
+        "trap": "容易選到原形動詞 chop，或忘記重複子音 p 而錯選不存在的拼字 choping。",
+        "distractorAnalysis": {
+          "chop": "chop 為動詞原形，不可直接擺在定冠詞 the 後面修飾名詞 onion。",
+          "choping": "不但拼寫漏掉一個 p（應為 chopping），且「正在切」的現在分詞語意不符合「把切好的食材下鍋炒」。",
+          "to chop": "不定詞 to chop 擺在名詞前面無法當作「已經切碎」的前位修飾形容詞。"
+        },
+        "steps": [
+          "① 找出空格位置：位於 the ___ onion and garlic（名詞片語中間當形容詞）",
+          "② 判斷主動或被動：洋蔥是「已經被切碎的」➔ 選過去分詞 V-pp",
+          "③ 確認雙寫拼法：短母音單音節 chop 雙寫 p 加 ed ➔ chopped"
+        ],
+        "insight": "💡 「已經被切碎」的洋蔥用過去分詞 `chopped`（雙寫 p），別寫成原形 `chop`！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 食材分詞形容詞對照紅綠燈",
+          "data": {
+            "headers": [
+              "詞形種類",
+              "正確範例 ✅",
+              "語意與時機"
+            ],
+            "rows": [
+              [
+                "過去分詞 (V-pp)",
+                "the chopped onion",
+                "已經被切碎的洋蔥（被動完成）"
+              ],
+              [
+                "過去分詞 (V-pp)",
+                "4 cups of cooked rice",
+                "已經煮熟的白飯（被動完成）"
+              ],
+              [
+                "現在分詞 (V-ing)",
+                "a pot of boiling water",
+                "正在滾燙沸騰的水（主動進行）"
+              ],
+              [
+                "動詞原形 ❌",
+                "the chop onion",
+                "錯誤！原形動詞不可直接修飾名詞"
+              ]
+            ]
+          },
+          "caption": "📊 食材「已經被處理好」用 V-pp；水「正在滾」用 V-ing！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "minced",
+          "diced"
+        ],
+        "grammarCompare": "chopped onion (已被切碎的洋蔥) vs boiling water (正在滾沸的水)。",
+        "examVariations": "改錯題：Stir-fry the chop onion and garlic. (chop -> chopped)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_12",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★☆☆☆☆",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T2",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "question": "Choose the correct preposition to complete the instruction: \"Next, put the onion, garlic and ground beef ________ a pot with the tomato sauce.\"",
+      "options": [
+        "in",
+        "for",
+        "at",
+        "of"
+      ],
+      "answer": "in",
+      "explanation": {
+        "point": "容器空間介系詞搭配：把食材放進鍋子裡使用 `put ... in a pot`。",
+        "examPurpose": "評量學生精準選用料理容器介系詞 in（避免誤用課本常見錯字 for）的能力。",
+        "correctReason": "深鍋 (pot) 屬於立體內部空間，表達將食材放進鍋裡煮須用介系詞 in (in a pot)。",
+        "note": "put ... in a pot（放進深鍋）；in a frying pan（在平底鍋裡）。",
+        "trap": "容易受視覺或常見筆誤影響選成 for a pot（課本經典改錯題）。",
+        "distractorAnalysis": {
+          "for": "for 表示「為了……／對象」，放進鍋子裡不可寫成 put ... for a pot。",
+          "at": "at 用於精確小地點或時間點，不與放進深鍋容器內部空間搭配。",
+          "of": "of 表示「……的」所屬關係，無法表達「放進鍋裡面」的空間位置。"
+        },
+        "visualBlock": {
+          "kind": "prep_ladder",
+          "title": "🧭 廚房料理三大空間介系詞階梯 (in / on / out of)",
+          "data": {
+            "levels": [
+              {
+                "prep": "in (內部空間)",
+                "scope": "深鍋 / 平底鍋 / 滾水內",
+                "examples": [
+                  "in a pot",
+                  "in a frying pan",
+                  "in boiling water"
+                ],
+                "highlight": true
+              },
+              {
+                "prep": "on (平面接觸)",
+                "scope": "盤子 / 麵包 / 麵條表面",
+                "examples": [
+                  "place them on a dish",
+                  "spread butter on bread",
+                  "pour sauce on noodles"
+                ],
+                "highlight": false
+              },
+              {
+                "prep": "out of (由內取出)",
+                "scope": "從滾水中拿出雞蛋",
+                "examples": [
+                  "take the eggs out of the water"
+                ],
+                "highlight": false
+              }
+            ]
+          },
+          "caption": "📊 鍋裡用 in、盤上麵上用 on、從裡面取出用 out of！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "into",
+          "inside"
+        ],
+        "grammarCompare": "in a pot (在深鍋內部) vs on a dish (在淺盤表面)。",
+        "examVariations": "改錯題：Put the onion and garlic for a pot. (for -> in)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_13",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★☆☆☆",
+      "trapCodes": [
+        "ENG_POS_CONFUSION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T3",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "question": "Choose the correct verb form to complete the sentence: \"Stir the sauce and let it ________.\"",
+      "options": [
+        "simmer",
+        "simmering",
+        "to simmer",
+        "simmers"
+      ],
+      "answer": "simmer",
+      "explanation": {
+        "point": "使役動詞 `let` 句型：`let + 受詞 + 原形動詞`。",
+        "examPurpose": "評量學生掌握使役動詞 let 後方必須接原形動詞（不加 to 與 -ing）的文法規則。",
+        "correctReason": "let 屬於使役動詞，受詞 it 後方的動作動詞必須保持原形 simmer。",
+        "note": "let it simmer；let the eggs boil for 10 minutes。",
+        "trap": "容易受中文「讓它正在燉」影響誤選 simmering，或誤以為需要加 to 寫成 to simmer。",
+        "distractorAnalysis": {
+          "simmering": "let 後面不可直接接現在分詞 simmering，這是本單元經典改錯題陷阱。",
+          "to simmer": "使役動詞 let 後面須用省略 to 的原形不定詞，不可加上 to。",
+          "simmers": "雖然受詞 it 是單數，但位於 let 之後須用原形動詞，不可加第三人稱單數 -s。"
+        },
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 使役動詞 let 核心句構槽",
+          "data": {
+            "slots": [
+              {
+                "role": "使役動詞",
+                "text": "let",
+                "accent": "pri"
+              },
+              {
+                "role": "受詞 (食物)",
+                "text": "it / the eggs",
+                "accent": "ok"
+              },
+              {
+                "role": "原形動詞 (禁加 to / ing)",
+                "text": "simmer / boil",
+                "accent": "warn"
+              },
+              {
+                "role": "時間補充",
+                "text": "(for 10 minutes)",
+                "accent": "pri"
+              }
+            ]
+          },
+          "caption": "📊 看到 let + O，後面第 3 格永遠鎖定「原形動詞」！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "allow it to cook slowly",
+          "keep it bubbling gently"
+        ],
+        "grammarCompare": "let it simmer (使役動詞接原形) vs the sauce is simmering (現在進行式)。",
+        "examVariations": "句型填空：Then, let the eggs ________ for 10 minutes. (正解：boil)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_14",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★☆☆☆",
+      "trapCodes": [
+        "ENG_CHINGLISH_LITERAL",
+        "ENG_POS_CONFUSION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T4",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "question": "Choose the correct conjunction to complete the sentence: \"________ the noodles get soft, place them on a dish.\"",
+      "options": [
+        "When",
+        "At",
+        "For",
+        "In"
+      ],
+      "answer": "When",
+      "explanation": {
+        "point": "時間連接詞 `When` 引導完整子句表示「當……的時候」。",
+        "examPurpose": "評量學生區分連接詞 When（可接主詞＋動詞）與時間介系詞 At / In / For 的文法差異。",
+        "correctReason": "空格後方為完整主詞＋動詞子句 (the noodles get soft)，必須使用時間連接詞 When。",
+        "note": "When + S + V(s), 祈使句；At 是介系詞不能接子句。",
+        "trap": "容易受課本改錯原型句誤導選用介系詞 At。",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 時間連接詞 When vs 介系詞 At 比較表",
+          "data": {
+            "headers": [
+              "用法",
+              "正確寫法 ✅",
+              "錯誤寫法 ❌"
+            ],
+            "rows": [
+              [
+                "連接完整主詞＋動詞子句",
+                "When the noodles get soft,",
+                "At the noodles get soft,"
+              ],
+              [
+                "搭配特定鐘點時刻",
+                "at 6:30 p.m. / at noon",
+                "when 6:30 p.m."
+              ]
+            ]
+          },
+          "caption": "📊 後面有主詞＋動詞（noodles get soft）一定要用連接詞 When！"
+        },
+        "distractorAnalysis": {
+          "At": "At 為介系詞，後方只能接時間點名詞（如 at 6 p.m.），不可連接完整子句 the noodles get soft。",
+          "For": "For 後方通常接一段時間名詞（如 for 10 minutes），不能引導「當麵條變軟時」的時間子句。",
+          "In": "In 為時間或空間介系詞，後方不可直接接主詞＋動詞的完整句子。"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Once",
+          "As soon as"
+        ],
+        "grammarCompare": "When + 完整子句 (When the noodles get soft) vs At + 時刻名詞 (at noon)。",
+        "examVariations": "改錯題：At the noodles get soft, place them on a dish. (At -> When)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_15",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "vocabulary",
+      "difficulty": "★★☆☆☆",
+      "trapCodes": [
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T5",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "question": "Look at the sandwich step: \"First, ________ some tomatoes and ham into thin flat pieces.\" Which cooking verb best fits the blank?",
+      "options": [
+        "slice",
+        "boil",
+        "peel",
+        "pour"
+      ],
+      "answer": "slice",
+      "explanation": {
+        "point": "料理動詞詞義辨析：`slice` 表示將火腿、番茄或麵包「切成薄片」。",
+        "examPurpose": "評量學生精準分辨各種料理動詞所對應之食材動作（切片 vs 水煮／削皮／傾倒）。",
+        "correctReason": "製作火腿三明治時須把番茄與火腿切成扁平薄片 (thin flat pieces)，故選 slice。",
+        "note": "slice tomatoes and ham（將番茄與火腿切片）。",
+        "trap": "容易將 slice（切片）與 peel（削皮）混淆，但火腿不需要削皮。",
+        "distractorAnalysis": {
+          "boil": "boil 意為「水煮；煮沸」，用於煮水或煮雞蛋，不會用於將番茄跟火腿處理成薄片。",
+          "peel": "peel 意為「削皮；剝皮」，通常用於馬鈴薯或水果，火腿沒有外皮可剝。",
+          "pour": "pour 意為「傾倒液體」，番茄和火腿都是固體食材，不能用 pour。"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "cut thinly",
+          "carve into slices"
+        ],
+        "grammarCompare": "slice (切成扁平薄片) vs chop (剁成細碎小丁)。",
+        "examVariations": "中翻英：首先，將一些番茄和火腿切片。-> First, slice some tomatoes and ham."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_16",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_VERB_OMISSION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T4",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "question": "Combine these two recipe steps in the standard way: \"The water boils. Chop the vegetables.\"",
+      "options": [
+        "While the water is boiling, chop the vegetables.",
+        "While the water boils, chop the vegetables.",
+        "While the water boiling, chop the vegetables.",
+        "When the water is boil, chop the vegetables."
+      ],
+      "answer": "While the water is boiling, chop the vegetables.",
+      "explanation": {
+        "point": "`While` 同時進行句型合併：`While + S + is/are + V-ing, 祈使句`。",
+        "examPurpose": "評量學生依食譜規範把簡單現在式句合併為「While + 進行式」複句的轉換能力。",
+        "correctReason": "使用 While 表示「當水正在滾沸的同時」，主詞 the water 為不可數單數須配 is boiling，後半接原形祈使句 chop the vegetables。",
+        "note": "While + S + is/are + V-ing, [Base Verb]...。",
+        "trap": "最常保留原本的 boils 忘記改成進行式，或在改為 V-ing 時漏掉 be 動詞 is。",
+        "distractorAnalysis": {
+          "While the water boils, chop the vegetables.": "課本明確要求用 While 合併進行中烹煮背景時，動詞須改成進行式 is boiling 而非 boils。",
+          "While the water boiling, chop the vegetables.": "進行式結構中遺漏了關鍵 be 動詞 is，造成子句缺乏主要動詞。",
+          "When the water is boil, chop the vegetables.": "be 動詞 is 後方不可直接接原形動詞 boil（be + V 錯誤構造）。"
+        },
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 雙動作同時進行時間軸 (While + is V-ing)",
+          "data": {
+            "events": [
+              {
+                "time": "Background Ongoing (持續進行)",
+                "label": "While the water is boiling (鍋內的水持續滾沸)",
+                "highlight": true
+              },
+              {
+                "time": "Action Meanwhile (同時執行的步驟)",
+                "label": "chop the vegetables (主廚同時切菜，用原形祈使句)",
+                "highlight": false
+              }
+            ],
+            "rule": "持續背景動作改為 is/are + V-ing，逗號後指令維持原形動詞！"
+          },
+          "caption": "📊 一邊煮水一邊切菜：While + is boiling, chop..."
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "As the water boils",
+          "During the boiling of the water"
+        ],
+        "grammarCompare": "While the water is boiling (持續進行) vs When the water is hot (達成熱度條件)。",
+        "examVariations": "合併造句：The pudding cools. Peel the fruit. -> While the pudding is cooling, peel the fruit."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_17",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "question": "Choose the correct preposition pair to complete the last two steps of making spaghetti: \"Place the noodles ________ a dish. Finally, pour the sauce ________ the noodles and serve.\"",
+      "options": [
+        "on / on",
+        "in / into",
+        "at / on",
+        "on / for"
+      ],
+      "answer": "on / on",
+      "explanation": {
+        "point": "盛盤與淋醬介系詞：`place ... on a dish` 與 `pour ... on the noodles` 皆使用 `on`。",
+        "examPurpose": "評量學生分辨平盤接觸表面 (on a dish) 與醬汁淋在食物表面 (pour ... on) 的介系詞一致性。",
+        "correctReason": "盤子 (dish) 屬平坦表面用 on；醬汁均勻淋覆在麵條上方同樣使用 on。",
+        "note": "課本原文：place them on a dish；pour the sauce on the noodles。",
+        "trap": "容易受「盛在盤裡」中文直譯干擾誤選 in，或將淋醬誤選 into / for。",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 盛盤與淋醬介系詞固定搭配槽",
+          "data": {
+            "slots": [
+              {
+                "role": "盛盤動作",
+                "text": "place the noodles",
+                "accent": "pri"
+              },
+              {
+                "role": "盤面介系詞",
+                "text": "on a dish",
+                "accent": "ok"
+              },
+              {
+                "role": "淋醬動作",
+                "text": "pour the sauce",
+                "accent": "pri"
+              },
+              {
+                "role": "麵條表面",
+                "text": "on the noodles",
+                "accent": "warn"
+              }
+            ]
+          },
+          "caption": "📊 盛到盤子上與淋在麵條表面，兩個介系詞通通都是 on！"
+        },
+        "distractorAnalysis": {
+          "in / into": "in 通常用於深鍋 (in a pot)，淺盤盛麵課本固定用 on a dish；醬汁淋在麵上用 on 而非灌進麵條內部的 into。",
+          "at / on": "盛放食物到盤子上不可使用地點小點介系詞 at a dish。",
+          "on / for": "for 表示「給……」，無法表達把醬汁傾倒淋在麵條表面的位置方向。"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "onto the plate",
+          "over the pasta"
+        ],
+        "grammarCompare": "put noodles in a pot (放進深鍋裡) vs place noodles on a dish (盛到盤子上)。",
+        "examVariations": "填空題：Finally, take the eggs ________ ________ the water and put them ________ a dish. (正解：out of / on)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_18",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_POS_CONFUSION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "question": "Which transition word does NOT belong to the \"Beginning\" group for starting a recipe or paragraph?",
+      "options": [
+        "afterward",
+        "first of all",
+        "to begin with",
+        "in the first place"
+      ],
+      "answer": "afterward",
+      "explanation": {
+        "point": "順序轉折詞分類：Beginning（開頭）vs Middle（過程）。",
+        "examPurpose": "評量學生精準分類食譜寫作提示中「開頭」與「接續過程」轉折語的功能差異。",
+        "correctReason": "afterward 意為「之後；後來」，屬於 Middle（過程）轉折詞，與 next、then、later on 同組。",
+        "note": "Beginning：first, at first, first of all, to begin with, in the first place, for one thing。",
+        "trap": "容易只背過 first / next / finally，對 first of all、to begin with、afterward 等進階轉折片語不熟而誤判。",
+        "distractorAnalysis": {
+          "first of all": "意為「首先；第一」，是明確的 Beginning 開頭轉折片語。",
+          "to begin with": "從字根 begin 即知為「一開始；首先」，屬於 Beginning 開頭群組。",
+          "in the first place": "意為「首先；起初」，屬於 Beginning 開頭群組。"
+        },
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 順序轉折詞三大階段全覽 (Sequence Transition Words)",
+          "data": {
+            "headers": [
+              "段落位置",
+              "可用轉折詞與片語",
+              "常見考點"
+            ],
+            "rows": [
+              [
+                "Beginning (開頭)",
+                "first, at first, first of all, to begin with, in the first place, for one thing",
+                "不可誤用於最後收尾句"
+              ],
+              [
+                "Middle (過程)",
+                "next, then, later on, afterward",
+                "afterward = 之後，屬中間步驟"
+              ],
+              [
+                "Ending (結尾)",
+                "finally",
+                "放於最後一個上桌或完成步驟"
+              ]
+            ]
+          },
+          "caption": "📊 記熟這 11 個順序詞，寫作與閱讀排序題零失分！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "later on",
+          "subsequently"
+        ],
+        "grammarCompare": "at first / first of all (開頭最先) vs afterward / later on (中段之後)。",
+        "examVariations": "邏輯排序：_______, put the pasta in boiling water. _______, place it on a dish. (正解：Next/Then ... Finally)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_19",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_SPELLING_PHONICS"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T6",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "question": "Which ingredient measurement phrase in a recipe is written 100% CORRECTLY?",
+      "options": [
+        "4 tablespoons of oil and 1 teaspoon of salt",
+        "2 clove of garlic and 600 gram of tomato sauce",
+        "4 cups of cooked rices and 1/2 kilograms of beef",
+        "1 teaspoons of salt and 80 grams of hams"
+      ],
+      "answer": "4 tablespoons of oil and 1 teaspoon of salt",
+      "explanation": {
+        "point": "食譜計量單位單複數與不可數名詞規則。",
+        "examPurpose": "評量學生同時檢查「計量單位詞單複數」與「不可數食材不加 s」的雙重準確度。",
+        "correctReason": "4 tablespoons 為複數加 s、oil 不可數不加 s；1 teaspoon 為單數不加 s、salt 不可數不加 s，完全正確。",
+        "note": "數量 > 1 時「容器／單位詞」加 s；液體、粉類、米飯、火腿肉類通常不可數不加 s。",
+        "trap": "常在數量為 4 或 2 時忘記幫單位詞加 s，或誤把 rice、ham、salt 等不可數名詞加上 s。",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 食譜計量單位單複數檢核表",
+          "data": {
+            "headers": [
+              "數量範圍",
+              "單位詞變化 ✅",
+              "食材本體變化"
+            ],
+            "rows": [
+              [
+                "數量 = 1 或 1/2",
+                "1 teaspoon / 1/2 kilogram (不加 s)",
+                "salt / beef (不可數不加 s)"
+              ],
+              [
+                "數量 >= 2",
+                "2 cloves / 4 tablespoons (單位加 s)",
+                "garlic / oil (不可數不加 s)"
+              ],
+              [
+                "可數整顆食材 >= 2",
+                "無須額外單位詞",
+                "2 eggs (直接加 s)"
+              ]
+            ]
+          },
+          "caption": "📊 先看數量大於 1 幫單位詞加 s，不可數食材本身絕對不加 s！"
+        },
+        "distractorAnalysis": {
+          "2 clove of garlic and 600 gram of tomato sauce": "數量 2 與 600 皆大於 1，單位詞 clove 和 gram 漏掉了複數字尾 s（應為 cloves / grams）。",
+          "4 cups of cooked rices and 1/2 kilograms of beef": "rice 為不可數名詞不可寫成 rices；1/2 小於等於 1，應寫 1/2 kilogram 不加 s。",
+          "1 teaspoons of salt and 80 grams of hams": "數量 1 不應寫成複數 teaspoons；ham 在食譜材料中作不可數名詞不加 s。"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "accurate recipe quantities",
+          "measurement expressions"
+        ],
+        "grammarCompare": "2 cloves of garlic (單位加 s，garlic 不加) vs 1 large onion / 2 eggs (本身可數直接加 s)。",
+        "examVariations": "改錯題：We need 4 tablespoon of oil and 2 cup of rice. (tablespoon -> tablespoons; cup -> cups)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_20",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★★☆",
+      "trapCodes": [
+        "ENG_POS_CONFUSION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "question": "Look at the boiled eggs steps: \"First, ________ water in a pot. Next, ________ the eggs in the ________ water.\" Choose the correct set of words.",
+      "options": [
+        "boil / place / boiling",
+        "boiling / place / boil",
+        "boil / placing / boiled",
+        "boils / place / boiling"
+      ],
+      "answer": "boil / place / boiling",
+      "explanation": {
+        "point": "同一字根在不同句構中的詞性切換：祈使句原形 (`boil`, `place`) vs 分詞形容詞 (`boiling`)。",
+        "examPurpose": "評量學生在連續兩步驟中同時分辨「原形祈使動詞」與「修飾滾水的現在分詞形容詞」。",
+        "correctReason": "步驟 1 為祈使句開頭用原形 boil；步驟 2 為祈使句開頭用原形 place；修飾正在沸騰的水須用現在分詞 boiling。",
+        "note": "First, boil water in a pot. Next, place the eggs in the boiling water.",
+        "trap": "容易分不清第一步「把水煮沸 (boil)」與第二步「已經在滾的水 (boiling water)」的詞性差異。",
+        "distractorAnalysis": {
+          "boiling / place / boil": "詞性完全顛倒：第一步祈使句必須用原形 boil，而水的前方形容詞必須是 boiling。",
+          "boil / placing / boiled": "Next, 後方祈使句不可使用 placing；且把雞蛋放進正在沸騰的水應為 boiling water（不是已煮涼的 boiled water）。",
+          "boils / place / boiling": "祈使句不可對動詞加上三單 -s（boils 錯誤）。"
+        },
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 boil 三種身分位置圖",
+          "data": {
+            "slots": [
+              {
+                "role": "祈使句動詞 (原形)",
+                "text": "boil water",
+                "accent": "ok"
+              },
+              {
+                "role": "使役動詞後 (原形)",
+                "text": "let the eggs boil",
+                "accent": "pri"
+              },
+              {
+                "role": "正在滾的水 (V-ing)",
+                "text": "in the boiling water",
+                "accent": "warn"
+              }
+            ]
+          },
+          "caption": "📊 動詞指令用原形 boil，名詞水前面才用 boiling！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "heat water to a boil",
+          "bubble rapidly"
+        ],
+        "grammarCompare": "boil water (動作指令) vs boiling water (正在滾的水) vs boiled eggs (煮熟的蛋)。",
+        "examVariations": "句子重組：(the boiling water / place / in / the eggs /.) -> Next, place the eggs in the boiling water."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_21",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "reading",
+      "difficulty": "★★★★☆",
+      "trapCodes": [
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T5",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "question": "Based on the spaghetti recipe, what should you do WHILE the spaghetti sauce is simmering?",
+      "options": [
+        "Put the pasta noodles in a pot of boiling water.",
+        "Chop the onion and garlic on a cutting board.",
+        "Pour the tomato sauce on the noodles and serve.",
+        "Stir-fry the ground beef with salt in a frying pan."
+      ],
+      "answer": "Put the pasta noodles in a pot of boiling water.",
+      "explanation": {
+        "point": "食譜步驟時序與閱讀理解：醬汁慢燉的同時要煮麵條。",
+        "examPurpose": "評量學生掌握課文時間軸與問答題 \"What should you do while the spaghetti sauce is simmering?\" 的細節精準度。",
+        "correctReason": "課文第 5 步驟明載：While the sauce is simmering, put the pasta noodles in a pot of boiling water.。",
+        "note": "先做好並慢燉醬汁，趁慢燉期間同步煮熟義大利麵條，效率最高。",
+        "trap": "容易混淆各步驟順序，將開頭備料（切洋蔥）或結尾動作（淋醬上桌）誤當成同時進行步驟。",
+        "distractorAnalysis": {
+          "Chop the onion and garlic on a cutting board.": "切洋蔥和大蒜是最開始的第 1 步驟，早在醬汁開始燉煮前就已經完成。",
+          "Pour the tomato sauce on the noodles and serve.": "淋醬上桌是麵條煮軟盛盤後的最後第 7 步驟，並非在醬汁慢燉時進行。",
+          "Stir-fry the ground beef with salt in a frying pan.": "食譜中是用平底鍋快炒切碎的洋蔥和大蒜，再放進深鍋裡與牛絞肉、番茄醬一起燉煮。"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "cook the pasta meanwhile",
+          "boil the noodles at the same time"
+        ],
+        "grammarCompare": "What should you do while...? (詢問同步進行的動作) vs What is the last thing you should do...? (詢問最後步驟)。",
+        "examVariations": "閱讀簡答：What is the last thing you should do when you make spaghetti? (正解：Pour the sauce on the noodles and serve.)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_22",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "vocabulary",
+      "difficulty": "★★★★★",
+      "trapCodes": [
+        "ENG_POS_CONFUSION",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T5",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "question": "Look at the fried rice recipe step: \"Finally, put in the rice and ________ some salt. Then, stir ________.\" Choose the pair that completes both blanks logically and grammatically.",
+      "options": [
+        "sprinkle / thoroughly",
+        "spread / thorough",
+        "pour / thoroughly",
+        "sprinkle / thorough"
+      ],
+      "answer": "sprinkle / thoroughly",
+      "explanation": {
+        "point": "動作動詞搭配與副詞修飾：`sprinkle some salt`（撒鹽）+ `stir thoroughly`（徹底拌勻）。",
+        "examPurpose": "評量學生同時判斷「固體細粒調味動詞 sprinkle」與「修飾動詞 stir 須用副詞 -ly」的能力。",
+        "correctReason": "鹽巴是顆粒狀調味料須用 sprinkle；修飾前面動詞 stir（攪拌）必須使用副詞 thoroughly。",
+        "note": "sprinkle [v.] 撒（粉粒）；thoroughly [adv.] 徹底地。",
+        "trap": "容易將修飾動詞的副詞 thoroughly 誤選為形容詞 thorough，或將撒鹽誤選成抹奶油用的 spread。",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 蛋炒飯收尾「動詞＋受詞＋副詞」結構槽",
+          "data": {
+            "slots": [
+              {
+                "role": "灑粉粒動詞",
+                "text": "sprinkle",
+                "accent": "ok"
+              },
+              {
+                "role": "調味受詞",
+                "text": "some salt",
+                "accent": "pri"
+              },
+              {
+                "role": "祈使動詞",
+                "text": "stir",
+                "accent": "ok"
+              },
+              {
+                "role": "方式副詞 (-ly)",
+                "text": "thoroughly",
+                "accent": "warn"
+              }
+            ]
+          },
+          "caption": "📊 撒鹽用 sprinkle，修飾動詞攪拌必須選 -ly 副詞 thoroughly！"
+        },
+        "distractorAnalysis": {
+          "spread / thorough": "spread 用於塗抹奶油果醬，不適用於撒鹽；且 thorough 是形容詞，不能直接修飾動詞 stir。",
+          "pour / thoroughly": "pour 用於液體醬汁或牛奶，乾鹽巴通常使用 sprinkle 均勻撒上。",
+          "sprinkle / thorough": "第一格正確，但第二格修飾動詞 stir 必須使用副詞字尾 -ly 的 thoroughly。"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "scatter / completely",
+          "season / evenly"
+        ],
+        "grammarCompare": "thorough (形容詞，修飾名詞) vs thoroughly (副詞，修飾動詞 stir / mix)。",
+        "examVariations": "單句填空：Next, ________ some pepper on the eggs and mix ________. (正解：sprinkle / thoroughly)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_23",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★★★",
+      "trapCodes": [
+        "ENG_POS_CONFUSION",
+        "ENG_TENSE_MISMATCH"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T4",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "question": "Which sentence combines two cooking actions AND avoids all grammar mistakes?",
+      "options": [
+        "While the frying pan is heating up, scramble the eggs and let them cook.",
+        "While the frying pan heating up, scramble the eggs and let them cooking.",
+        "When the frying pan heats up, scrambling the eggs and let them to cook.",
+        "At the frying pan is heating up, scramble the eggs and let them cook."
+      ],
+      "answer": "While the frying pan is heating up, scramble the eggs and let them cook.",
+      "explanation": {
+        "point": "複合句綜合除錯：`While + is V-ing` + `原形祈使句` + `let + O + 原形動詞`。",
+        "examPurpose": "評量學生在長難選項中一次檢查「進行式 be 動詞」、「連接詞」、「祈使句原形」與「let 句型」的綜合偵錯能力。",
+        "correctReason": "While 子句具備完整現在進行式 is heating up；主要子句以原形動詞 scramble 開頭，且使役動詞 let them 後方接原形 cook，完全無誤。",
+        "note": "本題整合本單元三大核心語法點：While 進行式、祈使句、let 原形。",
+        "trap": "選項中埋藏了「漏 be 動詞」、「let 後接 V-ing / to V」與「At 代替連接詞」等四種高頻陷阱。",
+        "distractorAnalysis": {
+          "While the frying pan heating up, scramble the eggs and let them cooking.": "包含兩大錯誤：While 子句漏了 be 動詞 is，且 let them 後面錯接 V-ing (cooking)。",
+          "When the frying pan heats up, scrambling the eggs and let them to cook.": "主要子句誤用 V-ing (scrambling) 當祈使句，且 let them 後面多加了不定詞 to。",
+          "At the frying pan is heating up, scramble the eggs and let them cook.": "開頭誤用介系詞 At 當時間連接詞，不可連接完整主詞＋動詞子句。"
+        },
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 食譜長句四大除錯檢核表",
+          "data": {
+            "headers": [
+              "檢查點",
+              "正確範例 ✅",
+              "致命錯誤 ❌"
+            ],
+            "rows": [
+              [
+                "1. 時間連接詞",
+                "While / When + 子句",
+                "At + 子句"
+              ],
+              [
+                "2. 進行式結構",
+                "is heating up",
+                "heating up（漏 is）"
+              ],
+              [
+                "3. 祈使句動作",
+                "scramble the eggs",
+                "scrambling / scrambles"
+              ],
+              [
+                "4. 使役動詞 let",
+                "let them cook",
+                "let them cooking / to cook"
+              ]
+            ]
+          },
+          "caption": "📊 四大關卡逐一打勾，長句選擇題穩穩滿分！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "As the pan warms up",
+          "While heating the skillet"
+        ],
+        "grammarCompare": "let + O + V（主動讓某物進行）vs While + S + is V-ing（正在進行的背景動作）。",
+        "examVariations": "綜合改錯：At the sauce is simmering, putting the pasta in water and let it boiling. (At -> While; putting -> put; boiling -> boil)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_24",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "reading",
+      "difficulty": "★★★★★",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_POS_CONFUSION",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T5",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "question": "A student wrote a 4-step recipe for boiled eggs:\n(1) First, boil water for a pot.\n(2) Next, place the eggs in the boiling water.\n(3) Then, let the eggs boil for 10 minutes.\n(4) Finally, take the eggs out in the water.\nWhich steps contain preposition errors?",
+      "options": [
+        "Steps (1) and (4)",
+        "Steps (1) and (2)",
+        "Steps (2) and (3)",
+        "Steps (3) and (4)"
+      ],
+      "answer": "Steps (1) and (4)",
+      "explanation": {
+        "point": "段落綜合偵錯：容器介系詞 `in a pot` 與取出片語介系詞 `out of the water`。",
+        "examPurpose": "評量學生在完整四步食譜文本中跨句掃描並精準定位雙重介系詞錯誤的素養能力。",
+        "correctReason": "步驟 (1) 應為 boil water in a pot（不可寫 for a pot）；步驟 (4) 應為 take the eggs out of the water（不可寫 out in）。",
+        "note": "步驟 (2) in the boiling water 與 (3) let the eggs boil for 10 minutes 皆完全正確。",
+        "trap": "容易把步驟 (3) 的 for 10 minutes 誤當成錯的介系詞（其實「持續十分鐘」正要用 for）。",
+        "visualBlock": {
+          "kind": "prep_ladder",
+          "title": "🧭 水煮蛋三組易混 `for / in / out of` 辨析階梯",
+          "data": {
+            "levels": [
+              {
+                "prep": "in a pot / in boiling water",
+                "scope": "空間位置（放進鍋子／滾水裡）",
+                "examples": [
+                  "boil water in a pot",
+                  "place the eggs in the boiling water"
+                ],
+                "highlight": true
+              },
+              {
+                "prep": "for 10 minutes",
+                "scope": "持續時間長度（煮滿 10 分鐘）",
+                "examples": [
+                  "let the eggs boil for 10 minutes"
+                ],
+                "highlight": false
+              },
+              {
+                "prep": "out of the water",
+                "scope": "由內取出（從水裡撈出）",
+                "examples": [
+                  "take the eggs out of the water"
+                ],
+                "highlight": true
+              }
+            ]
+          },
+          "caption": "📊 看到時間長短用 for；鍋內用 in；從水裡拿出必須寫 out of！"
+        },
+        "distractorAnalysis": {
+          "Steps (1) and (2)": "步驟 (2) 的 in the boiling water 完全正確（放進滾水裡用 in），反而是漏抓了步驟 (4) 的 out in 錯誤。",
+          "Steps (2) and (3)": "步驟 (2) 和 (3) 皆是正確句子，for 10 minutes 表「持續十分鐘」完全合理。",
+          "Steps (3) and (4)": "步驟 (3) let the eggs boil for 10 minutes 完全正確，漏掉了步驟 (1) 的 for a pot 錯誤。"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "preposition proofreading",
+          "multi-step error scan"
+        ],
+        "grammarCompare": "for a pot (錯誤，鍋子空間用 in) vs for 10 minutes (正確，for + 持續時間長度)。",
+        "examVariations": "改寫修正：First, boil water in a pot. ... Finally, take the eggs out of the water."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_25",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "difficulty": "★★☆☆☆",
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_VERB_OMISSION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T4",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "part_title": "Part I. Combining Recipe Sentences with While",
+      "part_instructions": "Combine the two sentences into one sentence beginning with \"While + Subject + is/are + V-ing,\". Keep the imperative verb in base form.",
+      "sentence_form": "While + [Subject] + is/are + [V-ing], [Base Verb] + [Object].",
+      "question": "[Week 18 Handwritten Practice · While Combining 1] Combine these two sentences in the standard recipe way: \"The soup simmers. Prepare the salad.\"",
+      "options": [],
+      "answer": "While the soup is simmering, prepare the salad.",
+      "self_check": [
+        "1. 開頭是否寫成 `While the soup is simmering,`（有加上 `is` 且結尾有逗號 `,`）？",
+        "2. `simmering` 的拼字中是否只有一個 `m`（雙寫 `m` 已有，不可改成 `simmerring`）？",
+        "3. 逗號後的 `prepare` 是否改為小寫 `p` 且維持原形動詞？"
+      ],
+      "explanation": {
+        "point": "`While` 合併句型：將 `The soup simmers.` 轉為進行式 `While the soup is simmering,`。",
+        "examPurpose": "評量學生掌握「主詞單數配 is + V-ing」與「逗號後祈使句改小寫原形」的基本合句規則。",
+        "correctReason": "While 引導進行中背景動作，the soup 為單數不可數名詞配 is simmering，逗號後接小寫祈使句 prepare the salad。",
+        "note": "注意 simmer 改 V-ing 為 simmering（前面已經有雙寫 m，直接加 ing）。",
+        "trap": "容易漏掉 be 動詞 is，或忘記把 Prepare 的首字母 P 改成小寫。",
+        "commonTraps": [
+          "遺漏 be 動詞：寫成 While the soup simmering, prepare the salad.。",
+          "未轉換進行式：直接寫成 While the soup simmers, prepare the salad.，不符合本單元規範。"
+        ],
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 While 合併句五格轉換模板",
+          "data": {
+            "slots": [
+              {
+                "role": "連接詞",
+                "text": "While",
+                "accent": "pri"
+              },
+              {
+                "role": "主詞",
+                "text": "the soup",
+                "accent": "ok"
+              },
+              {
+                "role": "現在進行式",
+                "text": "is simmering,",
+                "accent": "warn"
+              },
+              {
+                "role": "小寫祈使句",
+                "text": "prepare the salad.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 第一句變 `While + S + is V-ing,`，第二句接小寫原形動詞！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "As the soup simmers gently",
+          "During the time the soup simmers"
+        ],
+        "grammarCompare": "The soup simmers. (獨立直述句) -> While the soup is simmering, (背景從屬子句)。",
+        "examVariations": "同源練習：The water boils. Chop the vegetables. -> While the water is boiling, chop the vegetables."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_26",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_SPELLING_PHONICS"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T4",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "part_title": "Part I. Combining Recipe Sentences with While",
+      "part_instructions": "Combine the two sentences into one sentence beginning with \"While + Subject + is/are + V-ing,\". Pay attention to phrasal verbs like \"heat up\".",
+      "sentence_form": "While + [Subject] + is + [V-ing] + (particle), [Base Verb] + [Object].",
+      "question": "[Week 18 Handwritten Practice · While Combining 2] Combine these two sentences in the standard recipe way: \"The rice cooks. Stir the sauce.\" and also try \"The frying pan heats up. Scramble the eggs.\" (Write the full combined sentence for the SECOND pair only: \"The frying pan heats up. Scramble the eggs.\")",
+      "options": [],
+      "answer": "While the frying pan is heating up, scramble the eggs.",
+      "self_check": [
+        "1. 片語動詞 `heats up` 改進行式時，是否正確寫在動詞本體上變成 `is heating up`（不可寫成 `is heat upping`）？",
+        "2. `frying pan` 與 `scramble` 的拼字是否正確無誤？",
+        "3. 逗號後方是否小寫 `scramble the eggs.` 並加上句點？"
+      ],
+      "explanation": {
+        "point": "片語動詞進行式轉換：`heats up` 須改為 `is heating up`（`-ing` 加在動詞 `heat` 上，不加在副詞 `up` 上）。",
+        "examPurpose": "評量學生遇到雙字片語動詞 heat up 時，能精準將進行式變化套用於核心動詞 heat 的能力。",
+        "correctReason": "the frying pan 為單數配 is，核心動詞 heat 加 ing 成為 is heating up，逗號後接祈使句 scramble the eggs。",
+        "note": "第一組參考答案為：While the rice is cooking, stir the sauce.。",
+        "trap": "容易將 heat up 寫成 heating, up 或漏掉介副詞 up，或把 heat 誤雙寫 t 寫成 heatting。",
+        "commonTraps": [
+          "錯誤雙寫子音：ea 是雙母音發長音 /iː/，不可雙寫 t 寫成 heatting。",
+          "遺漏片語動詞小詞 up：寫成 While the frying pan is heating, 而漏掉了關鍵字 up。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "warms up",
+          "gets hot"
+        ],
+        "grammarCompare": "heat up (雙母音 ea，直接加 ing -> heating up) vs chop (短母音單子音，須雙寫 -> chopping)。",
+        "examVariations": "同源題：The pudding cools. Peel the fruit. -> While the pudding is cooling, peel the fruit."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_27",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_POS_CONFUSION",
+        "ENG_SPELLING_PHONICS"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "part_title": "Part II. Proofreading & Correcting the Mistakes",
+      "part_instructions": "Find the grammar mistake in the sentence and rewrite the entire sentence correctly.",
+      "sentence_form": "[Base Verb] + the + [Past Participle Adj (V-pp)] + [Noun].",
+      "question": "[Week 18 Handwritten Practice · Proofreading 1] Correct the mistake and rewrite the full sentence:\n\"Stir-fry the chop onion and garlic.\"",
+      "options": [],
+      "answer": "Stir-fry the chopped onion and garlic.",
+      "self_check": [
+        "1. `chop` 是否已改為過去分詞 `chopped`（注意雙寫 `p`）？",
+        "2. `Stir-fry` 開頭連字號與大小寫是否完整保留？",
+        "3. 句尾是否有加上句點？"
+      ],
+      "explanation": {
+        "point": "課本經典改錯第 1 題：修飾已被切碎的食材須將原形動詞 `chop` 改為過去分詞 `chopped`。",
+        "examPurpose": "評量學生自行偵測名詞前誤用原形動詞並正確雙寫字尾拼出 chopped 的實戰改錯力。",
+        "correctReason": "onion and garlic 是被切碎的受事者，須用過去分詞 chopped 當形容詞；chop 為短母音單子音結尾，須雙寫 p 加 ed。",
+        "note": "Stir-fry the chopped onion and garlic.",
+        "trap": "知道要改過去分詞卻漏掉雙寫 p 而寫成 choped，或忘記加連字號 Stir-fry。",
+        "commonTraps": [
+          "拼字未雙寫子音：誤拼成 choped（少了一個 p）。",
+          "誤改主要動詞：將開頭祈使句 Stir-fry 誤改成 Stir-fried。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "minced onion and garlic",
+          "diced onion and garlic"
+        ],
+        "grammarCompare": "chop (原形動詞指令：切碎) vs chopped (過去分詞形容詞：切碎的)。",
+        "examVariations": "同類型延伸：Put the _______ tomatoes on the bread. (slice -> sliced)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_28",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "part_title": "Part II. Proofreading & Correcting the Mistakes",
+      "part_instructions": "Find the preposition error in the sentence and rewrite the entire sentence correctly.",
+      "sentence_form": "Put + [Ingredients] + in + a pot.",
+      "question": "[Week 18 Handwritten Practice · Proofreading 2] Correct the mistake and rewrite the full sentence:\n\"Put the onion and garlic for a pot.\"",
+      "options": [],
+      "answer": "Put the onion and garlic in a pot.",
+      "self_check": [
+        "1. 錯誤介系詞 `for` 是否已更正為 `in`？",
+        "2. `onion` 與 `garlic` 拼寫是否完整抄對，沒有漏字？",
+        "3. 句尾是否有加上句點？"
+      ],
+      "explanation": {
+        "point": "課本經典改錯第 2 題：放進深鍋內部空間用 `in a pot`（修正 `for a pot`）。",
+        "examPurpose": "評量學生一眼揪出容器介系詞錯誤並完整重寫正確食譜祈使句的能力。",
+        "correctReason": "表示把食材放進鍋子裡烹煮時，地點容器介系詞必須用 in (in a pot)，不能用 for。",
+        "note": "Put the onion and garlic in a pot.",
+        "trap": "容易誤把 a pot 改成 the pot 卻沒改掉真正錯誤的介系詞 for。",
+        "commonTraps": [
+          "保留錯誤介系詞 for：把焦點放在冠詞 a/the 上而沒改掉 for。",
+          "誤改為 on a pot：pot 是深鍋，食材放進內部須用 in 而非表面接觸的 on。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "place inside a pot",
+          "put into a pot"
+        ],
+        "grammarCompare": "in a pot (放進深鍋內) vs on a dish (盛在平盤上)。",
+        "examVariations": "同類型延伸：Finally, take the eggs out for the water. -> Finally, take the eggs out of the water."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_29",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_POS_CONFUSION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T3",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "part_title": "Part II. Proofreading & Correcting the Mistakes",
+      "part_instructions": "Find the verb-form error after the causative verb \"let\" and rewrite the entire sentence correctly.",
+      "sentence_form": "Stir the sauce and let + [Object] + [Base Verb].",
+      "question": "[Week 18 Handwritten Practice · Proofreading 3] Correct the mistake and rewrite the full sentence:\n\"Stir the sauce and let it simmering.\"",
+      "options": [],
+      "answer": "Stir the sauce and let it simmer.",
+      "self_check": [
+        "1. `simmering` 是否已改回原形動詞 `simmer`？",
+        "2. `let it simmer` 中間是否沒有多加 `to`？",
+        "3. `simmer` 是否正確保留雙寫 `mm` 與結尾 `er`？"
+      ],
+      "explanation": {
+        "point": "課本經典改錯第 3 題：使役動詞 `let it` 後方必須改回原形動詞 `simmer`。",
+        "examPurpose": "評量學生辨別 let + 受詞後方誤用 V-ing 的語法錯誤並精確還原原形動詞。",
+        "correctReason": "let 屬使役動詞，固定搭配「let + 受詞 + 原形動詞」，不可接 V-ing (simmering) 或 to V。",
+        "note": "Stir the sauce and let it simmer.",
+        "trap": "容易把 simmering 改為 to simmer，反而觸犯使役動詞不可加 to 的禁忌。",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 使役動詞 let 改錯紅綠燈",
+          "data": {
+            "headers": [
+              "原題錯句 ❌",
+              "正確改寫 ✅",
+              "核心規則"
+            ],
+            "rows": [
+              [
+                "let it simmering",
+                "let it simmer",
+                "let + O 後方禁接 V-ing"
+              ],
+              [
+                "let it to simmer",
+                "let it simmer",
+                "let + O 後方禁加不定詞 to"
+              ],
+              [
+                "let it simmers",
+                "let it simmer",
+                "let + O 後方一律維持原形"
+              ]
+            ]
+          },
+          "caption": "📊 不管受詞是單數 it 還是複數 the eggs，let 後面永遠用原形！"
+        },
+        "commonTraps": [
+          "多加不定詞 to：誤改成 let it to simmer。",
+          "減寫雙子音：改成原形時誤把 mm 寫成單 m (simer)。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "allow it to simmer",
+          "leave it to simmer gently"
+        ],
+        "grammarCompare": "let it simmer (原形) vs While the sauce is simmering (進行式)。",
+        "examVariations": "同類型延伸：Then, let the eggs boiling for 10 minutes. -> Then, let the eggs boil for 10 minutes."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_30",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T4",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "part_title": "Part II. Proofreading & Correcting the Mistakes",
+      "part_instructions": "Find the time-conjunction error in the sentence and rewrite the entire sentence correctly.",
+      "sentence_form": "When + [Subject] + [Present Tense Verb], [Imperative].",
+      "question": "[Week 18 Handwritten Practice · Proofreading 4] Correct the mistake and rewrite the full sentence:\n\"At the noodles get soft, place them on a dish.\"",
+      "options": [],
+      "answer": "When the noodles get soft, place them on a dish.",
+      "self_check": [
+        "1. 句首錯誤的介系詞 `At` 是否已改為時間連接詞 `When`？",
+        "2. `the noodles` 為複數，後方動詞 `get` 是否維持原形不加 `s`？",
+        "3. 後半段 `place them on a dish.` 介系詞 `on` 是否完整保留？"
+      ],
+      "explanation": {
+        "point": "課本經典改錯第 4 題：把開頭錯誤介系詞 `At` 改為時間連接詞 `When`。",
+        "examPurpose": "評量學生分辨介系詞與連接詞在子句開頭的合法性並完成改寫。",
+        "correctReason": "後方 the noodles get soft 含有主詞與動詞，必須用時間連接詞 When（或 If/Once），不可用介系詞 At。",
+        "note": "When the noodles get soft, place them on a dish.",
+        "trap": "容易只檢查動詞 get soft 和介系詞 on a dish，卻忽略句首不合法的介系詞 At。",
+        "commonTraps": [
+          "句首漏改 At：誤以為介系詞 At 可以表達「在麵條變軟的時候」。",
+          "誤改為 While：麵條「變軟 (get soft)」是到達某個結果狀態的時間點，應使用 When 而非強調持續動作的 While。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Once the noodles get soft",
+          "As soon as the noodles soften"
+        ],
+        "grammarCompare": "When + 達成狀態點 (get soft / is hot) vs While + 持續進行動作 (is simmering)。",
+        "examVariations": "同類型延伸：At the oil is hot, crack in the eggs. -> When the oil is hot, crack in the eggs."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_31",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "difficulty": "★★☆☆☆",
+      "trapCodes": [
+        "ENG_POS_CONFUSION",
+        "ENG_PREP_COLLOCATION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T2",
+        "tier": "L1-3",
+        "role": "foundation"
+      },
+      "part_title": "Part III. Unscrambling Recipe Steps (How to Boil Eggs)",
+      "part_instructions": "Unscramble the given words and add the correct sequence word (First, Next, Then, Finally) to write a complete recipe step.",
+      "sentence_form": "[Sequence Word], + [Base Verb] + [Object] + [Prepositional Phrase].",
+      "question": "[Week 18 Handwritten Practice · Boil Eggs Unscramble 1] Unscramble Step 2 & Step 3 for boiling eggs:\nStep 2 cue (use Next): (the boiling water / place / in / the eggs /.)\nWrite ONLY the full Step 2 sentence.",
+      "options": [],
+      "answer": "Next, place the eggs in the boiling water.",
+      "self_check": [
+        "1. 開頭是否寫成 `Next,`（含逗號）且 `place` 使用小寫原形動詞？",
+        "2. 介系詞片語語序是否為 `in the boiling water`（介系詞 `in` 在名詞片語前面）？",
+        "3. 句尾是否有加上句點？"
+      ],
+      "explanation": {
+        "point": "水煮蛋重組步驟：`Next, place the eggs in the boiling water.`。",
+        "examPurpose": "評量學生排列「祈使句動詞＋受詞＋地點介系詞片語」英文語序的能力。",
+        "correctReason": "順序詞 Next 接逗號後，先放原形動詞 place、受詞 the eggs，最後接地點片語 in the boiling water。",
+        "note": "水煮蛋完整順序：First, boil water in a pot. -> Next, place the eggs in the boiling water. -> Then, let the eggs boil for 10 minutes. -> Finally, take the eggs out of the water.",
+        "trap": "容易把中文語序「在滾水裡放雞蛋」直譯成 Next, in the boiling water place the eggs.。",
+        "commonTraps": [
+          "受中文語序干擾：把地點片語 in the boiling water 誤放到動詞 place 前面。",
+          "漏掉順序詞後的逗號：寫成 Next place the eggs... 缺少標點區隔。"
+        ],
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 食譜祈使句標準語序積木",
+          "data": {
+            "slots": [
+              {
+                "role": "順序詞",
+                "text": "Next,",
+                "accent": "pri"
+              },
+              {
+                "role": "原形動詞",
+                "text": "place",
+                "accent": "ok"
+              },
+              {
+                "role": "受詞 (放什麼)",
+                "text": "the eggs",
+                "accent": "ok"
+              },
+              {
+                "role": "地點介系詞片語 (放哪裡)",
+                "text": "in the boiling water.",
+                "accent": "warn"
+              }
+            ]
+          },
+          "caption": "📊 英文指令先說「動作＋東西」，再說「放哪裡」！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "put the eggs into the boiling water",
+          "submerge the eggs in hot water"
+        ],
+        "grammarCompare": "place the eggs in the boiling water (步驟2) vs take the eggs out of the water (步驟4)。",
+        "examVariations": "接續步驟重組：(the water / the eggs / take / out of /.) -> Finally, take the eggs out of the water."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_32",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_POS_CONFUSION",
+        "ENG_PREP_COLLOCATION"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T3",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "part_title": "Part III. Unscrambling Recipe Steps (How to Boil Eggs)",
+      "part_instructions": "Unscramble the given words and add the correct sequence word (First, Next, Then, Finally) to complete the final two steps of boiling eggs.",
+      "sentence_form": "Then, let + [Object] + [Base Verb] + for [Time]. Finally, take + [Object] + out of + [Place].",
+      "question": "[Week 18 Handwritten Practice · Boil Eggs Unscramble 2] Unscramble Step 3 (with Then) and Step 4 (with Finally) together:\nStep 3: (the eggs / 10 minutes / let / boil / for /.)\nStep 4: (the water / the eggs / take / out of /.)",
+      "options": [],
+      "answer": "Then, let the eggs boil for 10 minutes. Finally, take the eggs out of the water.",
+      "self_check": [
+        "1. Step 3 是否寫成 `Then, let the eggs boil for 10 minutes.`（`boil` 前面絕無 `to`）？",
+        "2. Step 4 是否寫成 `Finally, take the eggs out of the water.`（`out of` 在受詞 `the eggs` 之後）？",
+        "3. 兩句順序詞 `Then,` 與 `Finally,` 後方是否都有逗號？"
+      ],
+      "explanation": {
+        "point": "使役動詞 `let` 重組與分離片語動詞 `take ... out of ...` 語序。",
+        "examPurpose": "評量學生同時正確組裝「let + O + V + 時間」與「take + O + out of + 地點」兩個高頻句子。",
+        "correctReason": "Step 3 依序為 let + the eggs + boil + for 10 minutes；Step 4 依序為 take + the eggs + out of + the water。",
+        "note": "take [something] out of [a place] 表示「把某物從某處拿出來」。",
+        "trap": "Step 4 常把 out of 誤寫在 take 前面或漏掉 of；Step 3 常把 for 10 minutes 放到 boil 前面。",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 水煮蛋收尾兩步驟時序圖",
+          "data": {
+            "events": [
+              {
+                "time": "Step 3 (持續加熱 10 分鐘)",
+                "label": "Then, let the eggs boil for 10 minutes.",
+                "highlight": true
+              },
+              {
+                "time": "Step 4 (完成後從水中撈出)",
+                "label": "Finally, take the eggs out of the water.",
+                "highlight": false
+              }
+            ],
+            "rule": "先 let + O + 原形 + for 10 minutes，再 take + O + out of + the water"
+          },
+          "caption": "📊 兩句順序詞分別為 Then, 與 Finally,，注意受詞皆擺在動詞後！"
+        },
+        "commonTraps": [
+          "時間片語位置錯誤：寫成 let the eggs for 10 minutes boil。",
+          "分離片語順序錯亂：寫成 take out the eggs of the water（雖然口語可見，但非本課標準重組語序）。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "allow the eggs to cook for ten minutes",
+          "remove the eggs from the water"
+        ],
+        "grammarCompare": "put ... in (放進) vs take ... out of (取出)。",
+        "examVariations": "單句填空：Finally, ________ the eggs ________ ________ the water. (正解：take / out of)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_33",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "difficulty": "★★★☆☆",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_ARTICLE_ERROR"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "part_title": "Part III. Unscrambling Recipe Steps (How to Make a Ham Sandwich)",
+      "part_instructions": "Unscramble the words in parentheses to write accurate sequential steps for making a ham sandwich.",
+      "sentence_form": "[Sequence Word], + [Base Verb] + [Object] + [Prep Phrase].",
+      "question": "[Week 18 Handwritten Practice · Ham Sandwich Unscramble 1] Unscramble Step 1 and Step 2:\nStep 1: (tomatoes / slice / First, / and ham / some /.)\nStep 2: (butter / Next, / on a piece of / spread / bread /.)",
+      "options": [],
+      "answer": "First, slice some tomatoes and ham. Next, spread butter on a piece of bread.",
+      "self_check": [
+        "1. Step 1 是否將 `some` 放在 `tomatoes and ham` 前面，寫成 `First, slice some tomatoes and ham.`？",
+        "2. Step 2 是否寫成 `Next, spread butter on a piece of bread.`（數量單位 `a piece of` 不可漏掉 `a` 與 `of`）？",
+        "3. 兩句順序詞是否保留首字母大寫與逗號？"
+      ],
+      "explanation": {
+        "point": "火腿三明治前兩步驟重組：`slice some tomatoes and ham` + `spread butter on a piece of bread`。",
+        "examPurpose": "評量學生正確排列數量詞 some、料理動詞 slice / spread 與不可數名詞計量片語 a piece of bread 的語序。",
+        "correctReason": "First, + 原形 slice + some tomatoes and ham.；Next, + 原形 spread + butter + on a piece of bread.。",
+        "note": "butter 和 bread 均為不可數名詞，故用 a piece of bread 表達「一片麵包」。",
+        "trap": "容易把 some 誤放到 ham 前面變成 slice tomatoes and some ham，或把 a piece of 拆開擺錯位置。",
+        "commonTraps": [
+          "順序詞未放句首：寫成 Slice some tomatoes and ham, First.。",
+          "單位詞結構錯誤：把 on a piece of bread 錯寫成 on bread a piece of。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "a slice of bread",
+          "toast coated with butter"
+        ],
+        "grammarCompare": "tomatoes (可數複數加 es) vs ham / butter / bread (不可數不加 s)。",
+        "examVariations": "接續練習：Unscramble Step 3 & 4 of making a ham sandwich."
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_34",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "difficulty": "★★★★★",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T2",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "part_title": "Part III. Unscrambling Recipe Steps (How to Make a Ham Sandwich)",
+      "part_instructions": "Unscramble the words in parentheses to complete Step 3 and Step 4 of making a ham sandwich.",
+      "sentence_form": "Then, put + [Ingredients] + on the bread. Finally, place + another piece of bread + on top.",
+      "question": "[Week 18 Handwritten Practice · Ham Sandwich Unscramble 2] Unscramble Step 3 and Step 4:\nStep 3: (on / put / Then, / the bread / tomatoes, lettuce and ham /.)\nStep 4: (bread / Finally, / another piece of / place / on top /.)",
+      "options": [],
+      "answer": "Then, put tomatoes, lettuce and ham on the bread. Finally, place another piece of bread on top.",
+      "self_check": [
+        "1. Step 3 是否寫成 `Then, put tomatoes, lettuce and ham on the bread.`（`put` 與 `on the bread` 分開包夾受詞）？",
+        "2. Step 4 是否寫成 `Finally, place another piece of bread on top.`（`another` 為單數，後接 `piece`，不可寫 `pieces`）？",
+        "3. `tomatoes` 複數拼字與 `lettuce` 拼字是否完全正確？"
+      ],
+      "explanation": {
+        "point": "火腿三明治收尾兩步驟：`put [fillings] on the bread` 與 `place another piece of bread on top`。",
+        "examPurpose": "評量學生掌握「動詞＋三項並列受詞＋介系詞片語」與「another + 單數計量詞」的正確句子結構。",
+        "correctReason": "Step 3 三樣夾料並列作 put 的受詞，後面再接地點 on the bread；Step 4 用 another piece of bread 作 place 受詞，最後接位置片語 on top。",
+        "note": "on top（在最上面）為完整副詞片語，後面不必再接名詞。",
+        "trap": "容易把 Step 3 錯寫成 Then, put on the bread tomatoes, lettuce and ham.，或在 Step 4 把 on top 誤擺在 place 前面。",
+        "commonTraps": [
+          "動詞與介系詞未拆開：把 put on 連在一起後面才放長串名詞，造成英文重組不符合課本標準語序。",
+          "another 誤接複數：把 another piece of bread 誤寫成 another pieces of bread。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "layer the fillings on the slice",
+          "cover with the top slice"
+        ],
+        "grammarCompare": "on the bread (必須接名詞受詞) vs on top (副詞片語，直接放句尾表示在最上方)。",
+        "examVariations": "單句填空：Finally, place ________ ________ of bread ________ ________. (正解：another piece / on top)"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_35",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "difficulty": "★★★★★",
+      "trapCodes": [
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_POS_CONFUSION",
+        "ENG_SPELLING_PHONICS"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T6",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "part_title": "Part IV. Recipe Writing from Outline (How to Make Egg Fried Rice)",
+      "part_instructions": "Use the complete recipe outline below to write the Title, Servings, Ingredients, and first 3 Directions of \"How to Make Egg Fried Rice\". Check measurement plurals, imperative base verbs, and time clauses.",
+      "sentence_form": "Title (serves 4 people) | Ingredients: [Qty] + [Unit] + of + [Ingredient] | Directions: First, ... Then, ... When ..., ...",
+      "question": "[Week 18 Handwritten Challenge · Egg Fried Rice Part 1] Write the complete Ingredients list and Steps 1–3 from this outline:\nTitle: How to Make Egg Fried Rice (serves 4 people)\nIngredients cues: 1 onion / half carrot / 1 green pepper / 80g ham / 2 egg / 4 cup cooked rice / 4 tablespoon oil / 1 tablespoon salt\nSteps 1-3 cues: (1) First: chop onion, carrot, green pepper, ham -> (2) Then: heat frying pan, add some oil to pan -> (3) When oil is hot: crack in eggs, stir quickly to scramble them.",
+      "options": [],
+      "answer": "How to Make Egg Fried Rice (serves 4 people). Ingredients: 1 onion, 1/2 carrot, 1 green pepper, 80 grams of ham, 2 eggs, 4 cups of cooked rice, 4 tablespoons of oil, 1 tablespoon of salt. Directions: 1. First, chop the onion, carrot, green pepper and ham. 2. Then, heat the frying pan and add some oil to the pan. 3. When the oil is hot, crack in the eggs. Stir quickly to scramble the eggs.",
+      "self_check": [
+        "1. 食材複數與單位詞是否全數修對：`80 grams of ham`、`2 eggs`、`4 cups of cooked rice`、`4 tablespoons of oil`、`1 tablespoon of salt`？",
+        "2. 步驟 1–3 是否使用正確順序詞與原形祈使句（`chop`, `heat`, `add`, `crack`, `Stir`, `scramble`）？",
+        "3. 步驟 3 時間子句是否正確使用 `When the oil is hot,`（不可誤寫 `At`）？"
+      ],
+      "explanation": {
+        "point": "食譜提綱實戰寫作（上篇）：標題份量＋8 項精準計量食材＋前 3 步驟祈使句與 `When` 子句。",
+        "examPurpose": "評量學生把精簡提綱轉化為 100% 符合英文計量與食譜語法規範之完整段落寫作力。",
+        "correctReason": "依序寫出標題與份量、修正大於 1 之單位詞複數（grams, eggs, cups, tablespoons）並保留不可數名詞（ham, rice, oil, salt），步驟全用原形動詞與 When 時間子句。",
+        "note": "可寫成清單或連貫條列段落，務必保留每項單位詞的正確單複數。",
+        "trap": "提綱中刻意給單數提示（如 80g / 2 egg / 4 cup / 4 tablespoon），忘記加 s 就會一次扣好幾分！",
+        "commonTraps": [
+          "直接抄提綱單數：寫出 2 egg、4 cup of cooked rice、4 tablespoon of oil 卻忘記加上複數字尾 s。",
+          "時間子句與動詞錯誤：將 When the oil is hot 誤寫成 At oil hot，或漏掉 is。"
+        ],
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 蛋炒飯提綱轉寫「5 大必抓轉換點」",
+          "data": {
+            "headers": [
+              "提綱簡寫提示",
+              "完整標準寫法 ✅",
+              "檢查關鍵"
+            ],
+            "rows": [
+              [
+                "80g ham",
+                "80 grams of ham",
+                "gram > 1 加 s；ham 不加 s"
+              ],
+              [
+                "2 egg",
+                "2 eggs",
+                "雞蛋可數，2 顆加 s"
+              ],
+              [
+                "4 cup cooked rice",
+                "4 cups of cooked rice",
+                "cup 加 s；加上 of；rice 不加 s"
+              ],
+              [
+                "4 tablespoon oil",
+                "4 tablespoons of oil",
+                "tablespoon 加 s；1 tablespoon 不加"
+              ],
+              [
+                "When oil is hot",
+                "When the oil is hot,",
+                "補上定冠詞 the 與逗號"
+              ]
+            ]
+          },
+          "caption": "📊 寫食譜前先對照提綱把「複數 s」與「of」通通補齊！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "prepare the wok",
+          "beat and scramble the eggs"
+        ],
+        "grammarCompare": "4 tablespoons of oil (4 大匙，複數加 s) vs 1 tablespoon of salt (1 大匙，單數不加 s)。",
+        "examVariations": "接續寫作：使用 Next / Finally / stir-fry / sprinkle / thoroughly 完成蛋炒飯第 4–6 步驟。"
+      }
+    },
+    {
+      "id": "q_w18_wr3_u08_36",
+      "book_id": "wr3",
+      "unit_id": "wr3_8",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": false,
+      "is_week16": false,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "difficulty": "★★★★★",
+      "trapCodes": [
+        "ENG_POS_CONFUSION",
+        "ENG_PREP_COLLOCATION",
+        "ENG_SPELLING_PHONICS"
+      ],
+      "triadGroup": {
+        "groupId": "WR3_U08_T5",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "part_title": "Part IV. Full Recipe Synthesis & Mixed Error Fixing",
+      "part_instructions": "Finish Steps 4–6 of Egg Fried Rice from the cues AND fix the 3 hidden mistakes inside the mixed draft below.",
+      "sentence_form": "Next, ... Then, stir-fry ... Finally, put in ... and sprinkle ... Then, stir thoroughly. Place ... on a dish and serve.",
+      "question": "[Week 18 Handwritten Challenge · Egg Fried Rice Part 2 & Proofreading] Fix all 3 errors in this Egg Fried Rice ending draft and rewrite the clean 3-step ending:\n\"Next, adding the vegetables and the ham. Then, stir-fry them for a few minutes. Finally, put in the rice and sprinkle some salt. Then, stir throughly. Place the egg fried rice in a dish and serve.\"",
+      "options": [],
+      "answer": "Next, add the vegetables and the ham. Then, stir-fry them for a few minutes. Finally, put in the rice and sprinkle some salt. Then, stir thoroughly. Place the egg fried rice on a dish and serve.",
+      "self_check": [
+        "1. `Next, adding` 是否已改回原形動詞祈使句 `Next, add`？",
+        "2. `stir throughly` 的錯字是否已更正為 `stir thoroughly`（含第一個 `o`）？",
+        "3. `Place the egg fried rice in a dish` 的介系詞 `in` 是否已更正為 `on`（`on a dish`）？"
+      ],
+      "explanation": {
+        "point": "段落終極綜合校對：祈使句原形 (`add`)＋高難度副詞拼字 (`thoroughly`)＋盛盤介系詞 (`on a dish`)。",
+        "examPurpose": "檢驗學生在實際寫完食譜結尾時，能否自我察覺祈使句誤加 -ing、throughly 拼錯與盛盤介系詞誤用的三大高分門檻。",
+        "correctReason": "Next 後方祈使句須用原形 add；「徹底地」為 thoroughly（t-h-o-r-o-u-g-h-l-y）；將炒飯盛在盤子上固定搭配為 on a dish。",
+        "note": "本題同時完成蛋炒飯食譜第 4–6 步驟的標準輸出，適合考前總複習默寫與自我批改。",
+        "trap": "最容易漏抓 `throughly` 少了一個字母 `o`，或受中文「裝在盤裡」影響沒看出 `in a dish` 錯用。",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 蛋炒飯結尾三大隱形錯誤修正表",
+          "data": {
+            "headers": [
+              "草稿錯誤寫法 ❌",
+              "正確修正寫法 ✅",
+              "盲點說明"
+            ],
+            "rows": [
+              [
+                "Next, adding the vegetables...",
+                "Next, add the vegetables...",
+                "食譜步驟祈使句必須用原形動詞"
+              ],
+              [
+                "stir throughly",
+                "stir thoroughly",
+                "thoroughly 比 through 多一個 o"
+              ],
+              [
+                "in a dish",
+                "on a dish",
+                "將炒飯或義大利麵盛盤固定用 on a dish"
+              ]
+            ]
+          },
+          "caption": "📊 考試寫完食譜一定要掃這三關：原形動詞、thoroughly 拼字、on a dish！"
+        },
+        "commonTraps": [
+          "拼字盲點：大腦直接掃過去，沒發現 throughly 少了一個 o（正解為 thoroughly）。",
+          "中式介系詞直譯：覺得炒飯可以裝進盤「裡」，沒有把 in a dish 修正成課本標準用法 on a dish。"
+        ]
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "mix evenly",
+          "plate and serve"
+        ],
+        "grammarCompare": "thoroughly (徹底地，副詞) vs through (穿過，介系詞)；on a dish (盛盤) vs in a pot (放進深鍋)。",
+        "examVariations": "完整默寫：從 Title 到 Directions 獨立寫出 How to Make Spaghetti 或 How to Make Egg Fried Rice。"
       }
     }
   ]

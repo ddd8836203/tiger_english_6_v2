@@ -14,6 +14,7 @@ module.exports = {
   "is_week13": false,
   "is_week14": true,
   "is_week16": true,
+  "is_week18": true,
   "page_images": [
     "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p075.png",
     "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p076.png",
@@ -875,6 +876,78 @@ module.exports = {
       "correct_word": "it",
       "fixed_sentence": "The spaceship is flying around the moon because it needs to take pictures.",
       "reason": "先行詞 The spaceship 為單數名詞，原因子句回指代名詞不可跳換成複數 they，必須使用單數 it 才能與後方的 needs 一致！"
+    },
+    {
+      "trap_id": "ODG17_ERR_12",
+      "sentence": "The bird fly out of the open door because it wanted to escape.",
+      "tokens": [
+        "The",
+        "bird",
+        "fly",
+        "out",
+        "of",
+        "the",
+        "open",
+        "door",
+        "because",
+        "it",
+        "wanted",
+        "to",
+        "escape."
+      ],
+      "wrong_index": 2,
+      "wrong_word": "fly",
+      "correct_word": "flew",
+      "fixed_sentence": "The bird flew out of the open door because it wanted to escape.",
+      "reason": "主詞 The bird 為第三人稱單數且後方 reason 子句使用過去式 wanted，主句動詞不可用原形 fly，必須維持過去式一致性改為 flew（若改現在式則須兩邊一致寫 flies ... wants）！"
+    },
+    {
+      "trap_id": "ODG17_ERR_13",
+      "sentence": "My grandma turn her car around because she wanted to get back home.",
+      "tokens": [
+        "My",
+        "grandma",
+        "turn",
+        "her",
+        "car",
+        "around",
+        "because",
+        "she",
+        "wanted",
+        "to",
+        "get",
+        "back",
+        "home."
+      ],
+      "wrong_index": 2,
+      "wrong_word": "turn",
+      "correct_word": "turned",
+      "fixed_sentence": "My grandma turned her car around because she wanted to get back home.",
+      "reason": "主詞 My grandma 為單數，且後方 wanted 為過去式，不可直接接原形動詞 turn，必須配合時態一致性改為過去式 turned！"
+    },
+    {
+      "trap_id": "ODG17_ERR_14",
+      "sentence": "The frog jump out of the pond because it wants to get away.",
+      "tokens": [
+        "The",
+        "frog",
+        "jump",
+        "out",
+        "of",
+        "the",
+        "pond",
+        "because",
+        "it",
+        "wants",
+        "to",
+        "get",
+        "away."
+      ],
+      "wrong_index": 2,
+      "wrong_word": "jump",
+      "correct_word": "jumps",
+      "fixed_sentence": "The frog jumps out of the pond because it wants to get away.",
+      "reason": "後方子句 wants 為現在式，且主詞 The frog 是第三人稱單數，動詞不可漏掉三單字尾 -s，必須寫成 jumps！"
     }
   ],
   "quizzes": [
@@ -3945,6 +4018,470 @@ module.exports = {
         ],
         "grammarCompare": "The drone flies over the bridge（三單去 y 加 -ies）vs The drones fly over the bridge（複數原形），且 traffic 恆為不可數單數。",
         "examVariations": "屬於 Week 16 衝刺考前壓軸變式題，融合了單複數切換、動態介系詞與不可數名詞綜合判斷。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u17_41",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W18_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_CHINGLISH_LITERAL",
+        "ENG_PREP_COLLOCATION"
+      ],
+      "question": "Using the prompt cues [cars / bridge / river / drive], which sentence clearly uses ALL four cues and avoids circular repetition in the reason clause?",
+      "options": [
+        "The cars drive over the bridge because they drive over the river.",
+        "The cars drive over the bridge because they want to cross the river.",
+        "The cars drive under the bridge because they want to cross the bridge.",
+        "The cars drives over the river because they wants to see the bridge."
+      ],
+      "answer": "The cars drive over the bridge because they want to cross the river.",
+      "explanation": {
+        "point": "動態介系詞 over ＋ 消除原因子句同義反覆（cross the river）",
+        "examPurpose": "針對實考高頻盲點：禁止在 because 子句重複主句動作（*drive over the river），必須精準表達「過橋的目的＝渡河」。",
+        "correctReason": "複數主詞 The cars 搭配原形動詞 drive 與介系詞 over the bridge（從橋上方駛過），並在原因子句說明真實目的「because they want to cross the river（為了渡過河流）」，完整涵蓋四個提示詞且主謂一致。",
+        "note": "「從橋上經過」用 drive over the bridge，「渡河／過河」常用動詞 cross the river，兩者搭配才不會在 because 後面鬼打牆。",
+        "trap": "實考最常寫出「The cars drive over the bridge, because they drive over the river.」，原因子句只是換個受詞重複 drive over，並未說明「為什麼要開過橋」。",
+        "distractorAnalysis": {
+          "The cars drive over the bridge because they drive over the river.": "犯了邏輯同義反覆（circular repetition）錯誤，原因子句重複 drive over，沒有交代「想渡河 (want to cross the river)」的目的。",
+          "The cars drive under the bridge because they want to cross the bridge.": "汽車應是在橋上方行駛（over the bridge）而非橋下（under），且漏掉關鍵提示詞 river。",
+          "The cars drives over the river because they wants to see the bridge.": "複數主詞 The cars 與 they 皆不可接三單動詞 drives / wants，雙重主謂不一致。"
+        },
+        "steps": [
+          "① 確認複數主詞與空間方向：The cars drive over the bridge",
+          "② 問自己「為什麼要開上橋？」➔ 為了渡河（want to cross the river）",
+          "③ 檢查四個提示詞 cars / bridge / river / drive 全數精準到位，無重複字眼。"
+        ],
+        "insight": "💡 寫 because 原因子句時，不要把前面的動詞再抄一次！開過橋（drive over the bridge）的目的是「渡河（cross the river）」！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 原因子句「邏輯鬼打牆 vs 目的明確」對照",
+          "data": {
+            "headers": [
+              "常見重複錯寫 ❌",
+              "滿分目的寫法 ✅",
+              "核心修正關鍵"
+            ],
+            "rows": [
+              [
+                "...because they drive over the river.",
+                "...because they want to cross the river.",
+                "改用 want to + 目的動詞 cross，避免重複 drive over"
+              ],
+              [
+                "The cars drives ... they wants",
+                "The cars drive ... they want",
+                "複數主詞與代名詞一律搭配原形動詞"
+              ]
+            ]
+          },
+          "caption": "📊 先檢核動作方向（over the bridge），再檢查原因有沒有真正回答「為什麼」！ "
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "Cars drive across the bridge in order to get to the other side of the river.",
+          "Drivers go over the bridge because they need to cross the river."
+        ],
+        "grammarCompare": "drive over the bridge（從橋面上方開過去）vs cross the river（渡過河流，cross 本身是動詞「跨越」，不需再加 over）。",
+        "examVariations": "常出現於看圖或四詞提示造句題，專門抓出只會重複抄寫動詞的學生。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u17_42",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 6,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W18_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Choose the grammatically accurate sentence using ALL four cues [bird / open door / escape / fly] with consistent verb tenses and the right movement preposition:",
+      "options": [
+        "The bird fly out of the house because I open the door.",
+        "The bird flew out of the open door because it wanted to escape.",
+        "The bird flew into the open door because it wants to escape.",
+        "The bird flew under the open door because they wanted to escape."
+      ],
+      "answer": "The bird flew out of the open door because it wanted to escape.",
+      "explanation": {
+        "point": "過去式前後一致（flew ... wanted）＋ out of 動態離開 ＋ 完整使用四個提示詞",
+        "examPurpose": "綜合評量單數主詞三單／過去式動詞變化（fly → flew）、動態介系詞 out of 與原因子句時態一致性。",
+        "correctReason": "主句使用不規則過去式 flew 搭配離開介系詞 out of the open door，原因子句以單數 it 回指 The bird 並維持過去式 wanted to escape；四個提示詞 bird / open door / escape / fly 無一遺漏，時態與單複數完全一致。",
+        "note": "若想用現在習慣動作，亦可寫成 The bird flies out of the open door because it wants to escape.；重點在於兩邊子句時態必須一致。",
+        "trap": "實考極易寫出單數接原形 *The bird fly、漏掉題幹詞彙 escape，或寫成前過去後現在（*flew ... wants）的時態混搭。",
+        "distractorAnalysis": {
+          "The bird fly out of the house because I open the door.": "單數主詞 The bird 不可接原形 fly，且漏用了題幹指定詞彙 open door（名詞片語）與 escape。",
+          "The bird flew into the open door because it wants to escape.": "兩個錯誤：逃跑應飛出門外（out of）而非飛進門（into），且主句過去式 flew 後方接現在式 wants 時態不一致。",
+          "The bird flew under the open door because they wanted to escape.": "鳥是從敞開的門飛出去（out of）而非門底下（under），且單數 The bird 回指代名詞應為 it 而非 they。"
+        },
+        "steps": [
+          "① 決定時態並鎖定兩端動詞：過去式 flew ... wanted（或現在式 flies ... wants）",
+          "② 選出正確空間方向：「從打開的門飛出去逃走」用 out of the open door",
+          "③ 核對單數回指 it 與四個提示詞 bird / open door / escape / fly 全部到位。"
+        ],
+        "insight": "💡 只要有兩個動詞（主句＋because 子句），交卷前一定畫線連起來檢查：兩邊都是過去式（flew ↔ wanted）嗎？",
+        "visualBlock": {
+          "kind": "timeline",
+          "title": "⏳ 雙子句時態同步鎖定軸",
+          "data": {
+            "events": [
+              {
+                "time": "Past (主句)",
+                "label": "The bird flew out of the open door",
+                "highlight": true
+              },
+              {
+                "time": "Past (原因)",
+                "label": "because it wanted to escape.",
+                "highlight": true
+              }
+            ],
+            "rule": "無明確時間轉換詞時，主句與 because 子句時態保持同步（同過去式或同現在式）！"
+          },
+          "caption": "📊 flew 與 wanted 同鎖過去式頻道，才不會拿半對扣分！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The bird flies out of the open door because it wants to escape.",
+          "The bird flew through the open doorway to get away."
+        ],
+        "grammarCompare": "fly → flew（不規則過去式）vs fly → flies（三單現在式，去 y 加 -ies），單數主詞絕對不可接原形 *fly。",
+        "examVariations": "常見於句型改錯與四詞提示重組題，測試不規則過去式與介系詞 out of 的雙重掌握度。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u17_43",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part C: Prepositions of Movement + Reason (W16 Real-Exam Calibration)",
+      "part_instructions": "Choose a preposition from the word bank and write a complete sentence using ALL four given cues [subject / noun / reason / verb]. Check third-person singular -s, tenses, and make sure you use the exact purpose cue!",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + because + <reason / purpose>",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W18_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCodes": [
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "Write a complete sentence using ALL four cues [frog / pond / get away / jump] and a preposition from the word bank. Be sure to include \"out of\", add -s for the singular subject, and use the exact purpose cue \"get away\"!",
+      "answer": "The frog jumps out of the pond because it wants to get away.",
+      "options": [],
+      "self_check": [
+        "單數主詞 The frog 是否正確加上三單動詞字尾 -s 寫成 jumps（或過去式 jumped）",
+        "是否選用正確介系詞 out of the pond（從池塘裡面跳出來）",
+        "原因子句是否確實使用題幹指定片語 get away（寫成 because it wants to get away.），而非自行改成 jump more"
+      ],
+      "explanation": {
+        "point": "指定提示詞完整造句：jumps out of the pond ＋ because it wants to get away",
+        "examPurpose": "矯正寫作時「自行代換掉題幹指定目的詞」與「漏加三單 -s」的常見扣分盲點。",
+        "correctReason": "青蛙從池塘裡跳出來是為了逃走，單數主詞 The frog 配三單動詞 jumps 與離開介系詞 out of the pond；原因子句以單數 it 回指 frog，並完整保留指定目的片語 to get away。",
+        "note": "get away 等同於 escape（逃離／離開），題幹既已給定片語，務必直接納入句子中使用，不可任意省略或改寫。",
+        "trap": "實考中許多學生前面都對，卻把原因自行改寫成 *because it wants to jump more，導致遺漏題幹核心詞 get away 而被扣分。",
+        "commonTraps": [
+          "遺漏指定提示詞（ENG_CHINGLISH_LITERAL）：題幹給了 get away，絕不可自創寫成 *jump more 或 *play。",
+          "三單動詞漏 -s（ENG_UNCOUNTABLE_SVA）：The frog 為單數，現在式必須寫 jumps（不可寫 *The frog jump）。"
+        ],
+        "steps": [
+          "① 單數主詞＋三單動作＋離開介系詞：The frog jumps out of the pond",
+          "② 單數回指＋目的動詞：because it wants to",
+          "③ 完整放進指定片語：get away."
+        ],
+        "insight": "💡 寫完句子後拿筆把題幹四個詞 [frog / pond / get away / jump] 逐一劃掉，確認 4 個字全部都出現在答案裡才算過關！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 四提示詞逐格打勾句構槽",
+          "data": {
+            "slots": [
+              {
+                "role": "提示詞 1 (主詞)",
+                "text": "The frog",
+                "accent": "pri"
+              },
+              {
+                "role": "提示詞 4 + 介系詞",
+                "text": "jumps out of",
+                "accent": "ok"
+              },
+              {
+                "role": "提示詞 2 (地點)",
+                "text": "the pond",
+                "accent": "pri"
+              },
+              {
+                "role": "原因連接",
+                "text": "because it wants to",
+                "accent": "warn"
+              },
+              {
+                "role": "提示詞 3 (必用目的)",
+                "text": "get away.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 四個提示詞一個都不能少，寫完立刻用紅筆逐詞核對！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The frog jumped out of the pond because it wanted to get away.",
+          "A frog leaps out of the pond to escape."
+        ],
+        "grammarCompare": "jumps out of（現在式三單搭配 wants to get away）vs jumped out of（過去式搭配 wanted to get away），兩側動詞時態需一致。",
+        "examVariations": "常見於四大題提示造句，批改重點在於是否完整覆蓋所有 cue words。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u17_44",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part C: Prepositions of Movement + Reason (W16 Real-Exam Calibration)",
+      "part_instructions": "Choose a preposition from the word bank and write a complete sentence using ALL four given cues [subject / noun / reason / verb]. Think carefully about your verb tenses (past or present consistency) and spelling!",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + because + <reason / purpose>",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 7,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W18_T2",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Write a complete sentence using ALL four cues [bird / open door / escape / fly] and a preposition from the word bank. Make sure you use \"out of\", include \"open door\" and \"escape\", and keep both clauses in matching tense!",
+      "answer": "The bird flew out of the open door because it wanted to escape.",
+      "options": [],
+      "self_check": [
+        "單數主詞 The bird 的動詞是否正確變化（過去式 flew 配 wanted，或現在式 flies 配 wants），絕不可寫成原形 *The bird fly",
+        "介系詞片語是否完整寫出 out of the open door，不可漏掉 open door",
+        "原因子句是否以單數 it 回指 bird，並正確使用指定動詞 escape（because it wanted to escape.）"
+      ],
+      "explanation": {
+        "point": "單數三單／過去式切換＋四詞齊備：flew out of the open door because it wanted to escape",
+        "examPurpose": "精準擊破「單數主詞誤接原形 *fly」、「遺漏 open door 與 escape 提示詞」以及「前後時態錯亂」三重失分點。",
+        "correctReason": "小鳥從敞開的門飛出去是為了逃脫，若用過去敘事，主句須用不規則過去式 flew 搭配 out of the open door，原因子句以 it 回指並用過去式 wanted to escape；若用現在式則寫 flies ... wants to escape。",
+        "note": "open 在 open door 中當形容詞「敞開的」，不加 -ed（opened door 較少見）；fly 的現在式三單是 flies，過去式則是 flew。",
+        "trap": "實考寫成 *The bird fly out of the house, because I open the door. 一次犯了三錯：單數錯用原形 fly、自換名詞 house 而漏掉 open door、以及遺漏目的動詞 escape。",
+        "commonTraps": [
+          "單數主詞漏變形（ENG_UNCOUNTABLE_SVA）：The bird 絕不可接 *fly，過去式用 flew、現在式三單用 flies（去 y 加 -ies）。",
+          "前後時態不統一（ENG_TENSE_MISMATCH）：不可寫 *The bird flew out of the open door because it wants to escape（過去混現在）。"
+        ],
+        "steps": [
+          "① 主詞與時態一致的動詞：The bird flew（或 flies）",
+          "② 動態離開＋指定名詞片語：out of the open door",
+          "③ 同鎖時態與指定目的詞：because it wanted to escape.（或 wants to escape.）"
+        ],
+        "insight": "💡 寫完句子做雙重掃描：掃描 1 檢查動詞變化（flew ↔ wanted）；掃描 2 檢查四個提示詞 bird / open door / escape / fly 是否全部在句中！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 兩組完全合格的時態對稱寫法 vs 錯寫拆解",
+          "data": {
+            "headers": [
+              "版本／診斷",
+              "主句（動作＋介系詞）",
+              "原因子句（主詞＋目的）"
+            ],
+            "rows": [
+              [
+                "過去敘事滿分版 ✅",
+                "The bird flew out of the open door",
+                "because it wanted to escape."
+              ],
+              [
+                "現在描述滿分版 ✅",
+                "The bird flies out of the open door",
+                "because it wants to escape."
+              ],
+              [
+                "常見扣分錯寫 ❌",
+                "The bird fly out of the house",
+                "because I open the door.（缺 escape）"
+              ]
+            ]
+          },
+          "caption": "📊 過去配過去、現在配現在，並且四個提示詞全數入句就滿分！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "The bird flies out of the open door because it wants to escape.",
+          "The bird flew through the open door in order to get away."
+        ],
+        "grammarCompare": "fly → flew（過去式，無三單 -s 問題）vs flies（現在式三單，須去 y 加 -ies），務必與後句 wanted / wants 同步。",
+        "examVariations": "常見於看圖造句與克漏字動詞時態填空，經常搭配 bird / butterfly 等動物飛離動作。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u17_45",
+      "book_id": "gra3",
+      "unit_id": "gra3_17",
+      "is_midterm": true,
+      "is_week12": false,
+      "is_week13": false,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "part_title": "Part C: Prepositions of Movement + Reason (W16 Real-Exam Calibration)",
+      "part_instructions": "Choose a preposition from the word bank and write a complete sentence using ALL four given cues [subject / noun / reason / verb]. Check verb tense consistency, preposition \"around\", and logical meaning!",
+      "word_bank": [
+        "into",
+        "out of",
+        "up",
+        "down",
+        "over",
+        "under",
+        "from",
+        "to",
+        "around",
+        "through"
+      ],
+      "sentence_form": "<subject> + <verb + preposition> + <noun> + because + <reason / purpose>",
+      "difficulty": "★★★★★",
+      "difficulty_level": 8,
+      "triadGroup": {
+        "groupId": "ODG3_U17_W18_T3",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCodes": [
+        "ENG_TENSE_MISMATCH",
+        "ENG_CHINGLISH_LITERAL",
+        "ENG_UNCOUNTABLE_SVA"
+      ],
+      "question": "Write a complete sentence using ALL four cues [grandma / car / back home / turn] and a preposition from the word bank. Use \"around\" for turning the car, keep tenses consistent (e.g., turned ... wanted), and avoid contradictory phrases like \"back home from her home\"!",
+      "answer": "My grandma turned her car around because she wanted to get back home.",
+      "options": [],
+      "self_check": [
+        "單數主詞 My grandma 是否正確使用過去式 turned（搭配 wanted）或三單 turns（搭配 wants），不可寫原形 *turn",
+        "是否使用動態介系詞 around 構成 turn her car around（把車掉頭），且有確實用到 car",
+        "原因子句是否邏輯通順地寫出 because she wanted to get back home.，沒有出現「從她家回她家」的語意矛盾"
+      ],
+      "explanation": {
+        "point": "掉頭片語 turn ... around ＋ 過去式一致 ＋ 消除語意矛盾",
+        "examPurpose": "綜合檢測複合片語 turn one's car around 的語序、單數／過去式動詞變化及英文因果句邏輯合理性。",
+        "correctReason": "奶奶發現忘記東西或走錯路，於是把車掉頭想回家：主句寫 My grandma turned her car around（動詞與過去式時間同步，且受詞 car 放在 turn 與 around 之間最自然），原因子句以代名詞 she 回指 grandma 並維持過去式 wanted to get back home。",
+        "note": "turn around 表示「轉身／掉頭」，加入受詞時通常寫 turn her car around（或 turn around the corner 表示轉過街角）。",
+        "trap": "實考中容易寫出 *My grandma turn back home from her home, because she drive a car.，不僅動詞 turn 與 drive 全漏時態與三單變化，更造成「從自己家轉回自己家」的語意矛盾。",
+        "commonTraps": [
+          "語意邏輯矛盾（ENG_CHINGLISH_LITERAL）：絕不可寫 *turn back home from her home，應改為掉頭（turned her car around）以便回家（wanted to get back home）。",
+          "雙動詞皆漏變形（ENG_TENSE_MISMATCH）：主詞 grandma/she 為單數，過去式須同寫 turned ... wanted，現在式則須同寫 turns ... wants。"
+        ],
+        "steps": [
+          "① 主詞與過去式掉頭片語：My grandma turned her car around",
+          "② 女性單數代名詞＋一致時態：because she wanted to",
+          "③ 納入指定目的詞：get back home."
+        ],
+        "insight": "💡 寫完立刻默唸一遍中文翻譯！如果翻出來變成「從她家回她家」就是邏輯打架，改成「把車掉頭 (turned her car around) 因為想回家」就又順又道地！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ 奶奶掉頭回家句：語意與時態除錯總檢",
+          "data": {
+            "headers": [
+              "高頻錯寫 ❌",
+              "滿分道地寫法 ✅",
+              "修正重點說明"
+            ],
+            "rows": [
+              [
+                "My grandma turn back home from her home...",
+                "My grandma turned her car around...",
+                "補上過去式 turned、加入 car 與 around 並消除「從家回家」矛盾"
+              ],
+              [
+                "...because she drive a car.",
+                "...because she wanted to get back home.",
+                "使用指定目的 cue「back home」並鎖定過去式 wanted"
+              ]
+            ]
+          },
+          "caption": "📊 四個提示詞 grandma / car / back home / turn 各自歸位，邏輯與文法一次過關！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "My grandma turns her car around because she wants to go back home.",
+          "Grandma drove her car around the block to return home."
+        ],
+        "grammarCompare": "turn her car around（把車掉頭，around 為副詞／動態介系詞用法）vs turn around the corner（轉過街角），過去式皆為 turned，三單現在式為 turns。",
+        "examVariations": "常見於綜合提示寫作壓軸題，同時考驗動介片語語序、單複數一致性與因果邏輯。"
       }
     }
   ]

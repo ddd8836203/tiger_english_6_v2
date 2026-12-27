@@ -15,6 +15,7 @@ module.exports = {
   "is_week13": true,
   "is_week14": true,
   "is_week16": true,
+  "is_week18": true,
   "page_images": [
     "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p070.png",
     "六年級上/課本/02_Oxford_Discover_Grammar_3/images/odg3_pdf_p071.png",
@@ -1146,6 +1147,74 @@ module.exports = {
       "correct_word": "walks",
       "fixed_sentence": "The cat is curious about my brother's food, so it always walks behind him.",
       "reason": "【Rex W14 真錯】so 結果子句中的主詞 it 為第三人稱單數（搭配現在式頻率副詞 always），一般動詞必須加 -s 變成 walks，不可保留原形 walk！"
+    },
+    {
+      "trap_id": "ODG16_ERR_17",
+      "sentence": "It's kind at you to help me, so I'll thank you.",
+      "tokens": [
+        "It's",
+        "kind",
+        "at",
+        "you",
+        "to",
+        "help",
+        "me,",
+        "so",
+        "I'll",
+        "thank",
+        "you."
+      ],
+      "wrong_index": 2,
+      "wrong_word": "at",
+      "correct_word": "of",
+      "fixed_sentence": "It's kind of you to help me, so I'll thank you.",
+      "reason": "【Rex W16 Part B 真錯】稱讚他人「你人真好（It's nice / kind ___ you）」固定搭配介系詞 of，不可誤寫成 at（亦不可只用 at you）！"
+    },
+    {
+      "trap_id": "ODG16_ERR_18",
+      "sentence": "Astronomers are excellent with studying stars because they study daily.",
+      "tokens": [
+        "Astronomers",
+        "are",
+        "excellent",
+        "with",
+        "studying",
+        "stars",
+        "because",
+        "they",
+        "study",
+        "daily."
+      ],
+      "wrong_index": 3,
+      "wrong_word": "with",
+      "correct_word": "at",
+      "fixed_sentence": "Astronomers are excellent at studying stars because they study daily.",
+      "reason": "【Rex W16 Part B 真錯】表達「擅長做某事（excellent / good ___ + V-ing）」固定搭配介系詞 at，不可誤用 with；同時注意複數主詞 Astronomers 前不可加 An，be 動詞是 are（不可寫成 *ares）。"
+    },
+    {
+      "trap_id": "ODG16_ERR_19",
+      "sentence": "The astronaut is worried by the long trip because it is his first flight.",
+      "tokens": [
+        "The",
+        "astronaut",
+        "is",
+        "worried",
+        "by",
+        "the",
+        "long",
+        "trip",
+        "because",
+        "it",
+        "is",
+        "his",
+        "first",
+        "flight."
+      ],
+      "wrong_index": 4,
+      "wrong_word": "by",
+      "correct_word": "about",
+      "fixed_sentence": "The astronaut is worried about the long trip because it is his first flight.",
+      "reason": "【Rex W16 Part B 真錯】「對……感到擔憂」固定搭配 worried about（surprised 才配 by），同時務必檢查 worried 拼字不可漏掉字母 i（不可寫成 *worred）。"
     }
   ],
   "quizzes": [
@@ -4395,6 +4464,519 @@ module.exports = {
         ],
         "grammarCompare": "be proud of＋名詞/代名詞/V-ing（形容詞片語：對...感到驕傲）vs take pride in＋名詞/V-ing（名詞片語：以...自豪），兩者介系詞不同（of vs in）。",
         "examVariations": "常見於 Week 14/16 Part C 結果句造寫，常同時測驗 proud of 搭配與 bought / brought / gave 等不規則過去式拼寫。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u16_46",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "question_tag": "W16 Part B 精準補漏：It's nice/kind of you ＋ so 結果連接詞",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W18_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_PREP_COLLOCATION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "It is very kind _____ you to share your notes with me, _____ I will buy a small gift for you after class.",
+      "options": [
+        "of / so",
+        "at / because",
+        "of / because",
+        "for / so"
+      ],
+      "answer": "of / so",
+      "explanation": {
+        "point": "W16 Part B 真錯校準：讚美對方品格固定搭配 nice / kind of you ＋ 結果子句連接詞 so",
+        "examPurpose": "針對 Week 16 Part B 第 1 題失分熱點設計，同時檢核「讚美某人好心」必須用 of（而非 at），以及後半句「買禮物回饋」屬於結果，必須用 so（而非 because）。",
+        "correctReason": "形容人善良親切的虛主詞句型固定為 It is nice/kind of you to + V；後半句「因此我下課後會買個小禮物送你」為前面善舉帶來的結果，連接詞應選表結果的 so。",
+        "note": "區分口訣：nice / kind of you（評價「人的性格」用 of）；good / important for you（評價「事對人的影響」才用 for）。",
+        "trap": "Week 16 真卷實測曾出現 *kind at you, because... 雙重失誤：不僅把 of 誤寫為 at，還誤用 because 接結果句。",
+        "distractorAnalysis": {
+          "at / because": "雙重陷阱！讚美對方品格不用 kind at you（應為 kind of you），且後半句「買禮物」是善意帶來的結果，應配 so 而非 because。",
+          "of / because": "第一空 kind of you 正確，但邏輯顛倒：「買禮物送你」並非對方好心幫忙的原因，而是之後產生的回饋結果，不可用 because。",
+          "for / so": "第二空結果連接詞 so 正確，但「你人真好」評價的是人的品格而非事情的益處，形容詞 kind / nice 後對人必須用 of you，不可用 for you。"
+        },
+        "steps": [
+          "① 先看第一空：kind _____ you（讚美某人本身很親切/善良）➔ 固定配 of",
+          "② 再判讀前後邏輯：「你借我筆記（因）➔ 我買禮物謝謝你（果）」",
+          "③ 引導結果子句的連接詞 ➔ 必選 so（because 後面只能放原因）"
+        ],
+        "insight": "💡 稱讚人用 nice/kind OF you；「前面原因、後面結果」中間一律用 , so 串接！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 W16 Part B 第一題修復五格句構槽",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 虛主詞＋be",
+                "text": "It is",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 品格形容詞＋介系詞",
+                "text": "kind of you",
+                "accent": "warn"
+              },
+              {
+                "role": "3. 善意動作",
+                "text": "to share your notes,",
+                "accent": "pri"
+              },
+              {
+                "role": "4. 因果轉折詞",
+                "text": ", so",
+                "accent": "ok"
+              },
+              {
+                "role": "5. 回饋結果子句",
+                "text": "I will buy a gift for you.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 第 2 格鎖定 OF you（禁寫 at），第 4 格鎖定 , so（禁寫 because）！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "nice of you to ... , so ...",
+          "sweet of you to ... , so ..."
+        ],
+        "grammarCompare": "It is kind of you to help me（評價「你」很親切，用 of）vs It is helpful for you to take notes（評價「做筆記這件事」對你有益，用 for）。",
+        "examVariations": "段考常將 kind/nice of you 與 good/important for you 混合出題，並搭配 because 與 so 的因果邏輯互換測驗。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u16_47",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "choice",
+      "category_tag": "grammar",
+      "question_tag": "W16 Part B 邏輯辨析：sorry about + V-ing ＋ so vs because",
+      "difficulty": "★★★★☆",
+      "difficulty_level": 6,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W18_T1",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_POS_CONFUSION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_POS_CONFUSION"
+      ],
+      "question": "I am really sorry _____ breaking your favorite mug, _____ I will buy a new one for you tomorrow.",
+      "options": [
+        "about / so",
+        "about / because",
+        "with / so",
+        "for / because"
+      ],
+      "answer": "about / so",
+      "explanation": {
+        "point": "W16 Part B 因果邏輯與介系詞雙檢核：sorry about + V-ing ＋ , so 補償行動",
+        "examPurpose": "精準對應 Week 16 Part B 第 2 題錯誤模式，檢驗學生能否辨識「道歉之後提出補償做法」必須使用 so，且 sorry 後接動名詞 breaking 時在課本字庫應配 about（或 for）。",
+        "correctReason": "本單元 Word Bank 規範 sorry about + V-ing 表「對做了某事感到抱歉」；後半句「明天買一個新的賠你」是道歉後的補救結果，因此必須用 so 連接，不能用 because。",
+        "note": "介系詞 about 後面若接動作，動詞一律要改為動名詞 V-ing（breaking，不可寫原形 break）。",
+        "trap": "Week 16 真卷實戰曾寫出 I'm sorry about breaking your things, because...，老師紅筆直接劃掉 because 改為 so，因為補償動作是「結果」而不是「原因」。",
+        "distractorAnalysis": {
+          "about / because": "第一空 sorry about 正確，但第二空連接詞邏輯錯誤：「買新馬克杯給你」是弄壞東西後的補償結果，必須用 so 而非原因連接詞 because。",
+          "with / so": "第二空結果連接詞 so 正確，但「對某事感到抱歉」固定用 sorry about 或 sorry for，絕不可受 angry with 干擾寫成 sorry with。",
+          "for / because": "雖然 sorry for breaking 語法亦可成立，但第二空誤用 because 會導致語意變成「我因為明天要買新的所以才道歉」，因果完全錯置！"
+        },
+        "steps": [
+          "① 檢查第一空：sorry _____ breaking（對某件事抱歉）➔ Word Bank 選 about",
+          "② 檢查後半句語意：「我明天買個新的給你」是對「弄破杯子」的補償行動（結果）",
+          "③ 補償結果前必放 , so ➔ 鎖定組合 about / so"
+        ],
+        "insight": "💡 弄壞東西先說 sorry ABOUT + V-ing，緊接著「賠一個新的」要用 , so（結果），千萬別寫成 because！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ sorry about 因果連接詞邏輯紅綠燈對照表",
+          "data": {
+            "headers": [
+              "句尾想表達的意思",
+              "正確連接詞",
+              "例句示範"
+            ],
+            "rows": [
+              [
+                "補償動作／後續結果 ✅",
+                ", so ...",
+                "I'm sorry about breaking it, so I will buy a new one."
+              ],
+              [
+                "解釋當初為什麼會發生（原因）",
+                "because ...",
+                "I'm sorry about breaking it because I was too careless."
+              ],
+              [
+                "常見誤配（語意錯亂）❌",
+                "because + 補償",
+                "I'm sorry about breaking it because I will buy a new one."
+              ]
+            ]
+          },
+          "caption": "📊 先看逗號後面是「補償結果」還是「發生原因」，再決定填 so 還是 because！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "sorry for breaking ... , so ...",
+          "apologize for breaking ... , so ..."
+        ],
+        "grammarCompare": "sorry about / for + 名詞或 V-ing（為做錯的事道歉）vs angry with + 人 / angry about + 事（對某人／某事生氣），兩者介系詞搭配不可混淆。",
+        "examVariations": "常與 because / so 改錯題連袂出現，要求將邏輯衝突的 because + 補償句改為 , so + 補償句。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u16_48",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W16 Part B 原卷第 1 題校準：nice of you ＋ so 結果句",
+      "part_title": "Part B: Adjectives with Prepositions + because / so",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must give a reason or purpose or result:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + because / so ...",
+      "formula_hint": "It's nice of you to + V ..., so + 結果子句（勿用 kind 取代題目指定詞 nice，也勿寫成 at you！）",
+      "tense_hint": "Use the exact adjective 'nice' + preposition 'of' (NOT 'at'), and connect the reward/result with 'so' (NOT 'because')!",
+      "difficulty": "★★★☆☆",
+      "difficulty_level": 5,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W18_T2",
+        "tier": "L4-6",
+        "role": "twist"
+      },
+      "trapCode": "ENG_PREP_COLLOCATION",
+      "trapCodes": [
+        "ENG_PREP_COLLOCATION",
+        "ENG_CHINGLISH_LITERAL"
+      ],
+      "question": "Choose a preposition from the box and write a complete sentence using [nice / you ...] to give a result:",
+      "answer": "It's nice of you to help me, so I will buy a gift for you.",
+      "options": [],
+      "self_check": [
+        "是否確實使用題目指定的形容詞 nice（不可自行換成 *kind 而偏離題幹提示）",
+        "是否寫出正確搭配 nice of you（不可誤受中文「對你好」影響寫成 *nice at you）",
+        "後半句「買禮物回饋」是否使用結果連接詞 , so（不可誤寫成 *because）"
+      ],
+      "explanation": {
+        "point": "W16 Part B 第 1 題完整訂正公式：It's nice of you to help me, so I will buy a gift for you.",
+        "examPurpose": "完全復刻 Week 16 Part B 第 1 題 [nice / you ...] 實戰造句，修補三大扣分點：擅自更換題幹詞（nice→kind）、介系詞誤配（of→at）、以及結果句誤用 because。",
+        "correctReason": "題幹要求使用 nice 與 you，標準禮貌句型為 It's nice of you to + 原形動詞（或 It's nice of you for + V-ing）；表達收到幫助後的回饋行動時，需加上逗號與結果連接詞 so。",
+        "note": "老師紅筆亦接受 It's nice of you for being kind, so I will buy a gift for you.，但以 It's nice of you to help me 最簡潔道地。",
+        "trap": "W16 原卷實作陷阱：寫成 *I can be kind at you, because you are good. —— 既漏掉指定詞 nice、又把 of 錯寫為 at，且後半句因果語意牽強。",
+        "commonTraps": [
+          "忽略題幹指定形容詞與錯用介系詞（ENG_PREP_COLLOCATION）：題目給 [nice / you] 必須保留 nice，且固定搭配是 nice of you，絕不可寫成 *kind at you 或 *nice at you！",
+          "因果連接詞錯置（ENG_CHINGLISH_LITERAL）：「因此我送你禮物／請你喝飲料」屬於結果，必須寫 , so ...，不可誤用 because！"
+        ],
+        "steps": [
+          "① 套用題目指定詞構起頭：It's nice of you to help me",
+          "② 檢查介系詞：nice 後對人品格必配 of（從 Word Bank 勾出 of）",
+          "③ 補上結果子句：, so I will buy a gift for you."
+        ],
+        "insight": "💡 看到 [nice / you ...] 立刻反射寫出「It's nice OF you to ... , so ...」兩段式滿分公式！",
+        "visualBlock": {
+          "kind": "slot_box",
+          "title": "📦 W16 Part B 第 1 題 [nice / you ...] 標準積木公式",
+          "data": {
+            "slots": [
+              {
+                "role": "1. 開頭句構",
+                "text": "It's",
+                "accent": "pri"
+              },
+              {
+                "role": "2. 指定形容詞＋介系詞",
+                "text": "nice of you",
+                "accent": "warn"
+              },
+              {
+                "role": "3. 善舉內容",
+                "text": "to help me,",
+                "accent": "pri"
+              },
+              {
+                "role": "4. 結果連接詞",
+                "text": "so",
+                "accent": "ok"
+              },
+              {
+                "role": "5. 完整結果子句",
+                "text": "I will buy a gift for you.",
+                "accent": "ok"
+              }
+            ]
+          },
+          "caption": "📊 寫完立刻圈出 nice、of、so 三個關鍵字，確定沒寫成 kind / at / because！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "It's kind of you to ... , so ...",
+          "It's nice of you for being helpful, so ..."
+        ],
+        "grammarCompare": "It's nice of you to help me（對你助人的品格表示感謝）vs You are good at helping others（單純描述你擅長某項技能，不帶謝意）。",
+        "examVariations": "常在句子寫作題中以 [nice / you ...] 或 [kind / he ...] 出現，考驗學生能否主動切換成 It is + adj + of + 受格。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u16_49",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W16 Part B 原卷第 3 題校準：複數 Astronomers 零冠詞＋are＋excellent at + V-ing",
+      "part_title": "Part B: Adjectives with Prepositions + because / so",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must give a reason or purpose or result:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + because / so ...",
+      "formula_hint": "複數名詞 Astronomers (絕不加 An！) + are (絕不寫 ares！) + excellent at + V-ing + because + 原因子句",
+      "tense_hint": "Plural subject 'Astronomers': NO 'An', use 'are' (NEVER 'ares'), 'excellent AT + V-ing' (NOT 'with'), and add a 'because' reason clause!",
+      "difficulty": "★★★★★",
+      "difficulty_level": 8,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W18_T2",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCode": "ENG_ARTICLE_ERROR",
+      "trapCodes": [
+        "ENG_ARTICLE_ERROR",
+        "ENG_UNCOUNTABLE_SVA",
+        "ENG_PREP_COLLOCATION"
+      ],
+      "question": "Choose a preposition from the box and write a complete sentence using [astronomers / excellent] to give a reason:",
+      "answer": "Astronomers are excellent at studying space because they practice every day.",
+      "options": [],
+      "self_check": [
+        "複數主詞 Astronomers 前方是否乾淨無冠詞（絕不可受單數習慣影響多寫 *An astronomers）",
+        "複數現在式 be 動詞是否拼寫為 are（絕不可將 are 誤加上 -s 寫成不存在的 *ares）",
+        "是否正確使用 excellent at + 動名詞 studying（不可誤配成 *excellent with）並附上完整 because 原因子句"
+      ],
+      "explanation": {
+        "point": "W16 Part B 第 3 題高危三合一除錯：複數 Astronomers 零冠詞 ＋ are ＋ excellent at + V-ing ＋ because",
+        "examPurpose": "精準狙擊 Week 16 Part B 第 3 題連環扣分的三個致命文法地雷：複數名詞前誤加冠詞 An、be 動詞誤創拼字 ares、以及擅長技能誤用介系詞 with。",
+        "correctReason": "題幹主詞 astronomers 字尾已有複數 -s，泛指天文學家群體時句首不可加不定冠詞 An，且複數主詞現在式 be 動詞只有 are（沒有 *ares 這種字）；表達「擅長某技能」固定為 excellent at + V-ing，最後用 because 補上每天練習的原因。",
+        "note": "注意時間副詞「每天」當副詞片語放在句尾時要分開寫成 two words：every day（連寫的 everyday 是形容詞，只能放在名詞前如 everyday life）。",
+        "trap": "W16 原卷實測三大連環錯寫：*An astronomers ares excellent with... —— ① 複數加 An、② 自創 *ares、③ excellent 配 with，一題連扣三分！",
+        "commonTraps": [
+          "複數名詞誤加冠詞 An 且自創動詞 *ares（ENG_ARTICLE_ERROR / ENG_UNCOUNTABLE_SVA）：看到字尾 -s 就代表複數，絕對不能加 a/an；英文 be 動詞永遠只有 am / is / are，不存在 *ares！",
+          "擅長搭配介系詞錯誤（ENG_PREP_COLLOCATION）：excellent / good 表「擅長做……」固定用 at + V-ing，不可誤用 with。"
+        ],
+        "steps": [
+          "① 處理主詞與動詞：Astronomers（複數不加 An）＋ are（千萬別加 s！）",
+          "② 鎖定擅長搭配：excellent at studying space（at 後動詞加 -ing）",
+          "③ 串接原因子句：because they practice every day."
+        ],
+        "insight": "💡 複數主詞有 -s 就踢掉 An、be 動詞永遠寫 ARE（沒 ares）、擅長固定配 AT + V-ing！",
+        "visualBlock": {
+          "kind": "compare_table",
+          "title": "⚖️ W16 Part B 第 3 題三大地雷紅綠燈搶救表",
+          "data": {
+            "headers": [
+              "檢查部位",
+              "W16 真卷連環錯寫 ❌",
+              "滿分標準訂正 ✅"
+            ],
+            "rows": [
+              [
+                "1. 複數主詞冠詞",
+                "An astronomers",
+                "Astronomers（複數泛指禁加 An）"
+              ],
+              [
+                "2. 複數 be 動詞",
+                "ares",
+                "are（be 動詞絕不加 -s）"
+              ],
+              [
+                "3. 擅長介系詞＋V-ing",
+                "excellent with talking",
+                "excellent at studying space"
+              ]
+            ]
+          },
+          "caption": "📊 寫出 astronomers 前先問自己：有 -s 嗎？有就不能加 An，be 動詞寫 are，excellent 配 at！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "great at studying ... because ...",
+          "good at observing ... because ..."
+        ],
+        "grammarCompare": "be excellent at + 名詞/V-ing（在某方面非常優秀）vs be famous for + 名詞/V-ing（因某事而聞名）；every day（每天，副詞）vs everyday（日常的，形容詞）。",
+        "examVariations": "高頻將複數職業名詞（scientists / astronomers / doctors）搭配冠詞陷阱與 good/excellent at + V-ing 合考。"
+      }
+    },
+    {
+      "id": "q_w18_odg3_u16_50",
+      "book_id": "gra3",
+      "unit_id": "gra3_16",
+      "is_midterm": true,
+      "is_week12": true,
+      "is_week13": true,
+      "is_week14": true,
+      "is_week16": true,
+      "is_week18": true,
+      "type": "paper_rewrite",
+      "category_tag": "rewrite",
+      "question_tag": "W16 Part B 原卷第 4 題校準：worried 拼字與 about ＋ 必寫 because / so 子句",
+      "part_title": "Part B: Adjectives with Prepositions + because / so",
+      "part_instructions": "Choose a preposition from the box below and write a sentence using the given subject and adjective. Your sentence must give a reason or purpose or result:",
+      "word_bank": [
+        "by",
+        "at",
+        "about",
+        "in",
+        "with",
+        "of",
+        "for"
+      ],
+      "sentence_form": "<subject> + <verb \"to be\"> + <adjective + preposition> + <object> + because / so ...",
+      "formula_hint": "The/An astronaut + is + worried (檢查字母 i！) + about (禁寫 by！) + 受詞 + because / so + 完整子句",
+      "tense_hint": "Check spelling of 'worried' (w-o-r-r-i-e-d, NOT 'worred'), use 'about' (NOT 'by'), AND remember to include a 'because' or 'so' clause!",
+      "difficulty": "★★★★★",
+      "difficulty_level": 9,
+      "triadGroup": {
+        "groupId": "ODG3_U16_W18_T2",
+        "tier": "L7-10",
+        "role": "challenge"
+      },
+      "trapCode": "ENG_SPELLING_PHONICS",
+      "trapCodes": [
+        "ENG_SPELLING_PHONICS",
+        "ENG_PREP_COLLOCATION",
+        "ENG_VERB_OMISSION"
+      ],
+      "question": "Choose a preposition from the box and write a complete sentence using [astronaut / worried] to give a reason or result:",
+      "answer": "The astronaut is worried about the space trip because it is his first flight.",
+      "options": [],
+      "self_check": [
+        "是否正確拼寫 w-o-r-r-i-e-d（去 y 加 ied，絕不可漏寫 i 變成 *worred）",
+        "是否正確使用情緒事件搭配 worried about（不可與 surprised by 混淆寫成 *worried by）",
+        "句尾是否確實寫出完整的 because 原因子句或 so 結果子句（不可寫到受詞就提早句點收尾！）"
+      ],
+      "explanation": {
+        "point": "W16 Part B 第 4 題完整修復：worried 正確拼字 ＋ worried about ＋ 完整 because 原因子句",
+        "examPurpose": "完全對標 Week 16 Part B 第 4 題漏寫子句與拼錯字失分案例，強制學生完成三段檢查：y→ied 拼字規則、about 介系詞搭配、以及必寫的 because / so 複句結構。",
+        "correctReason": "worry 變為形容詞 worried 時，字尾「子音 + y」必須去 y 改 i 再加 ed（w-o-r-r-i-e-d）；表示「對未來或未知事物感到擔憂」固定搭配 worried about；最後必須依題目指令補上完整的 because 原因子句（it is his first flight）或 so 結果子句。",
+        "note": "若將主詞改為特指某位太空人可用 The astronaut，泛指一位則用 An astronaut（a- 開頭母音發音配 An）。",
+        "trap": "W16 原卷實測三大失誤同時發生：寫成 *An astronaut is worred by their rocket. —— ① worried 漏掉 i、② about 誤寫為 by、③ 完全忘記寫 because / so 子句！",
+        "commonTraps": [
+          "去 y 加 ied 拼字失誤（ENG_SPELLING_PHONICS）：worry → worried 中間一定有字母 i，漏寫成 *worred 會直接被扣拼字分！",
+          "介系詞錯配與漏寫原因/結果子句（ENG_PREP_COLLOCATION / ENG_VERB_OMISSION）：worried 固定搭 about（不是 by）；Part B 題型一定要有 because / so 後半句才算完整拿分！"
+        ],
+        "steps": [
+          "① 拼寫並配對主詞與形容詞：The astronaut is worried（逐字母確認 w-o-r-r-i-e-d）",
+          "② 圈選擔憂介系詞：about（對旅程擔憂 ➔ worried about the space trip）",
+          "③ 絕對不能忘記後半句：because it is his first flight.（確認有主詞 it ＋ 動詞 is！）"
+        ],
+        "insight": "💡 擔心 worry 變 worried（去 y 加 ied）配 ABOUT，寫完受詞千萬別急著打句點，一定要接 because / so！",
+        "visualBlock": {
+          "kind": "prep_ladder",
+          "title": "🧭 情緒／狀態形容詞與 Word Bank 介系詞搭配階梯",
+          "data": {
+            "levels": [
+              {
+                "prep": "about",
+                "scope": "對事件、任務或未來感到擔憂 / 好奇 / 道歉",
+                "examples": [
+                  "worried about the space trip",
+                  "sorry about breaking it",
+                  "curious about Mars"
+                ],
+                "highlight": true
+              },
+              {
+                "prep": "at",
+                "scope": "對技能或學科表現擅長 / 優異",
+                "examples": [
+                  "excellent at studying space",
+                  "good at math"
+                ],
+                "highlight": false
+              },
+              {
+                "prep": "of",
+                "scope": "稱讚他人品格善良 / 對事物感到害怕或驕傲",
+                "examples": [
+                  "nice of you to help",
+                  "afraid of the dark",
+                  "proud of our team"
+                ],
+                "highlight": false
+              },
+              {
+                "prep": "by",
+                "scope": "被突發事件驚嚇到（注意：worried 不可用 by！）",
+                "examples": [
+                  "surprised by the sudden noise"
+                ],
+                "highlight": false
+              }
+            ]
+          },
+          "caption": "📊 worried 配 about（不配 by），且寫完受詞務必接上 because / so 完整子句！"
+        }
+      },
+      "extensionStudy": {
+        "synonyms": [
+          "nervous about ... because ...",
+          "anxious about ... because ..."
+        ],
+        "grammarCompare": "be worried about + 名詞/V-ing（處於擔心...的狀態）vs worry about + 名詞/V-ing（動詞：擔心...）；驚訝被動感用 surprised by，但擔憂事件用 worried about。",
+        "examVariations": "常與 Part B 造句題合併測驗：提醒學生除了介系詞正確外，必須檢查主詞代名詞單複數一致（The astronaut → he/his，不可單數主詞配複數 *their）。"
       }
     }
   ]
