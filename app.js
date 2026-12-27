@@ -66,6 +66,7 @@
 
     // 各使用者獨立持久化資料
     errorBook: [],                 // [ qId, ... ]
+    mistakeState: {},              // { [qId]: { v, in, ts } }
     errorCounts: {},               // { [qId]: count }
     successCounts: {},             // { [qId]: count }
     slowCounts: {},                // { [qId]: count }
@@ -87,6 +88,7 @@
 
   const STORAGE_KEYS = {
     errorBook: 'tiger6_eng_error_book',
+    mistakeState: 'g6_english_mistakeState',
     errorCounts: 'tiger6_eng_error_counts',
     successCounts: 'tiger6_eng_success_counts',
     slowCounts: 'tiger6_eng_slow_counts',
@@ -1000,13 +1002,102 @@
     }
   }
 
+  const hasSyncedOnceMap = {};
+
   function getUserKey(baseKey, userId = state.currentUser) {
     return `${baseKey}__${userId}`;
+  }
+
+  function buildLocalSyncSnapshot(userId = state.currentUser) {
+    if (userId === state.currentUser) {
+      return {
+        userId,
+        updatedAt: state.updatedAt || 0,
+        mistakeState: state.mistakeState || {},
+        errorBook: normalizeErrorBookList(state.errorBook),
+        errorCounts: state.errorCounts || {},
+        successCounts: state.successCounts || {},
+        slowCounts: state.slowCounts || {},
+        fullHistory: Array.isArray(state.fullHistory) ? state.fullHistory : [],
+        unitProgress: state.unitProgress || {}
+      };
+    }
+    const readJson = (key, fallback) => {
+      try {
+        const raw = localStorage.getItem(getUserKey(key, userId));
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    };
+    const ms = readJson(STORAGE_KEYS.mistakeState, {});
+    const eb = normalizeErrorBookList(readJson(STORAGE_KEYS.errorBook, []));
+    const ua = parseInt(localStorage.getItem(getUserKey(STORAGE_KEYS.updatedAt, userId)) || '0', 10) || 0;
+    return {
+      userId,
+      updatedAt: ua,
+      mistakeState: (ms && typeof ms === 'object' && !Array.isArray(ms)) ? ms : {},
+      errorBook: eb,
+      errorCounts: readJson(STORAGE_KEYS.errorCounts, {}),
+      successCounts: readJson(STORAGE_KEYS.successCounts, {}),
+      slowCounts: readJson(STORAGE_KEYS.slowCounts, {}),
+      fullHistory: readJson(STORAGE_KEYS.history, []),
+      unitProgress: readJson(STORAGE_KEYS.unitProgress, {})
+    };
+  }
+
+  function ensureMistakeStateBootstrapped() {
+    if (!window.MistakeSyncCore) return;
+    const hasMs = state.mistakeState && typeof state.mistakeState === 'object' && !Array.isArray(state.mistakeState) && Object.keys(state.mistakeState).length > 0;
+    if (!hasMs && Array.isArray(state.errorBook) && state.errorBook.length > 0) {
+      state.mistakeState = window.MistakeSyncCore.bootstrapMistakeState({
+        errorBook: normalizeErrorBookList(state.errorBook),
+        mistakeState: {},
+        updatedAt: state.updatedAt || 0
+      }, null);
+    } else if (!state.mistakeState || typeof state.mistakeState !== 'object' || Array.isArray(state.mistakeState)) {
+      state.mistakeState = {};
+    }
+  }
+
+  function applyMistakeMutation(action, qId, nowTs = Date.now()) {
+    const id = getErrorId(qId);
+    if (!id) return;
+    if (window.MistakeSyncCore) {
+      ensureMistakeStateBootstrapped();
+      if (action === 'remove') {
+        state.mistakeState = window.MistakeSyncCore.removeMistake(state.mistakeState, id, nowTs);
+      } else {
+        state.mistakeState = window.MistakeSyncCore.addMistake(state.mistakeState, id, nowTs);
+      }
+      state.errorBook = normalizeErrorBookList(window.MistakeSyncCore.deriveErrorBook(state.mistakeState));
+    } else {
+      const isErrObj = (e) => getErrorId(e) === id;
+      if (action === 'remove') {
+        state.errorBook = state.errorBook.filter(e => !isErrObj(e));
+      } else if (!state.errorBook.some(isErrObj)) {
+        state.errorBook.push(id);
+      }
+      state.errorBook = normalizeErrorBookList(state.errorBook);
+    }
+  }
+
+  function pickMergedHistory(histA, histB) {
+    const a = Array.isArray(histA) ? histA : [];
+    const b = Array.isArray(histB) ? histB : [];
+    return a.length >= b.length ? a : b;
   }
 
   // 載入指定使用者的統計摘要 (含錯題數)
   function loadUserStatsSummary(userId) {
     try {
+      const msRaw = localStorage.getItem(getUserKey(STORAGE_KEYS.mistakeState, userId));
+      if (msRaw && window.MistakeSyncCore) {
+        const ms = JSON.parse(msRaw);
+        if (ms && typeof ms === 'object' && !Array.isArray(ms) && Object.keys(ms).length > 0) {
+          return { errCount: window.MistakeSyncCore.deriveErrorBook(ms).length };
+        }
+      }
       const ebRaw = localStorage.getItem(getUserKey(STORAGE_KEYS.errorBook, userId));
       const eb = ebRaw ? JSON.parse(ebRaw) : [];
       return {
@@ -1033,8 +1124,20 @@
       }
 
       const uid = state.currentUser;
+      const ms = localStorage.getItem(getUserKey(STORAGE_KEYS.mistakeState, uid));
+      let parsedMs = {};
+      if (ms) {
+        const tmpMs = JSON.parse(ms);
+        if (tmpMs && typeof tmpMs === 'object' && !Array.isArray(tmpMs)) {
+          parsedMs = tmpMs;
+        }
+      }
+      state.mistakeState = parsedMs;
       const eb = localStorage.getItem(getUserKey(STORAGE_KEYS.errorBook, uid));
       state.errorBook = eb ? normalizeErrorBookList(JSON.parse(eb)) : [];
+      if (window.MistakeSyncCore && Object.keys(state.mistakeState).length > 0) {
+        state.errorBook = normalizeErrorBookList(window.MistakeSyncCore.deriveErrorBook(state.mistakeState));
+      }
       const ec = localStorage.getItem(getUserKey(STORAGE_KEYS.errorCounts, uid));
       state.errorCounts = ec ? JSON.parse(ec) : {};
       const sc = localStorage.getItem(getUserKey(STORAGE_KEYS.successCounts, uid));
@@ -1052,23 +1155,24 @@
     }
   }
 
-  function saveState(autoPushCloud = true) {
+  function saveState(autoPushCloud = true, preservedUpdatedAt = null) {
     try {
       const uid = state.currentUser;
-      const nowTs = Date.now();
-      state.updatedAt = nowTs;
+      const nextTs = (preservedUpdatedAt && preservedUpdatedAt > 0) ? preservedUpdatedAt : Date.now();
+      state.updatedAt = nextTs;
       localStorage.setItem(GLOBAL_KEYS.currentUser, state.currentUser);
       localStorage.setItem(GLOBAL_KEYS.ttsSpeed, String(state.ttsSpeed));
       if (state.cloudDbUrl) {
         localStorage.setItem(GLOBAL_KEYS.cloudDbUrl, state.cloudDbUrl);
       }
       localStorage.setItem(getUserKey(STORAGE_KEYS.errorBook, uid), JSON.stringify(state.errorBook));
+      localStorage.setItem(getUserKey(STORAGE_KEYS.mistakeState, uid), JSON.stringify(state.mistakeState || {}));
       localStorage.setItem(getUserKey(STORAGE_KEYS.errorCounts, uid), JSON.stringify(state.errorCounts));
       localStorage.setItem(getUserKey(STORAGE_KEYS.successCounts, uid), JSON.stringify(state.successCounts));
       localStorage.setItem(getUserKey(STORAGE_KEYS.slowCounts, uid), JSON.stringify(state.slowCounts));
       localStorage.setItem(getUserKey(STORAGE_KEYS.unitProgress, uid), JSON.stringify(state.unitProgress));
       localStorage.setItem(getUserKey(STORAGE_KEYS.history, uid), JSON.stringify(state.fullHistory || []));
-      localStorage.setItem(getUserKey(STORAGE_KEYS.updatedAt, uid), String(nowTs));
+      localStorage.setItem(getUserKey(STORAGE_KEYS.updatedAt, uid), String(nextTs));
       updateNavBadges();
 
       if (autoPushCloud) {
@@ -1090,24 +1194,99 @@
   async function pushToCloud(userId = state.currentUser) {
     const base = normalizeCloudUrl(state.cloudDbUrl);
     if (!base) return false;
+
+    const localSnap = buildLocalSyncSnapshot(userId);
+    if (window.MistakeSyncCore && window.MistakeSyncCore.isSnapshotEmpty(localSnap, { errorBookKey: 'errorBook', stateKey: 'mistakeState' })) {
+      return false;
+    }
+
     state.cloudSyncStatus = 'syncing';
-    const payload = {
+    const endpoint = `${base}/g6_english_users/${userId}.json`;
+    let payload = {
       userId,
-      updatedAt: state.updatedAt || Date.now(),
-      errorBook: state.errorBook,
-      errorCounts: state.errorCounts,
-      successCounts: state.successCounts,
-      slowCounts: state.slowCounts,
-      fullHistory: state.fullHistory || [],
-      unitProgress: state.unitProgress || {}
+      updatedAt: localSnap.updatedAt || Date.now(),
+      mistakeState: localSnap.mistakeState || {},
+      errorBook: normalizeErrorBookList(localSnap.errorBook),
+      errorCounts: localSnap.errorCounts || {},
+      successCounts: localSnap.successCounts || {},
+      slowCounts: localSnap.slowCounts || {},
+      fullHistory: Array.isArray(localSnap.fullHistory) ? localSnap.fullHistory : [],
+      unitProgress: localSnap.unitProgress || {}
     };
+
     try {
-      const res = await fetch(`${base}/g6_english_users/${userId}.json`, {
+      // syncBeforePush: 先拉雲端並透過 MistakeSyncCore 合併，避免舊快取或雙端並發覆蓋
+      if (window.MistakeSyncCore) {
+        const getRes = await fetch(endpoint);
+        if (!getRes.ok) throw new Error(`HTTP ${getRes.status}`);
+        const remoteData = await getRes.json();
+
+        if (remoteData && typeof remoteData === 'object') {
+          const res = window.MistakeSyncCore.syncMistakePayload(localSnap, remoteData, {
+            errorBookKey: 'errorBook',
+            stateKey: 'mistakeState',
+            countKeys: ['errorCounts', 'successCounts', 'slowCounts']
+          });
+          const mergedFullHistory = pickMergedHistory(localSnap.fullHistory, remoteData.fullHistory);
+          const mergedUnitProgress = res.action === 'pull'
+            ? Object.assign({}, localSnap.unitProgress || {}, remoteData.unitProgress || {})
+            : Object.assign({}, remoteData.unitProgress || {}, localSnap.unitProgress || {});
+          const mergedTs = res.updatedAt || localSnap.updatedAt || Date.now();
+          const mergedEb = normalizeErrorBookList(res.errorBook);
+
+          if (userId === state.currentUser) {
+            state.mistakeState = res.mistakeState || {};
+            state.errorBook = mergedEb;
+            state.errorCounts = (res.data && res.data.errorCounts) || {};
+            state.successCounts = (res.data && res.data.successCounts) || {};
+            state.slowCounts = (res.data && res.data.slowCounts) || {};
+            state.fullHistory = mergedFullHistory;
+            state.unitProgress = mergedUnitProgress;
+            state.updatedAt = mergedTs;
+            saveState(false, mergedTs);
+          }
+
+          hasSyncedOnceMap[userId] = true;
+          if (res.action === 'pull') {
+            state.cloudSyncStatus = 'synced';
+            if (userId === state.currentUser) render();
+            return true;
+          }
+
+          payload = {
+            userId,
+            updatedAt: mergedTs,
+            mistakeState: res.mistakeState || {},
+            errorBook: mergedEb,
+            errorCounts: (res.data && res.data.errorCounts) || {},
+            successCounts: (res.data && res.data.successCounts) || {},
+            slowCounts: (res.data && res.data.slowCounts) || {},
+            fullHistory: mergedFullHistory,
+            unitProgress: mergedUnitProgress
+          };
+        } else {
+          const locState = window.MistakeSyncCore.bootstrapMistakeState(localSnap, null, {
+            errorBookKey: 'errorBook',
+            stateKey: 'mistakeState'
+          });
+          const locEb = normalizeErrorBookList(window.MistakeSyncCore.deriveErrorBook(locState));
+          payload.mistakeState = locState;
+          payload.errorBook = locEb;
+          if (userId === state.currentUser) {
+            state.mistakeState = locState;
+            state.errorBook = locEb;
+            saveState(false, payload.updatedAt);
+          }
+        }
+      }
+
+      const res = await fetch(endpoint, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
       });
       if (res.ok) {
+        hasSyncedOnceMap[userId] = true;
         state.cloudSyncStatus = 'synced';
         return true;
       }
@@ -1132,9 +1311,29 @@
         const cData = allCloudUsers[u.id];
         if (!cData || typeof cData !== 'object') return;
         const lUp = parseInt(localStorage.getItem(getUserKey(STORAGE_KEYS.updatedAt, u.id)) || '0', 10) || 0;
-        const cUp = cData.updatedAt || 0;
-        if (cUp > lUp) {
-          localStorage.setItem(getUserKey(STORAGE_KEYS.errorBook, u.id), JSON.stringify(normalizeErrorBookList(cData.errorBook)));
+        const cUp = window.MistakeSyncCore
+          ? window.MistakeSyncCore.normalizeTimestamp(cData.updatedAt)
+          : (cData.updatedAt || 0);
+        const cloudNotEmpty = window.MistakeSyncCore
+          ? !window.MistakeSyncCore.isSnapshotEmpty(cData, { errorBookKey: 'errorBook', stateKey: 'mistakeState' })
+          : true;
+        if (cUp > lUp || (lUp === 0 && cloudNotEmpty)) {
+          let cMs = (cData.mistakeState && typeof cData.mistakeState === 'object' && !Array.isArray(cData.mistakeState))
+            ? cData.mistakeState
+            : {};
+          if (window.MistakeSyncCore && Object.keys(cMs).length === 0) {
+            cMs = window.MistakeSyncCore.bootstrapMistakeState({}, cData, {
+              errorBookKey: 'errorBook',
+              stateKey: 'mistakeState',
+              localUpdatedAt: 0,
+              remoteUpdatedAt: cUp
+            });
+          }
+          const cEb = (window.MistakeSyncCore && Object.keys(cMs).length > 0)
+            ? normalizeErrorBookList(window.MistakeSyncCore.deriveErrorBook(cMs))
+            : normalizeErrorBookList(cData.errorBook);
+          localStorage.setItem(getUserKey(STORAGE_KEYS.mistakeState, u.id), JSON.stringify(cMs));
+          localStorage.setItem(getUserKey(STORAGE_KEYS.errorBook, u.id), JSON.stringify(cEb));
           localStorage.setItem(getUserKey(STORAGE_KEYS.errorCounts, u.id), JSON.stringify(cData.errorCounts || {}));
           localStorage.setItem(getUserKey(STORAGE_KEYS.successCounts, u.id), JSON.stringify(cData.successCounts || {}));
           localStorage.setItem(getUserKey(STORAGE_KEYS.slowCounts, u.id), JSON.stringify(cData.slowCounts || {}));
@@ -1145,36 +1344,90 @@
       });
 
       const cloudData = allCloudUsers[userId];
-      const localUpdated = state.updatedAt || 0;
-      const localActivityCount = (state.fullHistory?.length || 0) + Object.keys(state.successCounts || {}).length + (state.errorBook?.length || 0);
+      hasSyncedOnceMap[userId] = true;
 
-      if (cloudData && typeof cloudData === 'object') {
-        const cloudUpdated = cloudData.updatedAt || 0;
-        const cloudActivityCount = (cloudData.fullHistory?.length || 0) + Object.keys(cloudData.successCounts || {}).length + (cloudData.errorBook?.length || 0);
+      if (window.MistakeSyncCore) {
+        const localSnap = buildLocalSyncSnapshot(userId);
+        const remoteObj = (cloudData && typeof cloudData === 'object') ? cloudData : null;
+        const syncRes = window.MistakeSyncCore.syncMistakePayload(localSnap, remoteObj, {
+          errorBookKey: 'errorBook',
+          stateKey: 'mistakeState',
+          countKeys: ['errorCounts', 'successCounts', 'slowCounts']
+        });
 
-        // 雲端較新，或本地無紀錄但雲端有紀錄時
-        if (cloudUpdated > localUpdated || (localUpdated === 0 && cloudActivityCount > 0)) {
-          state.errorBook = normalizeErrorBookList(cloudData.errorBook);
-          state.errorCounts = cloudData.errorCounts || {};
-          state.successCounts = cloudData.successCounts || {};
-          state.slowCounts = cloudData.slowCounts || {};
-          state.fullHistory = Array.isArray(cloudData.fullHistory) ? cloudData.fullHistory : [];
-          state.unitProgress = cloudData.unitProgress || {};
-          state.updatedAt = cloudUpdated;
-          saveState(false);
+        const mergedFullHistory = pickMergedHistory(localSnap.fullHistory, remoteObj && remoteObj.fullHistory);
+        const mergedUnitProgress = syncRes.action === 'pull'
+          ? Object.assign({}, localSnap.unitProgress || {}, (remoteObj && remoteObj.unitProgress) || {})
+          : Object.assign({}, (remoteObj && remoteObj.unitProgress) || {}, localSnap.unitProgress || {});
+
+        if (syncRes.action === 'pull') {
+          state.mistakeState = syncRes.mistakeState || {};
+          state.errorBook = normalizeErrorBookList(syncRes.errorBook);
+          state.errorCounts = (syncRes.data && syncRes.data.errorCounts) || {};
+          state.successCounts = (syncRes.data && syncRes.data.successCounts) || {};
+          state.slowCounts = (syncRes.data && syncRes.data.slowCounts) || {};
+          state.fullHistory = mergedFullHistory;
+          state.unitProgress = mergedUnitProgress;
+          state.updatedAt = syncRes.updatedAt || 0;
+          saveState(false, syncRes.updatedAt);
           render();
           const uObj = USERS.find(u => u.id === userId) || { name: userId };
           showToast(`☁️ 已同步【${uObj.name}】的最新雲端進度！`);
-        } else if (localUpdated > cloudUpdated && localActivityCount > 0) {
+        } else if (syncRes.action === 'merge_push' || syncRes.action === 'push') {
+          const nextTs = syncRes.updatedAt || localSnap.updatedAt || Date.now();
+          state.mistakeState = syncRes.mistakeState || {};
+          state.errorBook = normalizeErrorBookList(syncRes.errorBook);
+          state.errorCounts = (syncRes.data && syncRes.data.errorCounts) || {};
+          state.successCounts = (syncRes.data && syncRes.data.successCounts) || {};
+          state.slowCounts = (syncRes.data && syncRes.data.slowCounts) || {};
+          state.fullHistory = mergedFullHistory;
+          state.unitProgress = mergedUnitProgress;
+          state.updatedAt = nextTs;
+          saveState(false, nextTs);
+          if (syncRes.action === 'merge_push') {
+            render();
+          }
           await pushToCloud(userId);
-          if (showFeedback) showToast('☁️ 本機進度較新，已推送同步至雲端！');
+          if (showFeedback) {
+            showToast(syncRes.reason === 'init_cloud'
+              ? '☁️ 已將本機紀錄首次備份至雲端！'
+              : '☁️ 本機進度較新，已推送同步至雲端！');
+          }
         } else {
           if (showFeedback) showToast('☁️ 目前已是最新雲端同步狀態！');
         }
-      } else if (localActivityCount > 0) {
-        await pushToCloud(userId);
-        if (showFeedback) showToast('☁️ 已將本機紀錄首次備份至雲端！');
+      } else {
+        const localUpdated = state.updatedAt || 0;
+        const localActivityCount = (state.fullHistory?.length || 0) + Object.keys(state.successCounts || {}).length + (state.errorBook?.length || 0);
+
+        if (cloudData && typeof cloudData === 'object') {
+          const cloudUpdated = cloudData.updatedAt || 0;
+          const cloudActivityCount = (cloudData.fullHistory?.length || 0) + Object.keys(cloudData.successCounts || {}).length + (cloudData.errorBook?.length || 0);
+
+          if (cloudUpdated > localUpdated || (localUpdated === 0 && cloudActivityCount > 0)) {
+            state.errorBook = normalizeErrorBookList(cloudData.errorBook);
+            state.errorCounts = cloudData.errorCounts || {};
+            state.successCounts = cloudData.successCounts || {};
+            state.slowCounts = cloudData.slowCounts || {};
+            state.fullHistory = Array.isArray(cloudData.fullHistory) ? cloudData.fullHistory : [];
+            state.unitProgress = cloudData.unitProgress || {};
+            state.updatedAt = cloudUpdated;
+            saveState(false, cloudUpdated);
+            render();
+            const uObj = USERS.find(u => u.id === userId) || { name: userId };
+            showToast(`☁️ 已同步【${uObj.name}】的最新雲端進度！`);
+          } else if (localUpdated > cloudUpdated && localActivityCount > 0) {
+            await pushToCloud(userId);
+            if (showFeedback) showToast('☁️ 本機進度較新，已推送同步至雲端！');
+          } else {
+            if (showFeedback) showToast('☁️ 目前已是最新雲端同步狀態！');
+          }
+        } else if (localActivityCount > 0) {
+          await pushToCloud(userId);
+          if (showFeedback) showToast('☁️ 已將本機紀錄首次備份至雲端！');
+        }
       }
+
       state.cloudSyncStatus = 'synced';
       return true;
     } catch (e) {
@@ -1225,14 +1478,17 @@
       localStorage.removeItem(getUserKey(k, userId));
     });
     localStorage.removeItem(getUserKey('recent_answer_logs', userId));
+    delete hasSyncedOnceMap[userId];
     if (state.currentUser === userId) {
       state.errorBook = [];
+      state.mistakeState = {};
       state.errorCounts = {};
       state.successCounts = {};
       state.slowCounts = {};
       state.unitProgress = {};
       state.sessionAnswers = [];
       state.fullHistory = [];
+      state.updatedAt = 0;
       saveState(false);
       render();
     }
@@ -3935,26 +4191,20 @@
   function recordAnswerResult(question, rate, userPick = null) {
     const qId = question.id;
     const isOk = rate === 'ok';
-    const isErrObj = (e) => getErrorId(e) === qId;
+    const nowTs = Date.now();
 
     if (rate === 'ok') {
       state.successCounts[qId] = (state.successCounts[qId] || 0) + 1;
-      state.errorBook = state.errorBook.filter(e => !isErrObj(e));
+      applyMistakeMutation('remove', qId, nowTs);
     } else if (rate === 'slow') {
       state.slowCounts[qId] = (state.slowCounts[qId] || 0) + 1;
-      if (!state.errorBook.some(isErrObj)) {
-        state.errorBook.push(qId);
-      }
+      applyMistakeMutation('add', qId, nowTs);
     } else {
       state.errorCounts[qId] = (state.errorCounts[qId] || 0) + 1;
-      if (!state.errorBook.some(isErrObj)) {
-        state.errorBook.push(qId);
-      }
+      applyMistakeMutation('add', qId, nowTs);
     }
-    state.errorBook = normalizeErrorBookList(state.errorBook);
     saveState(true);
 
-    const nowTs = Date.now();
     const nowStr = (window.AIExportCore && typeof window.AIExportCore.formatTaipeiTime === 'function')
       ? window.AIExportCore.formatTaipeiTime(nowTs)
       : new Date(nowTs).toLocaleString('zh-TW', { timeZone: 'Asia/Taipei', hour12: false });
@@ -4106,7 +4356,7 @@
     container.querySelectorAll('[data-del-err]').forEach(btn => {
       btn.onclick = () => {
         const id = btn.getAttribute('data-del-err');
-        state.errorBook = state.errorBook.filter(x => getErrorId(x) !== id);
+        applyMistakeMutation('remove', id, Date.now());
         saveState(true);
         renderErrorBookView(container);
       };
@@ -4118,6 +4368,7 @@
 
     document.getElementById('btn-preload-tea-errors').onclick = () => {
       let added = 0;
+      const nowTs = Date.now();
       const teaUnit = getMidtermDataUnit('TEA_QUIZ_REVIEW');
       const teaQ = (teaUnit && Array.isArray(teaUnit.quizzes) && teaUnit.quizzes.length > 0)
         ? teaUnit.quizzes
@@ -4126,12 +4377,11 @@
             : []);
       teaQ.forEach(q => {
         if (q && q.id && !state.errorBook.some(x => getErrorId(x) === q.id)) {
-          state.errorBook.push(q.id);
+          applyMistakeMutation('add', q.id, nowTs);
           if (!state.errorCounts[q.id]) state.errorCounts[q.id] = 1;
           added++;
         }
       });
-      state.errorBook = normalizeErrorBookList(state.errorBook);
       saveState(true);
       showToast(`已成功匯入 ${added} 道岱崙小考真實失分題！`);
       renderErrorBookView(container);
